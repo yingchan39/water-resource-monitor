@@ -1,0 +1,1667 @@
+{
+  "keyword": "水資源+地熱+半導體",
+  "keywords": [
+    "水資源",
+    "地熱",
+    "半導體"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-05T21:52:24.185Z",
+  "total": 147,
+  "counts": {
+    "all": 147,
+    "official": 78,
+    "bill": 0,
+    "interpellation": 15,
+    "press": 54
+  },
+  "sources": [
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 15
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 58
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lTy0xc2tGWnVjazNkV3U4OVFBVTlyekZKd1I1bzFkdjVYVzh5WkFMZWhhdUlNZFU3RVFyNGU4YVMtUFRHR1ctSzlkZV9PVjZUV3lnd2Fn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:09:18.000Z",
+      "timestamp": 1796360958000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "龔明鑫：全力爭取半導體供應鏈 納入2.5倍產能豁免清單",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJY2ZZazFFSHZYN2NRcXNNcjRZZi1WR3djYTdEN1F2MlllWVdBTC0wQ1Z1UmpoM3pnVTdjaXN1NkM2M3ctYkpvNUhfNFhnT1k30gFWQVVfeXFMTjZGMDJET0VicnhjNXcxNzB3UERGYjhaSDlYejV5MHBSdWJ0R1BvcnkzUTBQU2lFQjdmdzFpMXRtUEZBN09mMnNHTXNuSFYwSnJ5OGdWUmc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:56:22.000Z",
+      "timestamp": 1796360182000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【陳冠廷委員發言質詢】第11屆第6會期第9次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172337",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：陳冠廷 · 時段：10:12:23 - 10:28:05",
+      "proposer": "陳冠廷",
+      "summary": "發言提及：「…Clip…」 ｜ 第11屆第6會期第9次會議（事由：對行政院院長施政報告繼續質詢。）",
+      "publishedAt": "2026-12-04T01:00:00.000Z",
+      "timestamp": 1796346000000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【賴惠員委員發言質詢】第11屆第6會期第9次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172339",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：賴惠員 · 時段：10:44:34 - 11:00:20",
+      "proposer": "賴惠員",
+      "summary": "發言提及：「…Clip…」 ｜ 第11屆第6會期第9次會議（事由：對行政院院長施政報告繼續質詢。）",
+      "publishedAt": "2026-12-04T01:00:00.000Z",
+      "timestamp": 1796346000000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【謝衣鳯委員發言質詢】第11屆第6會期第9次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172344",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：謝衣鳯 · 時段：12:17:26 - 12:33:19",
+      "proposer": "謝衣鳯",
+      "summary": "發言提及：「…Clip…」 ｜ 第11屆第6會期第9次會議（事由：對行政院院長施政報告繼續質詢。）",
+      "publishedAt": "2026-12-04T01:00:00.000Z",
+      "timestamp": 1796346000000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUGF5RFplQ1FJalV3bjY2MkZVc1VtcFpjUHFlV01BWjlGVmVoQ1lqSTN0dEZYYUFyUGRxQzY0MEhXUEVud3Jxa0oyZFB0S000bUpvbzViV1FMNHQzVEN0UzQyQ2UzcGM4SkNSc3ZBZjlUaHVNa1JXckoyanVKeVlwcW5KbE5yS1c0MHpyellaVXFkREdC?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T23:21:09.000Z",
+      "timestamp": 1796340069000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - 立法院",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSGI0QnNGR2M2d1VZOEd1cFNpV3ZIZkVIYVZ1Y1V6MUFSS2NOblJNTDdCbHpZSUVMRWdFUlFvNm93SGRFcmdDNmN4S2l5Y3Ixazh0YWJR?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T20:11:30.000Z",
+      "timestamp": 1796328690000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院長出席第十屆「台灣醫療科技展」開幕典禮韓國瑜：結合頂尖醫療與智慧科技，打造第二座守護全球健康的護國神山",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVaDM3azdSdE9HZGFTV29ZcXdiT2t2ZktVeU5KUTNlRmxaMURFa3NvYjljY3NjT1hrWWtUcGRfWHI4MWZpQWdQWnc1Z3lDck8yUzJ6WGx2V2RDOFdRanExNlE2VnpNRG9mQ3dHcGU2VQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:06:46.000Z",
+      "timestamp": 1796278006000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Dbmd5bnpKbHowSTZXUGdHUF9naWFuS2NTRkJKclNlOGpYSklpeWVZd05rZ2ZZT1JyaEZCdVZkYzQyMlBHR0NMcVhjeXQwc3A2Q1hNQzZn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2026-12-03T02:56:55.000Z",
+      "timestamp": 1796266615000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-立法院江啟臣副院長款宴「馬紹爾群島共和國國會副議長查克斯（Issac Zackhras）伉儷訪問團」 江啟臣：深化台馬各領域合作，攜手拓展國際交流",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kWDIxN1J3TTE2Uk4tYng4QnlKTDlpb1ZsdzVocFAwWkFrYUJka09qdVBqMDNnNWRQdU5QdE1qMUFtVGNkOW9JVnBORXViLVM0MzF6WUx1czBRRy13VFpYWWIzU1h2RXpCX0I4aGdB?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-02T09:11:55.000Z",
+      "timestamp": 1796202715000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【邱議瑩委員發言質詢】第11屆第6會期經濟委員會第9次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172312",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：邱議瑩 · 時段：09:34:28 - 09:46:50",
+      "proposer": "邱議瑩",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第9次全體委員會議（事由：一、 處理115年度中央政府總預算有關經濟部預算凍結案等5案。 二、 處理或審查115年度中央政府總預算有關國家發展委員會及所屬單位預算凍結案等15案。 三、 審查116年度中央政府總預算案關於行政院歲入預算第5款第1項第",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "timestamp": 1796173200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【鄭正鈐委員發言質詢】第11屆第6會期經濟委員會第9次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172315",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：鄭正鈐 · 時段：10:13:21 - 10:26:49",
+      "proposer": "鄭正鈐",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第9次全體委員會議（事由：一、 處理115年度中央政府總預算有關經濟部預算凍結案等5案。 二、 處理或審查115年度中央政府總預算有關國家發展委員會及所屬單位預算凍結案等15案。 三、 審查116年度中央政府總預算案關於行政院歲入預算第5款第1項第",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "timestamp": 1796173200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【謝衣鳯委員發言質詢】第11屆第6會期經濟委員會第9次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172316",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：謝衣鳯 · 時段：10:26:52 - 10:39:34",
+      "proposer": "謝衣鳯",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第9次全體委員會議（事由：一、 處理115年度中央政府總預算有關經濟部預算凍結案等5案。 二、 處理或審查115年度中央政府總預算有關國家發展委員會及所屬單位預算凍結案等15案。 三、 審查116年度中央政府總預算案關於行政院歲入預算第5款第1項第",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "timestamp": 1796173200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【洪毓祥委員發言質詢】第11屆第6會期經濟委員會第9次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172314",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：洪毓祥 · 時段：09:59:32 - 10:13:17",
+      "proposer": "洪毓祥",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第9次全體委員會議（事由：一、 處理115年度中央政府總預算有關經濟部預算凍結案等5案。 二、 處理或審查115年度中央政府總預算有關國家發展委員會及所屬單位預算凍結案等15案。 三、 審查116年度中央政府總預算案關於行政院歲入預算第5款第1項第",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "timestamp": 1796173200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【邱志偉委員發言質詢】第11屆第6會期經濟委員會第9次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172319",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：邱志偉 · 時段：11:05:01 - 11:17:46",
+      "proposer": "邱志偉",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第9次全體委員會議（事由：一、 處理115年度中央政府總預算有關經濟部預算凍結案等5案。 二、 處理或審查115年度中央政府總預算有關國家發展委員會及所屬單位預算凍結案等15案。 三、 審查116年度中央政府總預算案關於行政院歲入預算第5款第1項第",
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "timestamp": 1796173200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【鄭正鈐委員發言質詢】第11屆第6會期第8次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172309",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：鄭正鈐 · 時段：15:07:49 - 15:24:11",
+      "proposer": "鄭正鈐",
+      "summary": "發言提及：「…Clip…」 ｜ 第11屆第6會期第8次會議（事由：一、討論事項：本院國民黨黨團，建請院會作成決議：「執政的民進黨賴卓政府應向高雄、臺南民眾道歉，立即拆除已設置供應民生、灌溉用水水庫的光電板，未來所有涉及供應民生用水或民生備援水源的水庫，一律禁止設置光電設施，以確保人民飲用水安全，維護國人健康。」",
+      "publishedAt": "2026-12-01T01:00:00.000Z",
+      "timestamp": 1796086800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【謝衣鳯委員發言質詢】第11屆第6會期經濟委員會第8次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172261",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：謝衣鳯 · 時段：09:31:39 - 09:47:02",
+      "proposer": "謝衣鳯",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第8次全體委員會議（事由：審查116年度中央政府總預算案關於公平交易委員會單位預算及附屬單位預算非營業部分關於公平交易委員會主管：反托拉斯基金。 【僅詢答，所列預算提案於115年12月17日(星期四)下午5時截止收件】）",
+      "publishedAt": "2026-11-30T01:00:00.000Z",
+      "timestamp": 1796000400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金116年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Yk5VNWJEWWYwZ1FQX21QRTVRTTlaMWVwSHVLQkp4WVRUd1pFYzBPSV9FRjRsalNSSF9iZk1VampmQUVXUkNZM0RrQ1hSQ2VvUEU4VXU1bC0yRkVVeFY0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-21T21:13:08.000Z",
+      "timestamp": 1795295588000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第20 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUVUV3BXcmYyS01MZVlIV3k0bDd1RDEzVVVSZFFSZ3RJQlRRcjE1MW1QR0tRaHEyTEFCcWlMRnZGUDU4aWhZTWxISHk2NE5ZQ2RPTWV5eEgteFY2bU91MHluRE5DYmNVZWRqVk5FeF84YlFUN2ZNdGdsU0xKT3FqSk9NZHpyUjRUNVFR?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "timestamp": 1795161600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【劉書彬委員發言質詢】第11屆第6會期第8次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172258",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：劉書彬 · 時段：14:58:03 - 15:01:15",
+      "proposer": "劉書彬",
+      "summary": "發言提及：「…Clip…」 ｜ 第11屆第6會期第8次會議（事由：一、討論事項：本院教育及文化委員會報告併案審查委員范雲等16人、委員馬文君等17人、委員魯明哲等24人、委員王育敏等17人、委員洪孟楷等20人、委員黃健豪等20人分別擬具「學校供餐法草案」等案共2案。（11月20日）二、對行政院院長施政報告繼續質",
+      "publishedAt": "2026-11-20T01:00:00.000Z",
+      "timestamp": 1795136400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVFWS2RzVHFxS1hCcTFrT2UxN1hyTEtlZmQ5cG1NdDdjbVFTZ2hWbE9MSU0xUy1MNmpjYng4NTdMT1BtZHNkTXFwTGNQbEdOTlA3OXA3T1F5ZVlIbTM4Nk15RUN5SnppVTg5aWxVY0FEa2dNb0tVaTNGM3BsWFBUZjZzX2RsdG5pSTJfZXh4bkl1U3dRbVczMzJRWQ?oc=5",
+      "source": "國會動態・報導者The Reporter",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【鍾佳濱委員發言質詢】第11屆第6會期財政委員會第6次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172226",
+      "source": "立法院議事轉播 IVOD・財政委員會",
+      "meta": "發言委員：鍾佳濱 · 時段：12:22:35 - 12:35:28",
+      "proposer": "鍾佳濱",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期財政委員會第6次全體委員會議（事由：一、邀請財政部莊部長翠雲、金融監督管理委員會、法務部廉政署、審計部就「台企銀創投公司投資曠世智能公司事前評估過程至投資後效益及管理之爭議與適法性」進行專題報告，並備質詢。 二、審查中華民國116年度中央政府總預算案有關財政",
+      "publishedAt": "2026-11-18T01:00:00.000Z",
+      "timestamp": 1794963600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【楊瓊瓔委員發言質詢】第11屆第6會期經濟委員會第7次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172177",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：楊瓊瓔 · 時段：10:07:37 - 10:20:43",
+      "proposer": "楊瓊瓔",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第7次全體委員會議（事由：一、處理或審查115年度中央政府總預算有關農業部及所屬單位預算凍結案等23案。 二、併案審查：（一）行政院函請審議「專利法部分條文修正草案」案。（二）本院委員陳亭妃等17人擬具「專利法部分條文修正草案」案。 【以上各案如有",
+      "publishedAt": "2026-11-18T01:00:00.000Z",
+      "timestamp": 1794963600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【林岱樺委員發言質詢】第11屆第6會期財政委員會第6次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172179",
+      "source": "立法院議事轉播 IVOD・財政委員會",
+      "meta": "發言委員：林岱樺 · 時段：10:11:46 - 10:24:26",
+      "proposer": "林岱樺",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期財政委員會第6次全體委員會議（事由：一、邀請財政部莊部長翠雲、金融監督管理委員會、法務部廉政署、審計部就「台企銀創投公司投資曠世智能公司事前評估過程至投資後效益及管理之爭議與適法性」進行專題報告，並備質詢。 二、審查中華民國116年度中央政府總預算案有關財政",
+      "publishedAt": "2026-11-18T01:00:00.000Z",
+      "timestamp": 1794963600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【謝衣鳯委員發言質詢】第11屆第6會期經濟委員會第7次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172183",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：謝衣鳯 · 時段：10:20:51 - 10:34:10",
+      "proposer": "謝衣鳯",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第7次全體委員會議（事由：一、處理或審查115年度中央政府總預算有關農業部及所屬單位預算凍結案等23案。 二、併案審查：（一）行政院函請審議「專利法部分條文修正草案」案。（二）本院委員陳亭妃等17人擬具「專利法部分條文修正草案」案。 【以上各案如有",
+      "publishedAt": "2026-11-18T01:00:00.000Z",
+      "timestamp": 1794963600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一０、撥補中油公司辦理「地熱減碳旗艦行動計畫-深層地熱示範計畫」，允宜審酌相關計畫之執行經驗，妥善規劃探勘井鑽進期程，以利達成計畫目標",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lY2U5SGVPZjlXX0RpR2p0d05ZY0FJVW1CNHVwbTc3amtlX05naVh1Z0xaNUZWMGJxbWRyMjMtb0hGVWQzZl9hSEt2cWhvWklSQ0N5YmVPaW9zQXlNcFpSbHA4ZnZpdGZNaUxaeG5ndkU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-15T06:00:20.000Z",
+      "timestamp": 1794722420000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "蔡易餘立法院總質詢全力爭取嘉義黃金十年！力推嘉科三期、新港新能源園區 打造科技觀光雙引擎",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ya2RHdG5CRm5KQmhNTUlma3JzN2tRVjYtd2tKUks1TzVNdjhXbi1ta2QxX25ZdU16RXg3czhmNnV0Mk9UTmo4?oc=5",
+      "source": "國會動態・台灣新聞雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "timestamp": 1794297600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "「晶片法案」擬擴大半導體出口管制 公聽會台積電3代表到場未發言",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdDVlU2licEZNMnJPNWZMM1NSdmdaMXZpZE90Sk1CNHVfUEpRYTh4NlVtOW5lRm1UZTJUZF92U0VMNVlmbGZ6SjdvX2U2TjJQa3VvTjVwc2RUZVFQNi1kRHFIU0wyWEY5MGZfMndCWVJsUl9TalJYR2doTk9QQ2JRUmQ5dnZMdkRBSElBc3RVb1lQTWlYTDlBc3I5c01Kd1lBR0RlYnhWWWxGTzBkaUxtS1lGRExpNndkcWpKVFp5bFZ4TlNKUUsyMGZKekhuVWx6Nkx3TllmN1N4T19FMTJiOGhMbUJpcWFudzdpaFU0VGJjNmNfSWNqTVZUdDl5R0p6SE5zcFpzNFlncWVkV1BCRUVrZnBrT0pEc3B6YnE3N2kycXpHVEFNT1M4ZERsTWtMMWlNTXk5bjh2QmNtYWc3cHk3b21QZXUzWkZVYlBVdzduWHRoNDhQMVdMX0Y3Q3Jxekx6aUh3NA?oc=5",
+      "source": "國會動態・報新聞 Mega News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "timestamp": 1793952000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "影／質疑林國漳與中國企業往來國民黨團呼籲相關部會啟動調查| 2026九合一選舉",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NakllZGt2MWpqSnA4MXl3OWxRRlMzU09SalJySF9Ia1JRT29pcVhLUkpKdlNXRk0wc3lkZ05lNnB3VDNwcU5NOFVXUmZyZ3hnVm12S1lmanQ?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-21T07:00:00.000Z",
+      "timestamp": 1792566000000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "張佑宗專欄：立法院在進行「跨世代掠奪」 | 上報",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zQlNVUGRIdlVjM09pYjAzWDktbk8wZGdWdmlZOVFwdzI3ejFFSnlGeFRLcktnbWd0LW43WGwxeldkUURMc2g3ME4xQnEzMjBwQklLTzV3?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-19T07:00:00.000Z",
+      "timestamp": 1792393200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由共和國》施信民／剖析立法院「廢除非核家園」公民投票提案",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YdW0wamZiMnZYUXBzVURUTEZtR1I2YTl4TWJoZXhJRk1ZYXNxbkZTcER5MU1sdnpqWDF0THV2c0ltNThubVp1cDRIRWRSdXZhNnI0MmgyMG_SAV5BVV95cUxNXzZ3SkdTUU94TUFNNjB2Z255cDVLRVpGdGJDbXQ0X2ljOHhEeWY2RXNxRGlkTTBPTDJ2Z3l5OFBGbDQwUDlrLXV3WjhFLWtHejAxdkR6c21oYzNrdEZB?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "timestamp": 1790578800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》從國防預算到無人載具條例，立法院正在跨越行政權的紅線",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kMkpLSGNqU1hsOVJPVXQ1UDdEdHJxRWFNcGNFQ0EycU9BMmlRbUdvMDg4b2VHOHhmMURrUXVDUlp6cEczc3E3RjlNY2tZbWJoaFRDMVp6Qmd2MUdUdGFpTml30gFnQVVfeXFMTVZ0dUtfbUU3QkI2UF9SM09KS3ZmSkVMZjVVcFVrMTVsM0g1SVN0OHRSZWNUd01IR1BQM2J1SGd5R1pYNTltQVZRUVEyTkxpZU5EcFVOTHYyTndwQlVkQjRCT2FsZ0NScw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-23T07:00:00.000Z",
+      "timestamp": 1790146800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "外賓密集訪台聚焦半導體 郭國文：要把「人來了」變成「合作制度化」",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HdHpfc2ZWQnVDYUhScGhRRUxBR3FGZy03VjBMT0tUXzVxdHM5d3haRXNjYnMxOFgzcEpMQnhfM3Q2T1F0QzJOYkZfakxlcHVEMFg2amRWU3ZDcHZMbmxfc3oxc1ZBc3BpZ3fSAW9BVV95cUxPY0tHcmNGMzkydlR4Q0JCLXM0Vm51MXF4YzBRT28wTks4YlFxUWtoZDlBajUtQUNCQWJHV1B5eVh5RWFWQXNmblNtTElBTEJWUnVFOGV1TWUwMi1IbEdzMlEtZXZsOXdwbWNGV0RlUkU?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-13T07:00:00.000Z",
+      "timestamp": 1789282800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國近年水資源建設計畫推動及執行成效之探討",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDa090aTV1R1gyNVFndmwtbThqaDctYldDT1hvMGU3UUZRZU5YWnhueXltUFZPb3FYTk5PSkRkNVNjSVNwa2RYeFVwWkNzZ2hoS090NEFYVFV4c290akRv?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-31T13:21:32.000Z",
+      "timestamp": 1788182492000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》把財政盈餘綁成現金支票，立法院正在越過行政權的界線",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84b2lLejdwaGFDbHAtU0ZvOGN5RVN2b3NxSkpjUlZ1REpMZDEwemtocWRkbVg0XzYzc2FwMWV5eUZPTGxrQjRHS1ZteXJoZWE1NE5wSmhXNWtweGR6R2lGbF9R0gFnQVVfeXFMTkk0SFBzTzMtd0gtNEI2bGpvY3N5dG1JWEdjZmlyRDQ4dXI2QXdnRThoVmxNRm8wYXJuX2pVWUFGTmhzTGRBcktiWHRSVFZjQUdEclRnZjRCWHRQVXNESll5U21OVmY5RQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-24T07:00:00.000Z",
+      "timestamp": 1787554800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》台灣的嚇阻力量，立法院也需承擔責任",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aWlY4SWdFN1phUW9ZUXVmc3VCRnpTVUVrbDdJci1aY01RXzJSWTBicUo3ejBjLUZLem9jb05tTkhDT1o2cHd3SUptaWlIVHBTRWU5d2ZVRzNyYnlxSDFXeUNR0gFnQVVfeXFMT21kT2F0R3E3SjRUdUYzX0pRUmZ1Znh6dVY5YldWTk53NU02WjM5LTlFNUtkTktQQ0JRbUhwS0hBZnpYckRZaUdPSTlvQ2hZbFhzaTJteUFYdzRIbzVnS05KRWtDQ0RHcw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-23T07:00:00.000Z",
+      "timestamp": 1787468400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "名家分享～陳杉榮》饒穎奇與立法院副院長三度結緣",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nbmhCRDBfMEZFUDR4NXh5Z2FIRi1GOWlmOW9ra09ZSjJPbEplNFBWQl9ubzhDamRlbTlWX2dmSXkzM2Fza0pRRERCV0JndHh6TFVLUUFHSlNrWDNqNFRDNUZ30gFnQVVfeXFMUFkzcnhtLVFoc3dIWjZRUEFwZGlfTTljOEY3NFlwQ19lVGJ6cjRLS2VDbzVlcjRoTzRoVHA2ZTBrcjlDOUY0Y25Tdl9rYk9uTF92YmNHQ18yRU8ycFdhS0dpSl9MZy1nNA?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-22T07:00:00.000Z",
+      "timestamp": 1787382000000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "廢除非核公投出立院 葛如鈞：正視沒電力就沒算力",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MTnJsMk95cEdWOHZYT3Z0MmxKeHpNSGk2UFlFUlpvWlJwMTF6TVk0aTVJUjNNYS1UWWRhUTd1YVAxdld6c1lYV0ozMDhsajhi0gFWQVVfeXFMUG14NFdNRFUxeWVvQUdaVlNnZjFyWjVtWWRmRlhxRjBFMVhlZkU0RGpjeUEwS2JmS1NRRnNqRDFPMUdWMEstc1Y3d1NlMmV6S1dPTHRhNUE?oc=5",
+      "source": "國會動態・udn",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "社論》立法院病態、猴子、黑暗 孰令致之",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjTzh1b1VYdUlFRVhTV3ZTVXV1U3lOTUdVZF94OGFTNTYxNXhIck50eEp3LUZJVjVEZlQ0V1owZ0JEMXhoWThPNGllS3NFTzRwRnVJU0QxZjbSAV5BVV95cUxQRWNTZWJfOHBCSWhVNFlYck1EZGhyOFFmTkM5clpvMGF2TE9PYUY5LTRrN0d3MU5jbzNOaWY0MzRvR0NFbFN2RzBlNGVyV0ZqcFhOdGRlOUUyclJOdGVR?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》公視十億刪凍提案，先證明哪項服務失敗",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04WHV6ejBNbW13X1l5S3VQRlQ2bW1rRHZ1UkRUSVdRM0VlYnhGZDdHZWhCRGstbUJBWFEwRjVubkFTbmZ5amc5dlMtMWFFbzA1Z3YzMVJqRnNTNWRIWHdzQTFn0gFnQVVfeXFMTVVpa2pwT0N5NEtkYVVwekRaZ1E4UnhWR2o4M01aS2lVTERvY2x3NUJUaTRpaVQxQ0N3SE84X29GbThrUFFSZ2loc0xzeTVTdGlsenYwNkNMdk1nSlFWdVFUYXdSeTNjcw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-04T07:00:00.000Z",
+      "timestamp": 1785826800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》回應立法院前法制局長 逃逸外勞就地合法的不當主張",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aWjdfQTMwWGhUNXFRY3lqT2FmMTk1TVVTNnZuamQ2MmNsZnpaTzIxSkJ4d1JhTzBFRGw1TTk2VGdpY2dLLVkxOXVqNjBQb0J3VXdxdFNBZnpROE9nVFNFdDNn0gFnQVVfeXFMT2ViRHpCcTJ6RWpnVjdxVllkeTdBWU4xSXUzN3VoNmpqYzlFSnRSRkYxTjBTZnZoVFdZM0ZEVkhJVEQ0aF9IbTdwUFJBY3pzVGJ0X3hPZWhsVVBuYUhINzc4VEtUeEdOZw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-27T07:00:00.000Z",
+      "timestamp": 1782543600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "五、美國關稅變革恐影響我國半導體產業成本結構及其供應鏈布局，並有就業、留才及育才等隱憂，惟本特別預算案未就產業別提出具體因應策略、執行措施及預算配置，允宜審慎因應以降低衝擊",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EeG45WHBqU3ZVR0pCS3g4QnBIZWNkaHVIeFZ3MHhkMk5VWGRPTlBsT005Vndoc0ZLendLSUZ3bFMwNXBtTUp6aDBPXy1ScWdxVmJjVFdZZFV6R05IXzFGTlBQcWFkb19WMGdsdlY0eEU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-25T07:33:03.000Z",
+      "timestamp": 1782372783000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院成立「國際投資台灣促進會」 盼以科技優勢和國際盟友「打團戰」",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02Q0JScFkyLW44VHhLU0NveUZLSnBUcXpKNHF4VzV3Zm9PMnRUbVJ5ZUdnaXF6Zl9sR3g2V3pwS0dGN05UTVgxV1c1QzBIQjVzT0xiZXAwVXRfR1FJRnBB0gFkQVVfeXFMTnZvV3NnU010YXA4eTU5THFJZW1MSzNxa3cydFVSME4zcnJDa3otTHd3d3FZOVpWUWVBNFVwd3J5TDJ1VU80blJBclZIT1phYlpzbldYdFY1MUNja21TZnNXNkdReQ?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-12T07:00:00.000Z",
+      "timestamp": 1781247600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "五、114年度預計購置多項逾1千萬元之貴重儀器，惟臺灣半導體研究中心逾半數貴重儀器稼動率未達8成，允宜研謀提升使用率，俾利資源共享",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5feTVzalVIVE1VYktrTkstNFdlWmNLWnRRRmU4TktqT3RTNjBiWThwNWN1V3JSQzc0ZzNpTTNBWUFvZG9tUFdEU2IyUkVza3dzcWk3ZHRrRTJ1NDBMbXlzaFo2SGFMQlVqRC05UDltS28?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-09T10:15:34.000Z",
+      "timestamp": 1781000134000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》立法院應儘速對中選會委員被提名人行使同意權",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VY25rUmhiWWVlRlcwQ2JfaUJ4eXpKcDZTRm5xS2lBY2duTkxXOXRXU0dsM1J5RFdtc2RTZEsyYlZaUkhFNHhvSkR1bGhFS1NhTFljbkRtcFQza3VudkZnXzFB0gFnQVVfeXFMT2VLeUIxZzZUNlNONm5jUHowbjJiWWdjV3h3NFRXRDU2VkM1Q3IyelhoZml5RnNMSS1WQlRTMU1mOTRJNDJQT04zMzhaWHJydjdiWnVOSlpTaV94ck9QUGNqNEpMSzZtUQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-09T07:00:00.000Z",
+      "timestamp": 1780988400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "黑暗流浪者》為什麼立法院要一直延會？",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GcGdTOERpcFY1S0lyY09mV0dmYkZ4WHVNSU1ZdHBsZ3U5d3F3VU1TS01RQWxKUjFHMzlPUzlXeHFzLXlTZmxRRlBuME5NcmpwdkFYVFNEWnZXSEVTeUpXNkdB0gFnQVVfeXFMTWEzbWo2a0dma0ZhOEZCV0NXRmVwNngwZWtta0RlMlVnVEJMWmtDRVpWR2N1QzY1WGVPR0c1bkhIaEhyU1JobzNPd25ybU50aUxic2pYQlZTSU1rb29Mc0pUUGNydzhFQQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "timestamp": 1780642800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "對蔡委員易餘口頭質詢之答復蔡委員就「嘉義中埔溫泉是否發展地熱發電潛力」之問題所提質 詢",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPanpMNWJqZVFISGZSNEZ1NlFTYmtHRkdBQXlaakpfd2YwTDA3YmhLVUhMc1dJcUVua3dTOXJmczhuSTg2dzFZa2t6aXFCVFVHZzh6Z1FmM0RUa0NQRkVqdHZXLUowQnhXWll0ZzBSTHVVN3BHempYQ2F4cVZqTUp2TXhycmduQWVtSU1fLUtIMEJ2UQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-20T15:25:52.000Z",
+      "timestamp": 1779290752000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "縮水六倍！ 經濟部2030地熱目標從1.2GW下修至200MW 業界：被潑冷水",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84LWx5SERreWpUOVM5aVFZU0x3QThfc18wLXlzWnRMd2VVODktYTJmWVQwRzRNZ3F6Z0JEbXd5b3pvTHhkN3Z5X2VBVTlPZw?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》住宅三法牽動全民命脈 立法院應擱置爭議優先審議",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQeDdMWU1hOFp4d0xXcjIxQzYxUUNqeVZOdkgzTl9TSDhuSkJtMV9FdmdVRTVXTVdjVlhzY2ZoMDNwbHFuUjdRZmZKQ0xaZVVxZGx4cEp6eURPTURmS3pKTGlB0gFnQVVfeXFMTlRDa3h1ZW82RzBUNm8tLU1RUjhIdkpHVlltMmphOGt0Wm5fTjJLdUNQMFFaa1U2Z0RPZkdORzVEbWdkUnhJNFpRUkNSRHNSUFJ5TmszWWQtUWlLOThSZUtjN2NjSUZCSQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "雙北公車驚見中國晶片！林楚茵踢爆：欣欣、大南 82 輛公車恐淪間諜車",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YVWpXbWwyTHhYSlNmWExMSE1sZ1VZRGw2ZGJabTcwNlRJTmRiOEtGZnY1NjdPNTlWdWFLTVFqT1l6WTZaNkpuRUF2bEhkd3dELTdveG1KcU1pQmVCSWRyWWZfdDVhakFRWEo1dEhwRkI?oc=5",
+      "source": "立法院全球資訊網",
+      "meta": "立法院官方發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-09T07:00:00.000Z",
+      "timestamp": 1775718000000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "李忠憲的思考》當欽差大人走進立法院：誰在台灣選擇臣服？",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vN1NObWNBdlgwT1Q5QkFQT0ExMGZ6VzQzbVdNemUxMEJqNDhJZ0hVSWhRLW9SbmQ5T2Zjbmx5VER1UDdIZ0t3YzA5eUtZZ3J2YXU3Zkd0Y0ZnbS11Vmg4R2VB0gFnQVVfeXFMUHhueXV1UmhkTVZSUkVhRmVjd1I2ZzNGcENUS2MzakttX1NYLWdLdHpuSXZXOFJQbFZTekhFcFg1eUNzNDVnY1Fza2ZBRDdqbzJSSFZ0NlVBOXpLeUFub2I4dWkxUVNPcw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-26T07:00:00.000Z",
+      "timestamp": 1774508400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "前藍委許毓仁赴美國會作證 籲立法院儘快通過國防預算",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUElDMXotLVZDM1NlSUVJV2NKNjV4d1JvQjNJbDA3eGJCOGZrMzBwbkZiTUZrNjBDckU1YlVCdFZBRmtpMlg5aVZ1bkFSUWdQejlUR3FxS3RobnJuOG9OcUtVbDhIdmlHMHfSAW9BVV95cUxPeWxCdzNxdThuajZCUF9pUVlxaURlekt0a3B0R3plLTJkemVJbWxZc2g2Z3AxTEg4Q1dER1A0VHFRQ25vRmhCblVPZ0gwQlZFR1NNZ0lRdV9SbzBlSzZMNHl6TDU3TFBnMGRoOW45X1k?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "行政院長卓榮泰赴立法院進行「台美關稅談判結果及其影響」專案報告(行政院全球資訊網-本院一般新聞)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTDZGTC1WN2MxeWQ0ZVZmNVV0eENjRmtucGw1OFRScWhHTzR6SFNnS01GU0FhRTJmY2xZVHJiNTg2a1NRUjh1Z3c0RzRnb2gtUjk1VG1SOWxmdXhVT09tbUdqNFJmY0FwOUQwcTdkNTRZSEo4RGlidG9lTnktX09MZ1JkdHZUWXc?oc=5",
+      "source": "國會動態・行政院",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T05:04:41.000Z",
+      "timestamp": 1772514281000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》中華民國立法院悲哀 當國家忠誠成可閃避問題",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yaXM3Wmx1TW9PanBGVTRkQTYwZ204VzdadjFJY1dEMTJEY3doRkZLakUyS3ZXSjl6SXdtLXludDdWZTNPNnlMbDgxX0NOVFNicU9UYW9wT2d6RV9tTDI1dWV30gFnQVVfeXFMT0tCOWhlb19LMVNJRzRXdmdDTnFiTnE5cGNFTy1lcFJxSmpGWUExT29HYWl0MXVBR0dLVHBpRWoweEF3bGY0WmtOTEVXN0E4YmRvNVI3UEVoZVl6dlRFS2M4Q3NLQ3FIMA?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-15T08:00:00.000Z",
+      "timestamp": 1771142400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "行政院籲立法院 臺美ART.MOU速審議通過",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sMlFvNkVDSmV5YjVHR3N5NkxlRHBINTRiN3Zlc2dCZW1YNEk4ekM2Tm45Wmh1YllwTjktc2EzUWZIVkEtY1I5WFYwaHlPVlR6VmNwSHhVUWljak5NSE5fZ3dSck5VQQ?oc=5",
+      "source": "國會動態・客家電視台",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "臺灣半導體生態系赴美投資評估",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHF2WGJDaU54YWRfYUh4eDVyUTBHd3JTSWhpSlZERjNLdzhrR0FjNVhaNHNvWFVWYlpUeWZUZVRVR2JCLXlkdlItLURQVTF4SVNjUjhMd1NmZkNhSnIxUVoyRDRIVjY3SS1zMDJvdU9ray1WMVVlc3JYSUttWFN3eDZ0XzJmaXRvdFNQSGFtVGJRNjhGNVFaM0pLekREaDZJcFNj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-09T19:54:59.000Z",
+      "timestamp": 1770666899000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "先進半導體研發基地建置中長程個案計畫（核定本）",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOallMS29YcUtVTEJmM1ZmdjhneTRmRTNnVmdEYUZ1dG9feUVValQ1OUVFa19lRGYtUVNSR2NLeW10UEVHLTRmNWthMzVONWZBV0Y4eGQ2QUROMjg2TERQZ2tRbjBsMEpPU3AyNk9QTHlQX3JVMkNudWxBa2w0dnZfc0ZZTFZOUEk0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-06T03:51:43.000Z",
+      "timestamp": 1770349903000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》違法就職 立法院與國民黨同謀",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jX2NDLVFtZW1oT21PdlFyS2JkSFN6ZWMwWEhjS2luRktQMUxZaF9wM2Rsa3kwYkMzZE1kQWtLS3lucmxFejN5aWFxTHhhREFSbjlIRG8zaHTSAV5BVV95cUxOMzVOUGxfT1NFVlh4VTJSbXpZY3ZVbldNb19kZ3pTdnVsSWJuLVh0UWF1U1daQmVCWl8yS2RxTzNDSGZITnE0OTdNcnRlWVRTdHRRNWZCM1VsajQzUnh3?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-05T08:00:00.000Z",
+      "timestamp": 1770278400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "議題研析 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3FTc0N5eWk3TWl0ZFd5b2R4Ti1xenY2dGlKWEtYb3djWGo2TVMwTjE4djcxbFJrZlVWcDd1eEtZcHVTRTNpejFyY3VubjNwY29ObS15bFlWUDdweXhxbk5ZMnZsR1hpcWhPOWNQRV8yUFBVYVVDanIyNldROVdPYjZkZEpuWVNNTGctX2xtcDF6VGNC?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "議題研析 立法院全球資訊網",
+      "publishedAt": "2026-01-04T12:26:06.000Z",
+      "timestamp": 1767529566000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》立法院「通過」總統彈劾案是「假消息」",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yVzNCQ296blQ2MTk4VW40Zi1JM0RiV0tQb0FJcWZZV3N5c2hycVowVjZwS2RxWHVjbjJYQ0d3Qy1HS2RWM2NrOXlUOVpPc2R5eWFYZkZKaDFPTEdQMHhNTXZ30gFnQVVfeXFMUGZsNnJGYWR6T25weS1uWldwa1dJaWcxRUoxeXJaZnlROXE1VXVXTE4yR1c1OVB3alVKek9wZG1QVFpMcG9WQjVYUXNFRXJJbTZLWW1aSlJCSWtiYy0tbzExMllRQkRUZw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-02T08:00:00.000Z",
+      "timestamp": 1767340800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -經濟部水利署中區水資源分署一行參觀博物館",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QXU4OHJJX1NTYjNFYXlGOHdGcFdLUldfN3NPQWhpUE8tbzZCRWo4eFNRWU1xaENEbldpck5yaXFleV9VNEswWmg2WTItR0NON1c2RU9CenBCZXdsbWwwYmZYOUNSQ3F0OTlKeDVRM0JxUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-31T20:56:50.000Z",
+      "timestamp": 1767214610000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金113 年度預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1ZVUUpSRHJZQm1iMXNud3RySzZlWjBKOXM2U1lwNW5walZzY2FwSnF3cWgyZ3VZN1laenVndGlhNzJ4VzFuMk1oRWxaeE1ZVFdtV2JLOU1vd09PcVRJRU92S3BBeUozNkxYT0ExalF1U1ZfVmw4TFFXNWdyS2FQSmxlWFQ4RnhFaDJlSmdYUDR6TjVv?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-23T21:10:06.000Z",
+      "timestamp": 1766524206000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "名家分享~陳英鈐》副署可和立法院或總統不同調",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkVjlQUl9URlBqLWNjc1c3QmNxNXN1aEk5RDltWnFsN25qeC14V1k2bDNuaXdoWm43QUswb0JFRnh0dXlzbGd6TklNUTVPeThsZW1OOTh0b0ttdEt6YXFTTHRB0gFnQVVfeXFMUGwxS29rRDg5cVZfN0dHS2xwWHc3WjZFQ2w3dk5ZQWkzX3FDbURvRWtTOE5zMzhfaUFxTUszS1VoMmxVNUtkOXBGSzRMWUdkQWxPcTBPZUp4QUdUb1RDN3FzLVkzOUZYMA?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-19T08:00:00.000Z",
+      "timestamp": 1766131200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "不理會環團呼籲立法院強渡關山 光電產業被迫吞下修法惡果陷入黑暗期",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81cldpNTlPYl9hVHdSRWJIaEEweFhrSzhXaFJiMGNOckEtbmVTbWsxTnFJNG90X1ZKUUpmRHFzQ2dYdGN6NTRBTlhxOXFxUVAxWHlrcHlkU0dMT3c?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-14T08:00:00.000Z",
+      "timestamp": 1763107200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金115年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9janFtcG9MSVJRYmRjcEpQWVpXZFA0M3NHYTV5SDMwclVXcWFZeUVQRXZMX1FOaE95ckxpTGhmNXh2bFhqWGNSLU1lS2ZVbXlwamUtMG00V0dlSE9WSUZ3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-12T13:57:41.000Z",
+      "timestamp": 1762955861000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -經濟部水利署中區水資源分署蒞臨民主時刻館參訪",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RQTZVY0tpeEhzV3hqeml6a2FnTmNCOFUwUDhneWtuWDB5ckg0eTZJMndpazBwUDZBMEpCbHNFVFM0RHdIaUd3MXhKeUR5aFNqVEhTVkd5SEFxVllqdG9OZ0F3b0cwNlZjaXhTdzRObW5jdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-19T08:27:05.000Z",
+      "timestamp": 1760862425000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金113 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnBJX25ESXU1dFBFNkRVdnhwWlpxaHUyNTNWU0tLd2REOGxWMkM5T2c3MzRYbk1nY0hjejFjNzZPYXpvc1hMNlZTQVdldmMyb3Z1UVdacF94cU1ZVGdHb05JaWNYcXp5clB2cUxfQ09WTEdjY3JjVFd3SG5mdkdjRDFRRnVPTXpuaW9DUUxiWmg0cHNa?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-09-25T16:14:58.000Z",
+      "timestamp": 1758816898000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "民主之盾》立法院不能成為睥睨憲法解釋的太上府",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KSTk5Vm1GUDF4VEhrdHpoLUJnY3JVTDBndENHVkpLWVBadEgzZHZ3Q0w3ZjAyYldjUXlHR242Rlc0cU9pb1NyWWdIeWM0NHdwTjd6Z3RBbkpTV0QwaHhSNE130gFnQVVfeXFMTnpaa2ZGNm9ESF9XRWdzT0VoZWZLLXJTOGI0XzFjQmx0WFh5U0VFeFpTNGpDejhZNGNiaEljMXk0NlY4QVRVaUE3T0dMUVg0V1V2amMzU2JtVEQ5Wkt4TXI3ZE5aVDVQbw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-08-14T07:00:00.000Z",
+      "timestamp": 1755154800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、近年我國降雨及水資源運用實況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LQ2VMTkN4NUlUcUpMN2RLejZaMWRreXRiM0l5RkhheHlTTWNaZlk0SG1relVMS3pMaHV0eEI5bVVKdUR4eFpVdWtkbnVZWGNMZzZXWG1jOW44YXpjanpwMThhUndKS2xsTHFub3M1QkM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-13T19:30:39.000Z",
+      "timestamp": 1752435039000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "新聞線上》別讓立法院變成立法會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpRVRqS2ZOSnJfRVhIR0lZcnJ1d0pFT3NMa0t3LXZmMTBlQVFnOElTTzJObzlVSHM0M0xIYUVoVjdGWDlRamtNNmRqVXNmaVJtczJrbDlhckzSAV5BVV95cUxQXzdoZnQ4RXdvX3l0Uml2Q0w3S0Q0UG9UM0xKb0xsbmhEREwzaXVnRkJlNE56cDJid2tGWjAtbk90clpSRy0wU0pPMXY0NWpDS091QVZuWGRzZjdGVENR?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-10T07:00:00.000Z",
+      "timestamp": 1752130800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》立法院延會就該做事 別再修憲了 先修這條法",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tVG9oR3FtUDFtTmo5ZkIxTk5KV19yTlRTRWtVQl9OVENsRmI3dkpCNXhyZVF1X2RicE5ROUN6MkxEd21LMDlXMmdSbVhTdVdGcm9oRE9YalTSAV5BVV95cUxQRFluMVBaRko5TzNuVTJVSXRUNk5VUGwyeXJRR010OWZqYkI4ZkpyNlhPWlQ4X1g2TnY1ekM3NzdOS21RX0MtQ2ZtOFV6VS04UmNrdGZlYTBjdmdDTnRR?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-20T07:00:00.000Z",
+      "timestamp": 1750402800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部114 年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeTVTNExWYkRIWnk0d1FDTkE0TVlpVVZpN0l2WUdUYWtXZW5RZ2JudXdHdUg2Sll0ZV9DQzF6ZXJNZ1FZalZJSGktRG9tZzBBVzBRbVpwLUFKWUxLX3dKQ1N4WTQ4NW5QZzBUdVk4WGszYUhPSVRadnRHWG1mWk5lRF9uVW1uMmE2Wmt0X0ZxSkdYVlVM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:40:34.000Z",
+      "timestamp": 1746906034000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "外交部主管114 年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmd6c3VBRVNnR2JHaTZnQVM5NlBCQVlWQ0Z6dWFxa0dsa0lNSlFENW9XTTcwVmpLR2xoWHZJYnl4ZXdraUE2V0pzRjFMcUtic1YzM0MzVUM3WjNmYTdZUnlLazlVemVBdmFvRnA2clI5WThQR1ZobnRTLV9IamhxRVJQMV9hRlNMa3VUR2dtT2FySHFz?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:39:32.000Z",
+      "timestamp": 1746905972000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "九、配合政府發展半導體、人工智慧等五大信賴產業政策，「科技專案」新增辦理8項計畫，允宜持續強化科研成果在產業中的實際運用，俾加速推動產業創新升級",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Nmw4TkpyRm5OcWVuUWZXNnRRalBSNUNhRU16NHFVRFpneXZ6YUdtdGEyaS1TY2w5MjBoeDE4TXUwVktCM2tUX0puenBtVzBOVDhtOE9CSTc3UklUaEMwSVNpVTNIWG95UWNiR05VUnI?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:06:03.000Z",
+      "timestamp": 1746903963000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-一三、新增辦理先進半導體研發基地建置計畫，惟計畫未及於114年度預算案送本院審議前完成核定，且與國科會相關公建計畫之區隔等尚待釐明，允宜賡續妥處",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RSjVvNzJva1VCMWdteWVHSlU5WmtVWWVJdEdSREY0RWxoTW9kTV9iNE1xMFZtVHV5eUwxUld1dDE0czNNR2dqcTFvMjRWQUhwV1VFWlhJMzJKXzc1NEEwYm1ZRURUZ25tNFdyTFBMV1E?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:05:56.000Z",
+      "timestamp": 1746903956000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、為因應我國IC設計等半導體產業專業人才需求，允宜積極培育及延攬所需重點領域相關人才，厚植產業人力資本",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LbHJ1XzM0dmtSd3RoWVpubG1acTA3WVpWbHViQU16QXlrbDg4MC04V0JpWml6VEFhZC1rdVZrVFRmcjVDYVdWQS01UHZ4MUFaQ0dKTVMyOUFrRXhPRkFxUFZqVUZxaHhfa1duSzFBZHo?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-07T03:12:19.000Z",
+      "timestamp": 1746587539000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部所屬(中小及新創企業署、產業園區管理局及所 屬、地質調查及礦業管理中心、能源署)114",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhmRnNFdml2UUZzWWlDWVl6SllIQUk1VF9QX2l6aWh4RXdFMXhGdHFfMm9zS1lHSWN2azJmR1NKMG1wS2hJVHk5RWZKMk5LY1JhbDBsRV9mTjZwMldiSFpLUVNwdnNad1ZacFc2THdxTUYwWTlUZHZZVkhPQXpkR3VPQ2ZWTy13VENuZEpOWU53bU1I?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-26T20:44:32.000Z",
+      "timestamp": 1745700272000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟特別收入基金(能源研究發展基金、石油基金、 再生能源發展基金)113 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRUFhWnhwYUt2d203MHhPdWctdWgxWWl5R1NJakcwUlNhOExlMFNISzhNaUZRZG5ibnNRdWVTaFEtaWxYVHZ3ckxBUjN1OGZ0eW5HLTR5NTd6cWxyVk03bzkzbDZndnpxd1FRWWh6ZUVDanRpWWNfdWlLbXFjSzVGaWJESkdjTk5aazI5SGRFRlhaRXc4?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-24T09:21:21.000Z",
+      "timestamp": 1745486481000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "八、「地熱能發電系統示範獎勵計畫」因補助案件之鑽探結果未如預期，近3年預算均未執行，允宜依補助規範控管期程，並審酌補助案件之執行進度，核實估列預算需求",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwbndpVW9FUDVOQ3BROVZRb01HNjFOZTV5VWZGLXRBVnlETUUteS1RYjcxbHduT1BsdFVRb0ZhSTJKMzZCbnllV3NvcHVEZ2M1ejZQa1pSZ1NtcDNtU3k5clRNTHc1X1hYQUhpYkNvOUU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-24T09:03:54.000Z",
+      "timestamp": 1745485434000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院教文委員會考察竹市科研機構 鄭正鈐籲政府強化AI算力與能源建設",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DS3BSVWhUY1ZzakZ1dDMxWU9Zcklncko4QXJVblhfbDRkVS1MZzhwVHY5aWFRRXNPb2pMMEpqcFRETTR3QXFBYkhfYjdjUmRBOS1WajM5RE8xVWl6Q2hkYg?oc=5",
+      "source": "國會動態・勁報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-02T07:00:00.000Z",
+      "timestamp": 1743577200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》漫畫：立法院的暗棋",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tWUdWNTNrWmlLTndMSlFlMV9yWkhoeGQxVkItSEFWVWpCamFPalFWLXlqOTEwUENuODlwekd3Njc4UXE1R2dZNnA2SWlYSy1wMEtzZTljN1LSAV5BVV95cUxPejd4WEJTVUp0ME54N0hLZlVKVkpmM1lmTGhIdDNONklxeTVJME43dVF0UmJCNW9NODI1SFlndEpYYk9Sb1IxVGQzbGRHME5wYTh4U0dzWEpWNmI5ZWdR?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-17T08:00:00.000Z",
+      "timestamp": 1737100800000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》為反對而反對/「三季立委」充斥立法院",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CSFF1THlXY2l3RXo1ZHJlWmNYMkFQWUJWbkUxTENOZlB1ZUJpa0k0TnF1a29TbWMzSXB4NzdHdkxLcUVIU054eU52R1F5S0Q2dFdacVgzNzPSAV5BVV95cUxNNnNIMGRmMy1ReFFGT1o3c1JWaGUzU0JyTjRKcU5HZktfbEpnUnpJdGFKaTRlV3lGTmRUX00xOTR2ZXhpVGpxTWhRUnZXNlJjcXZtdTZyVk52QzBlTWFB?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-11T08:00:00.000Z",
+      "timestamp": 1736582400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "林修民 半導體看天下》立法院有責任告訴國民 如何對應敵國恐攻的數位轉型?",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vbW4wNE9VQktMcVdlTDRsOWFjaFZGVWpLNndicGxyaWs0V1Z5U2FQZjlYbU9icnNqWmlnZXFqT3hhMmcybEtRZDRFR0lzbGhmVE8xS09Sdl9MWUljVTBMRnhn0gFnQVVfeXFMT0lhSWlIdU9sWmEwanJZb3JQN2JFZkQ2YVlQVHdhY0VKbjNmNGhSam1hSl9ZUjZEVHVSb2M2YXZpV3pXMXN1N1Y0ZlROSXdNWmh4NDNIT1FIWDI0WnNwNlJYTkpUX1Npdw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-02T08:00:00.000Z",
+      "timestamp": 1735804800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》怎麼會有這種立法院？—只想監督別人，卻不願被監督",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKQ1VDcWhRWEkzbU9QXzRsNm0tU2JiY2o3WFBENVNPODItNjQzNUJKNWRzX1BaY0E0NkluQWh1QkRBSUVEV3dfZUdMcnN6QU5vNTAxZXg4di1laTU4YkRRX2ln0gFnQVVfeXFMUGphTTM4X0N4b3ZtWnl0a01tdjdZOWR2ZEVRejBQcENQaHItNXJCbkxXRW9VQWkyb0hhS0ktM05LczVhay1uSDV6RUJnY1Njdm1HUTNVMTdmZ2x2bHdmX0JMcDJ6VVlOaw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-12-17T08:00:00.000Z",
+      "timestamp": 1734422400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金114年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MllOZy15MFpDbVlHQTdhd3NrNHRxeUVYUThVdnZiOEpiUjE0RDhfbkpGdDdkREVnUlZOdUZ4Zkt0R1JmeFRreTZZT2dqXy1MazBZUUlVRllTVGRkWHVJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-11-14T09:17:16.000Z",
+      "timestamp": 1731575836000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "北社評論》立法院應實質審議預算",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZml1Wm41cWh3by1kakE5S09SZ215eFdSdHlpN1NtSkVpYTF6b1lSY0xvWVpnMExaZzZaczhQdUVDZ2lFZnZHNUxkUDFLaE1XRDRPUHYtOE_SAV5BVV95cUxPbElRVExJb2c5dnRaWlMyMkhWbmFwbkdrYjVVMl9yNUlzbjMxOHplUC1wOXJudl9ZWE9nNndkVFZKN21kZHYxaEp2NzJycHBuc0VRa2tvNS1YNXBqeDln?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-29T07:00:00.000Z",
+      "timestamp": 1730185200000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "未來 5-10 年半導體自高雄機場出口之需求評估",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPREZPWEI4cVpvSTdBTnBnWkxoT3puN2xmVGQzRW5YalRzU0dncDdneG5GVG1YS2pWZ2xidnM1LVdHRElLeHJJak9OVV9UMXdzSEkzbkZXVldJSnM1VXAzaVJSdmo0Y1dvYnFERk1tZHY3bDloWHdxYXNKeGgzMGVJTTJtMmlyNHNkR0x6TUlBY190Zw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-04T22:38:49.000Z",
+      "timestamp": 1725489529000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國水資源開發、利用與調度之探討",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWVDdVh2VlR4TExPVHR3Q2JNWC1WdE1LaFFyUDJHOTdVQUtBQzZZdXB3UEJJLURLOUJRc3lsNDgyTWJ0MDB4eFI4Y0VzTzlKRVJFUmlhemNwVU1vS1JHR3QwLWdjVTF5MWRueEVoeUE4QzRnOHhKV3cxMGRTSTBWM082c2Flc3dmWFBvUVhobVh5UQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:54:26.000Z",
+      "timestamp": 1724576066000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "三、水資源調度概況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53QzBqcnpNNnNieGcwMVU4TWl5XzBjbmEtdjFJVWJYNzdtTmZuZk1Ya2dBQTU1QW1zUENiQWhKVXFXVFRPRndUcWxvMkdqN3RDREQzM0N1SWdPOW9TOS1jc0FaSGY0cXI3bVJJSUtTU1I?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:22:45.000Z",
+      "timestamp": 1724574165000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、水資源經營現況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15OXN6enpqODg2djR2azF2RlozallJY1hTUkRSR0tsRmVRdjI1V0twenNDUzBWbmRyY3RpUWxnMS11bW82SlY4Z3V4eE1GcDJaY21DcnY1OU51WmRPNEJKMFVqcFB1SlN6VDRzQk1kQ1k?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:20:33.000Z",
+      "timestamp": 1724574033000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、水資源開發經費編列情形及執行概況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMXZPd2c3WUExSHd1WHFKd1lVOHY5STB5emJTdVNscXIyOU5KdFdsc0o2dUtBRXd5UjlwUDF2UGFGUTBMemVWS2V0QzNtV3UteGsxcmhnNUJaN1VKaFlYSnV5MERRcHlOS1EyenJUVi0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:18:48.000Z",
+      "timestamp": 1724573928000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、推動河川治理及水資源開發之主要計畫",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XR1lKRWF0WkZhY2tpeWxQOGxYdEFNVFBub29FNHRZTUtoSkFVVGtJZ1h4azVPMi1CRmpDTEN1eU1DMjM2ZG1OcXdZVGgyXzdSYV9WdkIxbEJuTldOVGtzMS1Ga19KcTB4aUJqYnRUNEw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-13T16:53:17.000Z",
+      "timestamp": 1723567997000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "一個律師的筆記本》「立法院」在憲法法庭最多只能有三個律師不公平？",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1abDEwZGpMVElVQ3BsVjJrcnZ4XzFhVTBoLXJUbmg4X3VBcDVVN19OX2dWeXdSQU5tai1Ddk5aZjNhbWtMV0hlS2k3NXF3SHdaWmJjZG40SkxWQlBCaWdFU1l30gFnQVVfeXFMUHdidFdhd09mcDdhZmo5TTdFUW9MbGVSdmNUVlU5ZHBpQ0VBOWdOaXdDS29XY19qQ254dzhOVWV6c2s4SW5Kc05hR2M5VUpTZTA1U0wyU0RFZnRhZm9ZSUFlRk1GNnJCNA?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-07-14T07:00:00.000Z",
+      "timestamp": 1720940400000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》正反票數相同才可投票／立法院長任意投票 背離法律精神",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JM1UzZTZXQjMxTGFQZzJYbHZ6SFB6UDF1RHo3RW81NnIxZFM1d2d2LUdjUkJmb18wX3Q0Y3Q4dm5NNmxGMTJTZnFQbG5zZGxsd2IwX24taUzSAV5BVV95cUxOMDlaWWdfbUI3R3paLWNMWUJfNExaNkxhV1pFYkU4OGFHVWhLc3pyVlpxWVM2ZXNHUkxBQks5b2JPYTR6OHd2bU5vTEsxSE03SVd5UGx6ejFvZXVrRVpB?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-06-22T07:00:00.000Z",
+      "timestamp": 1719039600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》大家都上當了!／我國的立法院並非國會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PSW1tX0l1RHFoUkVKVDhmMHNHcnJ2ZWtXOXpzUW53dkY5ZFFsV0k0emwyZFotVlBfMkdoeWh0c0FBaU1aM1NobVdrajdobnRIaE4xWVBPalPSAV5BVV95cUxPM01scjd1NTRoNml6b2FTd0J3S01Wa3hyelJFVjBYVDNYczd0Q0tOdlV2blpvdVdtRGUxUlNQNTB2RmFNUzhqVllMVUdTV0R3bmhzUXFjRXBIc1lXN3VB?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-06-22T07:00:00.000Z",
+      "timestamp": 1719039600000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -1110704考察國家實驗研究院台灣半導體研究中心及國家同步輻射研究中心",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5aHhwWEZzVVYwV3BldnpRSktPQkpwUU9lT1NVVFRlbVZJMnJqQUFfcmJiSGxUakQyY0hfM01oZFRNZ3RYcEd1OHljaGpHeEp6aGVycDdoVnRWUEwyUDVzUlhNRQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-13T21:31:57.000Z",
+      "timestamp": 1710365517000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-張裕榮副秘書長出席「亞東國會議員友好協會」",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TaU9TNlRBZ1lJZHQwSVE0MzM5MDYzTkpKV2IxNHotVUE4NGQ4TDI4YVVJVktxQlFIX2JRSWJzemh2RVdzNXVOQlJKQUwyaUxsdUpyUWZGSkFFVXpXbHBRaWlldDlvY2JNWnEtdmU1Zw?oc=5",
+      "source": "立法院全球資訊網",
+      "meta": "立法院官方發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-11T00:49:05.000Z",
+      "timestamp": 1710118145000,
+      "matchedKeywords": [
+        "水資源",
+        "地熱",
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -我國地熱發電產業發展相關問題之研析",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1RW4tT3FuLUtrcE5XQllyU2psQkt2c1NJakhJdUdRaDM1bGNTUFlsWlNBaFFVeERxNV93cmV4RWxNVThMWFNGaXhVajhUUHRCaXY5aE9yenVRWkRjNkxnSVdqTU5fZDFwbXBOVGQ4N3hjSGE2?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-08T16:33:20.000Z",
+      "timestamp": 1709915600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -半導體產業相關法制研析",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnekFtczlIaGFGUWxzSXB3LVdhNHB5QlNNSC00MEtMR0dmMm9hYWVIZlJyNUc2ZUI1SGNFUTRSODJmeG5WQnE1UmhVX3NHajY3dDg1SXhfSlpnZ0sxNzBGUndLWWJNTHN6VVNNcTVGX2VzTV9z?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-08T04:20:03.000Z",
+      "timestamp": 1709871603000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "夯！ 立法院成立「半導體聯盟」 美日德等國皆派代表出席",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZXlJTlhkRmZTcnRGNkJuRERtN0N5UlVua2FwVW1hOVlDZ2R6cnp6aVo3UlVWQ19hdmxfTHN5WEhHRVBRU29IeGpGY3FVbHNHdGhjaHc5ZkpJU1ZXM3ZR0gFkQVVfeXFMTmxjZWxNN2FfRnNmYmlrd0tnVnFjbE9mWFUzeDdQcGhJMG5pQmZkTTVUdlpob2JKTXlsMk1EV255Mk9kSXdUMWViaFpNQXFHenNhTkFwVmowVUNvSHJHVnZ3UW5pZA?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-01T08:00:00.000Z",
+      "timestamp": 1709280000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    }
+  ]
+}

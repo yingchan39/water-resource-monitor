@@ -1,0 +1,1567 @@
+{
+  "keyword": "水資源+再生水",
+  "keywords": [
+    "水資源",
+    "再生水"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-05T21:52:23.130Z",
+  "total": 154,
+  "counts": {
+    "all": 154,
+    "official": 67,
+    "bill": 18,
+    "interpellation": 37,
+    "press": 32
+  },
+  "sources": [
+    {
+      "name": "立法院議案／法案",
+      "count": 20
+    },
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 37
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 32
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "WORD - 立法院議事暨公報資訊網",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVJKU01GczhhNWVYUU4tSTY5eWtGSG5iMktodkUxVTBZUm9MWXZtcWJrZU9OZklkMERxQXF6eWRXMDh3XzYyQS1BS2IwZzF4azM3SnVDeU9jc1hjcHZka3IwYnFtcFJKdkZuMXcxV1VuN1lvdXZpeU9aaWRFRFRDcklmY0xkVUdFN25Lc2w5cDFfSWFseEJWTzJ4VzBzYnRsRG9MdjZZN01yelpXTWN3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "WORD 立法院議事暨公報資訊網",
+      "publishedAt": "2026-12-05T16:10:29.000Z",
+      "timestamp": 1796487029000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部主管非營業基金112 年度決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcnU0ZHdKS2p2MkRtUl8tanFFRFRxTlgxRWk2Q182Sk9jRXJQbFE4UnhrTHJsUmFIMTk1TkhrSlNXaXg5Yjg1ODBFQ19xbWtrSXBIc0hXLXRiYWNPV0FTaGJ4QkxWNWIxdzFRR0J0OUpXOTBIU0pOcmZLR1d6ZkxFUGNUOE41dFFhVmo2WHVjZmUtdGQ5?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T11:02:08.000Z",
+      "timestamp": 1796468528000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXy1nQ0F0V08wdXMtTnZJbG5xVXJYeDZEblhLY1JYeC1EZlpnOHNlYno4WHVmQUhuODdROWlmMjVZQkFJU19BUG9sa1lybEkzb2piQ2dDWE05a3NoMllPb1kxYVhNdE5KTkdjRGVqQzhJNnhkOUpNMlo3MDNwYURmTU1kQzJ1YXYxczBTQUNoa1h1QTNS?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T21:24:35.000Z",
+      "timestamp": 1796333075000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - 立法院",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSGI0QnNGR2M2d1VZOEd1cFNpV3ZIZkVIYVZ1Y1V6MUFSS2NOblJNTDdCbHpZSUVMRWdFUlFvNm93SGRFcmdDNmN4S2l5Y3Ixazh0YWJR?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T20:11:30.000Z",
+      "timestamp": 1796328690000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Dbmd5bnpKbHowSTZXUGdHUF9naWFuS2NTRkJKclNlOGpYSklpeWVZd05rZ2ZZT1JyaEZCdVZkYzQyMlBHR0NMcVhjeXQwc3A2Q1hNQzZn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2026-12-03T02:56:55.000Z",
+      "timestamp": 1796266615000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "陳春暖赴立院爭取卓蘭水資源改善 三大水利單位高層與會協商",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CcG1UOEVFTW9vSlYxR2NfbFZIOGRqU3J5QWlhd081cVhmdDRFVmFvYmFqcC1zTERzUFFoclN5Zm9ST0wyV2NDV2hTZ1VldjEwNndPaXpJczNPNEwyUGs2cWVRSWMxdzZ6aVHSAW9BVV95cUxNdlN2NnV1ZkFoUWJDSHpzaHN4X0ROa2xiN2Z5WmhkdTFTeFlqNExSU0VXM0tfNXdRZUloX2t5YUpMVWpCd3h1Zjg4MFJUVTRrVTF3QVRDOFVUbHJ3SkpJRmVnYWp0NmUwMWpjYmtBVGs?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "timestamp": 1795507200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "快新聞／陳春暖赴立院爭取卓蘭水資源改善 中央三大水利單位齊聚協商",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05LWxlMzNheGprMDRud3RobDZhVWtmYlg3R0tQTGNwRUJ1MlJ5TW50TzY5T2ExNlZkZHpTWHVlTHRYVHNmSTJMMlFTNDh1Ym91V3FXQk9aLUw2dXJTSndmcg?oc=5",
+      "source": "國會動態・民視新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-24T07:57:55.000Z",
+      "timestamp": 1795507075000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金116年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Yk5VNWJEWWYwZ1FQX21QRTVRTTlaMWVwSHVLQkp4WVRUd1pFYzBPSV9FRjRsalNSSF9iZk1VampmQUVXUkNZM0RrQ1hSQ2VvUEU4VXU1bC0yRkVVeFY0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-21T21:13:08.000Z",
+      "timestamp": 1795295588000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【楊瓊瓔委員發言質詢】第11屆第6會期經濟委員會第7次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/172177",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：楊瓊瓔 · 時段：10:07:37 - 10:20:43",
+      "proposer": "楊瓊瓔",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第7次全體委員會議（事由：一、處理或審查115年度中央政府總預算有關農業部及所屬單位預算凍結案等23案。 二、併案審查：（一）行政院函請審議「專利法部分條文修正草案」案。（二）本院委員陳亭妃等17人擬具「專利法部分條文修正草案」案。 【以上各案如有",
+      "publishedAt": "2026-11-18T01:00:00.000Z",
+      "timestamp": 1794963600000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中市福田再生水工程正式通水打造城市小水庫穩定產業供水- 政府消息新聞",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPODBWMGloenU5M2FPQWVYR1hNSHNLRUxqbV9ZbFNtMmFFNkNPU18xZVFuUVZHYlNTcFQwdnQ2V3RNNF9XUjdxVVZYdGxkTl9RVm5kaktoN1dUSzBiX2RZbG9hLWJtbTJCZWpvdmVUYUlYeXhRTlBrQVdaTVJpbDFUTjBJUjY?oc=5",
+      "source": "國會動態・PChome Online 新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-13T15:53:46.000Z",
+      "timestamp": 1794585226000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【黃健豪委員發言質詢】第11屆第6會期交通委員會第5次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/171956",
+      "source": "立法院議事轉播 IVOD・交通委員會",
+      "meta": "發言委員：黃健豪 · 時段：11:31:31 - 11:41:07",
+      "proposer": "黃健豪",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期交通委員會第5次全體委員會議（事由：一、處理115年度中央政府總預算關於數位發展部主管預算凍結案計12案。 二、邀請國家通訊傳播委員會列席報告業務概況，並備質詢。 三、審查116年度中央政府總預算案關於國家通訊傳播委員會單位預算。 四、審查116年度中央政府",
+      "publishedAt": "2026-11-09T01:00:00.000Z",
+      "timestamp": 1794186000000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【林倩綺委員發言質詢】第11屆第6會期第6次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/171931",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：林倩綺 · 時段：09:10:52 - 09:14:13",
+      "proposer": "林倩綺",
+      "summary": "發言提及：「…Clip…」 ｜ 第11屆第6會期第6次會議（事由：一、對行政院院長施政報告繼續質詢。二、11月6日上午9時至10時為國是論壇時間。三、11月10日下午2時15分至2時30分為處理臨時提案時間。）",
+      "publishedAt": "2026-11-06T01:00:00.000Z",
+      "timestamp": 1793926800000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【林宜瑾委員發言質詢】第11屆第6會期教育及文化委員會第8次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/171911",
+      "source": "立法院議事轉播 IVOD・教育及文化委員會",
+      "meta": "發言委員：林宜瑾 · 時段：09:56:35 - 10:09:54",
+      "proposer": "林宜瑾",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期教育及文化委員會第8次全體委員會議（事由：一、邀請國家科學及技術委員會主任委員吳誠文列席報告業務概況，並備質詢。 二、審查116年度中央政府總預算案有關國家科學及技術委員會及所屬單位預算案。 三、審查116年度中央政府總預算案有關行政院主管行政院國家科學技術",
+      "publishedAt": "2026-11-05T01:00:00.000Z",
+      "timestamp": 1793840400000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【謝衣鳯委員發言質詢】第11屆第6會期財政委員會第3次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/171426",
+      "source": "立法院議事轉播 IVOD・財政委員會",
+      "meta": "發言委員：謝衣鳯 · 時段：11:57:28 - 12:05:50",
+      "proposer": "謝衣鳯",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期財政委員會第3次全體委員會議（事由：一、邀請金融監督管理委員會彭主任委員金隆率所屬機關首長暨中央存款保險股份有限公司、監管相關機構有關之財團法人、臺灣證券交易所股份有限公司、臺灣期貨交易所股份有限公司、臺灣集中保管結算所股份有限公司等董事長、總經理列席業務報",
+      "publishedAt": "2026-10-19T01:00:00.000Z",
+      "timestamp": 1792371600000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【陳冠廷委員發言質詢】第11屆第6會期經濟委員會第2次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/171366",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：陳冠廷 · 時段：11:09:02 - 11:16:44",
+      "proposer": "陳冠廷",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第6會期經濟委員會第2次全體委員會議（事由：邀請國家發展委員會主任委員列席報告業務概況，並備質詢。【10月14日及15日二天一次會】）",
+      "publishedAt": "2026-10-15T01:00:00.000Z",
+      "timestamp": 1792026000000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部主管非營業基金113 年度決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUR3bllRMy1yYXF3RU0xaWJfVHVGZUFTb0QtWUpObXZxcXE4VnRZWUtDV25KZUdReUNPYUtZNEFCYS1EMHdiZ05FLTAwQ1lseWxwdjFnWU1VSklMdGRPOTBwTUc4WVkzUUJfYnRqZ0k3em1FRnpzRFA3dmdTN3lMX2dVSC1QcTFfZFRqSnZfZ2tMMXdn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-01T22:24:46.000Z",
+      "timestamp": 1790893486000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國近年水資源建設計畫推動及執行成效之探討",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDa090aTV1R1gyNVFndmwtbThqaDctYldDT1hvMGU3UUZRZU5YWnhueXltUFZPb3FYTk5PSkRkNVNjSVNwa2RYeFVwWkNzZ2hoS090NEFYVFV4c290akRv?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-31T13:21:32.000Z",
+      "timestamp": 1788182492000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「水土保持法第二十三條、第三十二條及第三十三條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110204020000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第5會期 · 審查完畢",
+      "proposer": "本院台灣民眾黨黨團",
+      "summary": "提案：本院台灣民眾黨黨團 ｜ 進度：審查完畢 ｜ 摘要：本院台灣民眾黨黨團，有鑑於近年國內山坡地非法開發與土石方亂象日益猖獗，特別是高雄大樹、美濃等重要水源保護區域，頻遭不法分子擅自墾殖與傾倒棄土，嚴重威脅國土保安、農地品質、水資源安全及生態韌性。",
+      "publishedAt": "2026-08-11T00:00:00.000Z",
+      "timestamp": 1786406400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【伍麗華Saidhai Tahovecahe委員發言質詢】第11屆第5會期第18次會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170604",
+      "source": "立法院議事轉播 IVOD・院會／委員會",
+      "meta": "發言委員：伍麗華Saidhai Tahovecahe · 時段：10:24:45 - 10:27:03",
+      "proposer": "伍麗華Saidhai Tahovecahe",
+      "summary": "發言提及：「…我們看到原基法第十九條載明，原住民得在原住民族地區從事以下非營利行為：第一，獵捕野生動物；第二，採集野生植物及菌類；第三，採集礦物及土石；第四，利用水資源。 … 先前我們已經在109年修了槍砲彈藥刀械管制條例，完成了獵槍及零組件的除罪化；也在114年推動修正野保法免予刑罰，只有行政罰；之前我們也利用了水資源的修法，讓水利法能夠免水權登記；在112年我們也修了礦業法…」 ｜ 第11屆第5會期第18次會議（事由：一、討論事項：本院國民黨黨團，建請院會作成決議：「針對『中聯油脂致癌毒油襲台』連環爆事件，國人迄今看不到真相，政府企圖蓋牌，並意欲甩鍋地方政府，爰要求賴卓政府比照103年頂新油事件標準儘速處理，未全面查明流向與真相前，不得讓問題油品重新上架，以",
+      "publishedAt": "2026-07-21T01:00:00.000Z",
+      "timestamp": 1784595600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第21次會議繼續審查：一、115年度中央政府總預算案附屬單位預算營業部分關於經濟部主管：台灣電力股份有限公司、台灣糖業股份有限公司；二、1…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/115/63/01/details",
+      "source": "立法院公報 第115卷第63期",
+      "meta": "第11屆 · 第5會期 · 公報編號 1156301",
+      "proposer": "",
+      "summary": "次會議繼續審查：一、115年度中央政府總預算案附屬單位預算營業部分關於經濟部主管：台灣電力股份有限公司、台灣糖業股份有限公司；二、115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金",
+      "publishedAt": "2026-07-15T00:00:00.000Z",
+      "timestamp": 1784073600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「土石採取法第三條及第十四條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110213850000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第5會期 · 審查完畢",
+      "proposer": "本院委員鄭天財Sra Kacaw等16人",
+      "summary": "提案：本院委員鄭天財Sra Kacaw等16人 ｜ 進度：審查完畢 ｜ 摘要：四、利用水資源。",
+      "publishedAt": "2026-07-03T00:00:00.000Z",
+      "timestamp": 1783036800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送農業科技園區管理中心水資源處理場第3、4期擴建工程作業基金補辦預算檢討改善書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110202750000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "農業部",
+      "summary": "提案：農業部 ｜ 進度：交付查照 ｜ 摘要：農業部函，為114年度中央政府總預算附屬單位預算決議，檢送農業科技園區管理中心水資源處理場第3、4期擴建工程作業基金補辦預算檢討改善書面報告，請查照案。",
+      "publishedAt": "2026-06-23T00:00:00.000Z",
+      "timestamp": 1782172800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【賴瑞隆委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170006",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：賴瑞隆 · 時段：09:12:14 - 09:21:09",
+      "proposer": "賴瑞隆",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【葉元之委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170038",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：葉元之 · 時段：11:51:37 - 12:01:01",
+      "proposer": "葉元之",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【楊瓊瓔委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170014",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：楊瓊瓔 · 時段：10:04:23 - 10:20:37",
+      "proposer": "楊瓊瓔",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【蔡易餘委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170040",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：蔡易餘 · 時段：12:15:23 - 12:28:59",
+      "proposer": "蔡易餘",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【洪孟楷委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170039",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：洪孟楷 · 時段：12:01:12 - 12:15:17",
+      "proposer": "洪孟楷",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【邱志偉委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170036",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：邱志偉 · 時段：11:38:02 - 11:51:35",
+      "proposer": "邱志偉",
+      "summary": "發言提及：「…水資源還沒有時間問。 … 我後面還有水資源，還有產業園區，沒關係，再找個良辰吉時再來問，好，謝謝主席。…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【陳冠廷委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170034",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：陳冠廷 · 時段：11:28:57 - 11:37:47",
+      "proposer": "陳冠廷",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "【謝衣鳯委員發言質詢】第11屆第5會期經濟委員會第18次全體委員會議",
+      "link": "https://ivod.ly.gov.tw/Play/Clip/1M/170032",
+      "source": "立法院議事轉播 IVOD・經濟委員會",
+      "meta": "發言委員：謝衣鳯 · 時段：11:16:56 - 11:28:52",
+      "proposer": "謝衣鳯",
+      "summary": "發言提及：「…Clip…」 ｜ 立法院第11屆第5會期經濟委員會第18次全體委員會議（事由：審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管 ：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金。(詢答) 【所列預算提案於115年6月25日(星期四)下午5時截止收件】 【6月",
+      "publishedAt": "2026-06-17T01:00:00.000Z",
+      "timestamp": 1781658000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第18次會議審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/115/52/04/details",
+      "source": "立法院公報 第115卷第52期",
+      "meta": "第11屆 · 第5會期 · 公報編號 1155204",
+      "proposer": "",
+      "summary": "經濟委員會第18次會議審查115年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金及核能發電後端營運基金（詢答）（115年6月17日、115年6月18",
+      "publishedAt": "2026-06-17T00:00:00.000Z",
+      "timestamp": 1781654400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送台水公司「強化水資源自主性與水庫蓄水效能策略」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210610000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送台水公司「強化水資源自主性與水庫蓄水效能策略」書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送水資源作業基金決議第9項、第16項及新增決議第3項書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210780000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送水資源作業基金決議第9項、第16項及新增決議第3項書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送加強再生水及其他節水措施之推動書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210800000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送加強再生水及其他節水措施之推動書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送「重大水資源規劃作業計畫與未來水資源經營之展望」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210820000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送「重大水資源規劃作業計畫與未來水資源經營之展望」書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送「強化水資源作業基金成本控管機制」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210830000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送「強化水資源作業基金成本控管機制」書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送「加強再生水及其他節水措施推動」之書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210840000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送「加強再生水及其他節水措施推動」之書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送「加強再生水及其他節水措施推動」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110210850000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送「加強再生水及其他節水措施推動」書面報告，請查照案。",
+      "publishedAt": "2026-06-09T00:00:00.000Z",
+      "timestamp": 1780963200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「社會救助法第五條之一條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110203740000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第5會期 · 交付審查",
+      "proposer": "本院委員鄭天財Sra Kacaw等20人",
+      "summary": "提案：本院委員鄭天財Sra Kacaw等20人 ｜ 進度：交付審查 ｜ 摘要：；《原住民保留地禁伐補償條例》第一條規定：「為處理原住民保留地禁伐補償事宜，進而達成維護國土保安、涵養水資源、綠化環境、自然生態保育及因應氣候變遷、減輕天然災害之目標，特制定本條例。」",
+      "publishedAt": "2026-04-14T00:00:00.000Z",
+      "timestamp": 1776124800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算附屬單位預算決議，檢送水資源作業基金「銷貨成本」預算凍結1,000萬元書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110190390000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第5會期 · 交付處理",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付處理 ｜ 摘要：經濟部函，為114年度中央政府總預算附屬單位預算決議，檢送水資源作業基金「銷貨成本」預算凍結1,000萬元書面報告，請查照案。",
+      "publishedAt": "2026-03-10T00:00:00.000Z",
+      "timestamp": 1773100800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "議題研析 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3FTc0N5eWk3TWl0ZFd5b2R4Ti1xenY2dGlKWEtYb3djWGo2TVMwTjE4djcxbFJrZlVWcDd1eEtZcHVTRTNpejFyY3VubjNwY29ObS15bFlWUDdweXhxbk5ZMnZsR1hpcWhPOWNQRV8yUFBVYVVDanIyNldROVdPYjZkZEpuWVNNTGctX2xtcDF6VGNC?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "議題研析 立法院全球資訊網",
+      "publishedAt": "2026-01-04T12:26:06.000Z",
+      "timestamp": 1767529566000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -經濟部水利署中區水資源分署一行參觀博物館",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QXU4OHJJX1NTYjNFYXlGOHdGcFdLUldfN3NPQWhpUE8tbzZCRWo4eFNRWU1xaENEbldpck5yaXFleV9VNEswWmg2WTItR0NON1c2RU9CenBCZXdsbWwwYmZYOUNSQ3F0OTlKeDVRM0JxUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-31T20:56:50.000Z",
+      "timestamp": 1767214610000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金113 年度預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1ZVUUpSRHJZQm1iMXNud3RySzZlWjBKOXM2U1lwNW5walZzY2FwSnF3cWgyZ3VZN1laenVndGlhNzJ4VzFuMk1oRWxaeE1ZVFdtV2JLOU1vd09PcVRJRU92S3BBeUozNkxYT0ExalF1U1ZfVmw4TFFXNWdyS2FQSmxlWFQ4RnhFaDJlSmdYUDR6TjVv?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-23T21:10:06.000Z",
+      "timestamp": 1766524206000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「國家公園法部分條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110177870000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第4會期 · 交付審查",
+      "proposer": "本院委員伍麗華Saidhai Tahovecahe等17人",
+      "summary": "提案：本院委員伍麗華Saidhai Tahovecahe等17人 ｜ 進度：交付審查 ｜ 摘要：一、《原住民族基本法》於民國94年2月5日公布施行，其中第十九條保障原住民族於原住民族地區依法從事非營利之狩獵、採集、礦石採取及水資源利用；第二十一條及第二十二條並明定政府於涉及原住民族土地、資源利用及設置國家公園時",
+      "publishedAt": "2025-12-16T00:00:00.000Z",
+      "timestamp": 1765843200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「自來水法第九十七條之一條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110164270000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第4會期 · 審查完畢",
+      "proposer": "本院委員賴惠員等21人",
+      "summary": "提案：本院委員賴惠員等21人 ｜ 進度：審查完畢 ｜ 摘要：水資源乃民生至關重要之天然資源，如有過失或其他非法行為致海底水管線功能運作異常，將對民生、社會安定以及國家安全造成損害，因此修正相關規範，加以強化保護水資源正常運作。（修正條文第九十七條之一）",
+      "publishedAt": "2025-11-18T00:00:00.000Z",
+      "timestamp": 1763424000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金115年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9janFtcG9MSVJRYmRjcEpQWVpXZFA0M3NHYTV5SDMwclVXcWFZeUVQRXZMX1FOaE95ckxpTGhmNXh2bFhqWGNSLU1lS2ZVbXlwamUtMG00V0dlSE9WSUZ3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-12T13:57:41.000Z",
+      "timestamp": 1762955861000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "關注原鄉用水 立委提供水改善、管線汰換建議",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0xVXdrckRGYU5rR2xtSFVYeks5VHlCNTcyenl4WnJyME5YVF9wRlYxSzlKVzZJMlZuWkNlMDN6QmlVVmw5bnc?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-29T07:00:00.000Z",
+      "timestamp": 1761721200000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "有鑑於供應民生用水之水庫攸關全民飲用水安全與整體水資源穩定調度，為國家最重要之公共設施設備，水質與蓄水功能應受最嚴謹之法制保障與專業監督。然而，近期台南烏山頭水庫被揭露「第一期光電板已經蓋滿」，被列為一級保育類動物棲息地的高雄鳳山水庫，也遭一片片光電板侵蝕遮蔽原有風貌與自然景觀。依「水污染防治法」、「飲用水管理條例」及「水質水量保護區劃定、變更及廢止作業要點」等規範，民生供水型水庫屬高度管制區域，任何可能影響水質、水量或運作安全之開發行為均屬明令禁止，而於114年丹娜絲颱風重創南台灣後，大量遭強風刮落擊碎的光電板碎片與浮台，更對台灣河川、土壤與海岸造成嚴重污染與破壞，凸顯光電開發對環境安全管理之脆弱與失能。如今光電模組大面積遮蔽台灣重要水庫水面，亦可能因改變光照、溫度與氣體交換條件，導致溶氧量降低與藻類異常繁生，削弱水庫自淨機制並破壞生態平衡，影響人民正常飲用水權益。近年來民進黨政府大力護航光電開發繞過環境影響評估，主管機關政策研議與修法遲滯怠惰，更讓眾多光電業者利用制度空窗期搶進開發，枉顧當地民眾知情權與相關權益，使台灣美好生態與環境在缺乏完整評估與監督下遭受不可逆之破壞。為維護並保障民眾用水之安全與珍貴水資源、環境生態保護，爰提案要求行政院在有關水質安全及環評法規檢討完成前，暫停核准任何水庫型光電執照，以避免使國家最關鍵之水資源安全暴露於高風險之實驗性操作中，致使不當開發侵入民生水源區，悖離社會公義與公共利益，是否有當？請公決案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/212110166990000/details",
+      "source": "立法院・一般提案",
+      "meta": "第11屆 · 第4會期 · 逕付二讀(交付協商)",
+      "proposer": "本院台灣民眾黨黨團",
+      "summary": "提案：本院台灣民眾黨黨團 ｜ 進度：逕付二讀(交付協商) ｜ 摘要：本院台灣民眾黨黨團，有鑑於供應民生用水之水庫攸關全民飲用水安全與整體水資源穩定調度，為國家最重要之公共設施設備，水質與蓄水功能應受最嚴謹之法制保障與專業監督。 … 為維護並保障民眾用水之安全與珍貴水資源、環境生態保護，爰提案要求行政院在有關水質安全及環評法規檢討完成前，暫停核准任何水庫型光電執照，以避免使國家最關鍵之水資源安全暴露於高風險之實驗性操作中，致使不當開發侵入民生水源區",
+      "publishedAt": "2025-10-21T00:00:00.000Z",
+      "timestamp": 1761004800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -經濟部水利署中區水資源分署蒞臨民主時刻館參訪",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RQTZVY0tpeEhzV3hqeml6a2FnTmNCOFUwUDhneWtuWDB5ckg0eTZJMndpazBwUDZBMEpCbHNFVFM0RHdIaUd3MXhKeUR5aFNqVEhTVkd5SEFxVllqdG9OZ0F3b0cwNlZjaXhTdzRObW5jdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-19T08:27:05.000Z",
+      "timestamp": 1760862425000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "本院台灣民眾黨黨團，提案要求行政院在有關水質安全及環評法規檢討完成前，暫停核准任何水庫型光電執照，以避免使國家最關鍵之水資源安全暴露於高風險之實驗性…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/114/80/01/details",
+      "source": "立法院公報 第114卷第80期",
+      "meta": "第11屆 · 第4會期 · 公報編號 1148001",
+      "proposer": "",
+      "summary": "本院台灣民眾黨黨團，提案要求行政院在有關水質安全及環評法規檢討完成前，暫停核准任何水庫型光電執照，以避免使國家最關鍵之水資源安全暴露於高風險之實驗性操作中，致使不當開發侵入民生水源區，悖離社會公義與公共利益",
+      "publishedAt": "2025-10-17T00:00:00.000Z",
+      "timestamp": 1760659200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「水利法第七十八條之一條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110163340000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第4會期 · 交付審查",
+      "proposer": "本院委員蔡其昌等17人",
+      "summary": "提案：本院委員蔡其昌等17人 ｜ 進度：交付審查 ｜ 摘要：近年民間與公部門積極盤點河川、農業、自來水及再生水系統潛力場址，相關管路與建造物勢將增多。然未列名於水利法，恐影響案件審查一致性與河川治理安全。",
+      "publishedAt": "2025-10-14T00:00:00.000Z",
+      "timestamp": 1760400000000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算決議，檢送「強化水資源作業基金收支平衡以維持水資源健全發展」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110157980000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第4會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算決議，檢送「強化水資源作業基金收支平衡以維持水資源健全發展」書面報告，請查照案。",
+      "publishedAt": "2025-10-14T00:00:00.000Z",
+      "timestamp": 1760400000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金113 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnBJX25ESXU1dFBFNkRVdnhwWlpxaHUyNTNWU0tLd2REOGxWMkM5T2c3MzRYbk1nY0hjejFjNzZPYXpvc1hMNlZTQVdldmMyb3Z1UVdacF94cU1ZVGdHb05JaWNYcXp5clB2cUxfQ09WTEdjY3JjVFd3SG5mdkdjRDFRRnVPTXpuaW9DUUxiWmg0cHNa?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-09-25T16:14:58.000Z",
+      "timestamp": 1758816898000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "廢止「經濟部水利署各區水資源局組織通則」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110155700000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第3會期 · 交付審查",
+      "proposer": "本院委員羅智強等19人",
+      "summary": "提案：本院委員羅智強等19人 ｜ 進度：交付審查 ｜ 摘要：同時，這一措施也有助於規範化政府部門的運作程序，減少過時法規對行政管理可能帶來的阻礙，保障政府機構運作的順利與現代化，擬廢止「經濟部水利署各區水資源局組織通則」。是否有當？敬請公決。",
+      "publishedAt": "2025-08-26T00:00:00.000Z",
+      "timestamp": 1756166400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國推動耗水費制度及節水措施相關問題之探討",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1BDZFk5UEJjZ05qaTQ0TjlOZmhPODlNVVlvbzkxMF84MzlyTS1FRG1ha1g3UFVzd05lYXZTUE5FT0tPeVBtdktUcGVsVmJmemNCMnFSYmlwQVZOb1EtcXVNVThnTFV1eWtzRzNMWGRLUnVyendvZ3BKNWZVdUpfMVlVcFZQRjdwcVA2VEVWV0VFM0FC?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-14T21:04:04.000Z",
+      "timestamp": 1752527044000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、近年我國降雨及水資源運用實況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LQ2VMTkN4NUlUcUpMN2RLejZaMWRreXRiM0l5RkhheHlTTWNaZlk0SG1relVMS3pMaHV0eEI5bVVKdUR4eFpVdWtkbnVZWGNMZzZXWG1jOW44YXpjanpwMThhUndKS2xsTHFub3M1QkM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-13T19:30:39.000Z",
+      "timestamp": 1752435039000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "四、近年我國再生水利用率仍偏低且運用範圍較少，允宜研謀降低開發及產製再生水成本之技術，並研析用途擴大之可行性",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhVzZ3cDltSmdnNnpTaDhEZXNHVHp6YkxVYy1NTWI0eS16OTNGWFNFdXI2VlZUZHZsYWFHM0J0eXNfR2NoOE9nMXAzU0ZEYzJ1aTBJSXRuWndjVW1hdzdkZFM3WFBJdWxpY0dtWjk2Smk?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-13T19:24:26.000Z",
+      "timestamp": 1752434666000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12YVh3ME9MeGZsdGw5aFQ2dHE4MzZUQ2hUYWZZOXI2emREQnQ2Q3h2b0pYdmd3ZTFlQzhfUHd6bjJnRW5tV1FWNXc5czZNaWhVY0xOMg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-21T08:41:37.000Z",
+      "timestamp": 1750495297000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一七、我國自112年度起開始徵收耗水費，惟徵收對象符合用水回收率及再生水等減徵項目之廠商家數未及1成，允宜檢討加強產業節水及再生水之推動成效，並定期評估耗水費徵繳方式及水價級距之合理性，以維水資源永續利用",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Q0FVOXVzbkhaVHpkNnNpUHNtdzEzelBsb0VsbWNmY0tNYXZWSU9hSlJ6WEZET1p2TTlmRlRJemZ6S211di1qSFRROVREMi01NUR0Y0JvUExmUUNiRmpfcVAwUm5HZmlpb3k4TVR2c18?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-03T11:07:32.000Z",
+      "timestamp": 1746270452000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《藍白惡砍》南市水利建設52.8億預算 恐被凍48億",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cGYzWGhtd2hsR203MnhteTlHSndkdWowZHVwX0tjdTVBMnFPOGYwaEE0dTFfMWRPS1FJVGx5eUtQRF90UlVFZmlQaktGS180ODZHNF9SdEtnRDjSAWBBVV95cUxNbVJINGZoOTExQXozUnhsRmZPNVk5NXMtSjJ5c3VnbGJONXlMcV9nVjltMDVCR2NRdEItUkx4a0hKcDFEZzA2UG5iZExUT0NaY1hpWGdxMW8tYjhYNlpJTDE?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-04T07:00:00.000Z",
+      "timestamp": 1743750000000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院教文委員會考察竹市科研機構 鄭正鈐籲政府強化AI算力與能源建設",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DS3BSVWhUY1ZzakZ1dDMxWU9Zcklncko4QXJVblhfbDRkVS1MZzhwVHY5aWFRRXNPb2pMMEpqcFRETTR3QXFBYkhfYjdjUmRBOS1WajM5RE8xVWl6Q2hkYg?oc=5",
+      "source": "國會動態・勁報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-02T07:00:00.000Z",
+      "timestamp": 1743577200000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -邱志偉爭取岡橋再生水廠加快設置進度",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LUEgwV2RTWVZ4NHItRVB6Vm81ZzNVRUdWTzM1a0RUR0FneFUyVnptZmhMM24xNXFWZ044WkpDT1NaTDI1bUgzbUZFOGl1Vm5XX2tXZkpXTENaMXAtTlFLaUxKRDk1SGMwQ29kUWRhVzdQMlBS?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-27T13:25:55.000Z",
+      "timestamp": 1743081955000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第22次會議一、繼續審查114年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/114/20/03/details",
+      "source": "立法院公報 第114卷第20期",
+      "meta": "第11屆 · 第2會期 · 公報編號 1142003",
+      "proposer": "",
+      "summary": "經濟委員會第22次會議一、繼續審查114年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端營運基金（處理）；二、繼續審查114年度中央政府總預算案附屬單位預算營業部分關於經濟部主管",
+      "publishedAt": "2025-01-09T00:00:00.000Z",
+      "timestamp": 1736380800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第22次會議一、審查114年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/114/20/02/details",
+      "source": "立法院公報 第114卷第20期",
+      "meta": "第11屆 · 第2會期 · 公報編號 1142002",
+      "proposer": "",
+      "summary": "經濟委員會第22次會議一、審查114年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端營運基金（詢答）；二、審查114年度中央政府總預算案附屬單位預算營業部分關於經濟部主管",
+      "publishedAt": "2025-01-08T00:00:00.000Z",
+      "timestamp": 1736294400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金114年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MllOZy15MFpDbVlHQTdhd3NrNHRxeUVYUThVdnZiOEpiUjE0RDhfbkpGdDdkREVnUlZOdUZ4Zkt0R1JmeFRreTZZT2dqXy1MazBZUUlVRllTVGRkWHVJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-11-14T09:17:16.000Z",
+      "timestamp": 1731575836000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "苗縣改造隆恩圳 轉型水資源教育公園",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XZGxLcnA2dmFOS0hOMmc4WWg2RzJQQkg3T0pFak5sdFFaeEZqMzBiblNuZmZVaXhfR3NxNUJUM1lXNTFqajIzenMxZDZGSmhKQ0NHM1lwTmJWSDDSAWBBVV95cUxNM3JWLThNNDRTdGJFb3dIVjBMbHdicTRQajhXTS12bHNnRUthVTEwNnh6UkdzREQ4Z1JaS2U3WGszWkN0WnFxakJXaVBBZ1N0UlQwVkdyWkNvUVh5MlFHY1Q?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-22T07:00:00.000Z",
+      "timestamp": 1729580400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國公共污水回收再利用政策及預算執行成效之探討我國公共污水回收再利用政策及預算執行成",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGQtZmJaWVFRTnhyMi1JNXJINUoxbmFjLXdhcWZvaWVJNkcxRUtKQ2N5cFFIbXRnbUxzbEFnN3VtdTlYczIxVDFMNEFmWVBHQ2VJLW5EMUdZSUw2Q0hrQlMyRW9FN1pmemRBWUg1TGh2MVRSdG9MWlRhY2Y2Q3hXM2ZLOVVneEhTcE5ZdUU1QXh6UQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-27T15:25:15.000Z",
+      "timestamp": 1727450715000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國公共污水回收再利用政策及預算執行成效之探討",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNllYMDd5aE5KTFNWRVpjVjJTdTBoS0c4TzFVUGFwTXNuNTVNdEw1QU1QVFljTlMzMlc0TVMzN3lYTWJKQlRsNmlFekZweDMwb29uakxmcmhLX0hmTV8tbG9TUVJDZXlfaDRSZ0VGcVdudVJKMk1hYWZfZmxoaEtqNjU1VlFBUXFxMTBtd2lnTnhUQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-27T03:26:50.000Z",
+      "timestamp": 1727407610000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-四、推動公共污水回收再利用各項計畫，屢受限於用水端契約之協商議定或政策調整等因素，致預定供水日期隨之調整延後，或變更計畫，影響計畫成效，允宜強化再生水之供需媒合機制",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nQjVUbkpsTFAzR21RY0JvaUs0UWo5MXBWbUhoY2V1ZUtySGJmaEFTNTFBN3N0Wl9yT3hMcFpRcHEwYWpOTm9iLV8xRjBkbHJwT1hlSXpUeWFaYlhpUzNHSUNfV05taDA4Z3JvV25oRW4?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-27T02:58:00.000Z",
+      "timestamp": 1727405880000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國水資源開發、利用與調度之探討",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWVDdVh2VlR4TExPVHR3Q2JNWC1WdE1LaFFyUDJHOTdVQUtBQzZZdXB3UEJJLURLOUJRc3lsNDgyTWJ0MDB4eFI4Y0VzTzlKRVJFUmlhemNwVU1vS1JHR3QwLWdjVTF5MWRueEVoeUE4QzRnOHhKV3cxMGRTSTBWM082c2Flc3dmWFBvUVhobVh5UQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:54:26.000Z",
+      "timestamp": 1724576066000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、水資源現況與趨勢",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1US291T2dUbVNDUzJ1cXdoUkhKTmQyOUt1TWJ5R1BmQXVTYmFPdnoyLUlodGNNRVJDMnQ1RjdZdURXdHBXVzRMRk93YU9iODV4bTJSTVlKdFhNN1FVLTA0a0ppVmVSNUUzWEhvNTBBLTQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:25:06.000Z",
+      "timestamp": 1724574306000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "三、水資源調度概況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53QzBqcnpNNnNieGcwMVU4TWl5XzBjbmEtdjFJVWJYNzdtTmZuZk1Ya2dBQTU1QW1zUENiQWhKVXFXVFRPRndUcWxvMkdqN3RDREQzM0N1SWdPOW9TOS1jc0FaSGY0cXI3bVJJSUtTU1I?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:22:45.000Z",
+      "timestamp": 1724574165000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、水資源經營現況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15OXN6enpqODg2djR2azF2RlozallJY1hTUkRSR0tsRmVRdjI1V0twenNDUzBWbmRyY3RpUWxnMS11bW82SlY4Z3V4eE1GcDJaY21DcnY1OU51WmRPNEJKMFVqcFB1SlN6VDRzQk1kQ1k?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:20:33.000Z",
+      "timestamp": 1724574033000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、水資源開發經費編列情形及執行概況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtMXZPd2c3WUExSHd1WHFKd1lVOHY5STB5emJTdVNscXIyOU5KdFdsc0o2dUtBRXd5UjlwUDF2UGFGUTBMemVWS2V0QzNtV3UteGsxcmhnNUJaN1VKaFlYSnV5MERRcHlOS1EyenJUVi0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T08:18:48.000Z",
+      "timestamp": 1724573928000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、推動河川治理及水資源開發之主要計畫",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XR1lKRWF0WkZhY2tpeWxQOGxYdEFNVFBub29FNHRZTUtoSkFVVGtJZ1h4azVPMi1CRmpDTEN1eU1DMjM2ZG1OcXdZVGgyXzdSYV9WdkIxbEJuTldOVGtzMS1Ga19KcTB4aUJqYnRUNEw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-13T16:53:17.000Z",
+      "timestamp": 1723567997000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第10次會議繼續審查113年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/113/38/01/details",
+      "source": "立法院公報 第113卷第38期",
+      "meta": "第11屆 · 第1會期 · 公報編號 1133801",
+      "proposer": "",
+      "summary": "經濟委員會第10次會議繼續審查113年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端營運基金（處理）（113年4月29日、113年5",
+      "publishedAt": "2024-05-01T00:00:00.000Z",
+      "timestamp": 1714521600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "以雨水回收系統補充再生水使用義務法制之研析",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00VFltVkJZNVp6WlFSUklYQUVzb1RzckhtdVYzV3FyLWlrSjdTVDRDX2RneWVIX20zN2FiSWd2ZWU3WnlDZHFSMVpMaW5NZHRrQk5jUmpZeVM5dFFpV3ZxakNCOU1MWnltZ2FocTBOdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-04-22T02:52:37.000Z",
+      "timestamp": 1713754357000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第8次會議審查113年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/113/31/01/details",
+      "source": "立法院公報 第113卷第31期",
+      "meta": "第11屆 · 第1會期 · 公報編號 1133101",
+      "proposer": "",
+      "summary": "經濟委員會第8次會議審查113年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端營運基金（詢答）",
+      "publishedAt": "2024-04-18T00:00:00.000Z",
+      "timestamp": 1713398400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部辦理現況速報單",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTRJUTFPRW10Q0pkV1JrYzFBaEFxVnAyR2lueGwtcEU2bnhGQ1lPc1NRWFZhQ0E1LUo3VUpxUGxqV1dLcWZoaWxmMzdGaWhTZE9sUjZaRUtuNXc4dDMyd3lZRUp4dU0zcWNPSkhXSXByaHF2eWVoVWRxTFlySDZQYl9OYmE4bnJqMkZrT1N1djE?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-26T00:00:02.000Z",
+      "timestamp": 1711411202000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "再生水廠上線不及 台積電嘉義廠搶水戰 經濟部：「暫時」調度湖山水庫",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJWDZwYjBlV2dibEFGcjk0ZTl1d19SN2FBcEJGUl9tUmpuTXg4U1ZycEZ6S3ZiQ3h2anJJYklmR2ZMeHFUOG5ZYlZLY0dBQQ?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-22T07:00:00.000Z",
+      "timestamp": 1711090800000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台積電嘉義CoWoS廠以再生水為主 經濟部：不排擠雲嘉用水",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MUTFVXzNKWDFRVWctTTF3b1p3alNkM3lxSXVwNGRHaXdNTXg4R2FoVUpuOVc2ajB4MnpiOVVFRlFSTTMzX1h4OVRLeWJSSzd4eW42NVB6eUhHZkVzRHRz0gFkQVVfeXFMTU02TnlEelppdVBMcG9yUWRnWWM4U3ZGQ0h4Y2dhWHdQLXVNSEtCYV9mQ2lLa2xrQjFxcEdTc2NYd3NNU2hLQmVCR2pVejRnX293T3BGcDk0c3VSdi0weGZHWWlKMQ?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-21T07:00:00.000Z",
+      "timestamp": 1711004400000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台積設廠雲嘉供水哪來，經長：長期主要由再生水供應",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zV0xQSTIydEsxbGYzN2FJR0ZCWklJMk1HYnFYMGphYlpReVhtSnRfVEJvc093OWIxM0IwVlJsM3N4Tkd4aVg0WDhjTHFmM1BRSGVrT3dhWXlNZDVaRjBIeGE2Rnl5U2QtbUN1VnhFbDlsYV8wQjNTRThobDk?oc=5",
+      "source": "國會動態・TechNews 科技新報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-21T07:00:00.000Z",
+      "timestamp": 1711004400000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "內政部所屬(國土管理署及所屬、國家公園署及所屬1、 建築研究所)及財團法人臺灣營建研究院113",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXQwY3lLY0FWamdMdVdKTnBTM2dsLVY1RDVZdXhKMXJpVmYwOFE3ZmhXYzl2b1JDSktyN0k5YV84YmpxY0RHNzc5U2UtUk5qRzJlVE5CMHNsN0lJYVlDc1ItMkZzSjkzRWY5d1J1Yk9mN3R6RGwtd3FIS3NhaGUtU3hodXllLVI2UlN3WGV0b1Y1WGs1?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-02-23T14:16:18.000Z",
+      "timestamp": 1708697778000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "五、配合耗水費已開徵及開發單位使用再生水辦法將於113年2月1日施行，允宜藉促使開發單位提高使用再生水之契機，積極進行供需媒合，俾再生水廠如期供水",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VdmZXdFA0TnVvM083bHFFYk9FQ0MxRndqQkhJdU55eWFSajlvb3Z6UDNYamxuUy1FOHNSclB4ZFNwS0daeXNldXFTSk9KdGkwM2VfTkRWSkRJQlV2M3lVUkJ4bWtVeFRFZ0U2di1YUl8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-02-23T13:24:07.000Z",
+      "timestamp": 1708694647000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "鑒於環保署有條件通過天花湖水庫工程環境影響評估，且於今年1月公布環評定稿本",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSamNwUU03a3o1ay1KUWFCYXJlRmdfamtQclljN1YwdUdRajBBZVRqa1pPNHUwMlZ4TzdrM3owTDNJZDUwUXNVSUt0aTFaZVRoOEdYU0VnRDRSeUJLcVJEZVhKWXQ2b1U?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-02-03T23:50:24.000Z",
+      "timestamp": 1707004224000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "六八、為有效因應氣候與社經環境變遷，允宜強化水資源建設計畫執 行進度之控管，並賡續精進",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVlGNmlZYjJDUkh0SEZldHY3aDdzdWZFXzBEVWh6QUx3bFJfcHlTUjY4VmRVOFBqc3NPeEtqQkZ4aFFWdHVjS2w0VGZUb0RHTXl0X29xU0hmVUdmN1dUbjlCeHloa3RoSnlYekNJZFZLa0NnVFpzMU5jUnZZY0tPVko5em9rQnRDYjgycUU0SEZubWow?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-01-18T13:09:19.000Z",
+      "timestamp": 1705583359000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中部限水「供5停2」 王美花:5月底前不變",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SMVMtencyb0xlTFVxQTNsSGF0dW1wbVo3cHVLaWx3Vno4MTl4LXFKTGVIaHVMNlV5emhUYkNmbmhPWkZfUldFNjlyZlYzMzhDRk5mVGZLSkhCUXpRdjNqcHpSbkltUQ?oc=5",
+      "source": "國會動態・客家電視台",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-01-09T23:00:38.000Z",
+      "timestamp": 1704841238000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "建置水資源智慧管理之法制簡析",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmUzVMMF9HUlpOQVgyUVFtMDM3eU1QSmp3cDk3WVBmVXVyN1J2TTlKbXMxTS1vcWVNMmpBMC0tU3RqdUdUX2NxeU5YNzZTRFNTNUFhcTBWUDJ2STdSNGVPZnc5SXZHM2xyeXZHclJlMA?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-11-14T06:33:51.000Z",
+      "timestamp": 1699943631000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第9次會議審查113年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/112/85/02/details",
+      "source": "立法院公報 第112卷第85期",
+      "meta": "第10屆 · 第8會期 · 公報編號 1128502",
+      "proposer": "",
+      "summary": "經濟委員會第9次會議審查113年度中央政府總預算案附屬單位預算非營業部分關於經濟部主管：經濟作業基金、水資源作業基金、經濟特別收入基金、核能發電後端營運基金（詢答）（112年11月6日、112年11月8",
+      "publishedAt": "2023-11-08T00:00:00.000Z",
+      "timestamp": 1699401600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一五、112年度新增「農村水資源韌性公共設施建設」，為農村再生第三期實施計畫修正案預計新增工作項目，惟修正計畫尚未核定，允宜配合計畫推動辦理",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VM0x3cXpmTmNGelFDeGdDalhCYXAySGtfOXdGaDFzd2dUekZjY1ZteDlkUF9PWlVWNURQT25WY093TmN0YnNMdGY0aXJxQm53VU1yTGZnSTM3aGUtTE9ocDRvZGJtazNiaUtjVTI1LWg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-10-27T14:28:17.000Z",
+      "timestamp": 1698416897000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "大安大甲溪聯通管啟用 2026每日增25.5萬噸供水",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CTTlPbUpSR2toZHFwVHZPeG4wNDBzdFg1Y2x2SmhDdldEdjV4a0ZNS0h6eko0U3VRaG9ZM09BZk10clBWSW1pX24yc2VEVWw1dS1JdHg2OGRGc3p5RGdn0gFkQVVfeXFMT3B1V0VXRkVWVVdpUzlVdmY1UFBFRHkwRFZOMlV6TV94R0FkUGdZOS12SC1mZzIza1JidHB5c1o4VjJqbHk3RFJoT3kya0V5MjI1VE1JcmRyVUpyM2N3ZFFnZ2xwWg?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-10-19T07:00:00.000Z",
+      "timestamp": 1697698800000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "近年中央政府投入水資源建設及抗旱節水措施執行概況之探討目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMzNSVG1SUFBpZklEMWNZQXJhc3llaWVTbXA0WHZ1RlJaeXlJemw5Q0F5eE83Wk9UQ2VfVU9sbHZVeEhnMnJ2bk1iYlFzVUdzNzNzQ3EwbTNXTmtGMEotV1gwYXRPYzhiVFBkbDhlakJ3NFE5cEJCWmhiV0VseTJ2d2JDY2ExS19MeHRiY1BfSlRrbzIx?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-08-02T15:34:04.000Z",
+      "timestamp": 1690990444000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "近年中央政府投入水資源建設及抗旱節水措施執行概況之探討",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtaHk4ZTdHNlpvUnRhMGNwMUtZN0tLWU1XTG5UU2dwbndQampjMmxXV3I2NGFWWHFiV3ZhQVNETVdoU3E3eVpNQ2RfdWpwUHdrWXg1bVlyYXBfV0JONGE4?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-08-02T13:07:18.000Z",
+      "timestamp": 1690981638000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-一、依據臺灣各區水資源經理基本計畫推估，部分地區仍存供水缺口",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRl8xVzJjYmQ0Mnc4TDZUZlFjV3QzREg0WDZnUlJNYVZzdk9iazFZbUd3M2RZMVlZbFpYeWJqLWpqNXZfREctT3VaQUJLMGpfcXdYTzJGX0s0QnpKMGJaX3VLSjhDb0xoUkZqSmxBay0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-08-01T07:00:00.000Z",
+      "timestamp": 1690873200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "水資源作業基金112 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWtwS3FIbGZjaGJVQVo2RWFPd2JpRVlhYXJ5eG8tOVV0aUhrdkx0cGd0SlV2T2hvVXJsekZnTXJjWVFld0FFZzY4d25BV2llUExQM0RNV3VYd2NnWWNlS1IzSndoX29CczNobnJXX2plMGpwYlZ6N2tsdWx2ZGE2RDdPdlhMY3hIYjd5Z2NJWVVuTnRT?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-07-29T13:34:50.000Z",
+      "timestamp": 1690637690000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "【新聞稿】環團立法院各黨團，支持組改應有水庫集水區(流域)管理單位！",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xUjdMTTlTV2xZT2sxMjlfZDdXU2VVMUpqV2J1SUxXMWpieGxRNXhNNE1kdW5mU2FtWWhqaUJYOGp3NlZ2aFRkdnJITjVHVmRmaWtZ?oc=5",
+      "source": "國會動態・公民行動影音紀錄資料庫",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-26T07:00:00.000Z",
+      "timestamp": 1682492400000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二四、允宜完備推動再生水政策之法制作業，並發揮供需端媒合機制、 降低產製成本，輔以加強",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRzlZN085ZWs1WnI1a2Q4bjJidXlIM3ZETTJXdlJLTFZLMmNUblZoaEZOaVRjc003SkF5aWY3XzlRSXZhT2dMTThCSGszeE1LcEh4bDlvYkpBd0t2eTFBWHByTDJ3bHBjS2VTaTJSOVotOWYtMG8xV3NvZ1Y3WVFOTEFfeC14ZFB6NmZMeFdfb1Y5R1Za?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-07T22:21:44.000Z",
+      "timestamp": 1680906104000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二四、允宜完備推動再生水政策之法制作業，並發揮供需端媒合機制、降低產製成本，輔以加強宣導提升廠商使用意願，俾提高再生水整體供應規模",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HaldOZnZTSEJmSEhraHlVUVk0OWlOSEFhLXY2bnVkQTJJeWg1b0dGUHFMdFFoTlFNQWhRZlJfWGt3ajlTUnZ2eHd1SEhOV1Z3RzdGM3l0MTloN0cwcDg2a3FzUHVBSzNJWE9GSm53eWQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-07T21:54:26.000Z",
+      "timestamp": 1680904466000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會函",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEJNaGxvUGxyYnF4Mm1XVHZXWlNaSUFjbHhVaGFOUERieDU2NjhFZjV0bGdjMy1ibmdJMlh4RzNxUTN4enl4X1lYN1l0OVVQRmZrd3lrUmt2TEg1UHFsZEJXakEzMjBUYWpoaGdUaVlDaDhQbUplZGZKeHJYWWVpX0hXaW1JanpOUVNwSzRZbEZHdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-07T07:00:00.000Z",
+      "timestamp": 1680850800000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "大甲溪伏流水取水口 建置完成",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44R2JOTUF0TlQ1ZFRpcTFlbTV2RzVQd0RsdVRUTWlxelMyRHlURGpFbzdxUzV1VGowelZaT2RpUWt0eENFNk9vY1JOV0tSQmJ4X2ZMT2k4d21oME3SAWBBVV95cUxOT1VpQlpuS2VPdnRVU1kxVXd6ajh5aVMyNGVxRmxoNU1Qd3VUb3lDZWl6YzJmWW1vU1V3a0VNMTVuYnByb2FDeUd6U2lGSGhjeU5MbGJJY0FDaU5zajJrZmM?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-05T07:00:00.000Z",
+      "timestamp": 1680678000000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    }
+  ]
+}

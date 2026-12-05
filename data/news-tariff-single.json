@@ -1,0 +1,982 @@
+{
+  "keyword": "關稅",
+  "keywords": [
+    "關稅"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-05T21:52:27.730Z",
+  "total": 104,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 100
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 12
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "川普再揮關稅大棒！　企業不赴美設廠恐遭課300％關稅",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fTFpRSE0tLVp4dWFfNzRHY1hDRng1dVJid2s5bUV4OFQ1LTlTQWJmMGt6M2trS0YwSFNncHBJYkQ2bWRVY3QxX1FjMWhQc185V0NEdUdnbzE5ODdMSVHSAUtBVV95cUxNbllKeVFfSHpNeWlLNlp0d1I3YU9WaF9wRXE2ZHFFdWF3a2ZJUzNvTGlCZFJKUzR1NUx2aFF1ZTFhSWsySmRBdmZkTjQ?oc=5",
+      "source": "ETtoday新聞雲",
+      "sourceUrl": "https://www.ettoday.net",
+      "summary": "川普再揮關稅大棒！ 企業不赴美設廠恐遭課300％關稅 ETtoday新聞雲",
+      "publishedAt": "2026-12-05T21:45:00.000Z",
+      "timestamp": 1796507100000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "SK海力士傳撤兆元投資案 川普警告外企：不赴美設廠最高課300％關稅",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNRDJZajhNc0x3T2pSNWF1Yi15NW01b0s2aDFPaXlURVBkeGd5VElmbDFEUHNCYV9uWTk1SXJKMGd0YlBZN091dlFEQnpRMkFJUWpFYUItd2N2aVE5VUNMYWdXU2NMSU95Q01lVWU2MnlFLUdtNThMQWo5N1pOQ21pX0ROUUVxQkJBaXdnWDBkRUhXVzY1NGxFaE53NE9SMzlMbzlDejJKcy1iQ0o3SWNBc1JRdU1KeGk5cEc5Rk0wT1I5cDNvZ25yeFhYZ3c3Umx2TU1OVlgxNlBmU0NUcHpaaHg1WGU3c1hERndfSDRnczRSVm43cGZZdjJ3UTQyUnN5WWY1LUpiUlRWbG1PcUEzWGpnbGx2T2tTbXV0U1gwQXRvZmhIaWc3TzlJLWQxaTJnSlUza0w4alRrc3lvdnV0cGE5UXNaVGJFYlVEODA1Xy1IOUtrTEtldWlCRVNlc0JJQ0xyV29KY2dsdllaS2o4ajFwMGtQRTNWS1VWWm04WXhQX0RSaDIzbXZOdmxObUJ6bFRZVVNB?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T21:30:40.000Z",
+      "timestamp": 1796506240000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "特朗普：不赴美設廠企業恐面臨300%的關稅",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOc0xKa3NkckVEWkN5cHFoLVhSTEExTEFGc0RQenBPTFU2ZUpOSVFiSDVXdm9GLXB1Tnozem55RnBGejRFenkxdXhHc0NrQTNRODZ5cFJZNFVjUmhHdGd2TS0zVDBSd1FIUjVnM0syWjQyUU9MYzNXY0h6RW9xbldlY3VHUkdQWUliWDV6dlI2emFOemVISDBLbVJ4dXpTMWZ6d3l4bGNPY2xHQ0VrV19VSm02dW5yTVh6VlNCWUlXT0liRjJaNHJWZXR1QnBYVXFaS25lOEsyZWpZUDJDSTZGdy1mUGZSTVdNNFdZWm05cXUxQWJXTXpFVmJRRldVeFJYdm9PTkUzaHA3MG5DVzE0WWhDUlVHRjItNEtlVnpmRlNsam9RYkE?oc=5",
+      "source": "RFI",
+      "sourceUrl": "https://www.rfi.fr",
+      "summary": "",
+      "publishedAt": "2026-12-05T20:49:08.000Z",
+      "timestamp": 1796503748000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普再放話！警告未赴美設廠企業恐面臨300％關稅",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5NjU5dFo5SnljdDlEOWlQSFR0REVWYXV5NzZLQ2xxTUIwUW5rY2I5NUo4LWJ3ZktNTDdUUmEyOWNuTVBhUzBZblNEWFJFV182ajBkMlB2MnFoNjZ3Q256MWhhWVZjM1JTVl9OaktR?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T20:33:58.000Z",
+      "timestamp": 1796502838000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Yamd6a0pDTEpocnM0ZGM4N19RcnA4dEwwbHB1M21VWXJVeXpsT1pmWjZ4VzdQcEdwdGo4R3lLYmEza1lwS1BNT2R0ZWJTbE13aDZLSUJuR2RvSXlrZnNXNjFLSnU4WW1WSXFwQkdFdGxoQ2tkR1lsUlFvSEfSAV9BVV95cUxQeEs1R3h1cXVLRk9qNS1KVTk5NnE5cE80TWx4dHdJOWFfaDBncHlRbzBLclVlWXdQbWZRT2tKZlpkLWRTZ1pkd0xKS29zOUdXRGpnc0RRODRBUnNTeG81RQ?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅 經濟日報川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅 聚財網川普祭出最狠關稅警告！不赴美設廠最高課徵300% SK海力士首當其衝 Yahoo新聞",
+      "publishedAt": "2026-12-05T18:30:26.000Z",
+      "timestamp": 1796495426000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "德國機械業示警：歐盟碳關稅擴張恐逼業者出走",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOcENQZURuTHNINFVFa3BVdVFHZ2lNeUJRZDhkNXRraGpYV2xndmZNZm41YVNjSWk1bW5pQ3ljeEZ2Zl81S09MZDViWmUwWm8xZHNsVTRBTDVQTHRQd3NZSXJ1MUdlZnJoNzEyN1dsMTZNZW5WSVpJSkZFOUlMajRIVGk4Y3ZlQ2dpM294c1hEWTloN1FCQ21CMXY3S0JtUk5HSlZqaHhJN29SVVJPOUx1UmVidlZkdUluc0I2Si00TUpNMWdXNmtzaXR6MTM1TERZVUF5eWplNTJjTWhkb3Z3WFVFM01qdkdEOFlHbHBMU0c3R05BMDZqM2FHWnEzNmhkR0syV1hOd29FSFFNbnBNT2hXbFBzTm9lenpNalkwYUpEQ29aSnRzWWtMeTFXLVVIS291MFh0RVhmUWFqR2FSVnk5ZnJuSDhjUlAyUUNkbUI4VmVUZk9CRlkyUlVfb1c2ZUpzcw?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T13:30:34.000Z",
+      "timestamp": 1796477434000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普祭出最狠關稅警告！不赴美設廠最高課徵300% SK海力士首當其衝",
+      "link": "https://newtalk.tw/news/view/2026-12-05/1075563",
+      "source": "Newtalk新聞",
+      "sourceUrl": "",
+      "summary": "美國總統川普(Donald Trump)再度揮舞關稅大刀，公開警告外國企業若想將產品銷往美國市場，卻不在美國境內設廠、聘用美國勞工，未來將面臨最高達 300 % 的懲罰性關稅。不過他也開出豁免條件，強調只要企業願意投入數十億美元赴美建廠，就能立即獲得關稅撤銷。外界高度關注，川普此番強硬談話的時機點， ...",
+      "publishedAt": "2026-12-05T11:10:00.000Z",
+      "timestamp": 1796469000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普警告若不在美國設廠製造 將承受300%關稅重擊",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxONm0zcWpOMmhWRlVvZjlxQXhPTzVvQlFkVV8xTkFNb1ViVXUzZnloMFZmSEI1X3lza2Y1WGJVT25lVlJ2LS1wQnhNOS1reFoyNnJiRFhfdGk3a2hxVk1zMWU2Tk9zMjU0YmxMUUNIWU1keGlGMjI2UjM1ajNuRzZoVENtbnhuQTUwR2NMeUZHZU92d0RnNmR2cHpieGpueTZNWjloV2JQOVVxMGgxTlJPSm94YzZsZnd2bE5ESGItY21sZnpualVOV3V5SU9QSExWMmx3MTJDVUE0WFZHbXBldVZjeGl4YWZVQW8zQWQ3YnpBNkwzX0g4R2pBXzFTMW1UTnE4NzJOY3BLOERzc2ZCMzltLWdVSTNBblcyTjRQZVlYRlJKU1dtUnZEU1FMVU5YUm5NV2dObGV3cnM1TW1TeWo2S0ZXWjY3UkE?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T10:55:14.000Z",
+      "timestamp": 1796468114000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普再喊最高稅率300%：全球欺負美國多年，晶片外流台灣就是前朝不會用關稅",
+      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQY2JIRlpzdF9VQTc0eWY3OG9rdGNodnpEMllVbnBrbEJIdEVOUWx1amszWkRWTE85NGRSSEQtdTBzNzlDOUR3NGV0YXYtb1RMTkw2ZldNeFJGcEtwTGc3b0VwTnFjV0NVblM2eG45dDdSZFZOS2RKZEpMa2FxeU94ZVBoUEZYdE9vVFBjbEdnUEM3NmtuWWk3ZVVmYTAtbi1hSHhPMFpTclJ0eUFvc1VvZXhIcjlYamRydWhjczZBSlRiRGNjYl9PZGp3UXNoN2h1NVZ0YVpISm5adk0ybnlJOGxLZVFvenNoczgyZ29DTWFjUlV0RnA1ZG9EZDV2bU8xcU8ycm0zMkpjVENHUmNGZXRUdy01WWY3UHJxWFk0LXdrSnRTLTJKWDB5ZGJ1SVNNdFcza01tV2xsTmkwSWFuQzVGc1NvRFRkX0diR1VmYTNfNlcyQjhNVnluOG9zZlZKZ01oaW04RkxnS2RLQVNscU1RRHUzVy01Ny1YZHFqdWN2ZFY0OHNwMi1VdU9oZE1Pemd2OFVIdkdwZjM4MUIxZkpKQXUtdFozellxU3NpSHZKU2JPaGUzTXJFdmI4NkVaaS1Sa3FrQVFCUHpNbWc?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T10:30:00.000Z",
+      "timestamp": 1796466600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "12/5國際晚報｜川普喊關稅最高300%怪台灣拿走晶片業、黃仁勳逐字稿曝訪台40次不見政府高層、立陶宛總統嫌台灣只投資500萬歐元| 國際中心| 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6M1lmNGpnRmIzZkJkdnhnQ1JnbkttaVQ2ZUd0SnNxTE52TzZXdWlmNnJoQlpybm1mRkYyOW1VdmxSYWd5OHlHYnB2UWh6dw?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "timestamp": 1796464800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普祭最狠關稅！放話不赴美設廠「最高課300%」　SK海力士恐受衝",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kN0pDX3lNMFdwWDlzTTdMYkxBNDNCcFdTWWZaVUxMMlIyc0xCZ0tjNFAxcTBNMTFvUzlReWM2Y0pjZWRtVDB4RGg4YjNnRHlUZHA4T3hmNTN5cWpoRkHSAUtBVV95cUxNQm42d1FMN08ydFIxWHd5MTVSazNKX2lhRjFSZlVxUXg0Q1V2TGlkYklnMFlOT1JOUmxXN2tPckJIZnZ2S2dJMVI1blE?oc=5",
+      "source": "ETtoday新聞雲",
+      "sourceUrl": "https://www.ettoday.net",
+      "summary": "川普祭最狠關稅！放話不赴美設廠「最高課300%」 SK海力士恐受衝 ETtoday新聞雲",
+      "publishedAt": "2026-12-05T09:44:00.000Z",
+      "timestamp": 1796463840000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國擬對台灣等14個經濟體加徵關稅 稅率最高上看35%",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrcXREVmpyZGJCN2tKbFNIVWhJZzdqdmprVmNGZkVTYlMxYnQ5dE1xX0FERXFHU3pUZjN0enBHZWZHS0xmdTk2UGM2SDFHbm5tUWc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:48:19.000Z",
+      "timestamp": 1796460499000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "搶攻美國15%低關稅與非紅大單！634億預算銀彈到位 台灣無人載具供應鏈2030年衝500億產值",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9CT3QySHRfXzZUUHA0X091UkxPelEzNFZwcFhSN0ZtejJ4bVRXOW9FeG5LdU9rNEdBX2dIS2ljOWRLRW1EMDZJ?oc=5",
+      "source": "台灣新聞雲",
+      "sourceUrl": "https://886.news",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:15:52.000Z",
+      "timestamp": 1796458552000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普：在美國生產 關稅就是零",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQanluUFpQdl9wTzNyNjItR3lVQmhMNk14anJfeUMzbnBiV09ObElXeEdsZGE0WkloSkpjSm1aZjFZTDRLMkFLajZFVUliU3lQNkFHdGpTQzJubG5fTmJ5NkhpLUxQLVp6RHBwMEZGcTVtWEJGa1lZazJTc1NQbVpDTzRkOGhFb0NIZWNjLXVzM2lJVE94V0xFeWRsZXhYUGluYWFaZnJiUk9KaWc4ZDRveTRWSTJJakhCckV3ZElBcldpcG5iV1M0RTZpQlJiVFhoVmo1ZkV0SnhsOWMtN21hY3YwNUc4QQ?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T07:30:00.000Z",
+      "timestamp": 1796455800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普再點名韓日中 警告「不在美設廠就課最高300%關稅」",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsVmdxank4Z3JuMER6eFFvZWI4b09xSVItSTFuenRjV3hzWnpHbTlZX1pEc3hDSG5VdU1HeFNvdzdsRlVYcFFXNFliZTZTMlBKMkc1R05qVEcwbDBUUHozT0kwODBmX3huM2xMbTZ6MjRQc1JUc2xkYkhn?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T05:25:00.000Z",
+      "timestamp": 1796448300000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "台灣出口成長寫下最長紀錄！從AI訂單到關稅變數2027年三大看點- 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jQlZybEM2NV9vZW5LbVhKWENfVEFwZnhROWVYNHZvTkV2djNTdkJZbWU1VW1DWlFkUElvZmpyOHVodk9kZ0d3SUlqZEl3WUk4UXBpV3RUUkptQXlXekpZ?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T00:06:00.000Z",
+      "timestamp": 1796429160000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "博勵治結束華盛頓訪問　倡利用加拿大資源爭取免關稅貿易",
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxOalZXSlpobmd3TnBKQjVrRGxaVE5nazIwX1hLWUdLTzBDbUJnZmpSOVJXa05jSGZoMkZYM0dpeTV0ODJ2ektNT1JsVGt0U0praUp2bEZBUWo2REtuZkxqNnBqQ0dBYkJoSFdzSWRpLU5TOVF0ZS10QXlvYVlyd3Z6MC1KR2NnS3d2NkFjVEFGV3ZKRnM5bFhXekFBbzBLMTZ5TnpMVVZRb3F4RkJiZ1RkcVNSeVdBbGVfWjFlSnlocGFfdGo3Z2FYaldFUHd3OTM3OXEzWTN5b1pDUklmQkZnZnlNUW9KZmNSa1YtV2dBcnpKRlFQbEdRdEVzWnZ0LVRKb0lZQ3J5YnhmTnpaalRjWTVURmFEMlZDc3NiZUtEUWMwNnE3YWpHMld0T1ZMazdEaVp3ZnBrWTNPQVo5TEVidkE5Z1RJdTMtTmxUdWU2RlRxVzZQLS1uNlpYNWw3dHd3NTJpcHhvX3FXXzZOWDRJazl6LW5rMDhoYW5RcXkxQWEwTEU5ZFlmdVA3SnoybGxVQW5NSdIBjAFBVV95cUxONDh4eWY2RjhKRkh2WWZEa2JkUDlFdzRXTm5zb3JRT0FuTnNwbmxFMnp6cTdHNVFtY01oTC1YUWhfRmNWdWdwdzh6UDJYT0RrN3hYdzRPb0JYQjEwQnVmd1U3NDVFWWc2WDlBclZHbXlPdTdFWGtoTkhWVTBISjc0LXVfMXBMTmhnS3FCag?oc=5",
+      "source": "singtao.ca",
+      "sourceUrl": "https://www.singtao.ca",
+      "summary": "博勵治結束華盛頓訪問 倡利用加拿大資源爭取免關稅貿易 singtao.ca",
+      "publishedAt": "2026-12-04T23:26:15.000Z",
+      "timestamp": 1796426775000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "關稅重創美汽車產業車價漲就業減廠商勁蝕- 國際",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfZ3VxR0ZrMkd1aVg4YzZTVGxieGtIa0t5ajk1U3Ffa0h6UWdjTjBSWENCc3NXRWtwbDRNZ05RR0lyVHhnSzlsRF9qSHhEOWdGZEJWcFFkcHZMYUx0RHJQaWZsYS0wQl9HbzJUOFdvZW1VZExpUlAw?oc=5",
+      "source": "香港文匯報",
+      "sourceUrl": "https://www.wenweipo.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T20:10:18.000Z",
+      "timestamp": 1796415018000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國新關稅還不是最可怕的？亞洲「這國」恐陷大危機 竟與輝達有關",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhTVhSUk1vUjRvdTBjZTRJc2NvN0owZlJPc1dlZWtOY3dDOWFsLVJ4ano2elRyT18teXdiUTN5Wk5RVWZ2R2RTWFVjcGFsR05wWmRqRTNURTkzRU1VaFdv0gFkQVVfeXFMT0Q3M05SY1JjZ0VYMG9iMEU0RjU5aXE0UFFKUXZ5TnBucFVkYjZkSmc3cmtTOER6aU9aNFpQUzFxWnU1Qm1LNWg4dDltblhLMW1zd0dtOEpfOHNkUy1vcjVWVTcwVw?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:55:35.000Z",
+      "timestamp": 1796360135000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "聖嬰現象衝擊收成印度豆類產業籲免徵進口關稅半年- 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam1OLTFXV1dlemJRcGZIM3FldXNyajY5YkpORHJoVHctbE1HLXloOGZmNGJ3WTJqMEVBQjU3aHZEU01UcnEtSEJtcXZIRmtoWG45ZW9HMktuM205UkdDSlp6ZlhNX1kwQTBwWjQzZnE3aWswbzlqZzJjZjM0WVVseDEwY09JSWp4XzlUaQ?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:44:35.000Z",
+      "timestamp": 1796355875000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "企業提集體訴訟爭取美關稅退款 再遭追討310億美元",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkV3TUJORndvVkFWazgydGVsaTFZUDBvYjNhQ2poUmZNT3B4NnJUako5V0pNazNJMTZ2b04tVDd6aE1UclNrTFR4c2owWWRQNVVGNTg4c0dtbXVBMzA1QmFGSWI4ZFZOdHVOeTljVXE4NThWZUd5RFVCZjZNa3F2WnRneV90aW55dkc3cTBn?oc=5",
+      "source": "DIGITIMES",
+      "sourceUrl": "https://www.digitimes.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:38:00.000Z",
+      "timestamp": 1796351880000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "疫情、關稅、輝達重挫都打不倒！盤點4大股災逆勢指標案 單月照樣賣破百戶",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xdFRCUk5ibkR3UUJpaUphdmxqT3dnMG1XR3RBWThZQ3RuVkVMbGV1aFVoaGYwRW5RY0lpWWtva0FtY1JwaG12elBuckxaYUZi?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://estate.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:20:00.000Z",
+      "timestamp": 1796347200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【扶搖會客室】吳嘉隆：川普關稅戰背後的戰略",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85bVhnUmg5eF83bUwxV0xVMmRSQ0c2Vm1vZXQ1SzV0ajJBOEN6eFJqLVBHU3FQWkNacTZsbGkwNGxNQVlvTGxyOG1qRHhXM1k2djN4QU9WOWdlSkhNT3FNM9IBZkFVX3lxTFBPUjhyN0YxblFyd1pVVE1fWC1DSFo1RDk0WmItUVRyLTRUN0JrMXRaNFFmYzBLQUg0SGtsMF9BeXJ4SjBxWWhzM1lfSHFpYUwwRHFfanZ6bHRjMmRFNU9aMTNmYUI3Zw?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T20:10:00.000Z",
+      "timestamp": 1796328600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "曼谷專欄 - 美關稅再度來襲 全球供應鏈恐慌",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQTVBXQTBGdVY2cV9WNUR5N291czE1ZlVianMyQVpKTHdudVEwblYzZ2ljWkdLeld3WjlNZmJEdkFyNlNmSGZIcUtwdkF2V1V2aUZfUU54dUZfU1ZaWUNuSllvMWVYZWgzVlZHM3BldHc2YWlfQmFzQ25mUjNfeWRVOG01cjM3NDVzSm5qdXZKZnI1Y1ZiemphWm11MEs1VmcxNEFzWlhINzZGOFRiNTRUaHV0RlFTaTg5WDNFRU9fUEhPNkg3YVphRzBVem00bDZlVGRNblhKVU1lc2c1LWJOZzVkQnk4MmUzaktKbXZqOXZmZTBTeC1YSm1MU3B0SHNQSlVOMUFyU0VQbnh2SkUwYm9lZDB1dDdTWTBXc3RTLVozdGVGQU9iNEV0aHVVdDZZWlFTLUhQT1BXYWZvUmpWY3dFbzlmT0s5MzZ0b3RURU42QQ?oc=5",
+      "source": "RFI",
+      "sourceUrl": "https://www.rfi.fr",
+      "summary": "",
+      "publishedAt": "2026-12-03T12:34:04.000Z",
+      "timestamp": 1796301244000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "應對美關稅與AI浪潮 豐田破天荒提前啟動2027春鬥勞資協議",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SVHVXVk01Z3c2aXNaVmtJR2VBT2l5dXo5QXZvVmg1dVNIQXFWRkpubDBuaU51TjlYbEc5RUZiWjNKV2FGUmVLeHVTM2hhTDg?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T11:40:03.000Z",
+      "timestamp": 1796298003000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普關稅重擊汽車業 車價破5萬美元就業不增反減",
+      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQU1c5UGhja0ZFYWxLM2V6UkNQWjY0WFFRV1B1aG9EYnJUZ0kxUlFWSFBqZ3pIbXpIMXk0amdRQWduSjBuaGZSdWxIOWhHM2xWTFc4ODlnbnZWd2VDQWplSjRERC0ybkRWLV9tcnRDamJSdXhLUHgxWkZ3Rl9vR3FzQjRhUmcxVVZRYUNQUU5mTzVUa0N5S1B5NENJTWRhUDN1b3k2dm1hX0Y0NUFVSEZrdmxRSzRycmxrSDhZR1BjVC1QM0gweW5HRXBkejlibWNiUFAwMlltUjRPY2lLWldBdVBFWkthSElkZjc0QWowenoxUHB0el9sUENhUWx6YWU3SVBvYkVVT21jRlBpSEpHdlE5SF9qaGVhYV9iRWdHdDlhQkNuYkM0bFNWTC11TmliX0J2Zzc5bnpxTjZGTGJIa0lZVVM3VDNSZTB5Qkc0WmFQZ2pva19FbEREMm5TS3lpc0lubkRvVkNTUjF5ZjV0M2pn?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T11:35:50.000Z",
+      "timestamp": 1796297750000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "台美AI空運潮恐在2027年退燒 美關稅與晶片管制添變數",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPcUFhbU83VW85ak4zZkNyNzBjUWt4SFJlR3VjNjM3dHpNUm00SURnRUVGaEl5VFFZbzJiRmE0VlpRX0hLM3NWVGdKY2gyVG1MR0FuNHUxVDBybG9GZmxkcF9KMXJBNUU1OGZDd1pURmJTdXJWN2NYUVJ5MXZUbkMzTFlORmwyRlEzUHFiMUJ2YmdCVmItZmQxMVZaSXNfRV9HcnE5d0plLVp5a2RmQ2V6cDZ3WkdaeWhMSXd6X2pfSkRSTlhuZHdEVVkwWDJqcEFOZmwya25XanQ0NmQxZGxtXzFwUGFGN0ZiOFhMRUxWWHRGZHJtWUZGM1ZkMmlYbnJZWEx3eGZFbzBwcGVUM3BDcGVCMlNZaW5IMjg4RG1NTDB5Ukw0S2ZjcWtBVUFrOGhrTnBiNWhFNTdKYVJhU0VVQ1J0OEUzMzhaNTFWeEVlM3NCWVJQUUtlRXhBblplU0c5N25CWlYwZjJDbHpGRmFHc3J1YlptbHk0?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T04:12:36.000Z",
+      "timestamp": 1796271156000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國關稅政策重塑銅貿易流向中國供應緊張- 新聞",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVdEaVV2VUZobkJ4ODZnOWdrNzVRRkJIb0FVcHRKQmthOVYyZzBOaGFhVkhaN1d0bDNvNnJVT0pDeVpUb21ObnJvc21FZlBDemRwOVJ0MXR3VUtXMW5uenlZbS0zbDFteEVSU3h6RTc4T1pwQVptWVFsZi1GaU1oRVlrY01rNGVjQXhib3VHMWVpZw?oc=5",
+      "source": "MoneyDJ",
+      "sourceUrl": "https://www.moneydj.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T02:57:00.000Z",
+      "timestamp": 1796266620000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "全球股市為何無視301關稅 川普關稅將「雷聲大、雨點小」？",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zbEpYYmZJVmdIVi1QdTdyMktqTHZ0OGt4VjdwUUNhMHJYc3ZsMHRWVWpRY1FzcmFOV3ctRlBCUGxuV0ctMkxzV1lBbVJJd09NcFhoZ3JpTkRLVUc1TFM4?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T01:21:00.000Z",
+      "timestamp": 1796260860000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "2027 年供應鏈最大風險不在關稅，而在企業自己的資料品質",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUJ0b2dkUGExUWRNTW5WcFlzQWMtWlh3QXdscjBqcWEtaWJQeHpsWmNRQnRLNDd5dmwyTURWNEpPWDNGWmJSckFLNzBycGNsQ2FkM1Y2ZmVfVkdCd3FQVnA3dTd3UHFYLW5hdGlZY0dfU29femNxQ0tCc2l4dkpZV2FQMldseVZNdnRqcnIxdTFXTHh0bC0zMVdZYkJnWm53YTNGdXVOTmtaeW05dnF0MVh2WQ?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T00:41:26.000Z",
+      "timestamp": 1796258486000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "墨西哥力拚美國降汽車、鋼鋁關稅！再要求豁免未來新關稅 12月中旬有望簽協議",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xTWd4UlFJRkw1MHRtejI4TUlmRFVZRFlMdmx6RGt3QVpQTWFZQndOUlB1bnFZSFdSeTVFMVcyeF80bGZ1RmV5WGh0MnhPdG8?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T22:00:30.000Z",
+      "timestamp": 1796248830000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "客戶購買力降 301關稅衝擊機械業",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVmFxaG9VWW9nN0hyQnlhUG5VdVo2ZTdYY1pMeXZzdGRXd21kYXJ0b3dMOFdZa0U0V1Z2N1FWSGwxUFdWdk9ZNkJJNUd4dkhSVlhxZi1GdFUxMFJlMHBRMGoxLTY0WHg4VkN5cncxNDJWS0lTcW95MkRSc3ZSbm5rVWVDQlFkLTFDdmFhNWZoX3poLXZKZWlQeElkeUJ5a2w3Sm0yczQweTdzemFsOVJhWEtxTlhvMlBMUDBrQTFyNllpMzNIQW1rYnVvUkk4Yl9wLXBrWFNfVnFlc3NkTVRtNUVocGlhZ1FidzNDUkd4VTZYNV8y?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T20:10:00.000Z",
+      "timestamp": 1796242200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【即時新聞】Freightos(CRGO)估川普關稅掀搶運潮，美東運費高於旺季前近5000美元！",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2xJUVZSc0hLY1V1WWN2NUdOWWxYSWROUXhWMDBKY2pzZ2ZyRHpxYld2LUJLd2stTFJjSEVmRzlEcXNLN0xvMEIxa2xYZklnWXR4Y1cxLTNYMnhUVE5iRVNnMjVfQzZBV1Q3OVN4N0xiN19iVC1hR1FfZ3d2ajBDSF9ncTM3aFdVTkhaS09RTW8?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T16:01:13.000Z",
+      "timestamp": 1796227273000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美擬恢復高關稅、設40%天花板 觸發太平洋航線搶運潮",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNkYtSW9XR1V5VXZISUJ4SHhFWnczcWhDZ09HejloWUJNRVVFY1RfTGxjTDdQdnNnUXFqTllHanBWcVJSU1FfVkVwRFFDbjdhNXhZSkhoYzRqd1pjMDl3X24tSzhyeDlWS1VVbklzN3UtXzFXZnBZNWtWRWJ6dGZBLVJPZ0Y1MXdySGg2bm9n?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T15:39:41.000Z",
+      "timestamp": 1796225981000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "台外銷訂單上看1兆美元 卓榮泰：「關稅15%不疊加」有助國內產業安定",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XSklpUllmT05ZY0s4ZzI0MUlocTVRaHZIb2NDSmpGS25LSWNwNFd0R1k2cnppWUxtNFhkQWpiczUtR1NFTDF1NHZkQQ?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://inews.setn.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T14:11:08.000Z",
+      "timestamp": 1796220668000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "卓榮泰：關稅15％不疊加 台灣保有競爭力",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pTnFEWkRnYlFmZkRWSnVOYkItRFFrN1lIMHlpbG9jLXowQ0Y2VEJIclZ2bjhkWUhqT2hZbWpuSXd3Z2RtSUF0c0N0Z2JUa1djemktR1JpeEJNUXFHcm5lODVmdlpJVDJ6UnfSAW9BVV95cUxPRmJIeEVkTHVzZGd6ZlVUMXNsWEU3THJ3MlZBZEpybTdXUXpXTFBlOEthM1ZwbWtHcE1WTVlMQWItSW9NSDd4S0lKRjFsYjlRYWVxM1EzRk5fbXB2Ym1zUWhwMGYtMHdHLUdIRklRQ1k?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T13:42:27.000Z",
+      "timestamp": 1796218947000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "卓榮泰：關稅不疊加助產業安定台灣仍具競爭力| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUX1YtYUVVeHM1Z0NaeDNILUNDMkpKRHQySzVxNDNZbG5VQ0FDVWZ2c3VoOG93OVFBUVJJTm4wanlaT1VGM0lHVnNCM1J0SmpCYmtpYU9Ia3BZMElxTE9B?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T10:59:00.000Z",
+      "timestamp": 1796209140000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "金仁寶許勝雄點評AI市況與關稅 發展不錯持續關注獲利表現",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hc1lnalpDdGFULVVLY0lBQWl2UE5wRWRZZTBwY1RiWnR1LWprUXNzUVpFUU50Zm16MTF4ellMbHdDMGg5LUw2ZWtXdkR0cWlaZ1F3Y2YzTHI0aGtIZ1FRWDVjUTZhUQ?oc=5",
+      "source": "鏡週刊Mirror Media",
+      "sourceUrl": "https://www.mirrormedia.mg",
+      "summary": "",
+      "publishedAt": "2026-12-02T10:42:00.000Z",
+      "timestamp": 1796208120000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "301 232關稅豁免 老AI股強彈攻季線 相關台廠供應鏈遭錯殺 跌深就是最大利多",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNOXhwNnpoQ1V0M3EzUC0tcFloQlMyaDdKZUVWQmRBcmR4MG4teXNESDRUZDBQRjR6ejVOb0VBZTNrNVFRWFlwdm85eUIzX2paYXVyQ0hDV0xnc2NOaDY5NVgxX29CTHJ2NUJsdm9VNS04WTd6bkp6cWtxQzJNWHBQT3NoUnRXRzVQaVc2OU5HcE1ESVdlRVdCVGJpcU5VNFNvZFVLbkh4bDRuNVlCcXN6R0pDVlp3ZVZ4VXh2UkZtbFJhWGhWa2hCZmVPZ2JfSG5HZEVjV2ZmM3ZRSmE1NnVIenFrRm9CS3BEY1BIZ1BoTk42eGdpZkFtb1B5NE9BOVE1NlB2LVBwb3ZWSVRHTVVoOHhTTTVMc0hQUTdMRU95UHVaVHg3NkEzaThvNjk3Y1lkTzdoWFN6cHM3QVlKYXF6ZFFsT3FTWlkyXzZINUx2UkJEejRJQ2pHMFpOWkN1aDZRVFVKZEVYdGoxMkhTRHE3eThSUnZVQVliY2tkVTRKMjVIbFZiSmIwek9HaU1lb1FJS0pqaDBKV29wSHNOb2U3MmxGQWVCOEI2OVJSejRqS3pOUExrOEE1LVNiYk5GUQ?oc=5",
+      "source": "台灣好新聞",
+      "sourceUrl": "https://www.taiwanhot.net",
+      "summary": "",
+      "publishedAt": "2026-12-02T07:09:06.000Z",
+      "timestamp": 1796195346000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "英國不設關稅防線迎中國電動車！下場曝光",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1cE9EMmUyZWRTeGJsTGF4cVpvSlZkS3pIU0N4Y19Wd0xVWjBXOFpWcjhCTTJydlZZUE9ILW5sejhOM2h4MC1tTzZzcFVvVWs5Z2tFUzhWZjk1SmlXVExn0gFkQVVfeXFMT1N0ak5ZZlhBOFBuNXl4b2VVOE1wMDA4UFZaY3hxSEUxWkNRZC0tbVdPaHh3amxrYkFuWktCWkpCQjVXeDl2eXVDSjh4dnFMaEVET2ljR3FHcTA2cmhDWVhMY3hoeA?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T05:30:27.000Z",
+      "timestamp": 1796189427000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國301關稅調查出爐！台灣15％封頂，半導體豁免背後藏隱憂",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BR0RRR0ZFWGc3NHVfNXc1a2Q5TlZab0wxcGZjSC1lS2xhc0RHblpYdUx2THplUUxQQTFYQkc2ZUNORHZWcl9acE1oZXlZUQ?oc=5",
+      "source": "遠見雜誌",
+      "sourceUrl": "https://www.gvm.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:56:00.000Z",
+      "timestamp": 1796183760000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普關稅帳單來了！美國家庭躲過耶誕節 卻躲不過明年這一關",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40QjdSNWlzUVg3UDJQWDk3Qi1mWW1GLWI1aGJXbUlNTk5ibDNzckxRM0VETFJETWJhb2JwWGVWeWN3SDFUajA0QVZRSjRzY0RvUnRSSUFURHdWMnlPNTJF0gFkQVVfeXFMTlRPTU9XZWI2N2o0cldyUGpPRTRDRmdaeVNfVzFJOGk4RzlkUHRkTV8tcmZxQm5tdFZ1NWl3QVhsTWNyMzYybDdfZkNFcjlxOVB2RlA3MEJsVmpOWTZ5Mk00eTZQeQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T01:28:32.000Z",
+      "timestamp": 1796174912000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "鋼鐵貿易戰3》關稅高牆下 4家鋼廠走出3條路",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MUUp2Ylp5bjVVNkwyOWdnUHVtNUxDWVZ6cHpickItZWtWWWVERnExQmhBTWpXbUt1YkZOa1lSUDhhY0xhaU5jNjdwTzRnLWtmVldEeF9rY2lNREdUN3E1LU9pY0Y?oc=5",
+      "source": "民報",
+      "sourceUrl": "https://www.peoplenews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-01T22:02:00.000Z",
+      "timestamp": 1796162520000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國關稅重塑貿易流歐洲擴大採購中國家具逾12億美元- 財經新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2VpaGhmLXhWelU4emRBRnhZTjE5TEZwd1kwR2ZoSnlfMlhzV1owUHc0VTd0UHFDdkg0Rno1UTlOUjZ6elpTYmk5bnVXNUR3UXd3b3luanNMQkxoOFRmajRaTkxXeFZ2bzNnX1VoclJFZU5VSDNjdWFnMjJqb1lWUlB6WWFPZlNBWktIWA?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-01T13:55:28.000Z",
+      "timestamp": 1796133328000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "當初挺身阻止川普對等關稅的律師事務所 正在考慮對新一波關稅提起訴訟",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NdmpLSlM4Q1h0RDU5Q3lNNDFpMWVrSmFTM1MzLUtJQVFMS194VXlOa1VWTTVVbXBfNW9tOGJyY1o0dFRMbXBQS1lzMHdvaWFDeWdLU1d5X0FKUTF6Vm9PSVNJU19mMl9vR3psM2NHbE90em45dUVydUpQTQ?oc=5",
+      "source": "財訊",
+      "sourceUrl": "https://www.wealth.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-01T10:25:27.000Z",
+      "timestamp": 1796120727000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "對美貿易逆差仍遭課關稅 新加坡總理痛批美方指控錯誤",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaNEx3YTBNZGRVWWk4RURxTXhFZTFWcnNtc25YUDRFRVhJTkdqUW1QbWlUdmEtTjNwMGRia3ljMnVDR1ZmQ3FEV2RwRjExTDRmMnh2YzNJell6NGNGUFZyYVZUYW03UWtqRnJ1RjRaQ2o?oc=5",
+      "source": "理財周刊",
+      "sourceUrl": "https://www.moneyweekly.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-01T06:21:19.000Z",
+      "timestamp": 1796106079000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國產能過剩關稅點名東協六國：越南上限最高，稱對美協議「基本談定」",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9objVIalY5MGJOLWtlSG5WcERRVmpZX2Q1X2l0WkRfMlQ1U3Z2VS1RNFNqWnNSd0pIU1JQZFMtWklBTVEwMFdfZDRqbndkSmVzYjNSZw?oc=5",
+      "source": "TNL The News Lens 關鍵評論網",
+      "sourceUrl": "https://www.thenewslens.com",
+      "summary": "",
+      "publishedAt": "2026-12-01T04:53:00.000Z",
+      "timestamp": 1796100780000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "兩度與台灣斷交！非洲牛仔褲之都遭川普關稅重擊 逾萬人失業",
+      "link": "https://tw.news.yahoo.com/%E5%85%A9%E5%BA%A6%E8%88%87%E5%8F%B0%E7%81%A3%E6%96%B7%E4%BA%A4-%E9%9D%9E%E6%B4%B2%E7%89%9B%E4%BB%94%E8%A4%B2%E4%B9%8B%E9%83%BD%E9%81%AD%E5%B7%9D%E6%99%AE%E9%97%9C%E7%A8%85%E9%87%8D%E6%93%8A-%E9%80%BE%E8%90%AC%E4%BA%BA%E5%A4%B1%E6%A5%AD-100500206.html",
+      "source": "Yahoo奇摩新聞",
+      "sourceUrl": "",
+      "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 加入首選來源（另開新視窗） 位於非洲南部的賴索托，過去曾因台商大舉投資，加上美國提供免關稅優惠，吸引多家國際服飾品牌進駐生產。（示意圖／翻攝自canva） 位於非洲南部的賴索托，過去曾因台商大舉投資，加上美國提供免關稅優惠，吸引多家國際服飾品牌進駐生產，成為全球成衣供應鏈的重要據點，更有「非洲牛仔褲之都」的稱號。不過，隨著美 ...",
+      "publishedAt": "2026-12-01T02:05:00.000Z",
+      "timestamp": 1796090700000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普「產能過剩關稅」恐再遇法律戰！曾扳倒對等關稅的律師事務所準備出手",
+      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxOcllobDdxNVF2dnBlNnRuVFNzTVlScFJST1ZoN0QtQVhHcTZ4ekVWdEE5MDdRUklzdGwzUUEySWRWY3E2ZnpHOEd2R0ZndFdtem54RVEwOUFxSWU2YjJQYTJ6ZkdnMXBKS2hweFJhUHFyLXBoa1A5czVuaVRTRkNvX1hzNDZaOXgwUTdOYkRLeDhtUXNIODR0U3A3NjBGa0g5NzN3cGRxdy0tVHRCMGRMMUl5MnpWTGZVY2c2TjVLTUpuSVdOV3BSZHdjVUhkSWszQTVzZXoza014VGRsd2FMSGhmaTdXZjU3RGp1OTQ0aTFTcmZPcWZuZGdHbUdSeW1Ma1VFZm1oNnRYQ016NllqcFc1STI4ZVJDZmEwUTNlUDVCazN3Z0RYYUdQREhtdmtDVGExb29xYVJUbGtSREtDV0Q2YmxZcmtVZzBGWVlIM2JXSk5jWDNTeTgzSnpDejExaXNVYnpmMlVqY2NLelh1QUVzRlhZME9XVUhOTDV2UEc3OXVuX0hvczdDMWg0dFlrMFZESVVTNEVESWU4X1licGVocUtESGFORHFxRV9aM1hpelpNSHUtVWQwY1RwaTBFdDhsallseEdMYUNPUFowZm1fcw?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-01T01:39:13.000Z",
+      "timestamp": 1796089153000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "G20川習會前再掀關稅風暴！美擬對中課20% 談崩恐飆至40%",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQdy04aF9IcTdSTEU3QWRSZ2JtM2JjREVJTjhmemZucXZyOUhmTF9IN0Nndi0xekp3VDI1V2UtcHdUdXc4MF8xcU9DamNPOEp3MHlCRW02RzFEWWo3WU5qQUVEb0l6N3pRVEdmNHhzaXFUWGhBNngyblM0VEVHQTJjSElhUXFXZmZiZF9ta19IVlpjcHhEcW94bllYQ0NKQS02dTZlWTVCZ3o2LXpSNjF0Q2gyVGZDd2NXekk0c2J4ajI2b3YybW92d2dZUmRkZkF0cU85bTVJRGIzaXdDaDIydGthVDBqY2Q5V2hibDd0eWMyTXpDOV9uUHdvSTFQdWVFTzhyWllVY0dlREhVUmIyeXFJUS0zQ2pjS0VEd1lMQWdXNVNHUmpmbmc2NklOWG9EWHhPVHJCeGVGNzlNQkhOQzh4cDRRWEJmSGE3WmVuQjFKY0NLRHR3?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T13:02:51.000Z",
+      "timestamp": 1796043771000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "星國總理痛批川普關稅理由變來變去 矢言不會妥協",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T2RabUtHSVlneFllTnNhb3UtX3JmRDE4N1lzY1czR1NFVUI4ODJ2UlNiQXNrbEhyM1VqM2Z5Nk1TYlcyVzBTeFp0bzFISWVCNTIxV2FjRUQtd9IBX0FVX3lxTE5la2ZZcE50aUNzbWVnSFB4c1JYQzRkcVV5Y1ZpNm1kVzZ6NmZGU0hUdUF2dktDQ29GaUVoNktxZ2tzVVBla25aZnZYTHlpU28tTllMc05KRC15Z0lNUllr?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:08:59.000Z",
+      "timestamp": 1796040539000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美擬對新加坡徵20%關稅黃循財駁調查誤導、強調據理力爭| 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4NEFUV3hZTEhKYk5yVklWRnJQbUNEejM3NkpjVExEMFkyZHFZMEtFRl82S2lYUDZ4TXZUY2NtanpnTkZyeWRvMDlzdjF6OFFpXzNDYllfdGxkTkdiZXFF?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-30T10:44:00.000Z",
+      "timestamp": 1796035440000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "AI題材熱度降溫、美國關稅與通膨添變數，美股短線震盪加劇",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQRUtrODhLbTdTbUxLWGlHU254YndVYnlCZXR2b0lWSlBidi1lRzVvLU9xb2hFTFFKVG1KQlhQRmhRWWFiYXdpZWZxUTFTZ040cGt2S0RnZjNiUHlocDlrc0lMTjF1ZENWOFhGcHFSWDlRbTJuZm8tR2lveXFKOV9rRnVkMEpsUTJNVG5ESGQ4TUVmWmRwUWhvN05qNDdnTklWUDE3WXdJeEhPZFhlYnFqeC1kMmxRS2s5alNwcHk2aWdOZ1lVN0RzMVZpalpmaTMtVmxfOHFTSXpWWEh4RGZLUG51bEN5Z0NZaEtLelRacnFLelkwNEZOLVYtQm5heWUyQ19KTVRkWjBxMldsYmFsNEhSbG14aDVraUk3RC1MempUZ1EyS3VXUW1HdEEyOGh0MHJmOXZ3dDIwMkJTa2xFU0xiV2t3WWJmd0hYa1JIeEJXOVI3bEdUMHUxMElsUUxwUWNLd3VyVHRjQWt2bDR1RUt0VGtGR2lMUlFsQkpQV0E?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T09:32:06.000Z",
+      "timestamp": 1796031126000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普政府再出手！美國301關稅出爐，台灣列最低級別、半導體享232配額內0%，14國稅率與台廠曝險總整理｜股市話題",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOZ29XUVJhalJkODdKbU4ta0FBLXg0NUU2SWZrOThpVlRTS2NPUzNWMmxwRzd4OEkwZzE4X2IwVnZkVWpkX282UXcwYW03MkpLd1lSVTNWZllXdXZuQlVXQlNMWm5fcmp3TE1GSWNZU0xjVldsUDkycTlOMEtFV1liZXVPaEhsYThkay1lOVRfc0E0RzNoUzJ3WXRUdGF6QUhoUEsxd1NaRFNKOHdVNGc0R3Z3RDJDdVlqa3NOMGdQaDhGNmRrZGJfQzN4QVd3RWRUZGwxem1SUE1kSk40ODRPUWJLV3hHMHh2YkZvR1ZoRGlyZkxlTDJTZ3E2SmxhcVBrcXZCcjJVazdDbS1idldRNjdQbHhNZDdJaTVNTHlxVWR0SGx4VHNZMlF0YjJzQzk1d1FTaTlZZklSQ2JJWHFPMmwyc1p0cjd3dGpnMzZaVHZLd0c1MGM4dzlIam1Gb2NLNUFCaU1XYTZMNC0zLUFhNDc4dG5SSU41U2lDQXBCbVZ5N2lvZllSSmwwdEtOOVlfNG5CemJGcDhPT2Z5TnVxR1ZzR09RM1hlbUk2cjdyMHFCbmp4dzlFQmxNaVREWE1KT3VQSTNubnZsMTNXd05nR1N6Qzd6cTJPQ3UzNVZnWEtVRVQ0SEdFUVBOeHlKdw?oc=5",
+      "source": "永豐金證券",
+      "sourceUrl": "https://www.sinotrade.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcHBneHpSXzA1TU1QUUhoaU1wTzhUcFU2c2J1YjdfSGxHS2lwbkVqRUF5ejBTb0ljTVhnU1M1T3JaMDRoeFdFWWJGVXhDNnR4SFdja1JIOEtrNU4tdkV2VTNXOGtOT3VDUTlLUkx0cl9jSG9Yd1VlaXJkSno4WHRZQktUelN1TkI4SXdKLUtRS1BGdjVCMkhoZXY0QWNXUzhhTG5JaEpWY2hOSUFPUDR3YVRkZVpHblRKMWhpS3h2R3BGUmFtMGphYlFVbFZyQUdiZG5BNWxXeHl3OFh0aW5iazFXaXlSbzlFLUNLdA?oc=5",
+      "source": "MacroMicro",
+      "sourceUrl": "https://www.macromicro.me",
+      "summary": "",
+      "publishedAt": "2026-11-29T11:24:21.000Z",
+      "timestamp": 1795951461000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNY0I2MkE1SVhYNlZ1N2trZmc5UUFVQjFIQXZISzVjWXZpeHF6c3dObDl1N0dRdGZ4ZVFMeFNpNktKYUlKaS1QZlFUMjlGanlVNlcyNDE4X2Fpd0xlSE5nWWQ3b3RNWWR5NnVTWjcyTjBDbWxpaTdIbUpic3JwZWdVNVd5VVJEdFBTbHJEUzJzNXJKenB0LUMxalRlMnFUSnN6bHp0OFBzM2tHdTQyYWN3Vjd1Z21PWXNqVHhkZ3JyRENucWZiRk5fbjJqdGMxdWROUUVWenlaV3JPT0lVclZKS2UxWFZuUl9qLXV6OFZNamExVy04U0NPVWV0TUNsMHhiRkx0R09Ec1hxazhKNGpnRjhjaWVPVWtHSjBJNEwwMGZCMWE5VEdlZ1VxMURueDNXRlNqZ2lIWC1CMjE1dW1pUE5hR2dSMkZZcnRORTFRNURrZzVDTkt2NVBVTEV3dFk?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-11-28T16:56:24.000Z",
+      "timestamp": 1795884984000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美關稅劍指北京 削弱供應鏈優勢？中學者：元首共識發揮緩和作用",
+      "link": "https://udn.com/news/story/7333/9907215",
+      "source": "聯合新聞網",
+      "sourceUrl": "",
+      "summary": "美國總統川普再度將關稅矛頭指向中國，試圖透過提高貿易壁壘，削弱北京在全球供應鏈的主導地位。路透與紐約時報分析，華府不僅要對中國施壓，更希望藉由關稅迫使其他貿易夥伴重新調整對中經貿關係，進一步重塑全球貿易秩序。但有中國學者認為，此次對中關稅措施限定在20%，反映元首共識仍對雙邊摩擦發揮一定緩和作用。",
+      "publishedAt": "2026-11-28T06:29:00.000Z",
+      "timestamp": 1795847340000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "談到15%關稅 對台灣未來貿易是正向發展",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNLTNQZ2h1b0tIXzNZaC1UZlZHYzJacm9GUUVub2hpamNwOW81TGJJRmVkWEhCSzg2SXlJNk5Wc3ROSFRNWmllb1ptdFlmbHVNN0pDQUd3LXV5MWhrNXc4UzI4ODFGSXUxX0xTS2ljRnhkc2JfQmRtTmFyQS1MbHk5T3BYN1FfN0FaeGROTE1MTUt3WS1WQUtPb0w0UlFBTVdDRnFnVVRsNEdTWEZoeEVRZjhrSTZOTFFHb3B4ZHczTlV2T01WZkp4LWYyb1BVdEZ6Q0ZaSmRYcnB3N1dWQUFDVTJBVmh3QlMyWlZqMkhuZ2dYWDloYzBEX3pyWXlUM1pFTnBnMGtLZ21zUVBiczdSZmxHbHdrRVpn?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T22:00:00.000Z",
+      "timestamp": 1795816800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "劍指北京？川普新關稅施壓各國 圖重塑全球貿易秩序",
+      "link": "https://udn.com/news/story/6811/9906518",
+      "source": "聯合新聞網",
+      "sourceUrl": "",
+      "summary": "路透社報導， 美國 宣布最新一輪加徵 關稅 作為勢將加劇與中國的貿易緊張，讓 北京 成為華府透過施壓其他國家以懲罰這個世界工廠、進而重塑全球貿易秩序的主要目標。 報導指出，新關稅仍在美中貿易休兵協議範圍內，但是美國保留進一步加徵的空間。此舉於兩國領袖預定下個月在邁阿密（Miami）舉行今年第4次高峰會，以及雙方貿易協議明年1月10日到期之前升高緊張局勢。",
+      "publishedAt": "2026-11-27T12:43:00.000Z",
+      "timestamp": 1795783380000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普關稅引共和黨內反彈！擬對台灣等14經濟體加徵關稅 國會醞釀反制",
+      "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPR0t2b0huMWpUMW0zMzM3ZDloSURDZGdZbjBVS0U3VnhVMkdydnZEaW4wMUxQU1R6UWpNdGRFczRONXFLNGJNemUwVEpxX3FlTnlpVkZqWWlHM3ZfUXFQcFZFU0FRWEZEZWVTcnN0ZnM1anhVbnBpREtaT284UHZaUUM3a3hLZF9yTWdZRkJuckl1NDhWTURPU1E3bU1mV2FoMzVsNEJTeklhUFRWRzQ4a01hcFBYRFlmRU1yYlhxek5yRklHaTBoT1RjdGVRSWNIZ1BXM05aMVJYWlQtY1BhcE41Y1UzNXN1MWRuYjB4Y2dXMFVqTmNxWU1NRFdweFhBRjUxNFpZb3MxSjYyTHJ3eVptR2doX1dZa0pWN2ZBckx0cXhEa3RlamkwZ0ZMRmlESUxfTFpfbTNiRFpzc3kyaVRMM1JvNHBWUFBRenQ1UXM1T3BfNUU0VFk0aDNyTW9uMlY5OG5xTV9qQ2pkdVdsa0I2d3Q0UHNQNnoxNmFoaW02UlM1ZVJ4ME1YdWtMTnB1akJZTU8xZGxfYlhzdk10R3RZTGZlUXd2T19waGUwNWxxdnlKMGNYTlp2REI?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美車零關稅 政院做好對接準備 最快這時間落實",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03SUlOaHRlSlYwRER2YU9haHJfZjc1cUQwNmlrY1ctMmVGUHB2WVplblFNa0o2bjMyQkxRY2kyQUctdl84Wk9FdHlOMmhGY0U2R2psT0NkMVloQdIBX0FVX3lxTE1PRnhvamVqSHU3MXFaa2NZbXVCV1hMWXhhMXNTWmZqMDhyUVVQZHRsbHdCRHBBUTN0dlVpTWp6MHdvbnVVeDloTzdNdThzLWxhYU02bG82TzNsWUs4VU93?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "301 關稅效應 工具機、自行車等傳產接單面臨考驗",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwOUV1U2ZxSHdDaXFRZjZ6cXJ3aHo4SGNTUHBUZnRYdHdEVUF6WU93NkRWc0YtcXJybnVEck5kcHRzREt2Snlod2VubDJTZmFKRkR4SFh6eFI4Z9IBX0FVX3lxTFBCQ1llX3F4d2FuRmVDOE5ia0Jad010Q0hENTVZalhPZjM4dW1xRVgzTF8tZEl2eEVIMjMxN3ppS19TMUVoelJBNjdMMDVWbWtHdV9ESUkydnFUMjV5bWFz?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普新關稅政策 5大重點一次看",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTmNJb2pyQjdjd2dNemw0QlpKYVVSY2Y0VjBrZl9TdVZnZ3pjWHVLd09wOUd4Q05hVFhoNWpOQm9LRm1EU2I5cGxZQ2tiX1FPc1VpSWlZQzZLODU4MkhZ0gFkQVVfeXFMT1FNUEpPaVJjNGFDRGFaNk1NYjRKNGxaNjR3ZnRJaVRkOFNUMXlrT05jTTZSQjVQZUUzZDhwR2ZEMnUyeW03cmd1NmRBQnI1NnFibDhQWkpUQTAwdlByU2Z1Y0luVQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-27T02:32:42.000Z",
+      "timestamp": 1795746762000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "半導體業躲過301關稅 AI 伺服器、手機、晶片等均獲豁免 備戰232條款",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sREhHSXlYVDFjSDJoV0cyUWx1NlhPNTVVbi1WWWR0UWRhNE5LUnFOMGtxc1hnNEFoVU13RURBTkduUTlNaWxWelVqTXplZmxUUkMyUW8waGNXZ9IBX0FVX3lxTE5XTHBHcTlHQWVGNGZLMm1pZlNiYjJoaXo4bjdjR0U2SkVMbFRLMF9hWmZWdG9STk1CSlRqZExrdlFsbU5vc2hHUDl2cHpybEJaNFlPSXVGQlhxRndmNXRv?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T19:43:37.000Z",
+      "timestamp": 1795722217000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國 301 關稅調查，電源供應器呢？台達、光寶這樣看",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2ZkWk9MdHFYS3l5bDM1NDhBeG40MHpXb29IcWVkcy1ldGNrTkJLZFA5LTZQRGxzRVVMWVl0YkM4bV9hWmpXVm5qZ0dZSWxXLWZ3a3NxTkNpSXVPRWtIXzVUYUtHLVkxc1Z4U0NLZXBURXdFTnRuT2ZsbFN2UUt3OERIZ1IwdF9QYy1ydk9Ub0FvLTg?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美301調查豁免清單 台股14廠快筆記",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEV2JTbXo5SlllRGJDZXZZZFhpV2U1dGJuWnN5WnNkYW4yOHlXOXNkNWVBczBtWG5JZUEzeWJRdWtLbEk5Rm9DNzEtdw?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://inews.setn.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國301關稅提案出爐，台灣15%與25%差在哪？",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QeGR1N3R2SjhfTzdOT2ZORXJ6Sm5ZZzVnSFFwLTJfUE0wZFp5amdUYnF3R0NiMkUwcFpwQ0wwQWNreEhLamg2cWQ5YWtyRGxZbkRCMEktMUJkZEhUa19zSUdBdU43dw?oc=5",
+      "source": "口袋證券",
+      "sourceUrl": "https://www.pocket.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "301調查出爐 美擬對台徵最高15%關稅",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55aUVLNVllSDdSQkEyMWZZVWtzTDNRc192MHJjN1J1VWUtR2l1UHpIQi1kRzNZSXotLTQ4d19JOUxRMTZ1R3JyWlJJbFZiTVVs?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "301台灣關稅15%不疊加何時實施？ART是否重簽？政院關鍵問答統整| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43aC1sd3ozems4QnY3NlMyM3BkVHhqbEZRNTk1MWJWelRESVVodFp2ZmtFX0l0VWs2RG9Pd3prdFpadms3YWplWk1XbW5mUDVUSzZzRTJ3eE1wOGRBRDI4?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普新關稅暗藏伏筆！鞏固課稅法源、預留加稅空間 | 國際焦點 | 國際",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcjczMm9kX1J1aVlxU2wwSmxMZndSVnF5czBXOF9UYXJVa0ZfNTdDb3AzZkdjRk5KUFZTY3dnX25VLWRkcC04MlduZ1NoeTEyRWtYNE9zS2IwUQ?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美301關稅方案出爐！這國擬被課最高35％、台15％、陸20％ 14國稅率一次看- 日報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wM0Q2M2dBV2VDbjJybnF1VHdWWlQyRUpiZmJIX29mcDYzeVYweDhpN25Ec2RIZ0NKdFFwdG9mYkQ1a0FtNkpoZzE2V0Nja3VaTkFTalRJSmpHY1ZfUngw?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美301開鍘擬對台課 15% 關稅 對14 個貿易夥伴加稅 對陸疊加20%",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16NE1NcHFKcnZnQzBFck1LUEpXX1FXMlN1MmFMbkFMTnVtdi1PTjVpTC1MV0JnTTdORDZJWjZCNnRuWkU4TGJxWGJzTVR4NF9VOXo1aUpwWm5IZ9IBX0FVX3lxTE1SYWFCemNYVWN6bmNtS3pGS2U0LUY0ZWZtVExhSE1scWd1V2xsXy1KRE1zMmFnN0Q1aDdhaXRyV3JTUWdlcFZ0SGVyNFZwNUJhUUF6Z2dHeGRsaDdhN05V?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "301調查出爐！美規車零關稅何時來台？鄭麗君曝上路時間點",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzSFNsWmxTTWRlMXBYQ1VKYjdrR01VRUc5T2c4a0t3WEZZWjJsZ0p6eFp1UFY4aGpPOF9vMEZMMi1EblhPUXhFdlRvSHRua3VqVmc?oc=5",
+      "source": "地球黃金線",
+      "sourceUrl": "https://cars.tvbs.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普新關稅誰躲得過？晶片、伺服器將豁免 AirPods恐挨35%",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05cGRIRDZHcWpUR2UwMTkwMV9jWFJSZTZMMVI1d2tTNU1GNU9YUVZ1cGZOU3RWUUxNY2tiV2M4ZkJtYXdVV2FhQlJheklhWHdp?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "話題》美301關稅攤牌 台灣15％待遇藏隱憂 誰是贏家、誰成輸家？",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bmphemI2TnNlZW1fZVg1bmZPOUNnT3BCeUVhWVRmZnJWVEl5cGZicUxJVmp2d0J3SkZlWGptZExwRWZkemhlMVBoUkVXU000a1lUNmNDWDVWOXg5SGtF?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國提議對14國課徵產能過剩關稅 台灣上限15％ 中國恐跳升至40％",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPU1ZyaEJCYjJxVkVhOHFuTzdRVElwSWQ0NXB0UFNsbzhWT1ZYc1AtMG5kUHh5aHNmS1pIalJvSkxTazFPMXl3VGNUbmdKLTdQUWxsdlFRU3J3QXF1Q0Nj0gFkQVVfeXFMTnhENms3V1lscWh0MURiWU0tSUtubHBGV3ZzcFBuRzZQU1A0VWt0MkdpVzN5RC1OQURpd1lvX2twbUFPaUVERDZyMUxXcGlCbGFOMkVOMGlyQmdpXzZqa0tTVTlWQg?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "利空消化！專家估台股有望回黃仁勳辭前價位",
+      "link": "https://www.msn.com/zh-tw/money/topstories/%E5%88%A9%E7%A9%BA%E6%B6%88%E5%8C%96-%E5%B0%88%E5%AE%B6%E4%BC%B0%E5%8F%B0%E8%82%A1%E6%9C%89%E6%9C%9B%E5%9B%9E%E9%BB%83%E4%BB%81%E5%8B%B3%E8%BE%AD%E5%89%8D%E5%83%B9%E4%BD%8D/ar-AA2igxzs",
+      "source": "NOWNEWS on MSN",
+      "sourceUrl": "",
+      "summary": "[NOWNEWS今日新聞]美國貿易代表署宣布「結構性產能過剩」301調查報告，提出對全球14個經濟體的建議關稅，其中對台灣建議稅率15%不疊加，屬最低稅率級別。台股今（26）日也上漲956點，收在39 ...",
+      "publishedAt": "2026-11-26T06:50:00.000Z",
+      "timestamp": 1795675800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "iPhone、晶片暫列美301關稅豁免！台積電、輝達鬆口氣 越南製AirPods恐遭課最高35%",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CNmUyYlRYeUtabGJncUpjdjM0SmR0OFljeXY5clplb0gtTV9sc1ZBY3JCZjZGRFgxWVIyZVVrb1lFZlpvOFFjWHhwQTV5Zkk?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-11-26T03:48:33.000Z",
+      "timestamp": 1795664913000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普為何不怕通膨掀風暴？加徵關稅目的曝光 竟是為「這」原因",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjdDNOZjdFVVhIMlM1a3R3aG9wY1FwUGhlcXBTSFJvRU9kNmJVMGpOVGVaa04xY2IyOHdzQW16eEZ2VGpOTzJuVFVkM3U3ejFsRUFEamhHZ0xYNlRpZnk4?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T02:01:00.000Z",
+      "timestamp": 1795658460000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美擬對14國課產能過剩關稅 台灣建議稅率15%不疊加",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lODlKVC1OLTIycTBaRHhQeElzcHMzazJ0eWxPLW1wOGxrS1VuY1hTdVFZdlVBUDJRX2tkWXNFT1M0RXRiOF9UWFJmZk9WSWM?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-11-25T22:52:23.000Z",
+      "timestamp": 1795647143000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    }
+  ]
+}

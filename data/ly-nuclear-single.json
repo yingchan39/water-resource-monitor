@@ -1,0 +1,1533 @@
+{
+  "keyword": "核電",
+  "keywords": [
+    "核電"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-05T21:52:25.669Z",
+  "total": 148,
+  "counts": {
+    "all": 148,
+    "official": 79,
+    "bill": 0,
+    "interpellation": 0,
+    "press": 69
+  },
+  "sources": [
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 0
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 70
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "丙、本院委員質詢部分（一）本院曹委員爾忠，針對宜蘭大陸漁工接駁船在澎湖海域進水沉沒，",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzRGbjhFOUpXS0lKMUk4OWo3d3gtZDFXM1RjMUNuMGxKRzJQeUVLVVRkZWplbC1XbGhaZjFPT3YyWWtNSW0xdllFZlBFb1FDclgxaTh6WnNfa3M2cDJOeFVmdTVWNDduaGRGV3Jsci0zeXpVT3RIdmJTdGxCN2FicFJ5eFFMWDhCVVdjdUk4MUIzSHl6SFVnVTFVdnk0RlBhX295ZFRLaWwtdzE2aWxlMm9B?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T17:30:21.000Z",
+      "timestamp": 1796491821000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkZ6YUs2c193dTN4R3JKOVhsX3JIdUN1RWg4Slp4eXFvV3JkU0E4cGxJaEJoQmRWc2hmTzJHMzlPdGJsSDBuQWFwd2tSM0lPQUdJWlFIckNRbmxBNE1JU2ItTTFUQXo4N2FZc0t4Zi01X3c5blVPNVNMcm8xTlBtOGU5RDRQVGNMV0Rydjg1a2F5ZFRy?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T21:30:22.000Z",
+      "timestamp": 1796333422000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "各國國會動態及國際輿情簡報",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHNJQTBkTVJhb09wZ3JnZUN3YWZwQkx3Q3dXZGEzMl80UE9rdkpTN3o0RXpMaml5NXE1cHZGS3JJa2hlc0ljSGRzSHhlN2N2T3NlWDZPR0xfd1U1S0MyT1BkWldsc0dyRkJXUFVBTXVZcU0tcnlPUHdEeWhWaHUtclhCWEltX0tVbG02Vm40UGtmVHBE?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T21:25:27.000Z",
+      "timestamp": 1796333127000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "教育及文化 相關影音",
+      "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxQWEpMcE9acFBYcDhpaWJzU0V1WTRiZ2VGX2FBOHlOTnJLakNCRFJmVXlvVFY3WjdPTE9tUWJzVHBpYUxDa1EwNk9vYkdpU2xaM25ZUmd4aVY0djRybnUwNk1WUG1HZllUcGlmQ2ZhWVZyMjAxLXE0cXdzOVVya0Z5dDZnX0ZVSkw3Y05PdlNwUUdGX3FESkZYamw4YWZUd21ERUkzcG5SUDZEd2pzaFhidkZwZ2NLUnd5Z1ZQNGxmMjRMNnF4ZHktR0M1UGR0SzcyNnlMM19DLXhLbjdNeGdacVA1RkdRWlV6N3NNczAxNlhPMUQ5LVIzY0phU3dzNmh0emtYeFljbVdVQmE5TVg0cUhKVUVmM3JucXFLWUVQUm9sRXB3VjJ0aHBNTGctbUM4MGpFdUtkOEtXVzhKU3NKa2lVdjlJTFBCa1MzR01NWUtYWkhBT20wSFpyTS1iNUQ2UFZZMklVRjJ1V3RJWFNRSHhXRzBfN3p6MWVsUmlDekU1OXFMb3lpdkdHN2p2NjBJVl9oSWhVT1g0R2VoMlhBT1VfY2lUTDhhV041bVR0Vk1lMEVTZTRDMEpJNUtlVDZsYlh3aGp3RThaa3o5M0x0YXR5NkFrNmhDd3JBZmlMcUJ0YmRmaEhwaUNNOVFXdmFYQXNRWUxiQU05cmNtYzlyZU5fa2NicnVUbGVFQTdaQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T01:26:50.000Z",
+      "timestamp": 1796261210000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10MWgzYTZoNWZPZW5pMVFSQjFuelJIaVFvTTQyOFFIRGZlTTBkRjJmaUZUcjJlS1QyRDdMWFhmSnpCaHlsSHpXWi11QzR6WjdmWGplejdn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2026-12-03T01:26:46.000Z",
+      "timestamp": 1796261206000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟 相關影音",
+      "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOUF9PSVo1MVk0MTdhTlBTYWpUQmFUbjB1clJVaFJZaUJtdEY5M0c4TW13em0xOXQ4cTlBa3QyMzE4RXBhU21VZUxFcFc1RGNLQ3poTlBfMkczUkxLNzdLMXhoQldBTjhTeUVmUkUzbzE4akVodEVGVzZpX2lBdm9ZNVU4S0hHaFp1cWI3Y29wQnVESnBjV3I2WmVwYm5rVFpLMHRXOXRTQU9nRU0zTVNUa0RlaHBraTlyV3BuZm10REZsdndvUHpQMjUtOVBwdGZwbkg2V3B4OUVIWHBnQ2Y4MkVmU0hIellzR1poalp4dHhyb0w1X3NscnRDSW9Sci01ZlB2RnZ6TlNHOG9nTWtOR29Uc2g3T3RTZllsdlhpWUpITWhubW53QXktMW83ZzR4ZjlVeUZRT2xkMlVjcHZfRUV4ZDdwNGFmbkl4Z2lheHZIUnFmcnVYN196SlU4U3Ita0pyRzFRcUNTTFhhTDhsSW56ZllsemJtNk1RUkNWZk55SnRLUngyVE5QdmRXdWZ5MUJjZWdEM1h5cUZVbm5HeHRpMVpfbWFRMXRwV0ozMTY3MzhxTEdkVDFuLUxxRE51aFBJNXAwOEZuYXlJUVd5U1BBd0dsczJyQUNRM1NIRzVCZWlBQVVfVF93?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T01:00:46.000Z",
+      "timestamp": 1796259646000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核電公投後 葉俊顯：是民意，但核安核廢要先有共識",
+      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOTEdLajFnbnNBVWNCVzBfbjMwaFNqek00cG9TUkdqVXRKaXU2YWRDTjVNV3lqTzJpN3NVQ1hBS3lqZG5uRlhQZmV0dW5ZSEpHaEN5ZUltRFJEYXl1ZVo0eEpIclRzVFNpdjVCSnNCOUgwMlBOVkNvb2lHUlNCUml1LW9NaXE4Y3BWOVNzUHo3a0dpTngyYjVPNm50U1VoSjExcjE0NUliYWt5Vk1CMGNfRFYyYk5INXoxUGNyNV9WTkxwRE5zMUZhVmVqbldXVnVnYVpranBSYTBBM3pyZVU3b3Q2ekp4NEN4Y1VyakEta1ktNDRqZXpXamxNRWZEa2QxVG5yMEZGZmg1UDlMZ3NZMjZxZHB1SzA0ZmsxZHJsTnF2M1dCVGlXT3NxQjFiNlhEZE1NLTcwV2lrRFBiWGRsRFQ2TDdKdXJ3OFdFY284eFUxV2VoUHZZeUxFVWd0T0JRekdNbHRiTQ?oc=5",
+      "source": "國會動態・報新聞 Mega News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-02T14:54:53.000Z",
+      "timestamp": 1796223293000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "核電公投過還待更高社會共識 王鴻薇：賴總統、卓榮泰意志凌駕民意？",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55TDFLSjQ5NFVFRWllclkwbU1xYURSSXBvOHhnblgwanRVdFc0d2FUcGJhRm00NjBvUFQ5dllfRjBWRjRuZUxyeHNfd3hyckJpZzN5NGN0VVk0OTBZNWRfYVhGdnhvQ3NQWmlkMjZYMWg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-02T03:44:57.000Z",
+      "timestamp": 1796183097000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "李坤城委員影音",
+      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOTW1yWnRQODR6X1lLaUJXbHlUbTdTWWhrVnNGRWM0SmRfZFdJdlZpZk40U2JQM0tBMS14ajRfUXVMSmlSR2JxZldJeDExY0dOd3Zrd1dwcXFrUlY1QjZoeFN2NXRtZ3I3SEFiaDFWYnVWRnN5dHlJc09RZ2kwMHotelRsM0FFd2JVNFhmUjBxRV9YV0dLYUJ2Q0JrT2d5Mk1BTlZyU3prSVpudFBSTG9oSXdfUFkxS21QeC1SSHFCRkRKQU5yaGNXQWtpOE5OUHM0bVpzZWFnWGV3VGZjVzVpUHhBTm1hcDk3WGpBZWtnZTBKeEtyV0EtT0l2QVpxUW5NUmhKcTRqWVRGYjZMMGhCRWk0cDF6QlZ4TVpMVnNWSFl3Njk2R1VGUmlVaHVCT1JqeHhiVUJrVExnZE5MTHpmMUNiTTBQM3NQYUlGZmlDZmlLWFhXQmFKaTI1a0h2YjBtbzY4TUVUZTFqTlBTVzlEYjN5Q1BJbG93b3M2dkFwSVJjUS0zNWpqZUFGZUU3aTdlVzlxTGJSR2pJcF85NE9GR1BVNTBYeVVCUm9LcFRKblQwWVF5MTRXU3Z5ejJoQTBFRTJuZUhVS2puUG52c2lGcHR1NnZlLVAtWDFmSENhYURhUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-01T10:01:09.000Z",
+      "timestamp": 1796119269000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "LCIDC01_10510403_00006.doc",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOFJuZ1pPU2hlaDVwVXVZbzVNQ1VGd0JnMWg5akcwcWMxR21qeWlRLU0xeHVXREk3ZThjZkZpLXI2V2ZtTnVvZ3pVUDlwWlpBRmlISTJuR3YzcTVPZVFNTHBqeVUtMzY2YVNpWGI2eGJWR2VCWkdBbFpmZktsWXZDVzJPNTJfT2RuUkUyNkdZcw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-30T23:48:01.000Z",
+      "timestamp": 1796082481000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "第198項農糧署及所屬196萬6,000元",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTF9rQjVyR1d0M25TT2pmaktWXzdRRGNtQTNwUWIzR3RWWkw4dWd0cTZTY3U2NnVOQ0lHNzlnb3RHLTU3YWkzV3V2ck9KTF9rN0ZERW94clpVZzB3NkxIRUN2d18tcHRaSnBQREZRWUswWXp2anMwbXdMX2s3X3NjblhxbF84RGZRb0Q1YmJnMGkya214V0FuYUN1alk4NXBwUnJodnZjRVBES1dCcXVj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-30T17:51:38.000Z",
+      "timestamp": 1796061098000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "2026核電公投結果》743萬票同意！公投通過會怎樣？核三何時重啟？－商周頭條｜商周",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wLUZvbl9ZMDVPWEF5NU0zRzFWcVZtRUNZcEt2dllsdDZucENMdzNfbnR0WUd3TWMycGtVUnk4V05LZlVQVjlCWWRicEtMQmRUc0M2d3RTLXZfVEppTC1aOWZR?oc=5",
+      "source": "國會動態・商業周刊",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "ESG每週必讀》「廢非核家園」公投通過！核三能否重啟？六大關鍵一次看",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UMVc2NFpGbHRNQWdpTGsxSUpnYUNZclJwMnU5YU5Pa1prLTB2T1lsS21RRmhEYjNtYTFHZHVpaktMeDRIQ0Z3NUx5QkcxZw?oc=5",
+      "source": "國會動態・ESG遠見",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-29T09:31:07.000Z",
+      "timestamp": 1795944667000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "八年四次核電公投：「廢除非核家園」通過，同意票創歷年新高，後面能源政策怎麼走？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrNXNjaGdaWjRxQWtwWHdJNjlGcXFqd1dxOURPVU5mZ3Z4TEtLOWZZN0dtX1JBQUdaOXRmWEFzZEszUkFENjBKTmFmUFVWUQ?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-28T16:34:12.000Z",
+      "timestamp": 1795883652000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "11月28日公投投什麼？第22案問核電政策，通過看兩道門檻",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MV21kQnVCaldyUHRQRmpLVjctTHBKd2dNdHYzRnpuYWcyNGVlQnN3anJ2OE9tUUVFYldjTHpQeDZnOVZ3a2N2a3JHcVJ5NFMtb01lM3BzN2VlaUYwdTFWQkt0ektIeE53VTU2SXgxUTN1QQ?oc=5",
+      "source": "國會動態・maygoddejia.com.tw",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "timestamp": 1795852800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "公投第22案、反對「全面授權立法院」、守護憲政體制與權力分立",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdW1iS2pqSF8tcGpydEhzczRlYWpDY095UFhISHFBdm9WbnVuLWhwT2xBUHQxSVdwRlB6THZ0cGRfU1pzQUhNeUZ5WUhHaHZvbXN4VlBpQmE5SUlsM3Jya2JVcFBaNThfaFJXNnlLam45c0Q3Mmp4Q3FtQzQ1WS1HYWVwM1NFVWZYdG1FalRPNG5QV083SmhqOUdna0dWSG0yb0Q5TkZkdllLdi1iSG1EeFRjek1XeUM5SmJzWWhiWE5OWENEeXNZOENHSWtJTzdrTDQ5YjEyMGxENlNRenNiOE9kYnh6aHYzMzFaTEdnRXpKektUcHdHZFBlM3BBV2o3bE9aUWs0R09QQUdXajc2eVF3RjYwSlh5Y2ZtTGYzNW1MYWhSdGdMbVdSZ1BZQjN2T1R4RGNQSVlVSWdmRkJ1TGIxU1haZw?oc=5",
+      "source": "國會動態・銳傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-27T14:23:18.000Z",
+      "timestamp": 1795789398000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "斥網軍造謠核電公投是藍白擴權 黃士修：不投票只會爽到廢核光電利益者",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00OGVPbUladEpoUlpxekRGbmc4V1lLd0tyOTg5NUZvR0NvOHlnbzhNZ2tndXRCQUl1WmtpaUZMTWszcVNyX3FVeGx6dF9fd21WTWpxOFNxM1Q?oc=5",
+      "source": "國會動態・梅花新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-27T06:59:00.000Z",
+      "timestamp": 1795762740000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "整理包／8年內第4次核電公投！投同意、不同意差在哪？通過門檻及核三重啟影響一次看| 公投與大選總覽| 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Fd1V5TmstalVqOW9DRFhjRjVLOV82OUI3RGhJQmZOSjFuMTlxTlpXbXhzeDVvWFY1LU9zVVozWEJZRF8wdlcxMllxeDRFbTF5SGVv?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "11月28日，核能公投請投不同意｜從核安、核廢到經濟成本：五場公投意見發表會看核能政策的關鍵爭議",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE13UkRkUkRya1Z1QzROUzBrREtENUNJYzR0dlN4d0hFU0NITlQycWk4bU5KZExwWE1WbWM0akIxYw?oc=5",
+      "source": "國會動態・綠色公民行動聯盟",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "timestamp": 1795507200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVFWS2RzVHFxS1hCcTFrT2UxN1hyTEtlZmQ5cG1NdDdjbVFTZ2hWbE9MSU0xUy1MNmpjYng4NTdMT1BtZHNkTXFwTGNQbEdOTlA3OXA3T1F5ZVlIbTM4Nk15RUN5SnppVTg5aWxVY0FEa2dNb0tVaTNGM3BsWFBUZjZzX2RsdG5pSTJfZXh4bkl1U3dRbVczMzJRWQ?oc=5",
+      "source": "國會動態・報導者The Reporter",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "網傳「1128有5大公投案」是錯誤資訊，公投僅「廢除非核家園」一案",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZS1VTlhaQy1zMi12RUpZQTJhalFUUVpWWGwwTF94ejlJUWZ2M0JoWEQ3M2lwZFdfTWtOYjhVOUw5eFZwZVpackxOdjlzTkV0TlZjOGJjZlY2YTVMQ2JOc3ZGai02N1BMSkNWVzd2UkRRWTcyS19udjc4ODBEVkR5LVBfblhBWC1oOEJZekhCUThVMDJoR0E?oc=5",
+      "source": "國會動態・台灣事實查核中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-03T08:27:52.000Z",
+      "timestamp": 1793694472000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "重啟核電公投案中選會規劃5場意見發表會 首場11／12登場",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xVy1aSUYxel9hWmZXMGJhN2tVYlY1MG1pdTAtWGZWa1pTVF9TUklNeWtzcnFLNks4MS1INEZqcm9zaWZULWtwbUNIUkUwaW1PdG5RaVJqMkJvTmprZTNRUjRldWloNXRWVVNZYllUMHl2Z2M?oc=5",
+      "source": "國會動態・翻爆",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-18T07:00:00.000Z",
+      "timestamp": 1789714800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "重啟核電公投過關，其餘 5 案出局！2026 公投最終一案上選票",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuME9QellJMEd2Vm05MmU1cDVHQTFxTF9lME14UHQzeVpzdUJmZGdwSkFGZ0puWlBEYTFoZjgydnNoUlIzRTdBakdBUHI5a2lzQ3d4b2RQbUZkUnZJa1c4VQ?oc=5",
+      "source": "國會動態・經理人",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-31T07:00:00.000Z",
+      "timestamp": 1788159600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核電公投8年來第4次！　廢核平台：一投再投夠了沒？ | 生活 | CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tOXJfMXVyamVoZ25KQ3N3TjgwdXNPTVNZZ2V4dGtRTWJUcl9ERjRuZ0lkZWh1UGNSSjdxZURXVV9ZNzVteVpNNU1pWU5ua03SAVRBVV95cUxNS2pOdnZZQjl1T2dFVklZMm8xRzliNXMzaXNaSTBVMzlCUjhTUmJMWXY2cVhCYlF4X3BocF9hclRZR0Nfb0ZlNG1abnl5TkVVM2JRcUw?oc=5",
+      "source": "國會動態・CTWANT",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "核電公投8年來第4次！ 廢核平台：一投再投夠了沒？ | 生活 | CTWANT CTWANT",
+      "publishedAt": "2026-08-29T07:00:00.000Z",
+      "timestamp": 1787986800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中選會審議立法院公投案 僅「廢除非核家園」過關",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sdjZfbmxhaHpZanp4SFpPdXpLWnc0aERxZElIVmRtUENKZUQ5MGVfdnI5U29FZURZR2VlV2NHVkpFNllVMnhILXpXd3dPRVU?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-28T07:00:00.000Z",
+      "timestamp": 1787900400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院日前通過核能公投 廢核團體：濫⽤公投成在野癱瘓⺠主的組合拳",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ya3V3NlhlOUJUb3o4T2U2UU1JMEEtMDUxaC1DVGp4NFp0SnNJeGpLS2lDazJPbnJ5WFRiaEtuTGNDakJwbGY5X3J5bHdkRDBs0gFWQVVfeXFMUFZwamZKVFUxTDhHaXIxS2E3SENUa0VhMWMzcU5JV3Y4QzlxTWZHQzBWdlpJNktheXhST1BCUTI4MDZYVjV2WkVBQlZlQjRfT0YtUFAxMWc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-17T07:00:00.000Z",
+      "timestamp": 1786950000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "3公投：鞭刑、核電與罰鍰 鞭刑最容易動員",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45aTZhcTlaNE10QXY5dVE3SGRTTTZfNmJSNzg0Nkp5ejk5czVSczI3WkIxWUZadlJpekJQQ3F2SlYxU3VzM2cxdXJpV1ExWW5QRVJ3ZDA4TQ?oc=5",
+      "source": "國會動態・台灣醒報 Awakening News Network",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-16T07:00:00.000Z",
+      "timestamp": 1786863600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "非核家園要喊卡了？立院通過核電公投案",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmZJWGVOZmxITW9JeEFMSFRZSG5KVUpackNCVGVlckFJNjBlMV9Xcm93THpNMFRHU0plQ0R4ZkRzZldGc0IwZGlBSGFHdGtKZmlmdjhsVnN1di1oTWJQS2R4VGNnaFR2TGJsX00yTFZ3X0s1SFM5VWFOZEdaQVU5bVVRQ1dIYTFmZXRFQUxNc1dvSjRUeGxoMzlmek5ZbWVBd182VUdMY05Tcll0ZEJKaEtxLUk5X1pYOWhKWUp2eVN2cHN3X0R1M3Z2UFpSUTMtM3JINXZTSnpUSWc?oc=5",
+      "source": "國會動態・TechNews 科技新報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "藍白提交通罰鍰、重啟核電、鞭刑等公投案 立法院今闖關通過",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRaDN3QnhKeVhXMXh0ZE5LVDdXN0tpd1BkRktnY19EMFM4ckdrN29Galh2bW45cmxLWlE0alhHQXVyb3VXVExaVFRtTnpwdTVWRWh4MGVlRQ?oc=5",
+      "source": "國會動態・Rti 中央廣播電臺",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "重啟核電公投案 立法院表決成案11/28投票",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TSHkzVy1XdElzOVFOdG9TR2V5c2pacE5Yc3BwbU1BOVZnTnVzVGUxZEh4U3ZfbDE1azdpd2Y1U2VKZk5tbEJRbHczeXBoREdv0gFWQVVfeXFMTk5IdFpFY3JvVlhNdjg4TVRwOWI5aXZvT1FTd2FjUmpXUjNuVEpMNWl5bEJhOTFSbTZ4Ml9CcWdsTEtNSmI0RUJpLWtTcElFY3kwZ1RfYmc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院通過重啟核能公投 廢核平台：台灣還要陪政客玩幾次？",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xTWxnTENrSC1MYTVscjVhZTczN19GekRsWllodXVkaFJiWHRoUS02UW1jY3Nzbm5WQW9mSWFYZWVVUWNIdnFhZDNVaUpWbkRub0o3QjJ4SzNWX2tNM3BnSW1VY0xJQlMwRmfSAW9BVV95cUxPU1c1QWhKMm53dHFlblFKdUl2anZhT2lzVEh3UnV3bkN4NFZjNnN6bUNRZjZScVVscDRFNDZNdWlQYUZUNDV5ekNSU29NenBYd3JHbVJNYkc4TklqSG12X2oweGFpbjVtQ2JhZ1NzeEU?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "三大公投綁大選！鞭刑、重啟核電、交通罰鍰通過 安樂死遭封殺",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfUUJUb0NVRXhUMy00OEFqeUs5MjdZQ1RiVzEwbW5aY0hEczlOQTFiV1hUSmlkNUJWUVR5V00teHRlaEc3MlR2UXhha2NVYW1aemIzaXYyU3JtcVhOZVE?oc=5",
+      "source": "國會動態・民報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院通過鞭刑核電等3公投 游盈隆:選務經費增至14億",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcDR0czFPZmRYdTcxYjlHOVFlNXR5dm9SMlJVaFdDY0k4aXB4QlpxeUd0R1FyTjVBWVZZYm5IcXdVbTZCdlpkd290TksyLXpqNXlTbERVZzB0YUZ4cUprU09hREI0U0M0TWtCWDdPSW11RDVIZ05zaVBjSTRMMVdZdkFFdEx3QUlkcE16ZG43dW52eG84WWNUaUpUY0NsNUFkV1dyWW44MUtldjNtb1BfV2FKQWx5WkV3ZEdrZXNac1l6Rmd0aWJFYWVsRktVR1JjbWVYaThzejBfaWd6a0F1blBHbXV4bF9NdU9CZjF4eVBqM2pkV1o5OWtON1N2UVJ3c3B2SGpSY1N1NTk3VW1yQVZybVZmWHFVNDB5UVc1empna291SXVENTF1NDJyVkVRcFoxN0RiSXEwTURVbTY4MmNXZUd2cVJURFBKOXVEM05yeDQzLVd3QVZMTTVHX1JDZ1E?oc=5",
+      "source": "國會動態・Yahoo新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "國民黨、民眾黨聯手！重啟核電公投59：51通過 | 政治 | CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNWNaWWl6MW0xTnplcEgtZ3hTcl9USzJ1N242S3JDblRZM1FadmJ0MW90WHlLTjZ2Z2duWi1mZXctQTV5ZmxnU0R5bFhEeVXSAVRBVV95cUxQbm5mVV9CZXZ1ckQxRnZ6ZldJWXNVMjNjNGtudlZpSTEwOENWZ1h4YlZjRzk1RHlocEl0SVhWOXdSQnRRRVFIcXAteC1VMGJMcE9iTEQ?oc=5",
+      "source": "國會動態・CTWANT",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-14T07:00:00.000Z",
+      "timestamp": 1786690800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "險勝！立院52：51通過鞭刑公投 交通罰鍰專用、重啟核電三案年底併大選",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNYUdyZG8weDJrSEp6UTl5dmZuOU80Ym5IdGhTczhfV0dQdzdjOENjSFcwdk5GRDFLOGtvQkx2amE1N3NtQ0M5ZFdhQzJRcER6cDhKS2tXTTJ2ZWZUaUJ5YWxmTTBBZmlKWnlQMm4yTGVnXzA5dFdONjlibUtHWXpDMlVrMUJNSDdTRTVvcTAtcUJuU29xYUs1TzgyZXdMb0V5a2ZPblYzX0wwb2twRFhOYkJpSnBhM1dQWWhyd3MwaEdIWFJWU1o1OENpZGZEOGZSYW12NUlNVVZBRzdvN1ZJaWRhV1A5OWJxR1cyUTNvYTZUVXB5TEo5N256TkVWNDJVV1RYb3NYZmVXYl94NzdCdUdnZ2JRbVVacnBhcW9hVnRUT1NQeERiNXhrNGRvRmdjVzBUN1BCa2cwdnNadGM5R0FnTm9ubW1DVnFQazA1YUFnellDM1UwTWRXaklRSFd4LWR4ZjlHU0thQXQy?oc=5",
+      "source": "國會動態・Yahoo新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-13T07:00:00.000Z",
+      "timestamp": 1786604400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核能公投真正考驗的，不是核電：立法院如何維護人民充分理解政策的權利？",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VNzMzNWxxdDhwUVBGZDRWY1hIR3ROQ2tVRlh2NkRjb1EtOXNadDFGRlN0cWQtUTVwUlg4cHVxOC01WHFoeW5UMEpJaUx6eGhqc29iTw?oc=5",
+      "source": "國會動態・TNL The News Lens 關鍵評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-02T07:00:00.000Z",
+      "timestamp": 1785654000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第21 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWxYelpDMkc1SE9heXF1Nkc2RkhERlBSbzNSUWk0SU1EbjRBREF6RnNFd1gyamNPVy1heEJtalh1ZlNDeXd5allxdFJ5TklZMm1icVBWRHBNQkY0ODcyTENUU25helN5SUR6SWpINmZ5S280cjVEcFpGU0s4WXoyNGdNc3ZCTDN0QlA4?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "timestamp": 1784012400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "安樂死、重啟核電公投案 立院藍白聯手逕付二讀",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OcXdMX3VJRU15c2hjNW04SFcyOGItY2w0OTJ5UlIzazlxc2FXYmZMUG8tMDFEZzFVdXhCcFNNTjI0SWU1NFNCVEF0QUpqM2M?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "timestamp": 1784012400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "安樂死、重啟核電2公投藍白逕付二讀| 政治 | 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fMnhlckcwSm9jeFdOeFhhekJaQW5EQ0U3MXJNcHYwbmNqMENuSVVhektiRlpSUklJdVdQLWRFWEtCR0FPNzAtWDJCczF1cGZf?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "timestamp": 1784012400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "藍白聯手通過核電、安樂死公投逕付二讀　賴士葆未投下同意票 | 政治 | CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtR2w5QXd3UlNscUk2YTFKc1hEb3gxazhsVFlwSGhWcDNZU1FTdFFHSmxsYlVwclBnX09HTlVkOFJPNFk4aFFQRk83cWN5QzDSAVRBVV95cUxQWVZHNE0xUFJEbTBxNWhPWm1zZzFzMkZpaW5adkxpb0NMQXRRZkF1S0RDTWNOTkM4RGhYZTR1TndxdUJYblhtc2k1SXhfNEtPSmhmQkU?oc=5",
+      "source": "國會動態・CTWANT",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "藍白聯手通過核電、安樂死公投逕付二讀 賴士葆未投下同意票 | 政治 | CTWANT CTWANT",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "timestamp": 1784012400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "安樂死、重啟核電公投逕付二讀拚綁年底大選",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mMzlBQkd4cHFyWGRpSzJ6YlRXRXNLT09ubUZyU1NqWE1xSTVDb0k1XzAzRy1ZUlg1ZklqdGktQ2VwUlJjMkR0Z2EyNUdGNm5KZHJMcU9FRkwxQmxBRm80cHdTaU96cC1QU3Z6Tnk5bjRHSnFEQlJVTm1uaFo?oc=5",
+      "source": "國會動態・台灣中評網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-14T07:00:00.000Z",
+      "timestamp": 1784012400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "重啟核電、安樂死公投 拚下周逕付二讀",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CS2J6b3AxWkdMMm1tTFc5RDNVcUVjeVVGTWFzSGpmRm1ubUc4M0dlZGc5c1JwNzgxXzhmbW4zS1d6S0YxaEdYaHk4Y1QtYVhs0gFWQVVfeXFMT3l2b0FnbE15VjA5THRZaHRVRTBNNkVFMFJWaWY5VE1NallKZHVYTWtRSDZJYWJRcThGcTJOekNIVXRud1lON0F4NHF4T0FoSFh6QWt5eGc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-11T07:00:00.000Z",
+      "timestamp": 1783753200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "重啟核電、安樂死公投14日壓線逕付二讀 藍白六大案進入關鍵整合期",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JQzJ6b2h1X3lNaTUwV0hremJkTVZ4RWFOV3hVSlZieVBVdzFsSEllbFB6ell3b3dSU1Vock00aUV0bTFiTENYNnNLcVRndVVQ0gFWQVVfeXFMT1p2dG9Zb0pRS25mTldqQWlDNGZpV3l3TjdwaGJCRk9Nc0ZSTlZDSGRLc2I0cDVVVTNPeXZ0NDNuQzZVSGRiMUFMbm9wb1NfNUI1ZTBVcWc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-10T07:00:00.000Z",
+      "timestamp": 1783666800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "不只鞭刑、重啟核電！年底擬有5大公投綁大選， 最新立法院提案一次看",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xbmZZcE56RGpfQW9DX3NSMUtRVG5obUVGU0NzaEVWZG9MT2M1YmhVSTRGQ3V0RURncnVzTnA1R0gtMEREU0x1X1FwYU95amVm?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-04T07:00:00.000Z",
+      "timestamp": 1783148400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "沈伯洋嗆蔣萬安AI城市先解決缺電 王鴻薇：打臉民進黨",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiRzc0cFlaR2VfWXFHOFBoUFk0QkJOM195U3p1eFpmalJQVG5xZk9ITkNWYVFFUEo2VGpOZll6YUFWbjJGV1dPcGFzYnJfckVBU09uRVZMMlByV1FjTjc5dUVQTnNRQUlaUUdCYkxFRFo?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-29T07:00:00.000Z",
+      "timestamp": 1780038000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "酸沈伯洋成首位「承認缺電」的綠營政治人物 王鴻薇：立場難堪",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85aS0yVEd0TzN5SU9mRkMwaEF4NWd3U3NRTHhTb0Zta1VnckpXMWRnenhnZlktc0hzb2sxOG9LY0tod2ZYVzhKTG5oZEgwYktiRVVPVC1sdGF4SUxXZTNMMEVuc3VVYTJiVHZYZ2ZZS0E?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-29T07:00:00.000Z",
+      "timestamp": 1780038000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "鑑於丹娜絲颱風過境，經濟部補助1.35億元的離岸太陽光電系統浮台不堪一擊，萬年垃圾塑膠浮台殘骸綿延南台灣海岸線數公里，形成巨型光電垃圾奇景。光電板含有金屬與化學物質沉沒海底，難以徹底清除，必將對台灣周邊海洋造成長期及永久污染，影響近海漁場甚鉅",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFFRVjFOMkdITFlnRldaSjM0MUVYSzQ0dW5GWUkxYVVfbHljbnRvZkxQYkxsaEpyeHpoNmZKUEViSUQ2QVdkSGFKNHhjdXdNbHhRVnZEY2d5cFh2dnBLUHZiR2ZPNGIwalBPT2twOTRlN1hwUkRnelkzRW9qbVpYWlhGMXdkQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-25T20:24:34.000Z",
+      "timestamp": 1779740674000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-二、各核電廠燃料池貯存空間有限，惟迄112年底，台電公司辦理乾式貯存設施之興建無實質進展，且「用過核子燃料最終處置計畫」在與公眾溝通方面仍缺乏整體性策略目標，允宜促請台電公司積極辦理並加強與公眾之有效溝通",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vWDdkVUVvazJENzJ3MW1VRXdRZVpoYW1Yd3YwOUw3Z2VGc0FHcUlzSkFQdDRITDVPbXBXRlI3dF9hZ3hYVm9ta1pkVkhaNWhiYWQ3OUoyX0J3WEJra3hubVZSNURodjY1OUNYelNIS2E?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-29T16:26:53.000Z",
+      "timestamp": 1777480013000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "出版品 - 立法院議事暨公報資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZGNlVzhDMzduQU1kNlVCYXMzd0hRT0lOQm5IaGcwY1gtQTA4d21tTE1HT0lwbXBWYnFJSDM3NFl2c2U3OGNFb0FSSF9jNDhNTjRlMGxRRzcyUGplYUtXOVl5WUdic2ZQRlZVei1nREthcTAtUnhPSmpKdXRUa1JSRkx1RGJOTmluOUE?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "出版品 立法院議事暨公報資訊網",
+      "publishedAt": "2026-04-07T14:07:21.000Z",
+      "timestamp": 1775570841000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "有鑑於賴清德總統日前正式宣布，因應AI時代與經濟發展，將評估重啟核二、核三廠。顯然賴政府已預見到現行去核化的能源政策根本無法滿足產業用電與淨零要求，然而事後行政院院長卓榮泰雖說總統拋出重啟核電論述前有與行政團隊充分溝通討論，事後經濟部及台",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUk3SU5OaXNTSk1DdUw4dmdUQmJhMmpHYWVvV0wxenI1bXZOYUVXN1U3dFVhQU5PdEdKckpIelgwZmdpWXFEUUVIN3JDb1M4REZGTFdfSXpmU0pBYkZnUzg4aER3aU81NmlPbHA1S3lKUjNmX0tkVnBYaHJBWTVPLUF0RQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T22:29:08.000Z",
+      "timestamp": 1774650548000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "核三廠，能源政策急轉彎不但引發國人議論，綠營內部也炸鍋。由於民進黨執政後大力推動綠能，惟光電",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRl9mdElxTV9FallzdVFfenlCNWxnTlBkOHY3RjhFZm5NT3JseVNFM3RtMjM4TjltckVLT0UyWmFJei1vN1k0c2NaWVVfRHI2enh5QXpuTFIxSDltMElueFIyejFiVmg4WHhPR0dKWTlreHhkcThqclIzV2NMX3k4RklQRQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T11:17:28.000Z",
+      "timestamp": 1774610248000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "一文看懂核三重啟程序：「依法」不代表要重啟 台電送件後還要過幾關？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVW5xRjA2MG1udUdZOWFHcFoyV2w1NFZlT0JMRU9HU0NPQjJHTDVKUlFTcklCcVJKaUhja3BFUlNaY2JGODZZVzhrai01Zw?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "timestamp": 1774594800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "藍提執政黨錯誤能源政策譴責案、重啟核電專案報告 交付朝野協商",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wRm1ad1M0c1c1WU9mckpLU25fNXN2aFV5aUt4bXBGMHpiYm54TS1IUE84aEV2cTRTc24zYlExdUt5RHZLTHpoNk90QnhvbVpC0gFWQVVfeXFMUHhBNnFkblB3d25VTW81Rkxfb3RHVVlIdW04NHZVMHR3Z0dJVWNkSmxHVk9lN0RENDNRaENvdW1hS0dmb2l1ZHNlaXJUZk41ZWF1X21aN3c?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "timestamp": 1774594800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴總統指核二核三具重啟條件 藍提案邀卓榮泰赴立院報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HOVZpNHByQ3ZsdHRyU3hCb181Mm1yMTlYNl9FWEhKVXlIRU02NldJOEdVWUJJV0E3WFpyR212TUVEbkdiVUkxQUZBb3V0T1VLaUpZQlBhcWNqT3ZibnNR0gFkQVVfeXFMUFRpWFFEMGhfaEtZVXg0Yk56ZVY5Rk9zTFdoR0M0VTUtdEp4Vkk4QVA0S1ByOHB6QUpDajNHbnJaZy1qeXFmVXg0dXJNT0k4RTRiTjVWelJaY3BhTDVOR2ViZ3lnZg?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "timestamp": 1774594800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "藍要求提核電重啟專案報告譴責卓榮泰？！吳思瑤轟：法案沒過幾個、只會拿譴責當業績！",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81SlJQbERuMkQ3QmE5RTZWaHpucVR6V1RiS1dXdHR2LUZZbDVISWFJc1BRQ1g3dzJxdk9JYjg2UmtDZkNMSTdJeWFCazJpWWVnU0E?oc=5",
+      "source": "國會動態・放言Fount Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "timestamp": 1774594800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「核二、核三廠自主安全檢查現況與再運轉計畫及政府重啟核電三原則之歷年進度與現況說 明」",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0NIQVA3bmlKZjU0R19CRjZ6bFNabEhRWmdMbURFZ0VvbmFQNHRlZVFOUHRUOUVYOGhLZUN5Yno5SzFkaDdxSThrX1NwZ01BbE5RcS1NRy1ibUxSanBpYlMxQjc2VWNBU2Q4cm10RHlTbXdvTmN1MmU2TXlaYklzZXJ2WHA5OF9rTWZRNFN1QXpVc0I5cGxwNkFDLXJpVTN3NFhV?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-25T07:00:00.000Z",
+      "timestamp": 1774422000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "能源政策轉彎卓揆稱反核並非神主牌證實賴決策前有和部會討論中東局勢升溫藍促透過緊急命令加速重啟核電",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WTA2WGxyY2N5T0RyWEJGVEg5enlGY18zbm1FemRMb1ZRYTVJelBPSTZ4SkdncHB4cFI1M0V3S3VNQWdqSlhxLXpDU2pnOEVENU5fNW1TX1dFT09XSDN3UTdsTEpCWkpCMVU3ZHpGd0Q?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-25T07:00:00.000Z",
+      "timestamp": 1774422000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核電重啟進度報告 原民立委聚焦核廢處理",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9UcTNMekc2M01aS1BRMGx4dy11YVEzV01xbmJmMk14UGpmMHhRajYxWFc0SmY3RHF3Qld0UkRSTDhMUHNCWkE?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-25T07:00:00.000Z",
+      "timestamp": 1774422000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "龔明鑫：能源配比持續滾動檢討 核電政策是關鍵變數|經貿",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VSzlIV0llN0J1T1AxbDQyeExYcFpMcmdWay1KNERWYjZ5Vnh5YnlVVHo1bThZUnk4U3dQenVaUzh3cnNIVGRoVmM4MA?oc=5",
+      "source": "國會動態・僑新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-25T07:00:00.000Z",
+      "timestamp": 1774422000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德重啟核電，學者這麼看：民進黨扛不住美方壓力，政治代價恐超乎想像| BBC News 中文 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VV1NNUlBYeHVaZDJOLWNwX0xGb2VHRzJpQVhlZkFaT1AxbkxRQXA3WVozZHV3blllZXhrZEdmbDJhRFY2UE1lMERpc2pwUQ?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-25T07:00:00.000Z",
+      "timestamp": 1774422000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核電政策大轉彎？卓榮泰：反核不是神主牌| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52SEE3X0d4ZDRDUmdkeTlOeFNaVjV2MUVoNmNMWE9GOHhCNktnT0tLUzlXVHRoRDdGMHFyVmVqMjJ3MVo3WThnZVpMc2xlVnVDVUVrZWRwRnNoUTQ?oc=5",
+      "source": "國會動態・Newtalk新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-24T07:00:00.000Z",
+      "timestamp": 1774335600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴總統談核電重啟 在野批能源政策髮夾彎",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBCdldtWko1VG0xQTd4b2dILXRJZlBGMkN5UVFnWmxIMUM5V2hVdWNHTURjb1dHSmVGT3IxMDE3VG9ZZ05PTkE?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德重啟核電？學者爆真相：是立法院要求",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPZ0tTRURMZ0doZTh0eHVKQ091YXpyMUgtdHJEb2JIbWNhUFVCV1o2RlBscThBTi1kRlVraW1OTkVzdnJobDEwaUNJMnJqcm1LNTFkR0dyVEd3TXlIN1BzZ0tnSkQ4bUhOcTZ3V1BCaVR0LWNGR2JySDVTNGtJZDl6YXhsVkNhNXBwQWlDanduVnAxZlNDOUZYbndxb0FpVmhkWHpkRjRuUHM1ZE9QWkxjWEI0RnM5dXJYb2ZtY1NibExGbFhsaW1DOHFNNE5wSkZlWWUzWlJDdjdMLVRKaTgyeWpuWHhja1ljeWp5aWZjWG9ydkY3OFZWRUFaeTV1Z0RVVkdHSm92U21rVVd5eFJ2WE1JTnFFVDJEV0J2WFNoTlBQSGNoNHFLRW9xZDRzZw?oc=5",
+      "source": "國會動態・Yahoo新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "總統評估核電重啟 葉耀元列5重點：要求政府評估的是立法院",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MZDZYQ01OYkpwWDdULTdrS1dQWkpzakp2S0V0M3lsOFhIM0d3MTcyb3FKNTQyLWFpRnFRdVA3RWJVckM1SlFoNHA5ZTlMdjJvV0REY0RiU1BaYWxtY083NzJkem5vZHByU0HSAW9BVV95cUxNbENZR2lELUQ0OU05eVN5VUQ1VlhYNktya0NSYktTdDhyU1ZUdThkXzJycTVCS2xoM1Y2Q1FrWjVJZ2YyN3hkOXRGM2ZRNDBkMUdDNzRrYjZJY21kUWRab1pPYVM5N0pIWVlxR3B6NU0?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "旗幟收不起來！「台灣前進陣線」轟：拒絕危險核電重啟| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUZEVZM2ctWnBlbTZacHY0aVpFQnNxY3dxRU9TVnlYMXM0cV9tNEIyYlRoRzNCTm1pZWNYZ21oNVZBNlZxZldaTmR1VXdNYzBhU1EzSEstc19QQ2s?oc=5",
+      "source": "國會動態・Newtalk新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴總統評估重啟核電 國民黨團提6訴求：為錯誤能源政策道歉",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kdWZ2NDhiSEJHV0VhNTgwSWFWQkZMT0FYVzV5MktQVGpaOXpZVUNYZWNsTVhIT0FpSjRHcU5zMmJlUzRySlp5cGZpdTZUOWU4M3g3bUVhanh6QTNvRVZITUd5RFVZdl9pOXfSAW9BVV95cUxQUUpvOEtDLU1kSUVIQXJST1I4bWhQNXlLbjdsbldvS1JJTVNSaWZQcFZkVHY5ck5pc3dPZVZwSkg3M3NHSE0yRnpNajA5UlF2RlA2djFMSXk3Sk1JREwwYTBENk84SXZUbExNSTRHWU0?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "黃捷昔喊「支持核電就罷免」 藍委轟：何時罷免賴清德",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ta29NZGE0VnlIY2gxTHJaSlFyVVJqeHNDWGozcGc5akVFanp5TWh5Wi03bWFCc0xENUswT2lHN1hWUDg2Z2F2Z2k3aXNiYjJqLUx3?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德拋核能重啟議題 民進黨團重申三原則：重啟核電廠是錯誤解讀",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jSG5zSGhSX2F1bHkzNzVZN1A4ZkRYTnN6eWNCN0FoSWJjT0NwTWRlVHdiZWFjNXRkeG1iTTNjVzhSTGczMHFkM01rME1JS1hvWm0xNk5ITnIzMlk?oc=5",
+      "source": "國會動態・震傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T02:59:59.000Z",
+      "timestamp": 1774234799000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴總統「依法行政」估核二、核三重啟 詹順貴：把人民當笨蛋",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzOVczUGZKTC1nWk1ZREozdWZmLWx3TWx5UFFpWTJPS2VGQkFQTk9zY3VGTzBMbVc2WXVsTnFzWU01ZERVU09SRm9KaTBVeUpVTjJz0gFYQVVfeXFMTXo5RjV2TElYbW9BZ1RhQ1h3TThtdDYzb0VMNk04ZkZTRkpNUVFjZFE0bDg3ZEdBWDMzb0RXS1lLTHVtUXJ6alBvSFZqTUZTdW5DTjh2R29CSg?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-22T07:00:00.000Z",
+      "timestamp": 1774162800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "重啟核電背離非核初衷？卓榮泰提「2個不變」：核三2號機除役時就已達到 | 羅立邦 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtZjBNbzV6a2k4bU1zbFE1U0xPbUp1clpzQUpOQjlzV0lwWjVrY0g3WWY5QjN0b1J2cVUydnQ0N2tyZHBqWWU3dEVlU3FqZw?oc=5",
+      "source": "國會動態・Storm.mg",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-22T07:00:00.000Z",
+      "timestamp": 1774162800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "藍委昔修法重啟核電「遭提罷免」 黃國昌：賴清德打臉罷團",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CcXR6b01CVGc2RnVQMW8zMWlhR2RyVUZFNGJTSnNmNUtCWjlJYUZDb2Nvb0hXcWxKYnAzQVp3ejNpS1hpS0h4Yk9VUHhTb3hyX293?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-22T07:00:00.000Z",
+      "timestamp": 1774162800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德感謝《核管法》重啟核電 詹順貴怒：當人民笨蛋",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ySmhfNmp4dE1IejRqTklHUUo3YkhESS1CSjhCZEdUVzNqNkJ3Nzg5QmpvX3FCMElMbnl1clJxRHljU0hubmJyR2JrM01NeGViMXdn?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-22T07:00:00.000Z",
+      "timestamp": 1774162800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德：考量用電成長與減碳 啟動核電重啟程序",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92bXNxaWVNZ1Z3TFdsdFdpd1QtSDhncXE1YS1rR1J0NFlBOUpLVzJmSTV5OGJ2UF8yQVNRY0g0bnYzVk84ck9OdkR5THVjcjA?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-21T07:00:00.000Z",
+      "timestamp": 1774076400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德感謝立院通過《核管法》修法 粉專挖出「表決結果」：反對的都是綠委！ | 蕭宥宸 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jenhEb081RVlsdG1XTTRMX2lQd0RJS3pLYzlWZE5CaWFuVjFMRHhWcVhsUW9jeS1UZ3poU1VjeVQ4UXp1ak5oY2xaclpZdw?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-21T07:00:00.000Z",
+      "timestamp": 1774076400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "陳培瑜：重啟核電須由核安會「批改考卷」 不應過度緊張",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5McUtSWjRpSkNoRWJXdTB2V0IxNTlKV3VjRGxDdkU4MmJ0MVI3N0ozZ2c3SVpIZ0YtcjRyUFh4cjc1YVlxdFVmV2d3Mmw0N2hITkpJ0gFYQVVfeXFMTnhJUVBQblpuVzZNT2drTHZaMmpfek1mYV9KbWhFTWhiakxIdktORVpqSXVoZUhhbzRMSDRmX3VSQXlkS1UxSVNGR0JPVGhENkNERTFmZ2xMWg?oc=5",
+      "source": "國會動態・udn",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-21T07:00:00.000Z",
+      "timestamp": 1774076400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中東戰火波及電價？立法院聚焦核電廠再運轉 核安會：將嚴格審查",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEOXotWUlWd29yc2VpLVJSNElid1FsZmY4RGlfcWR2UmJLRVdZQUNXSXBxX3JCRUxIQUJvUUkzWk5OU00zbE9BSkFOX0V3ZlQyb25KSDV2NGF5dw?oc=5",
+      "source": "國會動態・信傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-18T07:00:00.000Z",
+      "timestamp": 1773817200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第5會期教育及文化委員會第2次全體委員會議",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPREFsVnZDeUNLZENHNmFzZDZtUUxzeDV1X0o3Q3lCZDJMdGFMV2NnaWgtYUZQT0NCMURMOUdmUUpaaUFRdVJlMXpjS3FXVWkyNHpwaFl1NFU0QUVuRjhzX1ZPRERkZzlHUE95b0NzdjRpRENlTnprNEw2R1ZOWURycU9iZHc0Zw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-13T07:00:00.000Z",
+      "timestamp": 1773385200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "若臺灣是一個「國家」，應當如何處 理「非核家園」及「核電延役」",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zM0NwYXFjbUx2dTFGUlBDcXpUOEhTUUp4Tm94QlYtMDlLcjExZ2wwYlRTTTV4NnpwQTU0cEhLV0lUbHZQa3RBRC1TWVJ5ZWpfY0FtaTRrV195MkFQU2FpUmNmTkNZMnQ4aVhaVTFuQ0M?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-15T18:07:09.000Z",
+      "timestamp": 1765822029000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、清華大學工程與系統科學系特聘教授葉宗洸書面資料： 57",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IcHZtRFhyWFBoakY1UWN2b3ZnNHZDc1dyNzJFRk0taUhieXZfRnZ2bU9pWFJ4S2xuRWVfNEh0VHpydmx3bkhQWEo1UTVpd0tiUnhYX3U1U3Q1R01sTU1Yc3NnU3hzbGFTdnRHTWcyZXo?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-15T18:06:28.000Z",
+      "timestamp": 1765821988000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核廢、核安、共識無解核災風險全民擔？ 環團反對核電廠再運轉",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUS1B2QTE2Qm1xQmVnc2V3VllGWGFZMnpTU19hZG9RWi1ldU1wOTlIQVJqQTltMlNFc3JTa0haSmMxRlJXWjdSRjBWMGJnMU12MVBUWXp5STZsMTVIc0cyQVE0Q3HSAWpBVV95cUxObjk4N2I4QmNSMmZ6NTFMQXhaYzJ5UjRmdzRkWmpqbnlBWFE4MFdObHJEaE5WcFVSeUE2Rk9IcW1JdFdFZWQ3MU1adk1ieEJtaTZ2NjV4S3ZnU1pfa1pDbUpyR213b0p5NWhR?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-11T08:00:00.000Z",
+      "timestamp": 1765440000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "核能安全委員會業務報告",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45WjF3emhwWUhqdlZYSFZlTVV4blBteVIyUG9KTnYzc2lwTHhfSDNWYlZiWnFhT2pEeFlIWm9xekpRb0dYWDFYMFJHN2t1cDktcEtBb2ZNU3F3SkZ6YlgxQ0pkcGVla1hZSVZn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-11T01:51:41.000Z",
+      "timestamp": 1765417901000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第3會期教育及文化委員會「 核子反 應器設施管制法部分條文修正草案」修法公聽會",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10Nlk4aFhicXdSY2RCaXFzRmw2UjdPbmVLSm9aYi1LbXV4M3NXSzNWMVk3SFNsdzhpLWRfbEI1QnZEd3BRalVWbnRVaVllVFpQeG1IdW1lTF9tVDdmbDcxeG04cExiMU1DeGtNYldYakw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-09T01:58:30.000Z",
+      "timestamp": 1765245510000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "議題研析 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOGhDcTNzMmNLWWU5eHhDWjJkSDVSSkJHRDJyTDlxUlVFM3ZnM1dwY0lSRlk3Rlg2NElyZmdPNG1iYzhsMldfN3B0cWRISEFXX04xTXV0UGRXaTVxZDQyUG1sb2tBQWZGaHJyOGVUelQzMHlzZzlsdG1YLVYwS2lST280X0hRVnBXWTJtb2R2MVhMc2li?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "議題研析 立法院全球資訊網",
+      "publishedAt": "2025-10-15T14:26:54.000Z",
+      "timestamp": 1760538414000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "核能安全委員會及所屬114 年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbVlieHNsblZ6Q2JCQ2JQZnctS2FwclhweFd3Y2JiZFNVMjYtdmJkZ1d2YjJnUFBpekZONG85WDAyNmlOUk9rV0xkNDM0Y2RZSWk2Z2hSOGsyb3ZfTTJPMmRfYl9RUENLRjNqTXJQV0tyQW9YcFFOekdVZDFmMWh6dGNXTzBwd1IyY002LW9uWWx6eWlH?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-12T22:42:28.000Z",
+      "timestamp": 1760308948000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "ESG每週必讀》核電重啟、綠電燒錢？還躺在立法院的「三大能源法案」爭議一次看",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBRd25RRzlJZEZpZGV2RTZSSWd6YjlBc3N2clNSN3BjN3Fmbmx3bG1fc0tkN2NhcFozTDY5YjlUOWtmSVd1NWR6NGpvd3I?oc=5",
+      "source": "國會動態・ESG遠見",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-08-08T07:00:00.000Z",
+      "timestamp": 1754636400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "怒轟黃國昌「政治投機」曾說核電危險又改口支持 小黨合體民團籲：反核三重啟",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HcExrTnFiTjhfVU9EYlhJOEkwMVNkcHIwbzh6ZFA0NGVnMTZYemRodEtRV18wRVB5NHZZSnllUW1zYWxrNnR4cXJLNUgzcWZUcERwVVlfdmVzR1U?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-29T07:00:00.000Z",
+      "timestamp": 1751180400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "伍麗華委員口頭質詢之答復說明",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGJlYWY4WlpMWHAxTzI5alhMbklDSnJJZmZtVUZTY1drYjd1SDRwVmtOeFJycE80ZHA2cVhybWtHU0c2QWxGVENLRHhGZFRCbVFRaFRfWUZLVjRUSEFmcW5oRkp6VEFHY3g1NjYzNGRLX1RfV2tnR1ZBbXhlVF8zQWdxZFlxZ3RzWl96RmVCcVc4QQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-27T10:09:50.000Z",
+      "timestamp": 1748340590000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《核管法》三讀通過 核電廠最長延役20年",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LdktLb0tZWnBILTkzcFFWUjJvc05yUXVJMXg0QXkydDJpQzJQdUNhbzJ5OFJEMFIzYk9VaHNMOUhiUS1qbUE?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-14T07:00:00.000Z",
+      "timestamp": 1747206000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核電延役引爭議 陳其邁轟草率立法：舉手是在「舉火大的」",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QMzQ4T0w0WXdrb2dhR3lDbDlXbklEZXV0QzJ2VDFyd3pxWnFiSEQxZ0s4WUtrMnNldFpYZHNKMklkU2g1bGR1WUlB?oc=5",
+      "source": "國會動態・聯合影音",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-14T07:00:00.000Z",
+      "timestamp": 1747206000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "核能安全委員會及所屬114 年度單位預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlJfdUVIT0N1ZWRJMWVzcWFYZXQ5bzhYTjhYbEM1RUlUc2t1VlJWSFVoWWRBelZoZG8wY0xMQ1ZPM0tXUWROd1dKWG1VRXl3QzAwd1QzdUE3d3J5Vk1LdFVaeTJNaWQ4N19HYnJjOUU1UFhRX0V5QUVRUmNYWFo0eW92QXRGZ0dBS3pBZHF3OWtfTzk2?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-13T20:26:45.000Z",
+      "timestamp": 1747168005000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《核管法》修法三讀 核電運轉年限最多再加20年、已停機核電可重啟",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1NUJpaTRzY1BRR0hBRmNmVWhVdTlhV2RaeHVtcXItZ0VCQTdsLTdUd3Fjb0FfNk03TzZpYUtvRWhLQTdOOUd6MFpRVkJOQQ?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-13T07:00:00.000Z",
+      "timestamp": 1747119600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《核管法》修法三讀 核電廠使用年限延長20年",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oeFBrS19oUEJwd1Q3bk1uTUZtbmh1MUVqNEp4YXpXaWNkbFF3WEZKSDVjNWpVeW54NkhvVHc1bTlfNHE0OVdfYWtSTFA5TnRVNnE5dFoxcw?oc=5",
+      "source": "國會動態・台視新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-13T07:00:00.000Z",
+      "timestamp": 1747119600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院三讀修正《核管法》 核電廠運轉年限「最多再加20年」",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FYVIwMDN1TmpVWHlNWGxvd3p0VkktWVpJRldDOUdCd3ZUMkJCMFQ3cVI0NmFzU1JXMVR4RDFaN0RsQXRHQWlmUHpHbTRQWVhDekJfR05XMUJmMXM?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-13T07:00:00.000Z",
+      "timestamp": 1747119600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《核管法》三讀通過！核電廠延役最長20年",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hN1JoRjI1bmowS09GeHR3NThnSEpHc0FyWmNjTVFlVTdsVDZzTkx6SXZ2THB2QUt6UjdhT2oxdld6aHd3NXY0OU92UjJpRl9QVE9IUUthVWJyUWUzNWFreDBvaURDNVQ5UVN30gFwQVVfeXFMTm1xY3NwQm1NZ3J3VjJDUF80LXhxZEYzLThnYzJLMkxpRm1NUjBDc0cxQS1vTTBlSFJsTHNKM2JLUlZzaGFDcHNlQV9kMXkzaDl5YlF3OEplcWtSRWhVNGJBQV95Ujk4d3BsVjF2TDN6aA?oc=5",
+      "source": "國會動態・好房網News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-13T07:00:00.000Z",
+      "timestamp": 1747119600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "九、將進入除役階段之核電廠用人費用列於「其他營業成本」項下，允宜審酌核後端基金設置目的，滾動檢討並妥適揭露經費分攤方式，俾合理表達營運實況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcENUY2VkTENRcHJBVGtyYmd1ZWlUMkNqTWMwNEtEYVluclByYm9HbE5UMGV3REptbGtaSXQ3a21zaDVuejBnbXlzcXhYWi1ZNmg3UVNkQl9JcWpjWktuUGNYb1ZtTWxNTHMyMk1jbk4?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:39:33.000Z",
+      "timestamp": 1746905973000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -林佳龍：啟動調閱追查採購弊案",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96Tms0cHotMVREaGRkS2JIRkdZYWdIcHBzOU96d1FuQU11VlJPQU9GLWo4NlJLN0E1NTFyOTUzU3dMZGF2NERfRHRjSUJ6bHBnb3M3cFNBel9hMW1hQjZDQmJKYmFkeWhKVFgzcVBjQkE0RWJr?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-16T14:25:32.000Z",
+      "timestamp": 1744813532000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -藍批小英讓核四成為全球最貴蚊子館",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtTDB5VGVSOUhJbHdwUGloZURmcVdNRmRzS1JFZGVkektLLUNPUmpSZlVtLTJ4QXREcmJUSnJ1b3h0NHhSZ1pFcXYxbm5NY1RmdjV3YmRZTG9CdEJBSm9BYy1rR3h2Vlc4UnlLamxCcEJoZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-15T19:04:46.000Z",
+      "timestamp": 1744743886000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -對3座核電廠陸域及海域的地質、耐震與結構做全面評估",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RM0ZCM1VYbktyYmtWb25XY0VORDl6MDNuS2tFcnB6NDRSYlVzcFlFMjI4Y1A0RVpKd292UU02Z3pxbHVUWVVMVmwzdW9Ya3VIR2RieWQ5RTJ4VHcyaXRqSzVNRk9vZDRCUW5QOUs4cURZdmNp?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-27T13:26:42.000Z",
+      "timestamp": 1743082002000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -核四廠一號機組反應爐基座涉偷工減料之質詢稿",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1senZtTV9lYjhxWG83MVZqenFiVzk0TEZoa1ZLam5BZHFHeFFqZzdYV01mR2thZnR0R0liZGNnVDZFWGFVUDVRajR6czJkbEpkXzVKQmI5RDg4ZWpITWNjY1I1RjluOEJDc002a3Fqcm01dw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-25T22:36:26.000Z",
+      "timestamp": 1742942186000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -日本核工學者提建言蔡春鴻不信",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWdzZoVmkzeVMwS09WMl9CeW5vNl96d3JUczd3N2xGa1FiVk51X2VDcVNxWTVNWk9zVG9Hd3VnOVllRy00ZXJwUXZCNFRDbGpFdU9BUUM0SkV3c3o5TE1uNkVfYWc0bzMyOUpYMHpEc0l0dw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-25T21:24:35.000Z",
+      "timestamp": 1742937875000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    }
+  ]
+}

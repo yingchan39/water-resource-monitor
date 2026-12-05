@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-12-05T21:52:18.882Z",
+  "govFile": "./data/gov.json",
+  "presets": {
+    "水資源": {
+      "slug": "default",
+      "mode": "or",
+      "newsFile": "./data/news-default.json",
+      "lyFile": "./data/ly-default.json",
+      "newsCount": 103,
+      "lyCount": 165
+    },
+    "水資源+水庫": {
+      "slug": "reservoir",
+      "mode": "or",
+      "newsFile": "./data/news-reservoir.json",
+      "lyFile": "./data/ly-reservoir.json",
+      "newsCount": 221,
+      "lyCount": 184
+    },
+    "水資源+再生水": {
+      "slug": "recycled",
+      "mode": "or",
+      "newsFile": "./data/news-recycled.json",
+      "lyFile": "./data/ly-recycled.json",
+      "newsCount": 216,
+      "lyCount": 154
+    },
+    "水資源+海水淡化": {
+      "slug": "desalination",
+      "mode": "or",
+      "newsFile": "./data/news-desalination.json",
+      "lyFile": "./data/ly-desalination.json",
+      "newsCount": 215,
+      "lyCount": 132
+    },
+    "水資源+地熱+半導體": {
+      "slug": "conch-combo",
+      "mode": "or",
+      "newsFile": "./data/news-conch-combo.json",
+      "lyFile": "./data/ly-conch-combo.json",
+      "newsCount": 311,
+      "lyCount": 147
+    },
+    "地熱": {
+      "slug": "geothermal-single",
+      "mode": "or",
+      "newsFile": "./data/news-geothermal-single.json",
+      "lyFile": "./data/ly-geothermal-single.json",
+      "newsCount": 94,
+      "lyCount": 146
+    },
+    "核電": {
+      "slug": "nuclear-single",
+      "mode": "or",
+      "newsFile": "./data/news-nuclear-single.json",
+      "lyFile": "./data/ly-nuclear-single.json",
+      "newsCount": 98,
+      "lyCount": 148
+    },
+    "半導體": {
+      "slug": "semi-single",
+      "mode": "or",
+      "newsFile": "./data/news-semi-single.json",
+      "lyFile": "./data/ly-semi-single.json",
+      "newsCount": 103,
+      "lyCount": 164
+    },
+    "AI": {
+      "slug": "ai-single",
+      "mode": "or",
+      "newsFile": "./data/news-ai-single.json",
+      "lyFile": "./data/ly-ai-single.json",
+      "newsCount": 118,
+      "lyCount": 126
+    },
+    "科學園區": {
+      "slug": "park-single",
+      "mode": "or",
+      "newsFile": "./data/news-park-single.json",
+      "lyFile": "./data/ly-park-single.json",
+      "newsCount": 95,
+      "lyCount": 136
+    },
+    "關稅": {
+      "slug": "tariff-single",
+      "mode": "or",
+      "newsFile": "./data/news-tariff-single.json",
+      "lyFile": "./data/ly-tariff-single.json",
+      "newsCount": 104,
+      "lyCount": 182
+    }
+  },
+  "govMatchedCount": 170,
+  "govTotalCount": 438
+}

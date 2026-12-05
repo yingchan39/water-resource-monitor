@@ -1,0 +1,982 @@
+{
+  "keyword": "半導體",
+  "keywords": [
+    "半導體"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-05T21:52:25.956Z",
+  "total": 103,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 100
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 12
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "自由共和國》劉佩真／算力時代的台灣新巔峰 解構今年半導體產業突破9兆元的超級循環",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yTWc4VUdMMVFUa3J3UE5ER3dFUXNKWmEyNFNYSUFYeWw2bE5Ha0dhQzlRX3d6T0NSMEFDa1p4WS10eE1kM2IxUkZ5OExhbkRCYWtGSHlndG3SAV5BVV95cUxQQkM3WUIxbElMUlBUOExkb3Njd1lXTV9jMi00eUJrZ1VOeE43eGwtSUpGNWUxdF9udV91eFBjbXk4YVZhZnB6RmdlOVpqa3YwbExLYnRZUkN5bVV5UnB3?oc=5",
+      "source": "自由評論網",
+      "sourceUrl": "https://talk.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T21:30:00.000Z",
+      "timestamp": 1796506200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "不只半導體！成大與捷克馬薩里克大學佈局新科技- 生活新聞",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS29MY1dvQWRXcEhhZ3VVbTVwdVFMeVBERjRPU3E2dVN2MnVUOTBrVE14bUpHRk5aVTljeXp0ZmFabTloclo4ZFZiVEhOUWFJZUlhUkRXR1JDS1Vpa0Z5OW02V2JRLUMtTUREMDd2alRaUDZGNWJxTUZWcTZmM1hVemw4ZHZLZWdkcjBJUjhIdw?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T16:05:00.000Z",
+      "timestamp": 1796486700000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "不只半導體！成大與捷克馬薩里克大學佈局新科技",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QMGZlcUE5Qklobkw0NWcwSmVTTjNJanhDNWhSRGtTbTBlZlZWM3ZZY2ZTb3l2MzBKMEg0VXB2ZUpDdlZYRXpPVXczN0g3U2dCNHc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T16:05:00.000Z",
+      "timestamp": 1796486700000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "【即時新聞】美光(MU)獲高盛調升至買進目標價上看1100美元，華爾街最新個股評級出爐",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGY3ktTGdfYjU5VHFELU5IdGhkcFJmai15dE5pM1hiNkpfX2QxWDJ6Z2lzTEZKWGROTUR4NE8zWXQ2SVJ3NUQwdXpNQ24zTW1mTk1WZzFPblc?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T15:51:49.000Z",
+      "timestamp": 1796485909000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台積電亞利桑那廠僅佔產量10％ 美半導體供應仍依賴台灣",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScGZRZ3diY2VQajdqTDBnUUVlYTQ0ZWtQU21vMlZsbUhMZklZSTR2dFd6NmF3ZjVfUGpHUGRkeW9GUDlNTll5emJhMF8zNGRVc01yZnJZRlFGUmJ2eEVn0gFkQVVfeXFMTzJNX1o2WTlmT1hHNWs0QmtRaWF1ZGplVld2NnVhNWZHVVpfT3VIQ09QcHdOZENfaFNLNXIxVVdBLW41eHh2SmMwbnI0WDNYaEpGdVJZU0FBSTkwaEFYX0thOGpnUA?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "自由財經台積電鳳凰城擴廠 漸形成半導體產業聚落 公視新聞台積電首度完整揭露南北雙園區 2,650億美元再造美國半導體大聚落 DIGITIMES",
+      "publishedAt": "2026-12-05T14:26:06.000Z",
+      "timestamp": 1796480766000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "中國「十五五」控量、南韓大砍249萬噸產能！全球石化迎百年大洗牌 台塑四寶「棄塑轉電」搶攻AI半導體材料",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXRkR2NXNPTHY3MjYtR0RTMW8wY01xd1V4REJfSWxFWjFjemlXRjhNVmlDcXFoRXpFdmxWMHB1NkwyX0MxZkUw?oc=5",
+      "source": "台灣新聞雲",
+      "sourceUrl": "https://886.news",
+      "summary": "",
+      "publishedAt": "2026-12-05T13:01:04.000Z",
+      "timestamp": 1796475664000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "全球半導體製造設備銷售額大增45%，中國依賴度降至34.7%",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zeklkS2JMZFdLM1ZYaURocGQ5X3FORDU2RnBVWVpINFZMNHp1QmhmRDY3YkpHemxtQndROUs5RVJBOXhZZTExNmxPU0ZsTXFxYmRFeHZKWmRBTUVvUC1JblhhLWtYX1JsbkktRUNtR0xla0FUR2hBZlln?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T11:55:00.000Z",
+      "timestamp": 1796471700000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "安利股份：應用於半導體領域的複合新材料已實現少量量產",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRDUtTllfR3FQVFVQU2M1MU9hMWdMZ1NvdTJNSUxkSWZxWHhZZUV6TWloMTNqWm4yX19ha2J3VTNRNFRFeTRKUFB2UlJyVmZiaTBoZ1UzNUgzb2lxYjREMUFMV0xHcExqZFE?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T11:25:33.000Z",
+      "timestamp": 1796469933000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台積電鳳凰城擴廠 漸形成半導體產業聚落",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNOUs0ZllDTTA1cVR0c2wwdnlCeHBLREZvbUFiRV85aW5hS28ySExRSWJWRDlSRmJRVzg1M2hQLUtJRHFMdDVtQVNIamNRV015aEhhZ2s4N2RuMDd0bVRKakFWQVdpOHVTOURQR1ZYd193UUM3Q0dPQVVyNi1qcE4tTG55cjU1ZTE3WlVrNXEzQ3JvOVd0ZVRZVVFiTzZXcnctQ2VHczg1blhGOVoyUDFFcTdYZDRuWVRCWmNLTkVudm94clA4ZlZvbGlxMVdVQmlpQk1XQ0Jmc3gyNnhFMVZvR2c2aFdlbFBaSmxIbC1hYlNfQ2tHanNlVHM2cmtHZFJ4cFdRaWNoSEVCUGJXaWd3UEVBeXFiRlpfcDVhMjhaaWd1LUt3dXJ3RkdGR3o?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T10:54:42.000Z",
+      "timestamp": 1796468082000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "11月營收3.19億連4月創高！「高階半導體檢測設備廠」自研AI系統助攻 在手訂單明朗Q4看俏",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGZzROOXFXRXNhRUc4c1l4cFV0cVh5cVp6QzItMHVCTkpjekZRVmhBU2pNMFN1TUFUZ1pYTDJScFVZTTFxZWM5WlVKaw?oc=5",
+      "source": "FTNN新聞",
+      "sourceUrl": "https://www.ftnn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T10:45:00.000Z",
+      "timestamp": 1796467500000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "土耳其砸 300 億美元推高科技補貼 搶攻半導體與 AI 供應鏈",
+      "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxOVDJ4QXR2UlZWYzU3djNWM3I0aFV2aUdkQzFoWjhkcC1JSWhkZWY3V1hFME81dV8yaE96M2VRTmZMWk5VTVQ0WnNJY0NYREpHYkdZNl9qSFByRGVyRVFMa1AzaWRuenBvc2hmVTlYeDZWQ2dHWWJHZmRZdW9vSjYyS2tkSklOdGdGd05LMGdTUEEtd1prXzVsV3lCMTlpUmNZNlpMNU42eTdUdU5Sd2lxQk5HSEtJM09kNURMeWlGYU5hYkxFMlhHanpaNWtwWVRmY3AyNTRqYVZ6WjBJZmE1MjVMc2pxVXBCa05ZVlpSZTRqTnJSblN6aEF2NUZ0ems4TjdDamMySXcxVDN3bVA4Ukc5bGFUUUp2Zm4tdFBYUjJKMmd2LVUzMXpZMkR3S3lTbXFTQWJ5MWlkYzZHa2xZaVl4c3BJdGpZQklCUTZEWWRFOXpYNVJCZTZyM1FoTzZtSUstTGtMZ0NFN1piLXVydGotRG1Kd0J0blZnWVJmQnF5NGdVSVY5THFLREEwMTBvNGV3?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T10:30:40.000Z",
+      "timestamp": 1796466640000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "《半導體》華邦電營收 連12月創新高",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGY1Skd5bVNqUW1YTEJuMmhvQVY2eDBKenlqSFhsUVBmS0xLNG9qYzZkb2thWjU5ZGNGLTR6TC1uU3FKZkM3dHZxQ1hmblNob2preFZ1U2RMX2cwd3NPekVGazllZHpZTjNZR0pSdjhNeEVnSjhRMG1SdkdsWUcyWG9YdW9sQ2NZ?oc=5",
+      "source": "富聯網",
+      "sourceUrl": "https://ww2.money-link.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T09:04:00.000Z",
+      "timestamp": 1796461440000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "《半導體》聯電前11月營收 超車去年全年",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWNRLTZqbFpmQndnS08yVjZ0Z0h2T0k1ckdnQTFKcUNCbko5VTB0S1kxVmpubkVxRzJ0Z0hzdmstaElucVVjYkppR2RnSUxNTVpESC1WcHRsanF3MG1HSW1KWVFIQlZnNEJTYl9XS0xnZWpSOEdlMjlJc0VSckx0TkxRYmowSTZU?oc=5",
+      "source": "富聯網",
+      "sourceUrl": "https://ww2.money-link.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:57:00.000Z",
+      "timestamp": 1796461020000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "《業績-半導體》新唐11月營收為33.02億元，年增44.00%",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHY2X1lOWk16ek5DcGdid1AxRUdSQ2hPUXduU2xRMVVTcW5HTVdhRC1KelNFenJmQ2tlZFFxeVZIZ3VyeURPTDJoZloxaVZhMVoxLWtveUUxb241b2FWNEIzM2M0UDZod0FKX0ZOVHB1SktqZ2RHeHhtdGtETEdBNjZCaElwMWhH?oc=5",
+      "source": "富聯網",
+      "sourceUrl": "https://ww2.money-link.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:57:00.000Z",
+      "timestamp": 1796461020000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "為了1美元走進半導體產業！張忠謀獲港科大榮譽博士，親揭改變一生命運的三件事",
+      "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOaHBZRF9fclZidGZBSGhNZFYtSWVXcHl5dG5YWndvazBUamlPcnhGT0poQnVqdjU4dDRfeUxFaWpzWGFFRzV6ajAwTGFCa3gwU1UyanNFZUxza09qV3U4RnVYZno4aFdLZ0Z5alRIYWdBeWRmZFlpRHZTV1ZWQ2hCMXN1OTk1YVprdDEzX1hNcVlCbEVRQjU2dEpZYmdHX2lBQU5pQ0JlYlVoSDlyLUVQTHFKWTRXeG1IdWphZHM1NC1DTGpnQ1pKNUh6eUpkYUNKVGJYR2lVZFY2aUsweVNaSF9BdDVIUFl0eXBGcUk5Q0l1a3Z3WTRQOEtVQW51eHdOQXRCR3BuT1FKSkJLbTdNeXBWRkJ0bENheFBUTjRTUUsyM21TSTdYZ3dTVWhUTG1SbnkyRVM2R3RXckM0RlFacWozS05OcC01MEw4WFRDSHhySk5CeXVRT1gxXzU0MU13ZkJ1bDAzcHBlX3hIbGU5ekMyUUY5OHYzUzNkLUNNcWE1aGR3QUUtc1JMeEN0QWlUaVoxaFdLTzlLNkVIRURJaXk2cWNrVjI1WnppZGVKcFZYWF8wYTNEbUlaTzBkd3dfdXRBb2FSRWRfNkwzYlBsenJxS0kzLVFHSUMxS2JZZ2pSNXJS?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:46:22.000Z",
+      "timestamp": 1796460382000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "AMD 超微半導體- 美股跌聲再起、AI概念股遭遇滑鐵盧OpenAI營收失準與Nvidia聽證撼動市場- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1alM2TzdIZHkyeUItb05XUndHWmVsZ3gzd3hZT3ZacDhnS3FkQk9zbnNaMGotM3E2LUh6bE5RVEZZclFoM3diVDFqa0NNSGxaeC00THJYZ0M?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:34:37.000Z",
+      "timestamp": 1796459677000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "太陽控股半導體封裝材料技術突破，成功形成線寬500奈米配線",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oU2dOUjRua05pQ0VkeVJhTU1meUxxTnFaZ1NNeDlFVXVyV0lTOXZDR2lzMXA1VVV0V1hheWNEWmNDRURhWHR1WUJHQ2N1VVVlT3Njd20xLXhrd3Y2ZVVRRkxiM1k3YnNNQ0tZb1NhQWF0aklaVjlSNDZB?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T08:25:00.000Z",
+      "timestamp": 1796459100000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "【即時新聞】AI概念股TTM Technologies(TTMI)重挫逾10%，科技股拋售潮波及半導體同業！",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZWs3TTR6ZTc5TVZlZGY4RTZoUlJPQmtaNXBVTVNRbGtzVC05TjBIbVZfWnUtRV9sY2U3MmxHX3NQMkJGUzRmTVU2OTN3VDJqWTlRdW9QNFZBd05MZ2NNVnhFQkh5NUJGbkQ3RXN5dFJDcjBHMXluVnMzV3pUcHB5RHFrTmg2RXJYd2R0QkkwbTA?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T07:59:34.000Z",
+      "timestamp": 1796457574000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "為了1美元走進半導體產業！張忠謀獲港科大榮譽博士，親揭改變一生命運的三件事| 張瀞文 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Vak5JSUNldFpueTdpTm5uM2d3TFQ2ZUo4STFZZ2ZfVlVKRFQ3QkdZREpUVFhUWlFaaXc4RVVZRFdMRXkzbENZeEk4Wl91UQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2026-12-05T06:46:00.000Z",
+      "timestamp": 1796453160000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "磐儀(3594)熱成像系統接獲半導體廠訂單 用於廠區工安監測",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83OHpaZEMwZ3VFQkw3TDJObVYwRmJLUGE3amtOcVNQX1RHaVgtRjMxSE02bnNtcjlJalVNLTcwWTBnU3VZMmozbURBQWowVzA4QzZjb1Rn?oc=5",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "https://uanalyze.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T04:04:00.000Z",
+      "timestamp": 1796443440000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "2330 台積電 - 它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？ - 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WOU1VWU5XVkVha0g2R1JnR0lORkVTeHg4c0EwdHJsQXhBYnJScUhPSXNJcFd6aC1lZWZjVFNITGhLZDBJSllQenFVdXFVc1NLTHJqMEV4UG0?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:54:16.000Z",
+      "timestamp": 1796442856000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台積電亞利桑那州廠區空拍直擊！2650億美元打造美國半導體製造重鎮",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZkZjbm43dVlDMW02Wkd2OWJ3MW02Z0VWV3lfV3Jsc1RONW44d19oMERyLW1DeVRDMnkyZFRZMXBTajEzLXlPMVFWTklXdUhVenBWYlRIb3JBTUhQRm1Z0gFkQVVfeXFMTzhqVjA4UC1SeFR3NUl5aVlrendvSXpxa2Q1U3F4OGJtemplT1JhTi1SZ3dYV004OUF1QzdSTWhLUXROUzdQVFJxcG5kaGNTM19oR2xZUlpXQ3JCQi0yMml5WVR5Sg?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:50:22.000Z",
+      "timestamp": 1796442622000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "韓國國會通過電動車生產稅額抵減 串聯半導體防堵供應鏈風險",
+      "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNeVRQZENoTFRXOWtYSXRROEtUSllDT3YzZ3NoVURxd0hyOW9QZXh2ZEQyUnM3MHNlZFJyb3hzb2U0bzdUUTBEdVFRd2hMeVFjbkE1MFVEWnJlUzlQRm5aTEtoUS16cjFvSHBnUXdBc1REOEJZbDM2S09QMU04ZHVyRzFISHNUNENrRVNmaEVSUGs0OGZrS09OcUJtZDFoLTF2RHd2WVYzWGY3R1lMM0tKV1Ewd0cyZUN2ZHpVQUVxVkxGc2VUS0xmd2pDZGpuWmluaHBOVXU0VWExSEVENEYzRGdBbWJpWU9sMDc4VVFQT2E0RmxhYmJDZWxsTU5lNWxQeFlndkxlcE9jVS1XRGcya1pPOW01T0lITGxTRy01UWVvUjAtSDlXUVFTU3VhVjFUc2luQ2YwSnNsRld5OUF1b3FqQ2FtV2V6Qmwzd25UZWV4SzMxLWRYWmxXVWtjVi11VV95b3F2dXFQaG1HS0JKaGZndmpwWS1rSEhySTNHZlJsc05BMndfbHVmcHlndTFPWENCU1ZVVFNILVFXdTdwWDkxLU9SRFY3MFB0d0FNb2Eyak1uQVFObw?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:27:07.000Z",
+      "timestamp": 1796441227000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "強新(5013)半導體潔淨管產能滿載增購設備拚明年上半年驗收| 優分析",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BcHRqLVQ0TG54T3k2ejE1V1hJN2FTQll0QTVrTGNCeC1KN1RlWl9md3FpRGZRaGtzZGlsdV9MRnFvRzExX3hZcXlSczdDTFJVX2J2X1Vn?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:22:41.000Z",
+      "timestamp": 1796440961000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美國就業市場降溫推動降息預期 半導體設備與電源晶片廠成焦點",
+      "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPVjNVU3lnZWZoNWJGd0ZQVkxUSWQtUXhsN0I3c1FfbzNwWE5pN2p0ZS1IU3F6TWd5NlNTVVNGc0xGRUNWUHdySHpqTTBFUDBYZE4wSXRndEp5OV9wS2JHT0JNWlZwQy05T0dtbEVCWU1VdUZNR1dFNFBVWjFTQkRmLVV2UUZfaFJHWjg0R0VCakRycTJET1BrOFZ4dkZIMHhRaTNMQmZhN2xrMW01Vzh4dk9pNE9ZZTNJMnlyTjhUZzlEVWoxRkVCb0trVTBVR2NueDhzbW43N1otREpqeHJVbnRrUEdjNlpMOGlPdHpVanZyeWxRRmhHZWIzX3BCZ1J4ejJ5Rm5TSjhtbnpMZ2FzQ1hhcmVjN0J1em5RV2tJWGpqS21qczc0RUlJOVNxb2t0cklPRk9PWVhRd1dSUXFwY2tzTzhSRl9ETUNVbUMydGtWRXVhUlVoZnFoYWxISjE5S3UzOXVwNGxsQzV2dHFPZ1lMQllfbkZqTXhOelRTZ3d2OTE1b3dEVUYyRi16dUVHak4ycC1xUHNZSHhLbHdVMzlmQWoxYkJ5VXp0cE5XeGRSN00?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:16:35.000Z",
+      "timestamp": 1796440595000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "強新(5013)半導體潔淨管產能滿載增購設備拚明年上半年驗收",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qMlRRYllkTmhLaGNfQ3FUTXdETkR0emhRSHlKeHotbEV5Z2h5YW5EazE5VDNWZVBHdUxGUThWTnUtOENZTXpYS25wYnQ4cVE?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T03:00:11.000Z",
+      "timestamp": 1796439611000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "速食業轉戰半導體台積電美廠員工買下人生第一間房！大批退伍軍人也加入| 財經焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PRlIwZVRRZlZhVDk4NjUtQkx1dlJpZEUxZy1CMXoyN0J6X2pvcWFpS3R6WGQwbFVsaWpLYWVNLWxraFVXLUJ3RUJqU0NUSGRneGJ2Q1owTndzWFZo?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2026-12-05T02:39:07.000Z",
+      "timestamp": 1796438347000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejFFbzQ5YTZ6a0JYczVCMDZ6R2stX2x4M2xKR2luZ3hJRmVpQ3ZpY2VrV2RZZk9WMnRhQnpHZUljaFk5WnpoUnNmYUthVGUyS2xPRXp0VENpLWNNcklKazBiYkpMeEtTaWFUZ3ZSQ2RsSC01X0lfQVZJRXVNRS15SktxMVRqeU1NenBMT216TFlFdG40S3YzMw?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://finance.technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T02:01:17.000Z",
+      "timestamp": 1796436077000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "黃仁勳回鍋執行長背後，對中半導體外流疑雲未散，美國會加速立法收緊管制",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UdmpPOGdmeE5rNjZoc0R2bG91YmhJRldaRTlKQkZoU2R3b3NZUTBXYW10MTdiYi1nTll3MTdkcUFQUHMwU2tkZzBiS291bnE5OXJSSWkwRll4eVNWNDRLanBnTUR0b2w0Ujl5elZGYi1MaFNYLU9VZFlR?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T01:25:00.000Z",
+      "timestamp": 1796433900000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "從「底片霸主」變身台積電關鍵盟友！富士軟片砸 50 億重押台灣，劍指全球半導體材料龍頭",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUktIRXdOMnpobFFFNXU3TEVyWHdhTFNZTWMtdV9uV3Z1aHQ1bG5DMEgyMV9HVkVxUkFpLU5vR0lOMnh0LWlpTlF6OHZTZ3hibzI5T0hUb1ZtQmM1dFFLM3dKT3lLd21VczVHTGp4R090d1drczhxRnBweVRhLWtfOV9uQzNtVVJBTmE4REpjTzE?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T01:01:09.000Z",
+      "timestamp": 1796432469000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "SpaceX百萬衛星商機有多大？半導體、PCB、光通訊...一顆衛星藏五大機會- 證券",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NVnZyZ0NzUWRHMzNHaE1Gb0tmZnluMUdaMVNIWEt2TjlSZmVIS2d0dy1UVXZmbm4ySDc5dWdLLWU0bkR4ZWxrMVBzM2lxYWlzdDhxNGlFMkVKZlpMbWdv?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T23:58:00.000Z",
+      "timestamp": 1796428680000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "【美股盤勢】輝達延交10-Q急跌，半導體卻逆勢大反攻（2026.12.05）",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYm1fRXJ5T0xBRjdSU2h1NndFeXZxV1NQbERRdlhVNUJ3bHlRSDl1TEtfbUhQS1pDM1V1U0c2dDZQNV80RURlRFlkSm5zQnFsd2dFR0pXRnlDcEtadl9qMDdHU2hRMmdwMzV6T1UyMzlRdEhiSE4tOTJxc2twTjhkNURTMWVBUWp5SG5iSmJn?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T23:04:32.000Z",
+      "timestamp": 1796425472000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "超84億！千億半導體龍頭，擬重要收購| A股",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ITGRYbmFTWi14by1CeXlhdDFnMTlvNUZPakJsNTFvNlJObFJ2dVg4QW42SExCUFNVZld4S0J5bjAwOHh1bW9VOA?oc=5",
+      "source": "鉅亨號",
+      "sourceUrl": "https://hao.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T22:44:39.000Z",
+      "timestamp": 1796424279000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "任正非接受《紐約時報》專訪：中國半導體終將超越美國！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtUWV6MWllc05xN1g0b1VSWFh1LUdQQXk4dGd4dngzQTJucHhHU25CTklEVEdFVGtOVkxnU3d6dnpSdzA5bUhIUQ?oc=5",
+      "source": "鉅亨號",
+      "sourceUrl": "https://hao.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T22:44:39.000Z",
+      "timestamp": 1796424279000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "半導體赴美投資享2.5倍豁免 經部力爭晶片鏈豁免美關稅",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YOTE0aV9xSHctOW9SWHRzYVZIbzdhZlVrV2VYTlhObFp0dmUtRnN5dG55WHlaa29pUm9GOGk0cXkySHlXSHItTEpxSEFKZld40gFWQVVfeXFMTjV3SmNVUk5PN0picENnTnozZklLdHlEQTVKWjh0dnVhcmtiRGxpQktqR0R3cWprYmlyNmxXeHM1clo2WUJKYmw2OU1VWFB6M01keGF4aHc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T18:33:20.000Z",
+      "timestamp": 1796409200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "川普點名台積電可能加碼德州，亞利桑那動土典禮強調半導體回流美國",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CRGZTdERGSjQ2WWlPZk9BLTVJdHlfTHh2QUJ1ZFZQLWtHd1NHVDU1cXFiOFhuQ0FkQU94LWx6a1ZXMGEtSWJxSENla2RxTjVwdG0wZ1pzWXNHUERXby1ZZzZaaWR6b3JBVnB4LXkxa3hPT29CSkxQNGZR?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T16:25:00.000Z",
+      "timestamp": 1796401500000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "高盛長期追蹤 15 檔半導體業 喊買六台廠",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sbGdkUUxuMnhmNDR2M1hwZU1iN0VYU2JYNzVnQTBpZEMtSG5nSHNtY1lTZGNOdjVYN0F0OWtNa1B3Z0dmQ1lhTHBpSU9BVzQ4REtfOEthdTNjd9IBX0FVX3lxTFBWOHRrcVM2NE1jek9keHEtamI0SjRjaWpkc29Jb1cwd0dFZ0NLX0RkcDgyTDdxWHhCOFo0YmJ1OHRZcHgydEpwWkk1V2V5TVhBQWpZVDYtbURkTm83aDdR?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T16:06:35.000Z",
+      "timestamp": 1796400395000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "盤中速報 - 超微半導體(AMD-US)大跌5.41%，報463.89美元",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JeVdmSHBmaW1VcExwUlRBU1o1SmwyMzB5X19lS1ViUFVsMnNJc2NZeU14cXJoSlU3dTZ5Y0taQll4R2ZLOGRBaV9IaFNRQWJjbzAyY1Q0UFp2Q1I5UWZXbDBDaXc?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T14:45:10.000Z",
+      "timestamp": 1796395510000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美中博弈下風險控管——馬國半導體的雙軌避險模式",
+      "link": "https://www.mirrormedia.mg/external/dailycolumn_101510",
+      "source": "鏡週刊",
+      "sourceUrl": "",
+      "summary": "從整體來看，馬來西亞在半導體領域的避險做法說明，在經濟高度安全化的時代，中小國家的「戰略自主」不是固定的口號，而是一個在主權原則、經濟發展和大國合規要求之間不斷談判、調整制度的動態過程。雙軌避險模式能否在新的國際經貿秩序下長期運作，仍需要時間和後續談判結果來驗證。",
+      "publishedAt": "2026-12-04T14:30:00.000Z",
+      "timestamp": 1796394600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "黃偉哲感謝TEL札根台南 打造南台灣半導體產業聚落 強調投資服務不中斷",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZFBRV2VlS29tWG45WXJvanFZeHBkWDhyU3FsSXEzSFFqbUo1Q29CNkN2RVNzeFFWQy1jU3dad2tCX01jMko3RjM1TG0ybWtvcHfSAVJBVV95cUxQSmRQUVdlZUtvbVhuOVlyb2pxWXhwZFg4clNxbElxM0hRam1KNUNvQjZDdkVTc3hRVkMtY1N3WndrQl9NYzJKN0YzNUxtMm1rb3B3?oc=5",
+      "source": "今傳媒 JNEWS",
+      "sourceUrl": "https://focusnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T12:27:01.000Z",
+      "timestamp": 1796387221000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "蕭副總統：台灣不只有半導體盼觀光展現軟實力| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03RWhOc3JsU0ZpQ2hYNDFiZVhORk82LVVFWmpnWHlrYy1vN0JZZzNOekVKMF9BUnhObkhvd1VWd1FLTGtEaGZXNlByWFZVUURUcHpOQTBPejE0WldSa2g4?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T11:26:00.000Z",
+      "timestamp": 1796383560000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "越南半導體展聚焦兩大痛點 外商緊盯綠電與物流基建",
+      "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOSllHTmNZWDZGYV9KdzRkUHpSMTltVk9jejlheEZ6N05TM3RuMHE4NUtUa1owRVNFa3VxVW1jbnY0UUYyV3VvY3MySTNwTEx1WG9Wcno1Vnpmek9icTJueEZsVWVSaFZFTm81ZW9RSG9UV2w4blc5QmU3dWhuNkViVVRzTjVoRi1fT29WalBKUGYwdXd3SzVYd2lBQzd3OFFDRU9yWGxwTzI4V3ZmRzRPejB1VVNxZElCRjRkeThrUEdJR19wZDhXWmJjbFBuSzJISlZRZUZIMjd2MFBDRUV5NUdIQmpoMzk2RS1DM0NDdW9Ld1NVUjdZbjJVVEM4M3RnZ01JWWVtYWoyMGFETG85aHQ3QnN1elE0eVRtdkl3RnlMZ3dZUzUyQ011LUlILWRSZUlHSjNiYVh3anNpbEIza25TcGZIRmEtOTM3cWVWTHVVMldXdUNqQVFjZmh2RnRwYmtUSG5DeWVsMjJ2MDVzUkEybHllRWtmdjIw?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T10:35:19.000Z",
+      "timestamp": 1796380519000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台積電德廠外溢效應捷克搶當半導體新據點| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WWG9VRXRPTXpxYS0xM0dmbmdFcEdmdUw4b0xMbGVHQndmMS1jRmVFX2RmSVh3UjRQNHZ5VHdJcG1pTXc4NHRLWHJXYnFubWRhbE5pT0JsQzRvNjJf?oc=5",
+      "source": "非凡新聞台",
+      "sourceUrl": "https://news.ustv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T10:30:41.000Z",
+      "timestamp": 1796380241000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台斯半導體合作創里程碑斯國首產車用碳化矽功率模組| 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xQVE1RnZjdS1iT2dnaEZmMTE2eHl2R0R5UmlJSVdTeDRxZVg1U3lrOHV5dFZ5RlJSYzlTVmJKOXNXeW05a0c1NWUyQTlqN1FjUm5PeGZPQWNqSV9TNEJv?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:56:00.000Z",
+      "timestamp": 1796378160000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "「全球前5大」半導體設備商進駐南科滿2年 善化房價漲不動",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5udUUwd1JtSW9zVUlXNTFrRFV0RzRLTVcwV0V6dFVoa0xDeGluYmtzSkFreHJSQXlvQzBva1I4VDNRc29kdl9yTDVWa3VTVnQz?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://estate.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:52:42.000Z",
+      "timestamp": 1796377962000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "ETF資金流向觀察|中證1000ETF、科創半導體ETF、科創50ETF、科創債ETF和滬深300ETF近5日“吸金”居前",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaDNsZVZWTkI0UWt6R1pvZGRrWGp4Wk1sbHVZOXZoemFmTXEwdXdMMDNOaVdBLVIzZXVkdDdHZlhqd18tdjVleTQzRTQyYUIyMWhSejZuVmh4c0RHMS1aVGlaV3RTQmRYaEE?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:29:02.000Z",
+      "timestamp": 1796376542000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "港股收評：連跌4日！科網股、半導體股齊挫，消費股逆勢活躍",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkUlhzaS1DSkF4TnMwWkVSMm1Jemd0VkhNSnZNWHZxZHZLcE1fRWJ3akowejk0TWhXd2ZNdVFITzV5U1EyTUhIOWtmbnZnSEZuTFhsRG5UbzJxc1REQnFKS1FwVzFrU18yUVE?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:37:52.000Z",
+      "timestamp": 1796373472000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "日本高專年逾千人來台交流半導體、AI成合作重點| 生活",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NTzRaTXpBNTljTGtvVVN3Z25aWkV4cVJ0VVBpSjRFSk1vWDIxY2xtN08yM295cmN4VUtwYXA3WWRyOVZWWVhWYkkxRHo3ck4wdDg1cHpha2pDU0xFc05v?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:32:00.000Z",
+      "timestamp": 1796373120000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "日商TEL札根台南 打造南台灣半導體產業聚落",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOOTc4dkk3QU85aW9vR2RvMmoydHpnRm1ERXNqWVI1bE1pdkEwYW1kcU9kUGRTMVZJM2tSQTlpTTd1d1dJeGhmdmNMTmcybkR4cnJsNGpZMEZTd3FxUF81STZ0TDUwTHJXeXhzVG8wUElwV0xHa2M4MFozRGNUWkdjR25hWU15dFZ3UGZoT21qSF9kSXIxMWdsdUhVYmU4UmFFQlQ0c1JYSWRENHpvWlNZNnVSYXhieEE1YlBNY21yNzVKM1VESEJ2NHhmRFlNNzF0dEVqOWJfYUlSYUcySERWdzAyX0VmSDVvNDZiYjR2TmwxQmd0VmwtQ0c3YzRXaDlVR2FPVWZrUkZ4ZTE2ZjhhY3AwYWlwYjR2VzJhajFFcW5rdG1DbS1naHJvMmRlWE4w?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:06:51.000Z",
+      "timestamp": 1796371611000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "「歐」積電引爆2千職缺！經部與德國菁英大學攜手打造半導體人才庫",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ObDBqbEp5eUpOTDRzck4wY3FWNEtZdG5rVGtZbXJSVXJjNmtfX1dHSmZSMy1IeGtWNERYN3NSSWxwbWxTSkltRmFQZ0hLNWc?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:52:02.000Z",
+      "timestamp": 1796370722000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美滿電子辦首屆越南半導體峰會 聯手當地大學設 IC 設計實驗室",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPbFlRZWNteXlBUnJYMmQ5NUpFb01PRTFIQm40ME9YZGViU05oaVU0TDBZRjNQM0JQWWZpRGFQd0dhcUtsU0ZyVjBMZmMyM29mbGZwLUIwMmY3TzhoMkFmZHZhV0dnX2Z6WWhVcXFTXzVJVHczQ3JEUG0wQWNIYlJiOE5IRVlJaDZ1RHFodllaRExZREtkS2JYNlNJVGFyS0JNQS1kTVNDallhNnhMSW9EUkdGaW5LU29OdFZCRE11LVlLanpyMXBjYkRLdk5odEVUZWNtRmkxNWs5N2VYdjZ4cVdkaWRfS0pTc1MyMXhKRUF6Ti1TM1BPUGl4c0t2WDN0Y2c5UElXUWt2RkFJRW5WblRkSV9MMzkta2gxN210THRaZG5Ia1ZEV08xSThmR1VlTFlqUEdicFZuclNiSE5MY3M1OFVvRUc2X01WaTJ5QllQVy1DRENUUUR6VFItMnFpVGZ3NHJCNU81WGJUUm5ybm1GMlJoUWwxYkZjTGs1YTRoYVJwLXd3aXd4X2JkbS1FX0xoSkJfamhJYjA5V1BVa2tMYTI2cm9vekE?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T07:46:39.000Z",
+      "timestamp": 1796370399000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "國際半導體設備大廠扎根台南 黃偉哲訪日商TEL拚供應鏈在地化",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyaDgwbTJ4QjlWSEpEZGdZSFZwdkF6MlltaTBtM3dJYjdZT3pHSDZBUngwY2ZKdi1SQUxSS1FUQm8tdU9KVDdLbVFXck1DU1NM0gFWQVVfeXFMUDNEcWZtOWFsaUNGaGV4YkJFaFRtXzNOYVc2ZWQ0d3E2Qmx3eVBDbnYwYmtpV1RPeWhUTkNpTnEyR2w5YUt6aGlxdDZfdUZyZmZHc1ZnX3c?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:55:19.000Z",
+      "timestamp": 1796363719000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "黃仁勳聽證會牽動AI供應鏈！美國半導體在地化受惠股曝光| 財經",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pamlySE9RMlpPN1RQbmZIdG9ScGxjQnFKeUxUdHZFcllsY2U5c096Tmh1QTNYNUVxVHZZRFpZb1FxZmc3U1RUb0dOcUpiNjk1eXI4RzFwMW9ZMUk?oc=5",
+      "source": "Newtalk新聞",
+      "sourceUrl": "https://newtalk.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:18:36.000Z",
+      "timestamp": 1796361516000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "黃仁勳聽證會牽動AI供應鏈！美國半導體在地化 受惠股曝光",
+      "link": "https://newtalk.tw/news/view/2026-12-04/1075431",
+      "source": "Newtalk新聞",
+      "sourceUrl": "",
+      "summary": "AI浪潮持續推升半導體、先進封裝、高速傳輸與資安需求，全球科技產業正迎來新一波結構性成長契機。國泰證期顧問指出，隨著雲端AI基礎建設持續擴張，日月光投控、南電及新應材等半導體供應鏈可望受惠訂單放量與產能擴張；另一方面，AI應用深化也帶動資安服務、IP授權及實體AI晶片需求升溫，中華資安、力旺、M31 ...",
+      "publishedAt": "2026-12-04T05:18:00.000Z",
+      "timestamp": 1796361480000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "TEL台灣深耕台南 強化半導體供應鏈韌性",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zR09xd1BoYzdBd3lvSUotUUdvSDFkVzB0OUE5eTg5dG9pWFhBUGtJS0l3TmhveHZlejJMLUtudmhNTWdWVUZfUFVHaC15MW50aW9XNUpoV2Q?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://stock.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:06:56.000Z",
+      "timestamp": 1796360816000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "龔明鑫：全力爭取半導體供應鏈 納入2.5倍產能豁免清單",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJY2ZZazFFSHZYN2NRcXNNcjRZZi1WR3djYTdEN1F2MlllWVdBTC0wQ1Z1UmpoM3pnVTdjaXN1NkM2M3ctYkpvNUhfNFhnT1k30gFWQVVfeXFMTjZGMDJET0VicnhjNXcxNzB3UERGYjhaSDlYejV5MHBSdWJ0R1BvcnkzUTBQU2lFQjdmdzFpMXRtUEZBN09mMnNHTXNuSFYwSnJ5OGdWUmc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:56:22.000Z",
+      "timestamp": 1796360182000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "國際半導體設備大廠扎根臺南 黃偉哲訪Tokyo Electron Taiwan深化產業鏈結",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5naGUzRlVtYkN5NXJyTFoyc2V2ZVdlUGlka2V0TDNUZmFVN1dtNkM0bmZTTDZnbHN5dV95Y2pFNzFoUHN0ejFrU0VUdmR5NlRGdUJxb0xSWS16OXJ6UGkxRjh2SG1kT3NG?oc=5",
+      "source": "視傳媒",
+      "sourceUrl": "https://nvns.net",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:49:26.000Z",
+      "timestamp": 1796359766000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "日本打造半導體復興戰線千歲建廠.札幌育才| 科技",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zQ0lZRHFkTTQxODUya0lIa0YybmVaQk1MU2dpQzlPUkU2RHMtSEtMcjNIUjZ5WDR3azBGU2t4c0JYSS1mdndIamFXQ09wMzVqZ29hbVNxRF9odUgx?oc=5",
+      "source": "非凡新聞台",
+      "sourceUrl": "https://news.ustv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T04:00:05.000Z",
+      "timestamp": 1796356805000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "台商轉型跨大步 半導體巨頭挺進德里",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtSV9JNVBJTG1sdFUtRWJOaWk4aXR0OGRNUnR4MVBERDZLekVHX0ZULWNIUHdVN3QyZXZIeXZsSkFMWnJVTkJIUkp5RUx1Ym1HTXo0?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:59:45.000Z",
+      "timestamp": 1796356785000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "歐積電2027年投產 台德簽大學合作鎖定半導體人才",
+      "link": "https://www.chinatimes.com/realtimenews/20261204004032-261502",
+      "source": "中時新聞網",
+      "sourceUrl": "",
+      "summary": "台積電在德東德勒斯登成立的歐洲半導體製造公司（歐積電），已預計2027年底投產，相關上下游供應鏈會隨之移動。因應半導體人才需求，經濟部於3日與德勒斯登工業大學簽署更新版「人才合作意向書（LOI）」，鎖定半導體及關鍵工程領域人才交流，要為台灣產業招攬國際專業人才。",
+      "publishedAt": "2026-12-04T03:39:00.000Z",
+      "timestamp": 1796355540000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "川普赴台積電擴廠動土！黃仁勳同行？美半導體布局藏角力",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wbGZnNHg4MVAxN0p1X2pvZERIdGFpZjJtT0FtWW9uNVBNaThIeGRveDZRdGloM0lWdVJqODVDdVNsT0U0UEpvNjRWRlZmZw?oc=5",
+      "source": "遠見雜誌",
+      "sourceUrl": "https://www.gvm.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T03:19:00.000Z",
+      "timestamp": 1796354340000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "【12/04 產業即時新聞】半導體元件族群拉回修正，聯亞、崇越走弱拖累、全訊逆勢抗跌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMzdXNFM1cnRZdFJUMVY0cjFSTDRfQlFoQXdUb3R0aWFPVTdaMzBFWDh1VUY1dkdCYVhDMzQwTWg1bG5uYmJJNnJGbXNqc1lYYml1WWF1cUpoQWp3M09mREhVSGYzeWRtNmt3ZU5IdXVjalBxLUtiTWo1SGFNQnB1NlNYU1pabDB1VTdBMlBR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T02:21:01.000Z",
+      "timestamp": 1796350861000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "強化半導體與智慧製造充電安全！聯索建築科技推出AGV防火充電倉",
+      "link": "https://money.udn.com/money/story/5735/9918971",
+      "source": "經濟日報",
+      "sourceUrl": "",
+      "summary": "隨著半導體、電子製造及智慧物流產業加速自動化，自動導引車（AGV）的充電安全也成為廠區風險管理的重要課題。聯索建築科技推出LS-AGV防火充電倉，透過獨立防火區劃設計，將車輛充電區域與周邊機台、物料隔開，降低電池起火時火勢向外延燒的風險。 聯索以「充電安全島」作為產品設計概念。FM《DS 7-39防損資料表》建議，搬運車輛充電器應設於儲存貨架之外，並使充電設備及充電中的車輛與可燃物保持適當距離。企 ...",
+      "publishedAt": "2026-12-04T02:00:00.000Z",
+      "timestamp": 1796349600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Rapidus推遲主力AI半導體量産",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQjlYa3liSDdzTkpKSElYSnFOd2UwSEFMMmJoNW1Dd3FaUXRISHRvZGRxSHR5dHZaY0tLZk9BdjVKTnNUeWhjVTl6T2V2anNoM1RER3B6d1I4NldNNVdGanhqeURIODhad1hyQkRCZm80My15NHNJM3U4TTJqTkdYS2ZhZjdieC1taUhrNUxn?oc=5",
+      "source": "日經中文網",
+      "sourceUrl": "https://zh.cn.nikkei.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:54:24.000Z",
+      "timestamp": 1796349264000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "【12/04 產業即時新聞】微波通訊與射頻半導體拉回修正，權值代工廠遭逢賣壓拖累族群表現",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXJXNXI2bUFaSmpNbEs1eTROTWhlcUF0NHVrUW5fR0pOYzA5V0JOTVBYdnA0b2JBMzhrMlZxZHV1LWNWb1FnaGxhbHJmekZ2aVRaNE9LaVZxWmVzeXB6ZlJQTS1GZndLbERlTGxUNkVRQ25hbE5yM3gxcG9taVdmTW1KazZpLWFlLVRJTV9n?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:41:11.000Z",
+      "timestamp": 1796348471000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "資安題材及半導體反彈行情，促週四美股收紅盤",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSRjd5Y3h0d2MydFRaMHJibkFoOXc0MFBtNDZtX2ljc19adDV5eE1scUhQQlVDblNTRVlfRnJRdk1XVzNjRDR5MFVldWRhcjAzWGlmbjQ2QTRfSjd0Qk93M0k1b3ByYms4WC1DSlczUlRUMVhNa1JzbVZYQQ?oc=5",
+      "source": "玉山銀行",
+      "sourceUrl": "https://www.esunbank.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:26:12.000Z",
+      "timestamp": 1796347572000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美國國家安全局促加快採用後量子密碼，費城半導體指數飆升3.90%-財經焦點情報站",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORWZvZWl5c1ZXdVJpNHlSS2wwVi1VRjBvZWJSd2o4UFVqMDl6TDl6SnJMcjczTkpOaDR6bVRxZG51N2pJRWVObWVBQ05wSGhYLWNtdl9nUE16MzB0VmtwbnpMOXBEYzlSNW9WdzR4WWprREh4VGM3Y1B6Um5nTmJwWE1R?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:24:07.000Z",
+      "timestamp": 1796347447000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "全球功率半導體雙雄相繼訪日 押注實體AI搶攻製造業商機",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQXzJnSGZnU0hTdnZKMXFxMWhHaXZjYVQtVWQ0OGRFWTE5V1VwQThLWWRxZk5qM3VmZFpOVDc3Tjc0RjBrTmo3aWJPYnBSYnlSbEY1YWVNYWUzd3ZvSzk2QXl0cnZZQVRHQzRxcjBWTkdtenNVT1N2dXRHdzJRYlQ4QXR0a1lHaklBZ3l3VkZuN2x0UFh4VXM2cWRydFhZeE1qUkZwZkZUOGpNc2ZnMmFKU080a2ptQWwwR1V1NktOMGhaejd1X3hoM1hvWmFjX1VzRTNqYjhwSEwzNlRWU1RKYjBqN2h0WnFLV1o3d2R3Y1c3RUszUWlEY0RfN1FGR0xKOGRMXzdRbXBEMWZlMEwzOElhRzE3TEVmWUFXNG9WcFNMMmh3a196dUJwWnRkLXNad3REeGZKd1Zhb0s1eTV5Q2o1Wko0bWI2VlpPV0Rmb3VXQVdXcWhUcTBtc244TWFGaG01Zy1JeUtzM3REZnJkVEt6OTV1alZMUGhZRjZkZw?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T01:02:41.000Z",
+      "timestamp": 1796346161000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "意法半導體擬收購PICadvanced 強化矽光子布局- 新聞",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0hKYXZMVkxRZEFQS21QOVRqbmUzeFRkcGd6U0NhTzlqSTVSMkd1bmZabU1YYlN1Q1J6cXo5bGltWVVKdG40cUhpTkYxQldTQkRXckVtOGplNnpzdVpDQlpISTlLWjk2THVTTkhMWUYtclExNVlFa0Y3YU13cHczeGJDM3l2eUUydGt4dWJWNnFwZw?oc=5",
+      "source": "MoneyDJ",
+      "sourceUrl": "https://www.moneydj.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T00:43:00.000Z",
+      "timestamp": 1796344980000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "加密危機撼動市場！資安與半導體股領漲「費半飆近4％」 道瓊止步7連紅",
+      "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQYTVjU19yQVpZRS1wOXZUemZhTzl0RGphY00xODVYMURuR1padlcxOElYTnFLVFNxUzk1Xy1KNmFGeUJldUVFN3o5VC1vUVhUR01SbmRoOF9iQTBVU0hQZTIxOXlJdGFaaGwwOFBDYUJtQl95aVYzbTBGd1MxZFg0OWdkamxaQzJyYVEyWngyekJhdkMtcFFaZFR1SF9mNFVzcE5CcmNSbGRHMDBIbUUteXFJVmxGYUlMLWdnTUxYaGs1dGdNcUpGZzNzU2t6ejNUUHdBQVpvVDNMZHpva0lkblF4UGJ6YlIxWlJmZTkzZXVMWmR1X1dwU3lkQ3B1ZWxoT2hZWWFUbnpQMzg0QVo2U3VWUGIyRHB5c3plT0VWZWxQaVRTXzNzZENUQk1KX2JaWTFTbTdidFJJWW5FR1ZRQTltcTVtZ2pNSElGQ1FxaU96eUl1WkhRQ1dNUUJ5THBqaEhXUzdWMVhZbkd2SFRVUjVHazY5aTFnbFlmb2gzN29NNFFMX2oyUTJtbWVUSGZyRjFOdG83dTdkT1VSWEsxNU9WVzlQUQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T22:17:59.000Z",
+      "timestamp": 1796336279000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "半導體、資安帶頭衝！美股費半收高破萬點　台指期夜盤漲239點",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SMTVETkxBWms0REZvcTg2am9qLUhxNHhpZTgydTdiTGs5bDhXdVItR0ZkUnN4eTVnbUpxcEo4eDRIeHRTeENycU1Va0xMN1pYSlHSAVBBVV95cUxPN0FPdmxuRFctT1YtNHVULV9INExldlN0M09ma1VvNUt0VjVseUtsZHRqSDAwMVRkaVJjdDFET1ZId2Y5QWM1S0ZXUDhnelF6OA?oc=5",
+      "source": "ETtoday財經雲",
+      "sourceUrl": "https://finance.ettoday.net",
+      "summary": "半導體、資安帶頭衝！美股費半收高破萬點 台指期夜盤漲239點 ETtoday財經雲",
+      "publishedAt": "2026-12-03T22:01:00.000Z",
+      "timestamp": 1796335260000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "陸半導體設備廠訂單爆滿 2029年可能再擴產",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YTjNPUHZRc2hXMmJQRV8wRzJadEc1UjN6Wk9CZW84NVp4NkR0UVNDWW5CbHl5WlZRb3NzcDdzRlNHWW1aa3J5SWhfeU1CY2Zf0gFWQVVfeXFMT3VlVU8yUjE4MklvUkU3WDI0WFIyTDk3WkhSMGtqM2d3ZG5tdlVVSjdLazg1VHE3ZXZobTZYeWJHMW5JNkhpNGZBbnhoWGVBLUNsNTRiamc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T18:02:01.000Z",
+      "timestamp": 1796320921000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "新聞眼／龍科三期終拍板…政治算計 延誤半導體產業布局",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CMmVkbEZ2cWxQYTFPU0xZNDBoY1h3TTlDRXJ4UzRncEl5NnQteUtYMHk0bEhvMDNoeGZhTXdjTWVsQ0Y2aDliSHpPU2pac2ZT0gFWQVVfeXFMTmUyaVFYel8xdVM2MGNhS3hLSGxLd1FMRDl2R0RuT19WdWNqSjJhakVhdDg3M1pZTFV6Q2JDb3BGNnVaeEJfaDdqZ2Qtb3FNd2lfLVhnUlE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T17:23:04.000Z",
+      "timestamp": 1796318584000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美股開盤後存儲、光通信及半導體股走強，Neocloud承壓，SNDK漲超7%",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zZktpM0k0dHlXRDhnNG9KLWxXNk44NmYydGRmSGdYREo1aWZXSEVCOWVQeTlFQ0ZqenhyZVB2TmM3R3ltLTRPa2Q4RDBmMlE?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T16:05:40.000Z",
+      "timestamp": 1796313940000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "林修民 半導體看天下》黃仁勳在美國會作證關於華為5G的說法非事實",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbzlmTXQtUF9sYy0zUjhSQlpWTG9Rc1c1M0x1OHpQb1p0LXo4cm9EMEdiejRJLUh2ZC1jNHlXWWpJeFpXMEphZFd6aWhXa1Jra0xfMVB4MTZQanp2TmRTYTBR0gFnQVVfeXFMUGZ2QmRiR1pIYzlCOURKZW81ZFh6UTFJWGpoNDhwdnVnYTdsSHRwVDJSVllkanNBTUg3RE9tYmVNeWRDbFpVSFVOcWRIcGlnRDNEVkdmZmJ4U0hKTTZPQ0ZRWVdQanBYZw?oc=5",
+      "source": "自由評論網",
+      "sourceUrl": "https://talk.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "timestamp": 1796302800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "外資連四日回流韓股4.6億美元 半導體雙雄狂攬七成六資金",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MN3dxZURORzFqcHRySWdEaDVHZjVkT0RtWXZaOGxCdlFHX3U0NHVQaGZ4NzR6Vk8tU3dpbUxUbm5zQVJhdDctS0tCMTZzMm8?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T12:40:03.000Z",
+      "timestamp": 1796301603000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "半導體本益比僅16倍變便宜了！貝萊德建議台股投資「由硬轉軟」配置3大應用",
+      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxOZDJrbTZiU0VQRWVjSjhfM2gtOUgtZDI0UTdxdFRuUWI4a0xzRzY3LUxCdWI2YjJDRjRZLVJZMDUzWTR2OEV3NlhTMDVWWDdpZTlOZkdXM3ZOSW8wM1RxSlpyT09nUDdpSXN1SGxwQ0R0ZFVRQzhVNFI1SnB0U2Y3R2hkRXdxMGZwS0FEOEdQbWhleEdndlY4RU1RbllGOW9wRy1iWUQ3clV2YVJUSlNVaUg0MExfZTVRLUpBR1BRTm5TZEs0MlZzVmNBTHVIc2N2NEpGbUZCN2pvcFlTc3NxUGNxQzFLZ09qWExQRmFuMHRwYUZ0OTlZN1dLeDVFSUhrWDR1Qm8ybFV4dWlQY0pfSjlxRUxLc0piSmVKc1BqSWVSeFEwSnAyRi1PRHFCbVNleXRDWFBiOFgzUHl2cm81RFd2dE5LOEUyZFlXcERRcG9GRE9kM1NKZVlVUkdmcXZ1cDhoWk1acXFIWWcxdmlvWmFFMElzek1OOXpIdzh4dkJnajBMWDBvdHdUVTlSRjhueWZlbEhBd28yMzh2N3JmT3djZXpfTkVJbGdPZTdyb19ZQmExcHVjVlktdUNiNWF6bVJsMlFMZW0zYms?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T12:05:47.000Z",
+      "timestamp": 1796299547000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "美銀：半導體需求尚無放緩跡象 2027年展望依然強勁",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LOXlqQVRiUkVwQVBFMzJCUTg2akhMekpLaF9RR0R0UGxxVU1GSXhTVG5wNnMyWTRMdlNhWmNBQlBUeHJ6VUlNbW1fV2JnUmc?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T11:00:13.000Z",
+      "timestamp": 1796295613000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "盧志遠、盧超群難得同台 揭兄弟檔半導體奮鬥史",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVndhYU52aEdJU0VmSVU4dU5PN2hmTms3c0NMWXo3WUtVeUF6eU9aYUFlRmlYMGdsX1F3b19taUE1Q25qdnB6MU9xSlQ5RURadHA1LWJZaFBrV3YwWHE0Y1dkS0M5cTdBTUZYOG1qLTBnZ05Ga18wMkkybw?oc=5",
+      "source": "財訊",
+      "sourceUrl": "https://www.wealth.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T09:33:56.000Z",
+      "timestamp": 1796290436000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "半導體股飆高後回檔能追？「現在估值非常便宜了」！貝萊德亞太操盤人給投資心法：「這族群」部位能加大",
+      "link": "https://www.businesstoday.com.tw/article/category/183008/post/202612030032/",
+      "source": "今周刊",
+      "sourceUrl": "",
+      "summary": "半導體股本益比多少、半導體股可以買嗎？自2022年AI浪潮引爆以來，科技股中的半導體股成為推升整體市場的重要火車頭；然而，近期半導體族群出現飆高後回跌，投資人開始焦慮：是否該獲利了結？對此，貝萊德全球基本面股票策略亞太區主管貝皞晨明確分析：「以目前的估值來看，半導體其實非常便宜。」 ...",
+      "publishedAt": "2026-12-03T09:21:00.000Z",
+      "timestamp": 1796289660000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    }
+  ]
+}
