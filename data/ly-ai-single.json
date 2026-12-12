@@ -1,0 +1,1537 @@
+{
+  "keyword": "AI",
+  "keywords": [
+    "AI"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-12T09:29:13.628Z",
+  "total": 146,
+  "counts": {
+    "all": 146,
+    "official": 74,
+    "bill": 20,
+    "interpellation": 0,
+    "press": 52
+  },
+  "sources": [
+    {
+      "name": "立法院議案／法案",
+      "count": 20
+    },
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 0
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 60
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「貿易法部分條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110266220000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 排入院會",
+      "proposer": "本院委員鍾佳濱等17人",
+      "summary": "提案：本院委員鍾佳濱等17人 ｜ 進度：排入院會 ｜ 摘要：本院委員鍾佳濱、沈伯洋等17人，鑑於計算能力（算力）為人工智慧（AI）發展之必要資源，若特定半導體貨品、零組件、技術與軟體，或以租賃、雲端服務、遠端存取等方式提供之算力，為位於特定地區之人或受其實質控制之人所取得",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "timestamp": 1797292800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送資通安全署保留本部分新增決議（二）「關鍵基礎設施資安防護計畫」與「AI網路主動式防禦關鍵技術研究計畫」之實務防禦演練與防禦技術研發介面整合具體落地應用情形書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110252180000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 排入院會",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：排入院會 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送資通安全署保留本部分新增決議（二）「關鍵基礎設施資安防護計畫」與「AI網路主動式防禦關鍵技術研究計畫」之實務防禦演練與防禦技術研發介面整合具體落地應用情形書面報告",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "timestamp": 1797292800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函送115年3月至9月「打造AI智慧博物館共構數位涵容生態計畫」執行情形表，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/701110256400000/details",
+      "source": "立法院・行政命令(層級)",
+      "meta": "第11屆 · 第6會期 · 排入院會",
+      "proposer": "國立故宮博物院",
+      "summary": "提案：國立故宮博物院 ｜ 進度：排入院會 ｜ 摘要：國立故宮博物院函送115年3月至9月「打造AI智慧博物館共構數位涵容生態計畫」執行情形表，請查照案。",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "timestamp": 1797292800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「臺灣遭聯合國警示為東 亞、東南亞跨國詐欺集團據點之檢討與防範，及打詐四法與相關子法",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83b2JJVHAyQl9pOTFveFRQUGZMU0Z5YmlXZ3NiRmdCWFRVOGJLSXF0TDRieTZaYWptQTdHX3VVUU41bUw0SFJsNGFCS3BycnkzOFlDazc4NVBpUFhtZm1mSGJlVDljX2pCQ3dn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T19:32:34.000Z",
+      "timestamp": 1797017554000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第6會期教育及文化委員會第5次全體委員會議",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQVl5VE9DeXgybXhoa05XQ3JBS0lreWZwdlhDb1BZelgyQ2luNmgwaWxVdHluMjhzT3VqNU1CdlhoSmp3WGFJa0p5NVk0Rm1VUW9tZEtNOUFjaloyYzNGVThfTU9ZYmhhVHp1elEtbEtjVldSX0pUQnZSel9LNWRpNXNDcFo4Nk1XbTlEaFRYalRrS09MMW9YRDRVdnZkQjBS?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T06:50:51.000Z",
+      "timestamp": 1796971851000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院國會圖書館新書通告",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TbjZ1MV8zeTlLeE5VZnZPTnQxUkxhOTNQb21ZUldQX25sclplVWJ0anRIVjVPVldCNWlwaE1sSmxiS3lNZmhpeFpfaWNJNDA5Qm5GV2JMaw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T02:31:48.000Z",
+      "timestamp": 1796956308000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法智庫整合檢索系統",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMWJMMFBUTXVOY2swcTA1SmR2VklobHlUaVdBaWwyUFNVeXYwcDFUYTFmUnRwaDBxRFNOc0dFMGRNUDM5M2lMZ3V0X05fakNoU3NRcWJDODQ0SjdiLUhtWjZyeGdHNDB1eTdJcE9MN0ZhRm9Venc2M05RdnZaR3lScTE2MkJENDBvYkM4YkUtMmQ3TDJZdmpRaU53dXFkUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:06:58.000Z",
+      "timestamp": 1796951218000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "近年中央政府推動數位產業發展成效及相關問題探討",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUZIQWQxN1NwOVRqdWhGNVdMeWZ4dlVYTWdZUlVGenp5MVNNQ0dPQVBVY2VNTXhHbktNaVRpa0VQTGpnUl9uS19ZRHlEdW1odXVSWWxnazhGc1JwbkJVRUlKUDlrV1phTWFmc0ZES2xSYUY2dThyNnNqQ1VZOTI4ZnNYeHhrb21zUmVvQ0FiSGU2NDh0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:07:15.000Z",
+      "timestamp": 1796936835000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "odt - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ1E4WkJKb2stWVEtaER4NnF3SmFjSU5QMHFyV1JxOVhCbkxBcmxLcmhneHJTXzlKeDJDMXRvRDRmRHFPSEQ2TExkTDY5c3V0R3RreVA0allQU2t4MWVLdl91cU4yR00yZWliUmdjbFNjVURfem9YclFMUm95V1dBbWhfT2t6My0ybVA3S1AwZlhPLUJv?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "odt 立法院全球資訊網",
+      "publishedAt": "2026-12-10T21:04:52.000Z",
+      "timestamp": 1796936692000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "且缺口集中於高階跨域整合人才等，允宜覈實檢討計畫執行成效",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZG9XV0dPVm1tWl9CTzNjZG1TakplekpCV09vR1I4T21teTU3V0RPdF9kZEs4cXF6YkVYdzNkTGZMbnA0ZXZLV0tHYXh6UTlRLXUzLXNPNnpXZFZBT0VBaHpxNWUyb2JWazQ4UnNxRVctMDlGbTdObFliMGtNenRPbktVa19sbWZ1dTJBVHFXajdJQjhj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:04:43.000Z",
+      "timestamp": 1796936683000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "企業AI導入規模化、公部門資料開放與治理恐均有不足",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1NZbFdKRGkzOGdBU1lvR0xKT3NndjNYOWVhNmxGRktsUUdlOTRkeWc3Y2dPVDJ2Z0RwWXh5SXJVNHBaOW5jQ2NfQWNVWkdtdnNvNHF0WERwWGI0dDc5Z1h3QXlEY2ZhTXp2bUZyVGVEbWtKaEkwaTd6ZWQxcWlVMHBOQ1ctc2JwUmdOZE9RQjZTSkpz?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:04:42.000Z",
+      "timestamp": 1796936682000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "113 立法院公報第115 卷第90 期委員會紀錄時程，並說明審計部所指違失之改善情形。 (二)於三",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNmNEYWdjZXNMX2NuYTFhcEo0RlZJUWQtUVJPS0wzXzg1Z1lDWWVyVkx6Z3BRRk1MRkxiT2M5aW80NjBJNVFzVWJYOF9GU3VkTXFlTHRQRU1RV0VPZ2lLbXdOemRueE1acXFrU2RiOTlCaDlLaldabGFtbENsaG5lcDJJdWEwUE8wRlZMWlNNY2pUV3FpQUJ6MzFDYTNZQ3JEcGRIM2NBN1pGZGdXekViRjd4VFpyUDE2dlBnV2xuU2tMWEtLT2dfX0lTeDNIclpKa2pOQnRuWEM3TmZfTVM5WXVYamd4UkZSU3JjQ3hVTFQ2d3pzVWZkUkxSRFk?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T20:04:09.000Z",
+      "timestamp": 1796933049000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送第4目項下「施政知識社會參與及循證決策AI幫手計畫」預算凍結10％書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110239760000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 審查完畢",
+      "proposer": "國家發展委員會",
+      "summary": "提案：國家發展委員會 ｜ 進度：審查完畢 ｜ 摘要：國家發展委員會函，為115年度中央政府總預算決議，檢送第4目項下「施政知識社會參與及循證決策AI幫手計畫」預算凍結10％書面報告，請查照案。",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "timestamp": 1796774400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "回首頁 最新院會報告事項",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMFRvSVRqSnBPTjl1Q1lUbFNuU1o4TjhqcDdpVW9MQVFnNFdWTTFPUGlXQzd0ejNMalVNNTBrMzExQWlnNVhEaDBUaUp6VjZRSy1wcGhZZU01NnRCU2x2TU82VGgyWVIzMFBEUjZScEQwRE44ZktmVFh3U1ZOeHZnMW5NNHlUYUlo?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T19:26:07.000Z",
+      "timestamp": 1796757967000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第6會期司法及法制委員會第7次全體委員會議",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVk85WXV2cENEZzU1NnVoV3VvNTl4WG1acTZrWnNZcUZJaEdfVmE5T1hjVlBkbEp6WjVqZTRvMmFQVEduYW9teEk0SXF5LWxia0prUFVsSy1sY0J3TEV6Zk9OQm5aOHlIVjlLWDVUUVlCLTBIcldlZy1VM0RHOWNBQzhiX0EwVFFvWnI3SGJEM0daVjJZM0Mya3RCNXpyaVpEeS1HZQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:51:54.000Z",
+      "timestamp": 1796741514000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Untitled",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRV9LUWhHMG1rbkE2OGQtbzJlLUpSeWlZd3VVTko4Zm11bXVjaXMtVXo4aXRYTThoVHJwaGRPd2JSQVBsbnVCQ1h6cnhmUDJFTDRneTFoUlppMXpLZFo0NXZqUVJVMU9HcXY2M3ZuY3YyYWRmMVRRaU5kREhyUXpna1JPRkplcHRpVGRkRWQyRW5iUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T10:22:46.000Z",
+      "timestamp": 1796725366000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院期刊文獻系統",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHUwal9IMFZsODRsTkMtaDRPWWJweHFSWVhxX1IySVItNWpQV3pSTEdPMUVyb2dmNl83TGh6Z1hrbDBKV3R2bDFMSUhSZlVOdW5ZZDBMMHNXTW1iUEVjT3JrYlVrS2RDVVVMU0NTT1NFRnBHS3RXTWxyeW1Fb3ZrblQ4bXd2VS12SEhPMVlHVFQxLUlxR0VrbndB?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T02:21:20.000Z",
+      "timestamp": 1796696480000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "李坤城：要求主計總處關注薪資成長M型化與三明治世代負擔，並揭露各分位數實質購買力",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iRHlSY1FyamNiY3NITTV1eXgyV2Y4RFRvSU82MndXRTVYNmRtZ3ZpS0I4aUZ2c0cxZmZMLWtqcjl4TlRaOVBJVUtqVU9SM0xFR0FkY2hTWFpHY1dGNEZyOWdPa05tSThFTTRyT3BfSG8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-07T05:39:21.000Z",
+      "timestamp": 1796621961000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院長出席「SMART Parliament智慧國會 AI體驗日」開幕式",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIMTJzTlhKYlZBNkJLS3h2bzlzakI1WlM4ME5VU2p4V0UyaFpTNm54SVNOMktVU2x6SlpzcEkyclk3V1NzdmNGbS0ySG5lZFExeXNCcjJiSFh6NnI1TDhobHJUNnYwUHZHWHdHaVJWdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-07T03:28:54.000Z",
+      "timestamp": 1796614134000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第20 號",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14N0YtckFzaE1CdkNUX3h4R3lNME90UHpGMndLTnR5dTEybDl5eGUwRjB1NmEwMTdqNGtwSk9INFk3WjNMTGtwV2R4Zmg0TTYzNmhpaXV1NzZfQWFMYVdJNGVkSk5vdXE4cm01UU1kY19KN2d5TGl1SA?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-06T18:31:02.000Z",
+      "timestamp": 1796581862000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "討論牆 | 立法院改用AI唸議案 韓國瑜：積極推動運用",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EZ0V4WXl1WTlXR1BDUEF3SkNfaGhXel9LZkIwX25aUzdrU3N5TlhlN2ZfeU5RUXRHVFVmck9CT1Y2aElFem1EX1BzdkpjejdtUDJRZU16VjNyc0ZqeC0xX05xYXg?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T11:07:54.000Z",
+      "timestamp": 1796382474000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院長出席「SMART Parliament智慧國會AI體驗日」開幕式韓國瑜：善用AI科技提升國會效能，開創智慧國會新篇章",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12VE9aQmV4V2RjYXFBeHptZlNPSXpYYlJMeHpzQThnekF5cUFfcC03aXE4S1pyNUw0VTVZenhDLUVhYlZoZlZvNDNrWWZOWENsSk5EZVNIOExDQ2ZwX3FXMlJBZUUxUElIdm5xUUZQQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T09:10:50.000Z",
+      "timestamp": 1796375450000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "討論牆 | 立法院SMART Parliament 智慧國會AI體驗日(圖)",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeUwtRWotMXdOQTFGVW5NaVhLN3N3NlIxcTQ5Y3dsUVo3cU9ndjRHcVJMWUtKQ0FsQ1dnanFzcHgzY3RMazV0ZUo4Q3NtREFEUXZzUFU3a0g4UnVLNm5MRWNzbWY?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:51:42.000Z",
+      "timestamp": 1796374302000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院改用AI唸議案韓國瑜：積極推動運用| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SV0lvelZQM1RfS09jZ1E0eUk2UElaUUVvZWNYNWZVTkx0dE56UU92Z19NXzFTb3RSaTRkWlFJTHJVUzhFeUdJX1psYlowTEc1dmFFZHlTM1dkSzg?oc=5",
+      "source": "國會動態・Newtalk新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:06:22.000Z",
+      "timestamp": 1796371582000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院首辦智慧國會AI體驗日　韓國瑜：成功關鍵是讓人民更信任國會 | 政治 | CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56ckR6cFR1NTMyWlJDWnhWTjMwRm0taGRVaXJFWTVvb0VCaHROV2V3eHR6SEc0Ry1VT21CTmNxM2ZiQkw4NFQzMlJ5ZjFSdUHSAVRBVV95cUxQZG9vWXVuYmV2RXY5YXhlQkpTU3dQVi1Td001VGV0VFVQdkxBcFR5d1E2akQ0b0c2RGsxcENkYUhXbnZ1blhaN2wwYU9CXzdXUnBfX3o?oc=5",
+      "source": "國會動態・CTWANT",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "立法院首辦智慧國會AI體驗日 韓國瑜：成功關鍵是讓人民更信任國會 | 政治 | CTWANT CTWANT",
+      "publishedAt": "2026-12-04T06:49:43.000Z",
+      "timestamp": 1796366983000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院應用AI推動智慧國會韓國瑜：重點在人民更信任國會| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vekZPVW9jcnRPOWNKZWRBUkI2WTRKbmNucUNQRl9QaTdEcEo1N1RyUG43MGtzNHJlS0F5QzZrcmVTUVcwazY1R1dGenM3Z1ZNbWlscWh3QjlTeWtVeHk4?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T05:15:00.000Z",
+      "timestamp": 1796361300000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送數位產業署宣讀本部分新增決議（六）智用雙全行動計畫AI人才培訓執行說明書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110249810000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送數位產業署宣讀本部分新增決議（六）智用雙全行動計畫AI人才培訓執行說明書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送數位產業署宣讀本部分新增決議（八）智慧雨林產業創生計畫補助資源及AI人才流向書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110249830000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送數位產業署宣讀本部分新增決議（八）智慧雨林產業創生計畫補助資源及AI人才流向書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送數位產業署宣讀本部分新增決議（九）智慧雨林產業創生計畫要求導入至少兩項AI解決方案書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110249840000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送數位產業署宣讀本部分新增決議（九）智慧雨林產業創生計畫要求導入至少兩項AI解決方案書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送數位產業署保留本部分新增決議（六）擴大AI自動掃描詐騙廣告範圍之具體規劃等書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110249910000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送數位產業署保留本部分新增決議（六）擴大AI自動掃描詐騙廣告範圍之具體規劃等書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送該部決議（二十八）「政府AI試用場域及創新應用計畫」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110250020000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送該部決議（二十八）「政府AI試用場域及創新應用計畫」書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送資通安全署決議（七）「AI網路主動式防禦關鍵技術研究計畫」及「關鍵基礎設施資安防護計畫」之具體執行進度等書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110250050000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送資通安全署決議（七）「AI網路主動式防禦關鍵技術研究計畫」及「關鍵基礎設施資安防護計畫」之具體執行進度等書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送資通安全署決議（十四）「政府數位韌性強化計畫」及「資安治理AI化計畫」之差異說明書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110250090000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送資通安全署決議（十四）「政府數位韌性強化計畫」及「資安治理AI化計畫」之差異說明書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為115年度中央政府總預算決議，檢送數位產業署決議（十一）盤點我國發展主權AI所需之真實算力缺口書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110250160000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函，為115年度中央政府總預算決議，檢送數位產業署決議（十一）盤點我國發展主權AI所需之真實算力缺口書面報告，請查照案。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「科技產業園區設置管理條例第三十一條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110252360000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 交付審查",
+      "proposer": "本院委員鍾佳濱等21人",
+      "summary": "提案：本院委員鍾佳濱等21人 ｜ 進度：交付審查 ｜ 摘要：本院委員鍾佳濱等21人，鑒於科技產業園區係由早期的加工出口區更名而來，為促進投資、發展經貿及提升創新能量，經選擇適當地區與劃定範圍，得報請行政院設置科技產業園區；現政策、資金與人才過度集中少數AI相關產業 … ，其餘產業卻長期承受需求疲弱、關稅、匯率和國際競爭壓力，為使高產值之AI產業得有效帶動其餘產業轉型升級，爰擬具「科技產業園區設置管理條例第三十一條條文修正草案」。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「產業創新條例第四十三條及第四十九條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110252380000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 交付審查",
+      "proposer": "本院委員鍾佳濱等21人",
+      "summary": "提案：本院委員鍾佳濱等21人 ｜ 進度：交付審查 ｜ 摘要：另為使高產值之半導體與AI產業能有效帶動國內其餘產業轉型升級，爰擬具「產業創新條例第四十三條及第四十九條條文修正草案」。是否有當？敬請公決。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「科學園區設置管理條例第七條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110252370000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 交付審查",
+      "proposer": "本院委員鍾佳濱等21人",
+      "summary": "提案：本院委員鍾佳濱等21人 ｜ 進度：交付審查 ｜ 摘要：本院委員鍾佳濱等21人，鑒於我國半導體與AI產業在全球占據領先地位，高科技產業的成功，奠基於政府長期提供水、電、土地等單一窗口的政策支持，前述公共資源背後是全民的付出，惟每一個人感受到經濟成長的速度，並不完全相同 … ，政府應透過機制使非AI相關產業得以獲得協助，進而達到全民共享AI紅利之目標。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「兒童及少年性剝削防制條例第二條及第三十六條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110254190000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 交付審查",
+      "proposer": "本院委員楊曜等17人",
+      "summary": "提案：本院委員楊曜等17人 ｜ 進度：交付審查 ｜ 摘要：一、媒體專題報導，數位性暴力入侵校園，校園傳出利用情色APP進行AI深偽（Deepfake）不雅影片合成案件，報導指出，檢方研析後表示，當前科技發展的速度顯然已超越既有法規的覆蓋範圍，導致在新型態數位性暴力的追訴上 … ，出現令人擔憂的法律灰色地帶；亦有法律界人士建議，未來若修法時，可將利用電腦合成或AI技術製作兒少不實性影像等行為，明文納入處罰範圍。",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「中高齡者及高齡者就業促進法第五條及第十八條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110254210000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 交付審查",
+      "proposer": "本院委員楊曜等17人",
+      "summary": "提案：本院委員楊曜等17人 ｜ 進度：交付審查 ｜ 摘要：一、立法院研究報告指出，國際經濟合作組織（OECD）表示，因應AI帶來之轉變適應，需要透過教育訓練培養符合勞動市場不斷演變需求的新技能；政策制定者在確保勞工適應AI環境扮演關鍵角色；而國際勞工組織（ILO … 二、有媒體報導指出，AI工具更新快速，雇主要求員工跟上AI卻無提供訓練、範例，易致生落後與羞愧感之重大壓力，換言之，無意願轉換工作情形下之勞工，面對AI等數位轉型對工作之衝擊，只能選擇努力適應，而使勞工產生極大之心理壓力",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「全民共享經濟成果及穩定民生特別條例草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110236990000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 三讀",
+      "proposer": "本院國民黨黨團",
+      "summary": "提案：本院國民黨黨團 ｜ 進度：三讀 ｜ 摘要：本院國民黨黨團，鑑於我國115年度經濟成長強勁，受惠人工智慧（AI）、半導體及資通訊產業快速發展，經濟成長率大幅超越原先預期，國家歲入亦隨之增加。 … 此一經濟與財政成果，係由全體國民、企業及勞動者共同努力所累積，AI與產業發展紅利自應適度回饋全民；此外，面對物價持續上漲、生活成本增加及國際經濟情勢高度不確定，為減輕人民生活負擔、保障人民基本需求、提升家庭可支配所得",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "timestamp": 1796083200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "BBC事實查核團隊公布最新調查：中國網軍正在用大量AI假影片干擾台灣選舉！",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wUlJuTXZSclNLa2dRTnpCX3puaEFuYXRtZ2NkOHBFMkZTN2cyUXhCbHl3WVd2X3VIc2hCSF9WZ1YxTTNwWmdOanVfSFRxdUNnSF9jZzBId0RwT1lieG9ZQU1XUXEwQnJMQzVwR1lrS1M?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "公投第22案、反對「全面授權立法院」、守護憲政體制與權力分立",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdW1iS2pqSF8tcGpydEhzczRlYWpDY095UFhISHFBdm9WbnVuLWhwT2xBUHQxSVdwRlB6THZ0cGRfU1pzQUhNeUZ5WUhHaHZvbXN4VlBpQmE5SUlsM3Jya2JVcFBaNThfaFJXNnlLam45c0Q3Mmp4Q3FtQzQ1WS1HYWVwM1NFVWZYdG1FalRPNG5QV083SmhqOUdna0dWSG0yb0Q5TkZkdllLdi1iSG1EeFRjek1XeUM5SmJzWWhiWE5OWENEeXNZOENHSWtJTzdrTDQ5YjEyMGxENlNRenNiOE9kYnh6aHYzMzFaTEdnRXpKektUcHdHZFBlM3BBV2o3bE9aUWs0R09QQUdXajc2eVF3RjYwSlh5Y2ZtTGYzNW1MYWhSdGdMbVdSZ1BZQjN2T1R4RGNQSVlVSWdmRkJ1TGIxU1haZw?oc=5",
+      "source": "國會動態・銳傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "議題研析 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDZOVUdZUGlYNndycmFoSGE3cVk1VzgxTGdpRHo2STNQamI3VnhJMUdHWXp6cWpFRkEwb1R4cHktNU5oWHU0OG1aTmpQTzZhZVNtX2w5M0JFd0RyQ05XUENCQ1RfNlUtb1RoMVBEQm5waWJYU3N3WnBJcldGM1BSVWVIWGRuN04zMW1qVnJZZ3dEYkJm?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "議題研析 立法院全球資訊網",
+      "publishedAt": "2026-11-26T15:38:30.000Z",
+      "timestamp": 1795707510000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣立法院通過「AI紅利」條例，每人加發2萬新台幣、合計最高可領3萬",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lWjdyZE1fXzhhMm4wdkt0Yi1hQ3h5VEhTYWxZNE9TQ015MkltdE9qMnVrbEV6cmdZZGZUUmFST2ZvYlhuVklhX1lsWS1QYTNpM0Z5Mm9zMVptMl9FRFl1VWdiZXNzdnB6SExJYWxERXBRWGVUSmRFMTNn?oc=5",
+      "source": "國會動態・BigGo 財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-25T10:35:00.000Z",
+      "timestamp": 1795602900000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「從AI算力中心BOO案論稅式支出之財政影響及評估機制」專題研究報告座談會",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NOGJtam40bWVmYmpUVmpmVmxuWFY1VjJNVlVleXRWd2tKME0zQXFCUmp2TzlobWUxcVZVbnRPeXAxRkJVYjV4NGFWd1ZQSFFfMmpzNHVWbW1hS0xmS1ZzRTJQcmtkUHJ1dGphdWRn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-25T09:19:35.000Z",
+      "timestamp": 1795598375000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院主管預算審查完竣 AI導入、兒少諮詢凍結案送協商",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSFhBa2I4d0RoTG5oMHNtLU1oMkJNajM0ZzJ2Wl9IZjhacXFGa3lXTGJyNF9HQ2FmRWJNRFhtdHMzUlpfRzM3ZDFHa0FoajBYQUs3cVNqZjVLVVNHV0lYTnY0Wm4ta3NuUnZ3R2FLaWU0cXpEU0FpNFhUdVJkaU9ZLWpoUVYtNURRV3VjUVlMQWxaUXZ4c1FfWUlXUVVRQ3RrOWlCVjd3bTdONm14UWtDRmswZE1NRnlGTDllRDFNTlp2Z0pSTllvZFQwTkN3QS04UzBFYmpCNmFENkpvcnlLMFJXVFM0b2hlYTZCT1cta0pCeVFlc2dFQVdRQWY4SEx6UlFzU2pqU3dKcGNWUnBXWjNZTG1LSnc1dEVQWlQ4TWZrXzZwdjVKSm9kdFhmaE9OQkEyeFVsTGUyUURBaFNSQWI2UDdQOGxGamFLX1BuQTFvUndUZ0lPLVJCZC1kWThNempUSE5MWnFoUQ?oc=5",
+      "source": "國會動態・報新聞 Mega News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "timestamp": 1795161600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "綠委籲立院設兒少諮詢會 試辦AI應納民間意見",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZVXJRN3k1bWtvTElxZHhmWFZGc0V3YVU4ZW00S1R1YWwwV3I5V250SUktb0F4YXJTVFV4UV9MTzRqMS15MmNWTlM1eGVrTFZwaS1LbmJ1cw?oc=5",
+      "source": "國會動態・台灣醒報 Awakening News Network",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "國民黨團「普發2萬元」提案 立法院三讀通過",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTVlBUy0yczM2bFpienhsSDVCdnA0WXNKYTh4OElWTFFqRGtLblVFNkQ3aU5hQnkzenlqeU5wSVYzaE5wVlVNV0FieUhBSzJOdmV0Y1cycktkNHNOeGhDbi1qNXpudkxUSVpKZ2FSOFQ2MXVaejdITjU1RHd6TkFZSHZBWVRaQUVRMTZhcDhBRDdaUVF6c2ljNGtGUEdIQjNseDZNZ0RsZ2NGZTF3V29TSTJpdmwwQjdCSGRpeWo1NGZCNnc3OWxoQUMtV25mdDV0NGhGaFhTTWNRVmtmbzlFYXVpMUh4dW54U1VaRy1BYk5ibXo4OHBCR01aMF8xRnFaZGVuX0ZGQ01QaGVSTEE1dzRkZ1kxa3NwVDlpdEl6aF82V1lN?oc=5",
+      "source": "國會動態・Yahoo新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「SMART Parliament智慧國會 AI 體驗日」對外開放場次訂於2026年12月5日辦理",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84TDNwb3UwZ0tGVXJQaVJ6d3ZmSzBoZG9OdmhaZnV1aFFqUVcxUDAxV0c5b1lRdnljd2lvM2ttNVA2MVcyN0U0d1BnSDhTLXNiMGxMNXdQR3JJWTU2b0N5SFFJWmZfNF8zYkdTbjc3N1c?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T06:52:38.000Z",
+      "timestamp": 1795071158000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函送「政府資訊系統及AI應用運作韌性強化計畫」核定本，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110234850000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第6會期 · 交付查照",
+      "proposer": "數位發展部",
+      "summary": "提案：數位發展部 ｜ 進度：交付查照 ｜ 摘要：數位發展部函送「政府資訊系統及AI應用運作韌性強化計畫」核定本，請查照案。",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "timestamp": 1794873600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「資通安全管理法第三條、第十條及第二十四條之一條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110248870000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第6會期 · 交付審查",
+      "proposer": "本院委員黃健豪等16人",
+      "summary": "提案：本院委員黃健豪等16人 ｜ 進度：交付審查 ｜ 摘要：一、現行「資通安全管理法」第三條第四款規定資安事件須影響系統機能運作，致AI代理發生授權外行為但未破壞系統機能時不生通報義務。",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "timestamp": 1794873600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "【張凱鈞專欄】政府導入AI不只是口號 立法院首度使用AI宣讀法案",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkVWFHekE4N1J1Vkh4aFRYWmVXV2hLbUhmT0NsUVlPOERQS3c5d0RqVFlTcEU4LU1ZdVJtR0FicVZ3UVJtWkxfblp2RUxnZHhHMjZKT3pUOTk?oc=5",
+      "source": "國會動態・梅花新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "timestamp": 1794470400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院首次用AI宣讀條文 估2倍速念完只需66分鐘",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zQjVZZFprMkc1ZHVueWxrREFvcXRUSW4yOXExOWtRZlVPbGJyR3ZfZmJVMnlxYmowYy1Zam5Oa1NDaW1ydVpHMTlCbHZmM0ZpVk9BdnN4YjR6aDRvZVpBR2xRRTluUmwyR3fSAW9BVV95cUxNOHhXVUZoMWRvOEl1UGowME9jcXRzblk4c2M1WTRTNFNZbHNXZlBPWXdmaDZlTWVWclBWYXI2cWxxYVdIR0Y0VWV5SDVUaVBkVWdRU09MOS1McG5XRnVYWWxZbzc2Zk9IeEkwRUd5OFU?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院首度用AI宣讀法條　《失智症基本法》3.5萬字1小時讀完",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90cndHVUpsTEoydWVOQ3h2MWRqR0JZU1Y2VWM5SHVqYTJtY1lRYS1UNmlXQ3ZiRTBEVDZFeHNfb0Y5YTUxbEFoNUR4M242T2RU0gFPQVVfeXFMTUdJZzlaWmhiZ0pfekxRTzN5X3lQWmRGQkZrRW50WEdCVjVGaWRkMUNNbW5VeWdqWWxnVllsT1dkdnVfRkQ2VHl0dVEyRnBhcw?oc=5",
+      "source": "國會動態・ETtoday健康雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "立法院首度用AI宣讀法條 《失智症基本法》3.5萬字1小時讀完 ETtoday健康雲",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "AI的男聲進入立法院",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IRlJuMHJkWTVDUi1lWkFNZlRia09KOTRRaWRRQkNrMzJWQXhqNjhXRXZsb2NwWWJ6aWZfWVlQZjlJbDJwWUNTbG51RjM4dVFkWi1KY0pEbw?oc=5",
+      "source": "國會動態・台灣醒報 Awakening News Network",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院首用AI念法條 衛環委員會科技化",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ga296ZHBjUEttckRmRmlyYnc4M3hQX1hZa3BDVnZOTzlOU1dtWllxcVZBck5zT3lkLUlNQzhhMFNmVmRYbl9OYWRsM1U0WlRwWndFU1hISQ?oc=5",
+      "source": "國會動態・台灣醒報 Awakening News Network",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "AI宣讀法條立院首例 失智症基本法15案70分鐘讀完[影]",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEVktZdTMwMDlxclhJalJUQTNCd2xFWFNBbUE5d185c2NLSGZDTnBMTExyZEtUWk5ZaHZKelZQeFdKNEtPcmR3M2k1c25kREJLMFllQTlPY0Ywd1M4VnJZ?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院創紀錄！首度試辦「AI語音」宣讀3.5萬字法條　省時逾半",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QcXJMWU5lM200T3E2eXl1OFdHd1o1SDlSVHYwSEJ2RWJfWEVRb0NxZkZNVlRZU3k4STN4aWdESDlDbGpNYllJTNIBTEFVX3lxTE1hMVM5aUZWQ0RoeklGdTdrWnNGZkRqZ0Y2WHdLSTRGcWZLaHFMaTRkU1R5TTRoSWdlRVVFWDZKS2F4REdOVmYxS0xiOWw?oc=5",
+      "source": "國會動態・三立新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "立法院創紀錄！首度試辦「AI語音」宣讀3.5萬字法條 省時逾半 三立新聞",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院史上第一次！衛環委員會採AI代讀「失智症基本法」共3.5萬字| 生活",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzWTlXZC1tSTVXdmJMVnJjZ0JBd1c3cGlubkhKVnVQbXkycXlsZjFhRzhaN2UyTVg3azZhZ29ESWptMjg2VDlPUFR3?oc=5",
+      "source": "國會動態・聯合影音",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院首度用AI唸法條！3.5萬字飆2倍速估1小時唸完| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XQU5JTEctMUVpQ29vRGdjUzhrNzdUYTJkRjNfcFR1ZjVSRU9KOUp5ckJoSjlLLVNkRTk2SGFmUVJqUFhrMl9NbE9DbVdNYXcyS2Q2SWlFR2tmbENt?oc=5",
+      "source": "國會動態・太報 TaiSounds",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院首度用AI唸法條！3.5萬字飆2倍速 估1小時唸完 | 太報",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybV9nTGlYSmJnSzNDeFB0MWhJX21nTnhiUGlUb0JDX2haX2RHWmZsMHhQSm1EcUU2UTUxVVBmWDM5S2szY1VUN05PSUhxb0F1M0h6VDVR?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院創紀錄！首度試辦「AI語音」宣讀3.5萬字法條省時逾半| 三立新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaQ1ZiTHBYTGtaZWg4eXlrd3pqZTZlUTNYR2xxR25ySW1CR3FYUTZRZThWZ3ZlTjNkNkZKek1kZ1MyQUJUSkxUc3RnODlmMktMTGVGa1F3?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中國駭客利用AI代理攻擊亞洲政府機關，入侵臺灣立法院、法務部的內部系統",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zeDZTY29uUG9jRG4zZnhDaVByRkZhZXdfbVc0SlBQajVDXy1scmxPVkhvbTJITnVjMnU2R1QxQzlXdW4tR3BwWUctQW5yQQ?oc=5",
+      "source": "國會動態・iThome",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "timestamp": 1794211200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部所屬(產業發展署、國際貿易署)115 年度單位預 算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY1hYTVNadGVVQWtCS2lPek1Xc09yVEw5dDVyVHBRSFFmWHVpRzhldXBreDRvdGlLaDZOZGU1a2hfUEVmV0puSHQtQzdmcnNyUXhfZlhQSXF1VHNBTnE5ckZHZVR2b01HRDdXcWNrR2lERFRpMFNtbUtERkVYRFZKcGJwREhUNzg5YTlmZmtBVUNRWUlD?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-25T05:59:21.000Z",
+      "timestamp": 1792907961000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "沈伯洋「科技廊帶」言論惹議 王鴻薇：打臉黃仁勳跟輝達嗎？",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50V2d4bDBrVTdRbmFZS193cDRzbkIyRjEtTlA3Qnl0c1R1QXFxeUlnUFJPMTZ6dldQOEZ5Unk4TGNXVERvWmhkTVljajA1a3NIYUJITEVaam9Tel9rQjFqZG1pNzZ3ZmNkLWFYTkFjSno?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-16T07:00:00.000Z",
+      "timestamp": 1792134000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "「普發2萬元條例」立法院今逕付二讀國民黨立院黨團總召傅崐萁：力拚年底前發放還稅於民、全民共享AI紅利！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YSFd1Z1lCX2cyTE1LTE90dkJIdWFWaTdNY1A0SXRCRV9Ua0hUVzA1SFdqbkpTWnhPMXhETXFpQ1dlMEVvV1Z5YXQxOVVyS05vTDE1WFZiVEpJc0t5eDF0TWVjeFJZNkw3ZjBj?oc=5",
+      "source": "國會動態・台灣華報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-16T07:00:00.000Z",
+      "timestamp": 1792134000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台灣AI語料建置不能等！林楚茵質詢數發部，林宜敬：新聞媒體要有價",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5waUZ1b3RRNUR1eFZqcXI0eHgweU11Z2F0TXoxcmxZbDFtUG1WUXdfZzktb2NyWXhmTEdMeHdhU2Uza292M1F2X1FUWmtmeG55TlE1cEo3RWRHQjFkQ19fRlI0Wk5NcmhMUFBxOTl5Tm0?oc=5",
+      "source": "立法院全球資訊網",
+      "meta": "立法院官方發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-15T07:00:00.000Z",
+      "timestamp": 1792047600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -美國「人工智慧緊急停止機制法案」（AI Kill Switch Act）簡析",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtN25qY3RWNGFfQU9yREh2OVpSSFJROFd0bmJKUktWWFIxOFpocmRMS01oMVRjaUtGRTkxOC1Xd2hqTjBuOGpuLTcxMl9MWkdGOEJoeVpPZ280MVNIODYxX1ZhV0tIUm1UU0RCelRTNjZSNkcw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-27T16:00:15.000Z",
+      "timestamp": 1790524815000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "美國「人工智慧緊急停止機制法案」（AI Kill Switch Act）簡析",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Z2hzZU9aWEJFMTY5Q01TQ2twVFBDZm1rTUVyQUlhWDhQRm9lcmFMUUpLMmFGdzBoaVhrZmctaW82Z3VpVV9vLUtqbUJETG1XMENkNTEyZDlNM2tvclpsdXFjTTd1R05IaUE4SHBnbw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-21T02:34:58.000Z",
+      "timestamp": 1789958098000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "明年過年能領普發一萬？卓榮泰親揭「作業進度」回應了",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XT0ZWbWRZRldISjROSjd0VC1aalJYbFpNNnN1U21uMnJvY1BNeHc4NU9lM2xXdE9RWFJEdlU2S2l1VGdUZ3ZpMXI5WmpBaTNEeHZv?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-10T07:00:00.000Z",
+      "timestamp": 1789023600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "生成式AI陪伴應用對心理健康之影響與美國監理法制研析",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJRFJiVjRRQVN4bklUYjJLbkcwd21pUXVxb3U4VmZJY0RGRTU5dFhCcUliZVo0dXlKWVdmSDR1ZVA5TkZGZENUUmVVb0EybEozMGk1UDhtZlNqYjlTNDhmc0ZzY3hvQVN4OUJoZEpmaw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-26T02:03:57.000Z",
+      "timestamp": 1787709837000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "能管法三讀修正，因應AI用電需求，新設能源大戶須設自用發電或儲能設備",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oZm5tSjNqLUF4MURjR3NxMno4U3ZLdGJnY083Z3Y1akJUaWFjNnhyanhVWWNkMUU0d0xoS0Q4c0N1Q2JfaHdXWE05NDFmUQ?oc=5",
+      "source": "國會動態・iThome",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-24T07:00:00.000Z",
+      "timestamp": 1787554800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》把財政盈餘綁成現金支票，立法院正在越過行政權的界線",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84b2lLejdwaGFDbHAtU0ZvOGN5RVN2b3NxSkpjUlZ1REpMZDEwemtocWRkbVg0XzYzc2FwMWV5eUZPTGxrQjRHS1ZteXJoZWE1NE5wSmhXNWtweGR6R2lGbF9R0gFnQVVfeXFMTkk0SFBzTzMtd0gtNEI2bGpvY3N5dG1JWEdjZmlyRDQ4dXI2QXdnRThoVmxNRm8wYXJuX2pVWUFGTmhzTGRBcktiWHRSVFZjQUdEclRnZjRCWHRQVXNESll5U21OVmY5RQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-24T07:00:00.000Z",
+      "timestamp": 1787554800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "AI紅利下的分配正義–K型經濟因應之研析",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BaHd2a3BHX3Q5ZGNERURMUXJEQlBzRDltdUJGUVdGOHZOZVdYejB0SENwVUFfS2VjM04wMkZkSlZYVERqN2hJV0FKdjZlOUVGb01NZVFpSjVOYW9jSzd6aEJFVGdram1uWi1KZjQ4QQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-18T06:59:59.000Z",
+      "timestamp": 1787036399000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德宣布「明年普發1萬元」 喊話立法院：如期審議明年總預算 | 信傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wWHhYWDlEZ0tmREt4aWxfbXh0Vjhxa2dmeEFZeHdTMTNKQVd1YUU0ZXVDV01sZG1mQ2lETWY5ajJnd3dsb0tvU3F4ZGc2RUNPOW5Qd1Rn?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-17T07:00:00.000Z",
+      "timestamp": 1786950000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oV3dvNUp1MnRsRUUyaTR2eW1SZnN6RGVYU3dVY1YwVXJXaFFKTVMyMVhoaEF2b0pnZFROQ3JtWUtoUldOZ2NoZVpIYVZjWmU2cHQwUDJ3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2026-08-17T04:55:14.000Z",
+      "timestamp": 1786942514000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣立法院總預算審查通過634億元的無人載具發展方案",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNUFScU9WcTNONjlJNXNaYzhLS1JpejRqeTlxMFJHREpsQndEdG5PZWIteEJTVjh2OUk3NGNzWHdMazdMNEM0THhhTHpmc0dKekQtT1BydFVlS05MQTBlMlQ5bEZ1ZVYtMUJOVzZOSVBhMU5oVWJCRkJaSHYtTnFlekJiQl9hYWJYV2NLTFVUMm82X1QzT2dKNmJhNDlRb3lvX0Z5UXlrRmJyeF9BWDQycEpfaHdSM2lnY21kU2dVcW5kYTJqU1lJSnpGa0djMl9vbjdBOTkweWQzQ1pFRlMtR2lQbTBHcjdmMVIzQ2Y0Ry1veFRqVXZZeGU4MFdXY29fYXBZTU9weWdZZmpVR3BoVU1wWWhXc0hYRWt2a1pvdDhHb1dXemY2RGxDbW9ab3AydjV2VVhVeElFNmc?oc=5",
+      "source": "國會動態・銳傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-15T07:00:00.000Z",
+      "timestamp": 1786777200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "AI時代 助中小微企業提升競爭力 總統促立法院通過總預算",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5meDVmaWFYUGRpWGszWjZ1RmpCWnpWUUt0RC11X3d6U2dxcVhnTkJ4RFhxVjZMOUw5M3doWlFlSnE1Z3Z4bm55M3hna0xmY3IwMm9z?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
+      "timestamp": 1784617200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "115年立法院急救訓練再升級 打造韌性醫療新防線",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MQ2pJVHY0bUtETFJxUDFDTTI3eERieDlVcEZMSTJoUmFQdGJldDJJdzg5RGNxSVFhSS10SFpIM3ZKaExhY0xFNl83eGs1ZEE0NXRVRzlDZC1HQQ?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-13T07:00:00.000Z",
+      "timestamp": 1783926000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "不僅台積電！韓國瑜院長肯定台灣AI生醫聯合展示中心也是亞利桑那「寶貴奶油」",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UODJFbm5ydjJHeG5vQmZ1Q3A2cm5tdDNlWkVWWVJaNHZDbGQ4WUVybGkyNVF6UlUzTmRvV3M4TE9iUnNKMklCNmFieU5WRUl4Q3JlbUtDdU9RZw?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-26T07:00:00.000Z",
+      "timestamp": 1782457200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院長出席2026第28屆信譽品牌頒獎典禮 韓國瑜：AI時代企業競爭的不只是品牌，更是信任",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pdjRIYUx6a1pwc2FuMHlHVHY2U01fZmczTFhldlJwbWxsLVItdVhSenBMWWZCSUlhTk9jRjFHaU5MVjI1YkdYZGdQV3c4OUNzaHZaSUtPUTFIaGxkOEZFaGRBa1dJdksyRlZSam9oTQ?oc=5",
+      "source": "立法院全球資訊網",
+      "meta": "立法院官方發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-18T09:04:35.000Z",
+      "timestamp": 1781773475000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院成立「國際投資台灣促進會」 盼以科技優勢和國際盟友「打團戰」",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02Q0JScFkyLW44VHhLU0NveUZLSnBUcXpKNHF4VzV3Zm9PMnRUbVJ5ZUdnaXF6Zl9sR3g2V3pwS0dGN05UTVgxV1c1QzBIQjVzT0xiZXAwVXRfR1FJRnBB0gFkQVVfeXFMTnZvV3NnU010YXA4eTU5THFJZW1MSzNxa3cydFVSME4zcnJDa3otTHd3d3FZOVpWUWVBNFVwd3J5TDJ1VU80blJBclZIT1phYlpzbldYdFY1MUNja21TZnNXNkdReQ?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-12T07:00:00.000Z",
+      "timestamp": 1781247600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "有關大院115 年 3 月 16 日經濟委員會第2 次全體委員會議， 貴委員請本會明列AI 新十大建設與五",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWTV0T3VDcjZ2MkpWTFdpYU94MjZqczJXMG9JUjQxSFV0WXlsZFY5eDFrUkhuOXA5SEtibkxlQnhMYWF5alU1LVhWeWV4Tko4N3VRS3NfUEM4ZEdBYk9uSWNUSEtXNjZBa2xEdnRwRll6d3pwUnprRmlTS1dsanIxRFN1OHRhdDVqYTZ5Ym1RT0lzQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-20T12:56:40.000Z",
+      "timestamp": 1779281800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "會議隨選 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96Z0sxRC1HSk1XNXBFdjRra2o4X3RpUTZGRUNBR2pzWHllbWxQSTRFSk1iRDd6MnFZNmdHeHVsbGZMZUNnTFFWOGNYVmR0OFlfRTNsdnU4UzJhWEF0LW92eHIwbXRDb3k3RG53ek5MdlRYTTA?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "會議隨選 IVOD",
+      "publishedAt": "2026-04-29T07:00:00.000Z",
+      "timestamp": 1777446000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "指標型數位建設促參案AI算力中心BOO 鴻海有意申請、尚未遞件",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ab3ZYVlhIRWxCVk9yZFNtQjFJdFR2YTg2TFQ3aXZBdXZHM3ItSEtxdUE5MVJEWVAwU01LWWs1RUlNem9NU2RYTDJHQ2hKeWJLRFliZF9GUGJJRUM2SHVhT21STmtGZzZIREhMLUhxa1E?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-23T07:00:00.000Z",
+      "timestamp": 1776927600000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "AI 替代勞動對我國所得稅結構及所得分配影響之初探",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNVdTTGZub3VZT1RHSlZuUm5qWlNUTkF5WF8yU1lZODVpYTRyTWlYN2QzdEs3LXpRX3N0VWsxaGJjcFcwS2l0YUJRQUxxWFB2QnluNGFYYWk0SC0wMzJ5R1lWVlpsOXEtX3hjLVc5aU5LWUFTODJ6M1FlOUdJRGE4N1BCcm1FQjZ6bkhaT2laY3NRUENB?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-18T13:20:33.000Z",
+      "timestamp": 1776518433000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "函，為本院制定人工智慧基本法通過附帶決議，檢送「AI應用發展兒少、人權、性別影響評估報告」，請查照案。",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WQVA4dFBnSVA5c21qbUlENUxseWw5QjRPQndlTUFDRzYyQjlJZ3VpLVY2dUtKOVV5SHJ5Um5qSFRNRmJPNEstcC1wZ3l1d0FvazZqOGRXYjdSeVZ4OGs5Y0FBYnlaZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-15T11:06:05.000Z",
+      "timestamp": 1776251165000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院最新評鑑出爐！17立委獲獎 外送專法三讀藍綠白獲肯定 | 戴祺修 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03X0gxcEVmbTZ4Nmk5MnhEUTVTUnVmVU1aa0JiR0xEQ1lJb3Vva08xT0l4UHNKQUVmc2VLVngyWXdwZW1tSDdwTl9sMG44UQ?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-20T07:00:00.000Z",
+      "timestamp": 1773990000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "中國製AI聊天APP淪資安破口 林楚茵呼籲建立通報綠色通道",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10cUxURFR1dXZfaXNtRzlCZ3VMZFN6a3N3Vm1odGxBTVViYmkycmxKc3J0UGc3MGtlZjFETEc1cEM1UEJXX2NCVXo5NHRTRjBybEIwa3NuX0R5Yk1fem9BeXVIOHlYZHZlRXhVa2RrOWs?oc=5",
+      "source": "立法院全球資訊網",
+      "meta": "立法院官方發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-18T07:00:00.000Z",
+      "timestamp": 1773817200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣立法院跟不跟？美國國會用AI於公務 眾議院已用、 參議院也跟上",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mekw3c3cxajJYMkF5MmZUaVdSSENiNURWTVpKcXJ5YUM1YVdmNk5XZGFCZXRBTHJSNVBDa1ZIcHptUTFfdUpPbDRadFZVdw?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-11T07:00:00.000Z",
+      "timestamp": 1773212400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -愛吠的狗公司許冠文先生主講「AI的奇幻旅程─新聞稿與簡報的運用」",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wNm5MX2dSX0lIVHJYTHFpcjRzQmEza1FrV2xMNG9JYkxhSlFLQ24tTVhaNUhkMmdqOVFPWUlUNFRQMVdZTFFISkZJemVZcWl5a3dMczAwNHJQZ2JUeUFhbHA3cV9fZUFVVjRLeVNQOUNydw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-11T00:14:47.000Z",
+      "timestamp": 1770768887000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "網傳「總統簽署公告切斷親中媒體、名嘴金流」為AI生成的虛構訊息",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaGRLU3R0c0ZSX1NXZDE5YTQzM0g0STZaZzhHUlNzd2dMOVFfWnVwV2gzNjFRaDBNMnR5N0Q3SXQycGotYkdWU3VwbFJzZ0JiWXNkOUM1enBZZjlhNnlRRER1TzFjYjhzYnFBcXE0WUJlYW1vOFJfaW95NEtGOUpvUDBYZUwycHZ3a2s3eHVXTW5NWTlJamxERjg1RU5ZMmgtMUVZU1pIaEwwQlVR?oc=5",
+      "source": "國會動態・台灣事實查核中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-16T10:17:31.000Z",
+      "timestamp": 1768558651000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院三讀通過《AI基本法》 法案重點、部會分工一次看",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SV0pJT0lFclExM2FDS1pkWS1telVMSjN6V1FyY01iU24teGt6Vld2ZmxaOWNxZmlaQ25PTWtZQVExek1PVnotbGc4dmdtN2hZQkU3eUhlVkpPOWxrcWlPT1RPWU54QlFSV0NCaF9pQQ?oc=5",
+      "source": "國會動態・知新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-10T08:00:00.000Z",
+      "timestamp": 1768032000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院三讀通過人工智慧基本法》與行政院版本有出入，明定主管機關為國科會",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3VhNW5iemF6SXFjbVU3Nzh5RlRuNFFyNE9ZYnlIRHRuUnAyYzM2M2FndGdfVTJtM1NYM2tMSHJEVkhrQzlxX3BWMG9PRWt3c1VMNW52WUxhT2N1S0EyUVRvVGl2WF9WYXRYSlVCQ0Nxdk1mbGp3ekRvX0ZWU2FqbQ?oc=5",
+      "source": "國會動態・今周刊",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-26T08:00:00.000Z",
+      "timestamp": 1766736000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "生成式AI 產製新聞之法制問題研究",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWVIXzFVS1FwcWdCaktPc3dvemEwdjZrN1FnYllVRXFnMHZNbm5WM29sTzkxblU1V2tZbmV6SGpEOVctbldpb3dBUi1feHk4WjZYYUtyd1FzWmIyN2RaTWRQS3ZFcndpZTFMTFNhRTNkdy12Tm00LUZ5Vmt0bVFKOEx5NGdoVGZoREl4VUEwZ2FnQTB2?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-25T05:13:44.000Z",
+      "timestamp": 1766639624000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11 屆第4 會期第14 次會議紀錄",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUnlFNWh1cWsxNlhkOGx0dmhOSFhOenUta240Y1VTTDVtQ19SckVTZlZjdlBNOVVDQ3JtV0ZvcVdGWVRKNHFORmtYTG9VTmw3NzRyRHVwMW9LM2hXMkNLdFZfMC1jSVJidUtEU040c015d2JXeGlzU2RMU21IQUt0MkVhMTFyblM2QUlQN3VCbGhpdFRJLUtid09QZHVUUEVaYlBfdUdtTXgxSUIyN1FJWGRTQ3lzZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-23T08:00:00.000Z",
+      "timestamp": 1766476800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "美國眾議院AI 運用之法制研究",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkpPLVMzdHNud2pnZTI2Q2hmdWpJTkVJWWIyQktlMVE1dFpmRWFMbW14ZHJmd0QyOVFVa2tjc3pERjV6djlLaWxJdU53M2RLVk9xbGwyeS0wQnFSeE40OF9DbjJpcXNJQjRpSndFWk96bGxxaUJyeGgyN3ZLUnY1Qm5SekUtWE1aR3ZZVXJvaUpIdGpP?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-19T13:32:42.000Z",
+      "timestamp": 1766151162000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院二讀 AI 基本法 通過主管機關為國科會",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SLWFrUjJPMXZvTnJuV1o2X2VWMDJlNS15ZXpoVzV4Q3BNTU43YjRDMW0xYTV6NDZlelZlTkh1aEY5WmxzbnlvVU1tMDltR1It0gFWQVVfeXFMTW1tVmk3U3NMdEVlUGlQZW5vYWZkOVNKSlV5emN2VG4yb09EcjRkS2o5NVgtd0stVHVIZVZrZk5mbE54YWh4ZTQ2ZFFwajVPeTJENXZDVWc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-19T08:00:00.000Z",
+      "timestamp": 1766131200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "藍白提案彈劾總統 府發言人：足證立法院有手段對行政院與總統制衡",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BVE43WWVJdy1aQnFTV0dGdl9GZlBuNV80c1l4WTBRLTdmSG5ESEpqZ05CUVRBMm5hcFlGVXFMYkhoNmdzQXVxWVVnejFYWmRMSV9jcDNGLWdVc0RRbzRpN3N4MXlyQkdGQ2fSAW9BVV95cUxNbXVfT1lrejZPQlR1YUk3dVpReDJhSG5uTmE4eUcxbmZ6S3hlNGhaSVM5WHVySGwzMzR3WHZoU2FMUHBBNlJRSGdCMVItZW1HNEFXTjdVNTZDbElFMzZHcEJRMDUxaXJmSjRqRXpEb1U?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-19T08:00:00.000Z",
+      "timestamp": 1766131200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "制定「人工智慧基本法草 案」聯席公聽會（書面報告）",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FRlFoU0pJclhCZXh0Zi14WkpjTkxrYS1RTzJIMy1PbzVUeUROSkJXYTk0LVZhQTk2OVZxSm9wYVNFa3BUNFdrUXVzVnlSZ3Y3RnFidnpLZld1YWJZczJhY2NlTkY4VDBpbU9EaVF2MEg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-13T16:02:45.000Z",
+      "timestamp": 1765641765000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    }
+  ]
+}

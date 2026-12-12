@@ -1,0 +1,1537 @@
+{
+  "keyword": "地熱",
+  "keywords": [
+    "地熱"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-12T09:29:12.390Z",
+  "total": 150,
+  "counts": {
+    "all": 150,
+    "official": 80,
+    "bill": 20,
+    "interpellation": 0,
+    "press": 50
+  },
+  "sources": [
+    {
+      "name": "立法院議案／法案",
+      "count": 20
+    },
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 0
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 51
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "另地熱及太陽光電設置數量未達目標，允宜檢討精進",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDAzbUg2ZE5sLWpGcThINEc4RnFPcVg3UGxkX3A0RTl1Vk5BdzY4cDVjS0lzaUs1TUk3eF9FcE9qZDBRWTBLbHNtS2R5N2tiYm1oUEdtc2kyZy11MDRPeU93cmJKUFpFdnR2S1J5aUhWLTZWSWpxNHNwalJKMkR0eWM0anI0UGpxcEl4RkNyOXM5S3Rt?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-12T00:05:17.000Z",
+      "timestamp": 1797033917000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "中央機關運用科技計畫相關經費之成效研析",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVhkTU5kempyTVkzZXkxUGJhLUFJZWFhQzBXdXNGU0tqdzVPOVpnN19BMUE5ZE5Vei1uMVZ2UlF4MUItbTRZdnlCUl9MYmhtN01rZUFEZnVjVTh3SkJjaW96VjdEeGxvaXJ2SWhwbERCX29LUnJKNmNSUXE3N1hwWFlPVVlGRVBrNVVhSklhMkRyVlpT?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T17:26:17.000Z",
+      "timestamp": 1797009977000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科技發展相關計畫及經費運用概況",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnZZb3RpRGhYZmtkODZBNkNQUFpzeDcwekdRT0JVZTBrR1g1QlhES1pwVXBvYWJPRWZrQ0txeHZHM2FnQmJlanpJMUp1NnUydDFkTVdLaUR5Qk02bEVXQm5hdDgteks0Yk9TNDlPRkNSYks5X3Z3XzZFN1VycnB2TWZlbzhQcjdzV2Z0ZE9BUUNCWTFw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T16:02:24.000Z",
+      "timestamp": 1797004944000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "中央機關運用科技計畫相關經費之成效研析目錄頁次",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTm5teVl3WGRpeGpTWHdGT2daZUhpb3dEZzU2WFJ2enFic0xBUEdQbjBQMVBYSmNSZHZEbi1tTTB2aWVUTDdlOUFMVjEzQXlON0RPbzBBMC1zbzNjUnMzSlhma2c3MzQ5UFlVRXdDUi1tLTlhNERjaENzMTRmWmt5ZFphc2VrOHJGSl9nMDZrWFkyMURW?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T15:36:32.000Z",
+      "timestamp": 1797003392000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "377 立法院公報第102 卷第10 期委員會紀錄的是這個啊！你看你們兩位大主管在這裡講的話，我",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc0JEaTIySFFpekhSX2oxcFR0SDV6NjdrVE5jbFhYM1VwczZQdnVYTy1Ld3Q1ZlNNRGdHSk1GNk1BTXlQX0NFMmFQSzhyTWZfM192Ql95X0RTNDZvNWo5VE01ZkhIUjVXNTVkVEFGNTJpZTd1OHY1aXZYMFkxX1ZVN0w3Vi1vSUhPZjN4V3RCOFVrRWZTMlpBYVdLRUVvSEtYT0pkRk9IRVlLXzhIY3NMWDFTS3dQT2FJSFVkM2t1eFFoTG9hcTFiTWpfTWJsWXBoSmcwcnBBSFVZeXY0VmRIamg5VEFMNERvNWdpRzJrWkZja2tsUkppUTlxNS0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T22:59:16.000Z",
+      "timestamp": 1796943556000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "尤委員美女：你們聲押的理由不適合給被告了解，那被告要怎麼抗告？",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRElPbWlwV19kZWJXM0FOSTBhdzYxMlotNDVRNFh5VGpFUG1HZVNQQ2JHLXRzdDQydjhZb05kOF9CVnlLcHBSZ3YzVW9vZmUtNHZuWnQ0MUcyVURaLTZTX25fRWhSa0R6TlJhTGNvNk9qbjFZb21tYkpKLTdmM3B0NkVCbFk5bGQtMGtuM1JUQ2tqSnRIdjdrLS1OTURNZ2pCYWdNVWZBSWpFU3dNM2FJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-09T02:09:40.000Z",
+      "timestamp": 1796782180000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第8屆第3會期經濟委員會第2次全體委員會議紀錄",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWJNaGZVUEZlX1h5ZlhQa0VlNVJVS3htQTUzNWgtNjM5R1N1YXNOWm1VSmZOV1otYVNtUUxFcDJoR1liRVdfNnhVT29UeXR6eG1hTFdvdFBORHhyN0F6dDk4VnNXaWZHZVVMWEFwa0V2WDNDcHFmc0JDd0NNeXBRNVp6eElBanNQbnNBMEIwcm5mbW9LLUxUSG90NUFxdFpWTGU4b2VPejZyeWV5LUpj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T13:42:55.000Z",
+      "timestamp": 1796737375000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國穩定供電與需求面管理相關計畫執行概況之探討",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTdwMXlzM1FIU0NOWVN0Q0hlcUxuNUIzYWViLW5OcWFxaEhUaVlhVTExc2ZzMkdzcy0xaExfNlVjdXM4SXM1aEpyd3RPSmF1c1lfNEFCd2dMN3J6emd3RlhfQ19ZaUJyRXV2MjBDRVp0MFA2X3c0OVQyd29ZSFlWUTZOeDlvMTdhLXVKSVhhQ0NIOGFQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-06T23:43:06.000Z",
+      "timestamp": 1796600586000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國電力規劃、需求面管理及電力調度措施概述",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUdtZU5aSlJXYnRoYWJJaEJLOEtRZ0xFUzlYek5KVG5NVkQwdGtRaFRrV2NQc1M1VEJ6THBuX1R6X2FtZkVtR3IwQk15dUVPWWFkVnQ3S09lZ3FGdlktS0RwRXpubTJzYTVhbmxpeU1XNVNFNG5CSFpyT1d6d1dvRno4ek83c3BVSUd3TzFfWDR6MExx?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-06T23:38:14.000Z",
+      "timestamp": 1796600294000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "odt - 立法院",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZUZ0VzV2NpZFQ5ck9sQjVPcXhGMG5ueUtNcGJTd0FvZ1FGNXpYQUNHaFJoNUVXaUJENkRyVnN0cFlsby0zOEw2YVlfbXJnRHpaN0lNc09vWDRudGZrSVAzSkhGZ0JzdlVCbkJ5WmhQdndNdjQzaDczNVZpRU9HMnZEYVhkZkVlX1Y4V1RMS0NmRk1L?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-06T23:34:26.000Z",
+      "timestamp": 1796600066000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、我國電力規劃、需求面管理及電力調度措施概述",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDWWM4SjZpeFJERzlRV0x0WUZ1c3Y4Q2dpa0lQSHJyaE9NX2xtU2Nnak5EUnVTQlFWVGt5M1JOcjl1MVRZWHdnSDh4eXNmWE5EUU8zUHZoRUplUXgxR2ZSRm9TRzVXU1JvWWRxSmwtWjA?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-06T23:07:28.000Z",
+      "timestamp": 1796598448000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "LCIDC01_1072101_00003.doc - 立法院議事暨公報資訊網",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0NTdWxkM0ROaHFuU0xDQmZUaGlDLThCa0xtT1R4ZDd0T003T3NfX2M5cEh3ODJrS3QyUUZZaXNxVWticmZsbW80LXpxWHJoWTlOTThRbVdhS3Yxd0JSMlE2VEtiTUlTWVBrV0d4TUtJTTV3dXFuV1o0RWdsMnBWWHVoLUhxTWlfVWRjdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T20:23:55.000Z",
+      "timestamp": 1796502235000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會業務報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnlSWUk0dVIyMXNBV1dGWm42WF9NdzY4VFp0ZVhYa3czZV9lNTQ3Nk5SNE9QY3E0RUpRbkZjX1dNOGRLc2hFNklNZllqM3l6VHRhR25icFVVU3ZkRWh1ekxDaElxbWVJOTJpdkFnSTVpS21BTWxNbGRIczFXVG9iZWktZTMxWEtWMEZiWnBJY3NSUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T17:08:07.000Z",
+      "timestamp": 1796490487000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "廢除非核家園公投通過 政院尊重",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhOHJ3UkRBTmF3TkFwamFKd3NySmZ4NDEteXpHcUxIajQ1Q3VnT2lFa2t4VGs1OWp5bnF4SGZFd3ptaEJwdlRyWQ?oc=5",
+      "source": "國會動態・余紀忠文教基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-30T07:51:09.000Z",
+      "timestamp": 1796025069000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "「廢除非核家園」公投通過！同意票743萬 跨越4分之1門檻",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzRGlxelZkZjhLNTAxZlc2cHJvSlhNS3o0TFo4bXJvVkpKdWwyRXVtOV9ZdXVZcHloNkViMEFReTVBYVZyRnctc2lfSGFvWTg4cHI1YVBPbTA?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "timestamp": 1795939200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVFWS2RzVHFxS1hCcTFrT2UxN1hyTEtlZmQ5cG1NdDdjbVFTZ2hWbE9MSU0xUy1MNmpjYng4NTdMT1BtZHNkTXFwTGNQbEdOTlA3OXA3T1F5ZVlIbTM4Nk15RUN5SnppVTg5aWxVY0FEa2dNb0tVaTNGM3BsWFBUZjZzX2RsdG5pSTJfZXh4bkl1U3dRbVczMzJRWQ?oc=5",
+      "source": "國會動態・報導者The Reporter",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一０、撥補中油公司辦理「地熱減碳旗艦行動計畫-深層地熱示範計畫」，允宜審酌相關計畫之執行經驗，妥善規劃探勘井鑽進期程，以利達成計畫目標",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lY2U5SGVPZjlXX0RpR2p0d05ZY0FJVW1CNHVwbTc3amtlX05naVh1Z0xaNUZWMGJxbWRyMjMtb0hGVWQzZl9hSEt2cWhvWklSQ0N5YmVPaW9zQXlNcFpSbHA4ZnZpdGZNaUxaeG5ndkU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-15T06:00:20.000Z",
+      "timestamp": 1794722420000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "委 員 會紀 錄",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT2t6c0FDTzZZVlU4UTBGdGVibmp1OUNWUDYyUFp5MExFVDNuTXhHUjA5bnNpUDFTazE3WjdUeEhpWFBadHViLTJLbFBraWp3LUVhdG5nUC1aREtveXVmVE93Nl9EOG85aFVzTUhGcTFuVzc4dEhyVndiMDA4LTRTTFVnVHNoQ2FReV9xc25QMXRJWEVJaVlTS0dJeXcxemZQOFZteEJLdm4yZzRZb0xqN0kteEJyUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-12T05:42:29.000Z",
+      "timestamp": 1794462149000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部主管非營業基金113 年度決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX29WcGF1WmFLR3RpSlJjUzBIZmltcTZmNUJEcFY1aW1XX0F1TXgxeThmX2x2QjFUbVJuNkNrSi14ek1EQ3JDcm5yYlVTTHA3SE8zbUswSll1a1RyaFpXbXpsU2k2M0RBN1RGWTZLVGR0dzZJUERCeE51T1VYaDJNX3lLNEFrbnBJRHZZTHZnSHcwNnhJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-01T22:29:17.000Z",
+      "timestamp": 1790893757000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣首座深層地熱電廠 中油最快2028年拍板",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lRWtaU3RvbkdTdXFNS1RHcGFmNWIzY2lMZUpWUXJqU0J6TVByMTItWmF3dWZzUHY5aE9RVi1fREhjZlFWRU5FclVGOHdYYVlHMUU3TTFTSEM?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-03T00:48:58.000Z",
+      "timestamp": 1788396538000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "中華民國１０９年７月",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUx1ZHhRMzdFSVd6YjE3bnMyRU00R1NTLXRzRDdoOHdPd1Zzd0VXZTljc1ZKU1lIaEFWdkNLUjcwNVdPSEFKMDFtRFFNM1lPUUdXNG5yb2tGcVNQMUg5bFRqaGFGbk1pMFNKcWs4d1hGOHRnd2xGLUU1LUNFRUQ4bFZfRkxZRzBsaTNUcXJ1ekVUUWlaUDFZOHNXN195YURBQzRwYzZpTFlzRXdsVUVoSlBMRE4wQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-28T22:33:54.000Z",
+      "timestamp": 1787956434000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第30 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0ZQdUJDYWVQb2ZQZDV2Z25lQ3ZOMURlY29jM2ZTWk11Ry1mdUU3VU1BVWlieUQ4MVRvS21zTnhKeDNOMy1oa2tjRUMzOEh1b3p0VUdfVmFzd2FYNFZTNk1qVmMydjJQZ1RyVF9seVNYTGxrOGt3a2xOWEtMVU1iQVo3cHVJcEdDM2tV?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-21T07:00:00.000Z",
+      "timestamp": 1787295600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「能源管理法第二條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110215780000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第5會期 · 審查完畢",
+      "proposer": "本院委員鄭天財Sra Kacaw等16人",
+      "summary": "提案：本院委員鄭天財Sra Kacaw等16人 ｜ 進度：審查完畢 ｜ 摘要：復依《再生能源發展條例》第三條規定，再生能源定義為：指太陽能、生質能、地熱能、海洋能、風力、非抽蓄式水力、國內一般廢棄物與一般事業廢棄物等直接利用或經處理所產生之能源，或其他經中央主管機關認定可永續利用之能源",
+      "publishedAt": "2026-08-19T00:00:00.000Z",
+      "timestamp": 1787097600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院審能管法修正案 用電大戶認定遭疑",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZM2FKREp4WElvUlRyd2YyRXMwMWhzZGdhUElob2xIRnluaF9YSFhyakotVHpMSGh0Zm83MUR1VGQyekdpX1E?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-23T07:00:00.000Z",
+      "timestamp": 1784790000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "科博館攜手中研院推特展 邀民眾「和熱共榮」",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1lRTBIMkh1Q1VfdS1xMEhBQ2JGZ3VwVmpzbWNFUk96bm04d21nWW92T24xRzNqQVFjeV9LTHpGZDNELVZxOEE?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-07T07:00:00.000Z",
+      "timestamp": 1780815600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "對蔡委員易餘口頭質詢之答復蔡委員就「嘉義中埔溫泉是否發展地熱發電潛力」之問題所提質 詢",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPanpMNWJqZVFISGZSNEZ1NlFTYmtHRkdBQXlaakpfd2YwTDA3YmhLVUhMc1dJcUVua3dTOXJmczhuSTg2dzFZa2t6aXFCVFVHZzh6Z1FmM0RUa0NQRkVqdHZXLUowQnhXWll0ZzBSTHVVN3BHempYQ2F4cVZqTUp2TXhycmduQWVtSU1fLUtIMEJ2UQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-20T15:25:52.000Z",
+      "timestamp": 1779290752000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台灣中油股份有限公司114 年度營業預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVNqcmdQaUdrbU1qaTBYTW05YnY0UGdfdndFRVVheFg4UU5sRFpiRm8zXzNDQmo4QWE4YmRHNGxHdlFrYTdyZE1Kend4SGdTWXVzd3NPUGF6ZFpvclE0UVFMWFNvWVRqbGZfYk1CTWpJVmNOVkd6cFhsTWZ1aEwtVkMxSDhYX3F5bExudFBwanJWR2po?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-15T20:24:44.000Z",
+      "timestamp": 1778876684000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家發展委員會函",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHkyRndxXzNWMFBpbW5OZnhBWURQeXNCUVFxb0lLckQtWnB0Y2w4bjdyZlRCSV93UGZ0RmUxbVhRUDBsTVFud0xBTFpWWC1BTG1jdXFHdnoxZGQ0eXRxdjVERzZvRkg3X2xDM2RpUEVVOVlVUWhOT21NbWNnYzJBRnJsUWc2dDFHNmlXX0dtVmpkUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-10T00:17:56.000Z",
+      "timestamp": 1778372276000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台 灣中 油公 司台 灣自 來 水公司115 年度營業預算報告",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd25Xb0R6YTJzZUdoQnktQ2NBcndqbDlwR1dUOWc4OTZEaF9Ja0tZazRRTDVSbF9qcHZFeUo1WjVNMm14bThnOVZQOG1IYlpiT2xla3pZdTJHXzZGamxrT1JPbFRESXBubFVPN1RLNWFtVVhZMmJXU0pjSjRzY1VGMkhtT3AzYmJYLV9nN0U3b1JJVGhCOVVRY3JZcUN3X1ZtWVZn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-07T07:00:00.000Z",
+      "timestamp": 1778137200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11 屆第5 會期經濟委員會第13 次全體委員會議中油公司115 年度營業預算報告",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWGJKM05sMFVNeF9Ba3lzT2oteks5N2Z0YklwYl9oZm9zeG5oMm50MHdUcDMzbTRxUXBSc1BRc2hPQldCR2U4VDVhV2hSNHUtOVExc1hjbDZPUUo3MlE1MndRcGNNQ0FOSWhUWDRZRURwbmRRbTBEOTVGc2FXVjQtNFEzQ0dsVThZa055c3VMUEV5S3FKZy1MdjJhUmQzMVZ1aHZV?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-07T07:00:00.000Z",
+      "timestamp": 1778137200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、電力供給面推動目標執行概況",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GX0RMYlVKdVRMUERoNC1mbjdaQ1RVXzhCSUtGdVA4QXFjWGJzaFZPUGRhUXVMQ3Z0QzRUeVpjNkQtM2JQY0llaTBaUzZHR2Z5QmVGWXJpYllmMlpDeXFsZFQyenduY2ZualVJZmxyY2c?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-06T13:52:18.000Z",
+      "timestamp": 1778075538000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "第6款、經濟部主管",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14MURFOHJKM0VaX3VhQWNrRm1sZVdxMDZBbGZjaG1LT1dVSnJwQVExYnhyOFJnT2tub1UtWHVHdEE0d3lIcjd5dk8wWHUzNDlON3VKaHlHRlJ1UElNM3BzLTQ2SlRUdXFPR0xhcXg4UWs?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-29T16:11:30.000Z",
+      "timestamp": 1777479090000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "說好的再生能源占比20％...目標遲未達標 經部盤點「四大路障」",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4ZklUVmhnRlZ0U2NxNjZVOUZjZ2NCM3NiVVAxdVFBd1JRMFRHOVAtY1llV3ZGby13aDRBNHFja1BEWV96dGhjQWotSEFmRF9CS0EwOWJHdE1PRlY5aW1V?oc=5",
+      "source": "國會動態・工商時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-20T07:00:00.000Z",
+      "timestamp": 1776668400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11 屆第5 會期經濟委員會第9 次全體委員會議紀錄",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUpOMzdiby01TFgwNzFBM3p3b1BqakdQcG5ZUWtIaEtBQnV0X2ZUX212dnVZY2p3WkFrTHZoUEJaeUoxaG1YM1ltdXN6RWhGWXVXZnEzX3pHU0hiM0JMZmFaaE01YzF1dTdYbm9IVEd1Z2RoMW1xSTdDZi1VZmlZQ1FQMklDc2szQmlfaXpLNW9qWW1ORVpKMjRKODZ1RW5LcVNjSmhRX21xMUp6YmtUdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "縮水六倍！ 經濟部2030地熱目標從1.2GW下修至200MW 業界：被潑冷水",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84LWx5SERreWpUOVM5aVFZU0x3QThfc18wLXlzWnRMd2VVODktYTJmWVQwRzRNZ3F6Z0JEbXd5b3pvTHhkN3Z5X2VBVTlPZw?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "這樣能源規劃你敢信？ 國發會跟經濟部地熱目標竟差6倍",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Nbkg0WWV3SXZlVjE0WUZqcGVPY3BxbndNLXl4RXk4ZU01dEx4WE5wUTdueEUxY0lkbnVNSzU0OGxrLV95dUJ0SEpldTN0VHJrdVhoNzlnalRWbVE3Zzlr?oc=5",
+      "source": "國會動態・工商時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "政府全力推動再生能源！經濟部公布2030年太陽光電、離岸風電目標 確保台灣能源安全",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNTlFZZjgzQ1c5cEh5MmFXb2tmZ2V5YmVZd3RQRU05djBWQlR2VlJOZVY0eXVZd0ZQWFB5ZWM4ZkM4UW9keFpzYXBCRQ?oc=5",
+      "source": "國會動態・FTNN新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "發電目標突增200倍？原來是國發會報告「寫錯一個字」 白委嘆：讓人很沒信心 | 黃律齊 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MTlJDNE9ET1FaeDdDX0hCQ1VFeTA2MFNZd2JzQ25QekhBVHM5b0RMNDJoVkp4V2x2X0t4a3FONDhSYW1pLXVCMTIyMzhDUQ?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T07:00:00.000Z",
+      "timestamp": 1776322800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "尷尬！經部、國發會沒先對答案？2030年地熱目標差6倍",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxZ2x4RVZYcHZZWklBTk5sbm9rLWVCcUtXZzR0REFxSXY1eGVhWHdGMjdZOW92R2VKSmprQ1o0dmhhY0tFVUhXeERVM2lPTzBMOEdmMy1sM3k?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-16T04:34:24.000Z",
+      "timestamp": 1776314064000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為修正「地熱能發電示範獎勵辦法」，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/701110194360000/details",
+      "source": "立法院・行政命令(層級)",
+      "meta": "第11屆 · 第5會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為修正「地熱能發電示範獎勵辦法」，請查照案。",
+      "publishedAt": "2026-04-14T00:00:00.000Z",
+      "timestamp": 1776124800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -國家核心關鍵技術產業問題系列─ 再生能源提供之立法政策研析",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZXN6X21KdUJ3YWUwZWlYZENBUzlIbmR0RzZOcEVOSV9FcndNRmFGSlk0ZXJNME5XWEVuX1gydUctbGFEMnRydzJ5TWlCdEZaQk9fdXozZ2NrbV9uQWVoeE1YZ1pYaUFVdkR4elp3VFhkc0k?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-26T06:36:57.000Z",
+      "timestamp": 1769409417000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台灣中油股份有限公司110 年度營業決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2NtdXhkVVBoWUJRT1Mzd0lKcGNoNElBeDkxcUd0dGtFX19mdjNtUTZlVHh3aGJ3Tm41b1NtclI4MmpJOVdMVVY4RG1xQ0Zuc2F1STFJekZ3Wl9xTm1jMXBiNFA5THVNdTRaakFRX0lQWGRta1hIR1diblJfWi1ZUTJWVzc5Q3JoNXJ4amxzdGVNM3Mx?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-26T04:23:39.000Z",
+      "timestamp": 1769401419000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴總統：能源與產業轉型關鍵期 持續拓展綠能開發應用",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GbDd0U0wzelVwVlFpUW5CVDRRbm9LZlg0VnBqbVlGZXhQWmE1Yzh3S2VDWkQtTTdxN1FsbHZFNzJhc3paZVRGZnY2dmZPNlhs0gFWQVVfeXFMT0VtZ2R5anZFN1kzRzJpOEVIdDRSSGgwM3ExU1hNOXJNZlJZYTN2aGx6UmoyaWQ2Zm1ZVzVaZnlXaFVBSkNUSmhGek1xMXVMM1N0cEtNZUE?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-22T08:00:00.000Z",
+      "timestamp": 1769068800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "曾推地熱能源未受小英重視 張景森再籲賴清德：能支撐台灣用電",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzWWVNNDRhRjZqR1NERml4eGJ4OGxrd2pkTk0wYXRKVzZIOXlYWlRJTXg5dlBBWm1UeWFGblJMOWk3WjZtb1lrVlk1NmFCYmtWa2tZ?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-28T08:00:00.000Z",
+      "timestamp": 1766908800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "1227規模7地震 賴總統「覺得不妙」：想到921",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0NUZZRnhyQVN5a2lIb2g1MzRxa2FDSlc3b3NXaTRoSHNwZGZnb0oxT0RYYkpZZWdUSGRvOUh4OW84eXBJUGxiWU1tR0VaOWlWQjRV?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-28T08:00:00.000Z",
+      "timestamp": 1766908800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為中央政府前瞻基礎建設計畫第5期特別預算決議，檢送「地熱鑽探設備使用原則說明」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110169270000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第4會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為中央政府前瞻基礎建設計畫第5期特別預算決議，檢送「地熱鑽探設備使用原則說明」書面報告，請查照案。",
+      "publishedAt": "2025-12-02T00:00:00.000Z",
+      "timestamp": 1764633600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴政府能源路1／能源轉型再受重創 環評法過關光電業「直送安寧病房」",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pd09aVFZqMzZzSTYxTzloNWlZNFpoMEs5TFJNNjVUT1k3YWEyN2FUeTAzM1VmSEhaWGFmVHgwbnByOUJQLURhazJJbFROWlgzVXZLQTZPYW9jRTg?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-15T08:00:00.000Z",
+      "timestamp": 1763193600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "龔明鑫部長/ 2025.10.22",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZVzFXb09vNVBqY3hTUzVmWE01allMMU81U0M1cFUtZFkzQzJHWE14NVRCeTU4Ynk2R3Q0anREOWpwWWhUbDR1QXVBZHVYUElOZm0yNmRwcmUxOFJxdG1XSUFFdGxfemJNekxZ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-22T07:00:00.000Z",
+      "timestamp": 1761116400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算決議，檢送「地熱地質調查相應規劃及地礦中心定位」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110158250000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第4會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算決議，檢送「地熱地質調查相應規劃及地礦中心定位」書面報告，請查照案。",
+      "publishedAt": "2025-10-21T00:00:00.000Z",
+      "timestamp": 1761004800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "綠電被污名化 經濟部：不影響明年占比20％目標",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjcnZTNDZ2VTN3VURzMzJVbGJ0TmJ1NFRQa1B4RmdWR29DMFZVTElmLXVDSHY5NkktMXltME9tb1A1TjFlRUxocGlNUjVHazRRYTFsM0sxNTdFc0ZYb0Q40gFkQVVfeXFMUGEzMHdyOF93RUIzRW85a3l1WXEtQkRoc0g0aEtqVlNJcE5RVHdFQWgyOXl6ZW5abDVBWDhxRlFwYjhwQ2ZtcjdOckwtYTNJUXFEY0ljODVsV2czbnJDdG1abHdrSw?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-16T07:00:00.000Z",
+      "timestamp": 1760598000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算決議，檢送「加速我國地熱發電產業發展」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/701110157750000/details",
+      "source": "立法院・行政命令(層級)",
+      "meta": "第11屆 · 第4會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為114年度中央政府總預算決議，檢送「加速我國地熱發電產業發展」書面報告，請查照案。",
+      "publishedAt": "2025-10-14T00:00:00.000Z",
+      "timestamp": 1760400000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算決議，檢送「擴增地熱調查場域，鼓勵業者投入合作」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110153330000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第3會期 · 排入院會",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：排入院會 ｜ 摘要：經濟部函，為114年度中央政府總預算決議，檢送「擴增地熱調查場域，鼓勵業者投入合作」書面報告，請查照案。",
+      "publishedAt": "2025-08-29T00:00:00.000Z",
+      "timestamp": 1756425600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算決議，檢送「擴展新興場域，全面提升地熱開發潛力」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110153340000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第3會期 · 排入院會",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：排入院會 ｜ 摘要：經濟部函，為114年度中央政府總預算決議，檢送「擴展新興場域，全面提升地熱開發潛力」書面報告，請查照案。",
+      "publishedAt": "2025-08-29T00:00:00.000Z",
+      "timestamp": 1756425600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為114年度中央政府總預算決議，檢送「地熱能發電示範獎勵執行說明及精進作法」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110153360000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第3會期 · 排入院會",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：排入院會 ｜ 摘要：經濟部函，為114年度中央政府總預算決議，檢送「地熱能發電示範獎勵執行說明及精進作法」書面報告，請查照案。",
+      "publishedAt": "2025-08-29T00:00:00.000Z",
+      "timestamp": 1756425600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國道 6 號東延至花蓮路廊踏勘及地質調查研究技術服務案廣域地球物理調查與分析報告(定稿本)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGVtZmJEMHhncVEyMXVkS0JWX0NjV2xEQXdjYzAzUHppSUQ4SHhBM2lyNEN5T0Q2UnVGenBfd3l6b24xUHFhTlI3S1BaQ2M0RFc5TENSQ2o2NTRjZ05KZXhRNExQUkNQV2IxTDNha1NfNG9hRTVZU3I4WDg1cTNseEJVZDhmMUU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-30T18:50:05.000Z",
+      "timestamp": 1753901405000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一０一、配合政府政策推動再生能源開發計畫，惟台電公司部分專案計畫執行進度未如預期，且",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTJCU1FHRHI5MHpfQTVhMXNNTjlmQTdOWlF1NTJQWDRGd2NDelFrM2NQeVBYQks2RVJqOUFxcnRqSW1ZN04yQ2NnbHR1YjMyalZTX1BVa0hRMnMzOXdOZm9vSFM2SVotZG1nSlhyYVdoeXVoYXNOX1ZFMjctcGcwZmREVDV2cXpNakdBT2Y1NlFDcGdj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-19T19:26:37.000Z",
+      "timestamp": 1752953197000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院「氣候韌性與能源永續發展促進會」成立 關注地熱、碳匯與公正轉型",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82S2ZHNjdlcm1XX24za2VWMVB4dS1fQUZYVjM4b1NOUE9jSTdDY2lydFRUek9UNFNFM29tU1UtWGI1eVEyWTZQTDktZXFjQQ?oc=5",
+      "source": "國會動態・環境資訊中心",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-26T07:00:00.000Z",
+      "timestamp": 1748242800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "從電價調漲探討台電公司近年營運績效及政府推動節電計畫執行成效",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHZ3ZUZMX0tBNkxkenZubmpDU2ViYWRwTThaMnFHa2lyZFg1UlQ0QW5HLU5VUGs1X0JpdU1wdk9lc1BsVkUyLXVHbnRPUGNaTGh3SHNwOVFucmNLRGliSVRvSVJrNUtMMWltY1hhSjBZZ0JCM0l2SWE4dmR4UVM2OHFYc1BJZVoyMjVCYUtfdFZIQXFy?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-11T10:05:51.000Z",
+      "timestamp": 1746957951000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5VG9mY1dhS0xlcjE5WFJEYU15aGFkTExNbE1lYkdfeXV1ZHRlSEY1ZFJIZnpQQVktNWVrVUJSTi1VR2xrU3AwdjZFU3BjUUQ0Z010ZWh3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-09T23:26:09.000Z",
+      "timestamp": 1746833169000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JSW9SY0MxcXdGN2YyN2wzOEIzYUJzN0VJREVWMTJwa1A2QVJHVjczSXBTdkFUMVlUTXZHWTdiR1BXUEotblZwV3ptTGFiZlU4Zm5Uekh3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2025-05-08T17:18:20.000Z",
+      "timestamp": 1746724700000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "政府因應川普關稅特別條例獲國會付委審查 1千億撥補台電得到工總公開力挺",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SRmhsTUdaZjBkdFhsVmVqc3NIaDZDaEpURjUtTXhFMlhWQU1QNVo2OEtXNWU2WEtubEVJUHR2T05MeER4QnoxRUdza095bXJ1TWtDc1J6czloUQ?oc=5",
+      "source": "國會動態・信傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-02T07:00:00.000Z",
+      "timestamp": 1746169200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《再生能源發展條例》修正草案 立委聚焦地熱開發",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Xa3JDalBfUEczNXE5ZEFFcHpxUW4zU0xDSTF2Sk5EakNXenpHalhlTGxpWGF1b05vTnhVTlY1YUd3RVc3ZkE?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-01T07:00:00.000Z",
+      "timestamp": 1746082800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部所屬(中小及新創企業署、產業園區管理局及所 屬、地質調查及礦業管理中心、能源署)114",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhmRnNFdml2UUZzWWlDWVl6SllIQUk1VF9QX2l6aWh4RXdFMXhGdHFfMm9zS1lHSWN2azJmR1NKMG1wS2hJVHk5RWZKMk5LY1JhbDBsRV9mTjZwMldiSFpLUVNwdnNad1ZacFc2THdxTUYwWTlUZHZZVkhPQXpkR3VPQ2ZWTy13VENuZEpOWU53bU1I?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-26T20:44:32.000Z",
+      "timestamp": 1745700272000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台灣中油股份有限公司113 年度營業預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDM3dlhnQjg4ZjdTZThhRmllRkRjWHRocUtNRWphbjNtS1l4elpFUDdodnNXNS1Pem43SkNKVHZBRVVjSWJYYUVlUXF3Ym0wMzBRNmxZZElRRmtGeXR3U0dxaVlxaGlQSDZDejJjMVp3Tmc1aWNVTTAyUkFydERlRHRwcUpadTVEQlRDcGJ3OFZDWV9B?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-25T07:36:00.000Z",
+      "timestamp": 1745566560000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "七、113年度探勘費用增加12.82億元，惟近3年執行率均未達5成，允宜審慎評估各項油氣探勘計畫之可行性，並審酌執行量能，覈實編列所需經費",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BekZ0d1VJWlh6aWR4cXA3S2VXRzM0dlk2V3Q2RzBxNUVBdGdnMW1rUzRzQjdoc0V3eDJMTFVVWERDZ2ZEZkppYzlaRW1qbXVBZU80aG9KY3pPblZtaUlEdEUtTDBNSnNQcDJJMkFCTDg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-25T06:52:06.000Z",
+      "timestamp": 1745563926000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "八、「地熱能發電系統示範獎勵計畫」因補助案件之鑽探結果未如預期，近3年預算均未執行，允宜依補助規範控管期程，並審酌補助案件之執行進度，核實估列預算需求",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwbndpVW9FUDVOQ3BROVZRb01HNjFOZTV5VWZGLXRBVnlETUUteS1RYjcxbHduT1BsdFVRb0ZhSTJKMzZCbnllV3NvcHVEZ2M1ejZQa1pSZ1NtcDNtU3k5clRNTHc1X1hYQUhpYkNvOUU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-24T09:03:54.000Z",
+      "timestamp": 1745485434000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "2025臺灣國際地熱論壇 地熱新紀元：技術創新與永續發展",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU40dERnemxVNm5lczhCNVpKRmpMSmZGRTJ3dFVTODlodTVBaTJyZFdhbE1QMEU1QzQ1cmFsUU42UWxnM0NvWXdKUkFacVFNUVo3N2pfSlhySXpta2Vkc2hNZTBtTjF4WTBvX184MklPZzUxbkx1eUNSZXhsWl9CSlBwYTY4bnhWWjZLMw?oc=5",
+      "source": "國會動態・經濟部",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-24T07:00:00.000Z",
+      "timestamp": 1745478000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「再生能源發展條例部分條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110107990000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第3會期 · 交付審查",
+      "proposer": "本院委員陳冠廷等16人",
+      "summary": "提案：本院委員陳冠廷等16人 ｜ 進度：交付審查 ｜ 摘要：本院委員陳冠廷、伍麗華Saidhai Tahovecahe等16人，為推動再生能源發展並達成我國2050年淨零排放目標，再生能源發展條例（以下簡稱本條例）關於地熱能開發之相關規定，有改善及修正之必要。 … 考量地熱能為重要潔淨能源，現行法規未能完整因應地熱能開發特性，導致行政程序繁瑣、土地取得不易。",
+      "publishedAt": "2025-04-22T00:00:00.000Z",
+      "timestamp": 1745280000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為113年度中央政府總預算附屬單位預算決議，檢送中油公司「113年地熱探勘開發計畫」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110094270000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第3會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為113年度中央政府總預算附屬單位預算決議，檢送中油公司「113年地熱探勘開發計畫」書面報告，請查照案。",
+      "publishedAt": "2025-04-22T00:00:00.000Z",
+      "timestamp": 1745280000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為113年度中央政府總預算附屬單位預算決議，檢送「地熱能發電示範獎勵暨合作社、公積金執行說明及精進推動作法」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110094660000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第3會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函，為113年度中央政府總預算附屬單位預算決議，檢送「地熱能發電示範獎勵暨合作社、公積金執行說明及精進推動作法」書面報告，請查照案。",
+      "publishedAt": "2025-04-22T00:00:00.000Z",
+      "timestamp": 1745280000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "陳瑩推動地熱法制化 提3 大面向保障原鄉權益",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MU0ktUUtxMHhtd2NsVk5XNXJtSjlpc0VTNEtzWXNIenBnX2NUbm4xajA0N09mNHFnWjNkamVwSE9QS2h6ZW9fQXdR?oc=5",
+      "source": "國會動態・匯流新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-18T07:00:00.000Z",
+      "timestamp": 1744959600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「電業法第六條條文修正草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110061970000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第2會期 · 審查完畢",
+      "proposer": "本院委員楊瓊瓔等20人",
+      "summary": "提案：本院委員楊瓊瓔等20人 ｜ 進度：審查完畢 ｜ 摘要：而我國在2050淨零碳排政策目標下，需要大型綜合電業執行綠電躉購、以及新能源如地熱的開發及投資，若由民營小型公司執行，恐影響我國能源安全與穩定，唯有透過台電將發電、電網及售電端整合，方能有效率維持電力供需平衡",
+      "publishedAt": "2025-03-28T00:00:00.000Z",
+      "timestamp": 1743120000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "新北綠盟推動永續債之用途多元化 拜會重量級財政立法委員鍾佳濱",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lTEY1RkUxaVl4ODdTMmRqZGJhS0pyTmYza1pBVWVMUk1FNXE1eFJ2ODEtdktDeEFLeUNwaDRtbjhEMTBxUUU4d3d2eXZDeERMZWxhZXpn?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-27T07:00:00.000Z",
+      "timestamp": 1743058800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "深度節能 法人大帶小 綠盟參訪台灣綜合研究院",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHSGJVc1oxekhmaWJVRFUyeEdlQnlnVFNxUjRmVmdPTkpybEc0SWVNMGtJbFZYUC1LeWdVeF8zbjRGb082c2oyYlJyOHBoaEo4dFRnM3Jn?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-25T07:00:00.000Z",
+      "timestamp": 1742886000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「再生能源發展條例增訂第十五條之六及第十五條之七條文草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110091180000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第3會期 · 交付審查",
+      "proposer": "本院委員邱志偉等17人",
+      "summary": "提案：本院委員邱志偉等17人 ｜ 進度：交付審查 ｜ 摘要：增訂簡化地熱能探勘或開發時以定向井或斜井施作通過公、私有土地所涉地權取得及補償義務與相關地用管制規範。是否有當？敬請公決。",
+      "publishedAt": "2025-02-25T00:00:00.000Z",
+      "timestamp": 1740441600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部主管非營業特種基金台灣糖業公司台灣中油公司114 年度預算案編列情形報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0lncFN4UVZiVnlVdVFNdlJ2SUFhYkJINk1GeG9scDdxRXRob3VCcXZ6QjFHX0RZNzBRbGNHaVU4R2R2NWhVak5VS05WZEUxT2J6WU1WWVFsdDlWTndsWEtoZkpsTVRydGxzTFByOGlXQzVCVG1ZRTFvdlZvcXU2U1NLSGJkU19KMzNDV3Flb0JsUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-08T08:00:00.000Z",
+      "timestamp": 1736323200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11 屆第2 會期經濟委員會第22 次全體委員會議中油公司114 年度營業預算報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkh6YTd4NkljM014cFRLV1JhVFEzR0FvYlBPUV9UbjFPbFliWndaZ1FQVGNMU19kemJLNEtZU3FqVWpQZ1dLY29fM18xVEppQWZmNGVXZTY1MzBMaVFobHRCWmxTMXBvb1FnOFJJSGhHQzZJUDY1TGhXQ1VUZnJJWjQ1NXJIVHZGbVhGQ09XcnpGUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-08T05:19:07.000Z",
+      "timestamp": 1736313547000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "協和四接環團籲重新評估安全並考慮地熱方案",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nWGtGcTVKRG5tczBkMzVYc2Y0dnI5dnEtNjFQUVV4TENGdF91SkNlTWgwSmxKSzJSNEYxMVFyWW5MZXZGVTlVZTFvWUtxWF9oakJMdFQ1dGlmNVl2QTBFR0FR0gFnQVVfeXFMUExZOGwyd05lM3JoVUFSZER5RFFKUFJvbFVOOVN1QUF1LUY2QTd2NExseWhXZjRKVjRlYTlzUVhJSHp3MDFfVFZvU1FmaFlBcGQ0S3VNdFZWVEE4RWpreWdVTWVMSk5Ccw?oc=5",
+      "source": "國會動態・大紀元",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-12-24T08:00:00.000Z",
+      "timestamp": 1735027200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "2024十大綠能新聞：英國完成發電脫煤、德國正式廢核；台灣新訂2032減碳40%",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uZTVFM2p1VUkwLTJiZXNMbEtSbFc4M0FvUVVaVlpNMTVvNldtNVZZclpjbjFYUmZuYVpWNERJeWV5dmNNU3dpX0tZRQ?oc=5",
+      "source": "國會動態・CSR@天下",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-12-18T08:00:00.000Z",
+      "timestamp": 1734508800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "員山地熱探勘 經長郭智輝：若成功對台灣是非常棒的成就",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13aFFNSGMxT2hxMXhteVZWbjdIVWpIZlhpemNsMUpScV9pNkMyWGRlaFlFZGVEcWp0RklUOGNxWmRQMmhCUVN0eXpEMDlFZzc4enZkS1MtcFQwSUhFX3VN0gFkQVVfeXFMTUpfcFZXeTFaeDZGa0Q5TVpJeDhJVG0xcEdfUGNLaG1ZT3J3T1lwUHlwMkV2OTlyZVFPRV9ib2dpWVJhZk1HLUpBcE9ubXRfUm5qS2dKLWxKcnRNWGozeE45eWc4eg?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-11-01T07:00:00.000Z",
+      "timestamp": 1730444400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "核電廠機除役影響電價？ 卓揆：盡力穩定民生",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rUy15VU1zTG5KeWgzQUtEaFNmVEdQNGduSWpjU2xaX0kzd0dOMVdHUGxIRDRILXpMaGFLek9JMUJBOW82N0E?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-29T07:00:00.000Z",
+      "timestamp": 1730185200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "拚淨零轉型 卓榮泰：目標2030年綠電占比30%",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NNkxpREJLbzJhMmpmd2d6UGJGdVRmdmg2Sno2QXB5TWgwcWZvUDg5dG5UaFJZTGVaMnY3OS0ySlVYTkZRSk5qX2stMGpzY2VKdVVmenBmaHQ?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-29T07:00:00.000Z",
+      "timestamp": 1730185200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "地熱發電新突破！全台首座深層地熱探測井 「員山1號井」正式開鑽 | 陳逸群 | 地方新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2NnJzcjhkYWJidk5Vb1A1cEozYXpGRDV0dEVIVDFlM3JadHhwaWVMZHBDTGx3OTBhSGxJMlNzSW5sNVA4c2dCY2tQRUQ?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-22T07:00:00.000Z",
+      "timestamp": 1729580400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「我國電力能源配比執行現況與未 來規劃」 專案報告",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjZiRzBYM2prWnlBVXVXaHhxc1RnWE5UYTdzaGQtM0tSWk9Xc2F4bmpuWk1tNTFycXBCZ1JIaGFMM3lzdy1taUlwMzRUb05OOTVMbzE4NGRhQWpUQUN2NmE4cTBQY05OZFlxam01SmppOFRKOGprd05sNmJLQVg0X3hZelQ2Zl9iY0N4bGs4Y2lvZ3hSeDNoSjJJNlhzRTBUVl84?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-16T07:00:00.000Z",
+      "timestamp": 1729062000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「台電依據能源政策之執行情形」 專案報告",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFZXcUZNR1NiUlVhZHNxQjBObjZUSTRuQkg0OTQtY2hkdC1PQVlxeW9xWnR2b1ZrSGJKUHViaTVCQXA3VVJRZk9Yb01IRWJLYnNPMnNWWUdVbDdUbmVET3ZQU2F3QzJOS2d6dkdwaDl6TVZSN2xoMFFOdmhwOGp6dExLY1pYczdhTllORHBSVHNPYk96eWdHQWVLTHdDS1JRRTVj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-16T07:00:00.000Z",
+      "timestamp": 1729062000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "二次能源轉型鎖定地熱、小水力 郭智輝：本月將進行深層地熱探勘",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LRGtqaS16UmNIUjlGRnBXdjhmSk9YTjZzTmZoYUpZZllIZnR0NEtBNVhwNk9ReVYxQl9OX2l3U01JRXk5MnJnMWw5UzVnZ3FQNGRCVnBhMU1seU5wWER5YmhsWmxneVBDd0HSAW9BVV95cUxQSXcyeS03VkVDNHc4T3RNbGpPYkhjelYzUHh5LVZQbDNiNjRXU0MzNUpxUTdFTG9ZQXlHeWhKTmo3WlNqYlptQlI3aXF0VFZTaW1OeE9vdkxseTMtdXo3YXlReEtTblhSeG9WemZGWUU?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-11T07:00:00.000Z",
+      "timestamp": 1728630000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德宣示推動二次能源轉型、穩定供電⋯經長郭智輝透露「地熱、小水力」發展進度掛「保證」2030年供電無虞",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZGVhY040RUhscW9uRUFDN2RFZ1lnS1c2SnRpYTd6c1RIMnhFMk5mbW9RWm84cDdxN1padWFTbXlxSVRMZ3JSRkVveVZVd0FxWXc?oc=5",
+      "source": "國會動態・放言Fount Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-11T07:00:00.000Z",
+      "timestamp": 1728630000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國綠色能源投資發展方案之評估我國綠色能源投資發展方案之評估",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGlsdFZoZUw3Z055MnNZTEVQNDJBdmw0SDJBSVdOZ2FwT1ZPbmlDZVVTaE1fQmdGckpiazhhamxWeUZMd1Q2dFBJbFhkVUViRF9KMlg4aW9VSmdYbE5LQXhwN0tEQlFTRHFQUmlUR3paVFVMZjRTdUR6Mi1WR2lvVEd2YVc3cXkyVTAzM3MxOEVjUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-22T00:04:33.000Z",
+      "timestamp": 1724285073000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "(一)現有電網饋線、併網及土地容量不足，且建置金額龐巨，亟待解決",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBWGZMMjN5b2xMUld0UWJndXdvM2otSXV4RmN6ajZxaGotSDlYM2NtQ3NNajdpVFM2MzRTay0zU2FFcGdaR3lPS0lqbzA3THBHSC02bUoxcjM4elpXV3Q3YXJ3QWI5RlgxUzJycXRsQ2o?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-07T06:18:11.000Z",
+      "timestamp": 1723011491000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "我國推動能源轉型相關計畫執行情形之檢討",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXh6c3V3bWNUakx6WkZEYi1FNHdyZGNTVUxRMlZLclpVSjJ4bnB6dVphTV81dDYwdVFQVjFMVmlDN3FEeVN5YXkzdkVEeGFNMjBvT1N2dUwyUzdvNXVJMFZ6YjZfMEtaVVdTSE9SVzVzX1Y5U0tGSlFKOVpYLWxvQk9KTVpEZll0MEtuclBUMEk1Zw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-06T11:03:32.000Z",
+      "timestamp": 1722942212000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、我國能源現況及願景概述",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01YlA0bzBKMERLa2RuZWZYUjBLdDZsdE1tRTVDd1NRQ01hTVFhaGpjdTRVWmZGVUx5ZVo1Zkd0VGZwLXJtdXhmTXhtZzhyb0hSLXppU05leDdZbEVVLVRVTF9XMHpkemZPZjZWam8xV2E?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-06T05:57:31.000Z",
+      "timestamp": 1722923851000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「有關各地方再生能源土地取得及其推 動問題現況」專題報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUnBuRVVhQlhscFpIWVZkeDNhNElGY2NyTU9lVWx2WVdSS3BVT3gwUy1ZYV9lcUE3UDE1dk9oekRkdW4yLWVpb3BkQ2Utank5WEpjM1VwLS1FeWd5RDF0WWJDUHVpWmU5X2NXOEdSWVo4dUdlWTAzXzZpUWVibjhfTXhycTU1SExhNF9kRllHZTJ3dw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-07-28T08:25:24.000Z",
+      "timestamp": 1722155124000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "中央研究院函",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkhFSjRIMXpUQnVINmVqazZKdmVTcWxrTkpDLVdQZHN4ZXpMVWQwZzNDMW5ESzF2aHdabFBZQXNJYndUbUNpX0VheWNZXzdtT2tEclFwZFFhYVFkZ19yZ2tBRzBnZDBpSk4zZXFJS2JBekhIZEVvSmJCUjBtSG1sYjFxVVRldjdwU2lMTFFsLU9hdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-07-26T10:44:52.000Z",
+      "timestamp": 1721990692000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函送「地熱能探勘與開發許可及管理辦法」，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/701110053960000/details",
+      "source": "立法院・行政命令(層級)",
+      "meta": "第11屆 · 第1會期 · 交付查照",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：交付查照 ｜ 摘要：經濟部函送「地熱能探勘與開發許可及管理辦法」，請查照案。",
+      "publishedAt": "2024-07-16T00:00:00.000Z",
+      "timestamp": 1721088000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為113年度中央政府總預算決議，檢送「大屯火山觀測站資料應提供經濟部地熱探勘資訊平台」書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311110045320000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第11屆 · 第1會期 · 交付查照",
+      "proposer": "國家科學及技術委員會",
+      "summary": "提案：國家科學及技術委員會 ｜ 進度：交付查照 ｜ 摘要：國家科學及技術委員會函，為113年度中央政府總預算決議，檢送「大屯火山觀測站資料應提供經濟部地熱探勘資訊平台」書面報告，請查照案。",
+      "publishedAt": "2024-07-09T00:00:00.000Z",
+      "timestamp": 1720483200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "函，為中央政府前瞻基礎建設計畫第4期特別預算決議，檢送能源局「綠能建設－東部地區地熱鑽井計畫」預算凍結100萬元書面報告，請查照案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/311103111640000/details",
+      "source": "立法院・預(決) 算決議案、定期報告",
+      "meta": "第10屆 · 第7會期 · 審查完畢",
+      "proposer": "經濟部",
+      "summary": "提案：經濟部 ｜ 進度：審查完畢 ｜ 摘要：經濟部函，為中央政府前瞻基礎建設計畫第4期特別預算決議，檢送能源局「綠能建設─東部地區地熱鑽井計畫」預算凍結100萬元書面報告，請查照案。",
+      "publishedAt": "2024-05-06T00:00:00.000Z",
+      "timestamp": 1714953600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "bill",
+      "categoryLabel": "議案／法案",
+      "title": "「國道六號東延花蓮建設特別條例草案」，請審議案。",
+      "link": "https://ppg.ly.gov.tw/ppg/bills/202110014420000/details",
+      "source": "立法院・法律案",
+      "meta": "第11屆 · 第1會期 · 審查完畢",
+      "proposer": "本院委員傅崐萁等53人",
+      "summary": "提案：本院委員傅崐萁等53人 ｜ 進度：審查完畢 ｜ 摘要：月交通部函示將本計畫自埔里延伸至草屯，以銜接國道三號，1994年交通部召開「研商12項建設規劃中部橫貫公路會議」，指示接續辦理第二階段可行性研究，行政院1999年1月核復分為兩段辦理，其一即評估因為埔里至花蓮段尚存地熱",
+      "publishedAt": "2024-04-22T00:00:00.000Z",
+      "timestamp": 1713744000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "有鑑於中油公司主要業務範圍包括石油與天然氣之探勘、開發、煉製、輸儲與銷售，其中探採為最重要的工作，如研發石油地質、地球物理、地球化學、鑽井採油等，或是探勘與開發台灣陸上及海域之油氣、地熱資源與國外地區之油氣資源等業務。台灣發現的第一口油井是",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12UVBJb1VxcllEc1oyOEhUaTlrRGhQLUUyTU5BZjFtb001bXRIdGRiVlFpcmJHM0p6OXpxdl9PaGh5OVo2aThCQXp0MjFod2x2NDFqNUNWa3k3ZFRRQnptZ283Smxmdm8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-04-05T20:51:17.000Z",
+      "timestamp": 1712350277000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「加速推動再生能源對國土環境之影響及環境影響評估認定標準修訂進度」專題報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbHBIOFlCc1k5SW5pSkc4NHRYMXgydmRvcjFDUzVORkFYeWZIbFVUejlIZjVLSlVLWWd6aGh3SHdtT2hHc0U0Y0otcVpyWDJud2xCN1Z4MlF6cmpjSmJUdUdqdDJDNHZuZkRUNWlXVjBYOTEzNF9aZFZ1RHA3NjQ3WTZqRHY1aDhPa082Z2F1NHBKZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-21T07:00:00.000Z",
+      "timestamp": 1711004400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台 灣中 油公 司113 年度營業預算報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFRRSmdxeVpSZlFKVVNyYnRGejlLbm5MN0c2VWdSYlYwWnA3N1BtV1dELTZEdV81Y1RwTkJ0SWt5cEZQTVNlakNlZHVHdzBsOHJzdGFrTUNGczVXZkplTHNsNEhncTgwMWRKbTdoNm5IV2JCMUpYX0E5anY2NU14bDNIUEMwQ0l2RXpKTF9BVTJuZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-14T07:00:00.000Z",
+      "timestamp": 1710399600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    }
+  ]
+}

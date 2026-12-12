@@ -1,0 +1,1533 @@
+{
+  "keyword": "半導體",
+  "keywords": [
+    "半導體"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-12T09:29:13.168Z",
+  "total": 140,
+  "counts": {
+    "all": 140,
+    "official": 80,
+    "bill": 0,
+    "interpellation": 0,
+    "press": 60
+  },
+  "sources": [
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 0
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 63
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、施政目標與重點本局之使命為加速南部科學園區建設，強化廠商研發能量，吸引廠商進駐投",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUZHBFdlNiYmtRdDRBdGNWZjE4V2dlLW9HU256QTc1aWZ2WG9NZDlyVWt1QUk3VDFJbmcwa21NbTFqNnM3VXN5b3NKZXZoZDhHV3RiTlJST0RmZkNLZjFocHJKYks?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T05:57:53.000Z",
+      "timestamp": 1796968673000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院部會報告",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPOVdISGc1Nm5YRFFxLWVNOVl1cGtRYnktb2hQc3F4Q25iQ1lFWnk5WWRnR24xVWtjT2ZSbXhYYlVxejlDZ1ZQVXM5UWJBZm83UG5DN3hLQUZFYTVLTnFqaWJLMEVkY1dmRGhEZnRoX0Z2dUZiZjN0ckl5VDctOGNySjRNZW00MjZ2aGJtSDF2VjF3eVpLdmlpTHk4UW9Hc09zRnQzc0N1OHBuRkwwRi1Wd3VkZVhzOWhOSkdkbDlRV3FJNWlkbGQ5c2lWUV9hTXVlQUdEaW9OOEJ5dWFlanFSYkJ6UG9JWnJnd3llQm1fdEU3SExrcnVkaWcxRVNkd0JfUThOQTdEalRpTVFwUmJUb290QjVHNEhMSS11VHlibUtwSlhsVmRkeU1VMnFSaWg4ME41cVN3TXUwVmxkQVNfQk9QdG5JZmtnclFTYklaRkplQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T23:04:44.000Z",
+      "timestamp": 1796943884000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "近年中央政府推動數位產業發展成效及相關問題探討",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYXp0YmRZWDV6bjR6eDQ4bzVFeXc5UGNnSUpsVy1pbHJyT25MNnlqV1dNeDFkRWlkeVJrU19IMHFySWs3dFlPZ2JSa2FzNVNXRWFMX3B4UVM0cGIxeGhkb2JoSkJwd0lSRjRBa20wdVdzamJGT2d6YXEtRjBWNG5hMm1lOGV0NG1PZnFIVDNQMEpJSDBX?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T22:02:08.000Z",
+      "timestamp": 1796940128000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、近年我國推動數位產業發展之政策目標",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xWXMwU2hfLUVHYUxZVkF0eThKMml5T2JpQnA0VFZNUjdaMDNWTmFXRTlldDZjRVpwbFp0MktrWllJcWtVZWdRcGdORlE3S2RSTWhOX0VTTUhnNFdCdkIyUF9mWGdWNGtLLWFxN2lVUTA?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:11:50.000Z",
+      "timestamp": 1796937110000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "326 立法院公報第100 卷第72 期委員會紀錄王主任委員如玄：優先於國家租稅一事所產生的後遺",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaFQzeWxlRFIxcktQaHVXN0tKQXRaOWw3RklfZGk2Mm9HZGJDUnZDS3FxcGduUVNpZnd1Vm1KY1FrUWRWRHJJcHdhdmpDN0txQWY2ZVA0VDRjcUkzUzQ1b1AwZHdBMFFtQ045MFZ5YURZYVdkaHgyNWRCR0I3dXZIcnV4OGlxX3pnQVRFeUlNQ3RKemNKbGRNLW1LYWNJMWJ5Uzd5TmY3V0JXVHhobGUwZWFfenFRbGMwREFNTEdrb1h1dWQtMmhva0FoSFZ5RHhoZ2ItbGlidnNjczdBSF9PcllxY0V1alQ5UlZ3MUF0dng2QjNrRUJ3UnhfQ3N4OUJRb3QtZ2daU0M2ODFIelptOXlOd2JIMEE?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:00:35.000Z",
+      "timestamp": 1796936435000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院 65 鄭委員正鈐：OK，我想知道整個行政團隊對於取消臺馬投資協商，我們希望馬方採取什麼樣",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aVUs0d3BTbTJsWGk3NGpGVmxHcjFpQjB2ZjBhcEtGSzZhTGhFUmxpa2p0dmd3cG5jU0FXVlZHdkx1UXM5UXVtc28wajVWcVBDSVQwbWJLbGwxbnotcFJ3Uk9YaGZ6V0U?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:29:04.000Z",
+      "timestamp": 1796876944000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院韓國瑜院長接見捷克眾議院跨黨派議員訪問團一行韓國瑜：歡迎捷克國會好朋友來訪盼深化台捷雙邊交流",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GbGZ2bWNZc3UyMkVncWtIbjJBczAwX3RDaVoyYXQyVUd3OURkX1dZYzhGamx3NGlTVGVMWW4zLWZON2RXY21qYThnNGtEaFV5dDRaSHNaZmVvQXI0aXE3RHRGdFZVODBxUUZXX0FMdmU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T01:16:49.000Z",
+      "timestamp": 1796865409000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "韓國瑜接見捷克議員團盼深化公衛醫療與半導體合作- 政治",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wc3VVSVJvWTZwb0FrWm9fMnR5X1JUNEMwVHdkeFF2QTlYX0lQcHVPRE5RanNYb29vcnYtM0ItYk9GTWtnMkRmMk9VUnVJNVU0NVhJZF9aSGdKY29VdmthbnZmZHlLdnc0RmVlQjdWQXFyZw?oc=5",
+      "source": "國會動態・華視新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-09T14:11:05.000Z",
+      "timestamp": 1796825465000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "韓國瑜接見捷克議員團 盼深化公衛醫療與半導體合作",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jM2Vkc0szbWF3dWRhaVdqbTRpQ0tJN2tOeXhzSy1Cd21HR3RPYUxJSFJXb3lFUGlnNGdERTl1NDFRRm9vSm8tNWtXZUpkTl9F?oc=5",
+      "source": "國會動態・信吉衛視+",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-09T14:11:05.000Z",
+      "timestamp": 1796825465000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "南非屢次矮化台灣 林楚茵籲善用經貿籌碼反制！林佳龍：已跨部會盤點",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHMmxPNHp5N0dJNnVMaHF6c3RjZVk3RGdrSEdhdk5YMU5KMkFXMEJxMV9GMXloVElZOFRjb0tmaUpnZkxzVjluWkV6LVprcHluNEtkUFVvLW1fZFB2QUJXRE1IUkNIV2pMbmdhZ29hOGM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-09T04:02:24.000Z",
+      "timestamp": 1796788944000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第20 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVm5CNFpIa0xWZDlwWTYtUnEtVTE5YTAtU3lyd09rQl8tU0tRZzhnSWNFaVJ5Sy1ocDZPMW95S3gyZm9RelJwT3dSeXZGdUdBWnh0ZTBsM1lGeXNYMnlOMzVPd2NORXJsQVFEU1pFSGRpMUNKS3VqQ1hua2QzaVVpRGNJYlQzTk8yTVZF?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T22:15:58.000Z",
+      "timestamp": 1796768158000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "《張育萌專欄》國科會主委在立法院幫劉書彬上數學課",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wQ0lYWW1OLW9ZSFhGbDFaRkVGT1BjTFVEM2hyZ1djUGRnb1BMVzg2OU1hTkg5c2hqWlJPUGEybFd6dGd4eFc3bFViRnZjRTNQ?oc=5",
+      "source": "國會動態・芋傳媒 TaroNews",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-08T12:58:15.000Z",
+      "timestamp": 1796734695000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "115 年度核能安全委員會及所屬單位預算解凍案書面報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb3MyLWF4ZF91dHFial8yRUliYzJFMlhBMC1ia2N1Z29ZcVZhQ3hTZkZrbTJneUVsNi1vRHEwb2NNb3hOdmZ4RUFQMlo2WXN3WHNrRUdCNnFzTzBlMk92LVJtNU13NWZmZ2FhNmFoeVp6YVpZUGZFcUdwZFNINE9Wb3oweDNETEVNT1d4UkdCdS1wQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:14:57.000Z",
+      "timestamp": 1796631297000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「《貿易法》部分條文(§13-2/§27-3) 修正草案-晶片法案」公聽會",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFpQTXJuMzNBRERHNWdScEhzMGdJeVVadThCd2xCZmxDcGpJTzRtMVJxVWVzR0FKQnJDaEluRmFCSl9tc3U5UjBMMDE0ZFFBWDZvMnc3ZGZhRE0yMkx0Ui0td1RmZHlGZDd1cTl1My1jc1dXTUtVRTdzVExTYWRXZXAxMjdRWGJQbUx0UU1rdmNMUi1VYUo0TzZld0tfclktVDhZ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-06T09:40:06.000Z",
+      "timestamp": 1796550006000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會業務報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnlSWUk0dVIyMXNBV1dGWm42WF9NdzY4VFp0ZVhYa3czZV9lNTQ3Nk5SNE9QY3E0RUpRbkZjX1dNOGRLc2hFNklNZllqM3l6VHRhR25icFVVU3ZkRWh1ekxDaElxbWVJOTJpdkFnSTVpS21BTWxNbGRIczFXVG9iZWktZTMxWEtWMEZiWnBJY3NSUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T17:08:07.000Z",
+      "timestamp": 1796490487000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "「開放中資投資我國IC 設計產業歷次會議、相關規劃，與對我國IC 設計產 業影響評估」報告",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QbXVsOWQyajAzUHBtVlFWMnZkR1dLUmtwV0VzMFNETjcwOG5uV0Rsa1JRTnI2OC1tU21HOFdPbU1zZUM4Z2NOSF9GQl9UOHdDUlpoSldPU2VxOHVQVHFTbHVTbDdvSG9a?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-26T18:25:44.000Z",
+      "timestamp": 1795717544000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVFWS2RzVHFxS1hCcTFrT2UxN1hyTEtlZmQ5cG1NdDdjbVFTZ2hWbE9MSU0xUy1MNmpjYng4NTdMT1BtZHNkTXFwTGNQbEdOTlA3OXA3T1F5ZVlIbTM4Nk15RUN5SnppVTg5aWxVY0FEa2dNb0tVaTNGM3BsWFBUZjZzX2RsdG5pSTJfZXh4bkl1U3dRbVczMzJRWQ?oc=5",
+      "source": "國會動態・報導者The Reporter",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第31 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLUk1cFc5RUpZZXhJa2wwdlVqN2ppOUFPdkxQTi10OGhqS0dLVG1EQnJOcjhqU25VM3lKLWl3cFQwMVVFRUdMY1FfWUw0RWpIRDV2dU8zR3ZBY0lpWUdOd2w5QjFzQ2I1eUoxdllxU21yNXduUExxNU0wbWU0U3VwLVpqX1FXdGhLNFNn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-18T10:49:04.000Z",
+      "timestamp": 1794998944000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "蔡易餘立法院總質詢全力爭取嘉義黃金十年！力推嘉科三期、新港新能源園區 打造科技觀光雙引擎",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ya2RHdG5CRm5KQmhNTUlma3JzN2tRVjYtd2tKUks1TzVNdjhXbi1ta2QxX25ZdU16RXg3czhmNnV0Mk9UTmo4?oc=5",
+      "source": "國會動態・台灣新聞雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "timestamp": 1794297600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第887 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0VwVGt0NlE3S1VUWjkwR0IwZzFOSUNHNmpaanp3S09yejBzNjZRaWVibE9peWlPZDFWYnZMQkRaSXdMay1KQVJOOTBlcThwQkMyZkZtQ0pOMzl2cVZ6TnBVam1QUUh0aDlVSDJvWkxEZDgxVHBhSjJDNFdEc3lKV00ycjN1eXc3a24w?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-09T19:10:30.000Z",
+      "timestamp": 1794251430000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部所屬(產業發展署、國際貿易署)115 年度單位預 算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnRqYlU4NXJybXVrOXlEeTBwcVpPWHhGWTlPZVBCLUdEZGhNZHM2RW9oaTlENktNaHRqZ1FubkVhaDFVN1U2SlBuNWxiNlhGYXIxVkZPY3RyMXBXcXlCdzFVT0t6T3Brb2EyX1dIaVIzSnl0aTBLZndNNE5scmtzenRGYWNfVU5VekNDaGNjZE5UYjlf?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-25T12:02:42.000Z",
+      "timestamp": 1792929762000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由共和國》施信民／剖析立法院「廢除非核家園」公民投票提案",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YdW0wamZiMnZYUXBzVURUTEZtR1I2YTl4TWJoZXhJRk1ZYXNxbkZTcER5MU1sdnpqWDF0THV2c0ltNThubVp1cDRIRWRSdXZhNnI0MmgyMG_SAV5BVV95cUxNXzZ3SkdTUU94TUFNNjB2Z255cDVLRVpGdGJDbXQ0X2ljOHhEeWY2RXNxRGlkTTBPTDJ2Z3l5OFBGbDQwUDlrLXV3WjhFLWtHejAxdkR6c21oYzNrdEZB?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "timestamp": 1790578800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "外賓密集訪台聚焦半導體 郭國文：要把「人來了」變成「合作制度化」",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HdHpfc2ZWQnVDYUhScGhRRUxBR3FGZy03VjBMT0tUXzVxdHM5d3haRXNjYnMxOFgzcEpMQnhfM3Q2T1F0QzJOYkZfakxlcHVEMFg2amRWU3ZDcHZMbmxfc3oxc1ZBc3BpZ3fSAW9BVV95cUxPY0tHcmNGMzkydlR4Q0JCLXM0Vm51MXF4YzBRT28wTks4YlFxUWtoZDlBajUtQUNCQWJHV1B5eVh5RWFWQXNmblNtTElBTEJWUnVFOGV1TWUwMi1IbEdzMlEtZXZsOXdwbWNGV0RlUkU?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-13T07:00:00.000Z",
+      "timestamp": 1789282800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美半導體再寫新篇章！亞利桑那州百人團來台 盼成赴美「神隊友」",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0VTF1RkgyY3hlVUgyaUFSYW8wNjZrSXI4MjhKOEQxVDhDUWtPMUhoSm13SmRpWVRueHFLVWhzWXlRMmhyeUYyWkMwZW5XZw?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-01T07:00:00.000Z",
+      "timestamp": 1788246000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "盧秀燕：半導體是護國神山盼無人機成台灣下一座護國神山| 2026九合一選舉",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kNUZma1VKWVAwUUR1YjlXOW12ZDE0RGw1TU5EQVlla3JXb01lVkJVNWhIR3A5V25LbV9JOE5ZNlZ6bUI5bVpTNVUzZUVvYkdOMVBUX1pQZ2U?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-29T07:00:00.000Z",
+      "timestamp": 1787986800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "無人機條例三讀通過 國民黨團：打造繼半導體後第二座護國神山",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JWFRKbEVfcHpUekZFQ2t1SGc5eU84RC1rem1NQ1FVNHY4Y2FhdFJRMnp0LUJVMFFqNlowR2ZIaGkycVB5R3gtN1o2bnR3Z1YyLWxj0gFYQVVfeXFMTk5Xcnp6cVFYQWprNXRBSVVfeTRXbHFhMFJVSGNpZE1sSHkzRzYtQXZKR0gtVmRkeHRfZXVac0pZUmdsd0NmNm9kMk9qNXdMdEZSanFzc0JlLQ?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-27T07:00:00.000Z",
+      "timestamp": 1787814000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》把財政盈餘綁成現金支票，立法院正在越過行政權的界線",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84b2lLejdwaGFDbHAtU0ZvOGN5RVN2b3NxSkpjUlZ1REpMZDEwemtocWRkbVg0XzYzc2FwMWV5eUZPTGxrQjRHS1ZteXJoZWE1NE5wSmhXNWtweGR6R2lGbF9R0gFnQVVfeXFMTkk0SFBzTzMtd0gtNEI2bGpvY3N5dG1JWEdjZmlyRDQ4dXI2QXdnRThoVmxNRm8wYXJuX2pVWUFGTmhzTGRBcktiWHRSVFZjQUdEclRnZjRCWHRQVXNESll5U21OVmY5RQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-24T07:00:00.000Z",
+      "timestamp": 1787554800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》台灣的嚇阻力量，立法院也需承擔責任",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aWlY4SWdFN1phUW9ZUXVmc3VCRnpTVUVrbDdJci1aY01RXzJSWTBicUo3ejBjLUZLem9jb05tTkhDT1o2cHd3SUptaWlIVHBTRWU5d2ZVRzNyYnlxSDFXeUNR0gFnQVVfeXFMT21kT2F0R3E3SjRUdUYzX0pRUmZ1Znh6dVY5YldWTk53NU02WjM5LTlFNUtkTktQQ0JRbUhwS0hBZnpYckRZaUdPSTlvQ2hZbFhzaTJteUFYdzRIbzVnS05KRWtDQ0RHcw?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-23T07:00:00.000Z",
+      "timestamp": 1787468400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "無人載具拚產業國防齊強化 半導體傳產打入供應鏈",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VSEZLSzkxZkJoYVQyYWphczVGc2lyWUpJV0czRXFzR2QyVnRrVDgxVnhBUDIzVW94UGx2MWZ3NUp2clFrdExzQjBMc0ZfZWUyQUVN?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-23T07:00:00.000Z",
+      "timestamp": 1784790000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第5會期財政委員會第3次公聽會",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzZyalV1Tm5SX3dBM0V4QlNLWTM2bDhqQnQwQlozZlZsN0JNTGlQN2lKQVE0Rmt6MGt1Y2dNRG5OWFZzQi1jLWF1ZUhSSW53SU4yVWdTYmNwbGZiRXVfcjNMSUVMbktuYjIzY2JmaEozTnJRSzlUMS14NF9qLXdTWUxhSVBhZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
+      "timestamp": 1784617200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "經濟部修法　「用電大戶條款2.0」影響400家",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MelRTV3R0d3U3SXUxcmx3VF80SmVtaXE5Y2QzUldlZHR5eVVlWnZrSEd1cTdJQzhEVXVYLVEwcVRWZUgzU0hVM3lfbk5URHdVNkpGdjdyM3c4VEhLaG5xa0hkMHNid1lKYVlz0gFwQVVfeXFMTnFmNVBDd3JGMVY4U0ZKSEVNOUNUQkIzOHB3TFhSdHVDay1CMTFUcl9vN0RlQWZJS0toTjY0cnJXR2RpckxlSmk5M0NOR0ZBcVYzNm9FTWV5N1FpU2NCT044akJpNG92elJMcVVtU0Z5Rw?oc=5",
+      "source": "國會動態・好房網News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "經濟部修法 「用電大戶條款2.0」影響400家 好房網News",
+      "publishedAt": "2026-07-20T07:00:00.000Z",
+      "timestamp": 1784530800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "五、美國關稅變革恐影響我國半導體產業成本結構及其供應鏈布局，並有就業、留才及育才等隱憂，惟本特別預算案未就產業別提出具體因應策略、執行措施及預算配置，允宜審慎因應以降低衝擊",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EeG45WHBqU3ZVR0pCS3g4QnBIZWNkaHVIeFZ3MHhkMk5VWGRPTlBsT005Vndoc0ZLendLSUZ3bFMwNXBtTUp6aDBPXy1ScWdxVmJjVFdZZFV6R05IXzFGTlBQcWFkb19WMGdsdlY0eEU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-25T07:33:03.000Z",
+      "timestamp": 1782372783000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "半導體與離岸風電成外資主力 跨黨派成立投資促進會強化環境",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2STZMVTI0SlU2Y2tXa2NrLW9uVWpuZUFaLVZoZnZma1ZWZHF5REozd29pQ1YtVmdOd0xmTk84RWxqYzBpZnd2WDdDM1JqOWo5Smc?oc=5",
+      "source": "國會動態・蕃新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-12T07:00:00.000Z",
+      "timestamp": 1781247600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院成立「國際投資台灣促進會」 盼以科技優勢和國際盟友「打團戰」",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkLVNmZjlPRnNVZmFEdGE1VWllME5mbEdLZ0w3VU9aUTNFTkFVT25NNVA5UWVRQWpMSjhqZ2lJa3UyeXoxZkVJRUFQaTE5cWFQN2MwNXd2XzY?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-12T07:00:00.000Z",
+      "timestamp": 1781247600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "五、114年度預計購置多項逾1千萬元之貴重儀器，惟臺灣半導體研究中心逾半數貴重儀器稼動率未達8成，允宜研謀提升使用率，俾利資源共享",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5feTVzalVIVE1VYktrTkstNFdlWmNLWnRRRmU4TktqT3RTNjBiWThwNWN1V3JSQzc0ZzNpTTNBWUFvZG9tUFdEU2IyUkVza3dzcWk3ZHRrRTJ1NDBMbXlzaFo2SGFMQlVqRC05UDltS28?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-09T10:15:34.000Z",
+      "timestamp": 1781000134000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "黑暗流浪者》為什麼立法院要一直延會？",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GcGdTOERpcFY1S0lyY09mV0dmYkZ4WHVNSU1ZdHBsZ3U5d3F3VU1TS01RQWxKUjFHMzlPUzlXeHFzLXlTZmxRRlBuME5NcmpwdkFYVFNEWnZXSEVTeUpXNkdB0gFnQVVfeXFMTWEzbWo2a0dma0ZhOEZCV0NXRmVwNngwZWtta0RlMlVnVEJMWmtDRVpWR2N1QzY1WGVPR0c1bkhIaEhyU1JobzNPd25ybU50aUxic2pYQlZTSU1rb29Mc0pUUGNydzhFQQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "timestamp": 1780642800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台捷共享民主價值 韓國瑜：半導體與AI合作前景可期",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qM0tpdV9Hc2NPdy1oU1B3RXZqTFpfUUVUSVJwenF0Z3c5NjhnODdoWDF6T3duZ2M0UTVOT0pudHVsaEJWcFg5aUctdDYxVW5SeWZUdEpkbkc4aTlqenNuUVlST2gtNlJncEHSAW9BVV95cUxNNTdHdmFtT09ZNDVMUFJTTDVIaWNPT0xTSjhiLXZlcmFxZlRxUjdidURPbEhrVk9OdTdBZ0JYNTNZNi0yVEdPMF9pRzRZOExNNjRWR040TmRlZ1JmZ3M5LUZxSGNTQzRnUGpKdGZfems?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-04T07:00:00.000Z",
+      "timestamp": 1780556400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "有鑑於美國總統川普當選後為落實「美國製造」，不斷以課關稅脅迫台積電赴美投資，甚至傳言介入撮合其與英特爾建立合資企業。我國半導體產業面臨課稅危機之際，經濟部郭智輝部長卻僅派次長赴美溝通，在國會面對委員質詢川普政府作法合理性時，竟脫口「不一定不",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVAyZHZVRzk2X0t5NmNVVWE5QXJETjEtVXYwbVFGNzd4bmxYMUpPOFhibkVNdGp4YXNVOHpUTmFudXVjRl9ORFZ0ZUsyNjVCNzFnUmFqSm1UN1N3Ymg1cXRVN1A5OUM4Z0IyeWxuYVpadFRmRE80YzhKUEp3VGpjVWpFZUJSZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-25T20:24:40.000Z",
+      "timestamp": 1779740680000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "駁美偷晶片說 張惇涵：台灣是貢獻世界晶片",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wa3g0QzlWNkdVM1ZtMnlXdDNhalVsRmgwbTV3TE5WWEVMTnpUMXlPUUt2ejZmT2NoSXp6ZENCZldhT2oxZDROUnZSMjl1ZnNIalNBVWx30gFbQVVfeXFMT2UtSFpQT3hKMkNKNDRNc3Y0RjZFT2FaLTl0LVcxNjJfczNsdWhGend4X3A0Z2hPRUJzQ0MzaHRjd2Z1MnZkZ0xRcFJmemR3REdITHM3YlM3MVotWQ?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-22T07:00:00.000Z",
+      "timestamp": 1779433200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普頻喊台灣偷走美國半導體 潘孟安：這當然不是事實",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ubU9MRVRuYlF1b0FldDRpMHFHSWRVVXVQSVBnUU5JY3VtUkRmazdERlBNQzE1ajYtQlZ5SXVvS2ZOejBDNV9lRHhIN2s1THpRaVVLRkNqY2dmRkJRbjV1c09DMG1kUnNJU0HSAW9BVV95cUxPSnRxdXJ3Szc2em1KcHV3Qm9BT0JyMXkzZmtKb3o4M0dZRlpuZEtCV043VEt5SUVPdVJtS2tYR2RiTVFsX2RmQnR4RHRMdUpHaU9WVkp6cklVcTd2Q08zdGhFS21NSVl5TER0VW1hclk?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-21T07:00:00.000Z",
+      "timestamp": 1779346800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣國安局：中國正引誘、挖角台灣半導體人才",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQdTlqT3RaYkFubEQ2MmlOTXd6ajA1LW5IOVZEeVlGay1wYmllSUhydk5pNFhqY0ZFLXdOQWUyRzhFekJhVzhyYVJsZlk5X2lDTGd5alJsVHA3UmZoTU1VUlJCUE9RbUYzUFlZRWFzZ3duRlpDQXhJVmRlUV85b1FpZHQ4aXpyMEgxekM2SXFVVWxRRmR4MlppQTkzZWx3Q2UxdV95MkdKbElSOGxETVk1d0kybFVyVDR6RkxXZDhSQlZYOXBvcVVmZllQWWNfYWlwVHpxMDdDUU5pbmRUMWRZeld3LWt6WXVWUzRkRVVweENHVEFnd2diSS10ejNnRUlxSGx6TmdBOFpoWk1FRTRRdlhzSUR3WFNvNjZIcloxQ25HT2Y5YjdnckpFZHlGSlFpVmVz0gGzAkFVX3lxTFBLNjhpRjlEY3BaWE5GVVR2WHp5eXZOTURMMG0tTTliQ0RZemxyQ09GdUZPMEt3NkUxNklJVVRtTkNpcWFybkNoNl85TWJDbXFGSzNNbFVjbTBRdC1oYklxWDh2QjAwVkhNclBEWFRZLXowZzhmNm9KZ0ZRU3BVbUgtU2NIOE9zUy11UXlucnZwS0NjOGp4eFBQUUNQb0JITlBNa3hxUDFFOTdHaGlpaThQZms3RkxwUldQUlFpTE5VZFdsYWpfVzZ4OXBpeURaNGZtZUU3WEVreHB4djB6RGg5QkZrZTFrWWUxWlBRQ05SelMtZGZrUGVzOEM5ZTZWS05NRWJCZ3h4ZFpBMzBTTXpPVkkwdUhnNEg0d0h6LUZjLTRiODJsOU51Nm5pZUNHWFVtaHM?oc=5",
+      "source": "國會動態・DW.com",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-07T07:00:00.000Z",
+      "timestamp": 1775545200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "前藍委許毓仁赴美國會作證：中國斷台灣海纜，恐傷全球半導體鏈！籲立院速過國防預算...藍大咖怎麼說",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdzh5TlQ5MFRCVThwNnJHc2JvRjhiYUpHLWU1TTJvcEhaejgzNHpXcUN2S0wwb0NYcnJMNE1rUmxPd1d6NTkwdGtqM2ZJeGRIRkoxRFNaZUFHV0w3a2habUZ6WVVPOXBKYzNneDJVbFc5Wk92bDBoX2YzUHNaTFVhRQ?oc=5",
+      "source": "國會動態・今周刊",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "籲立院通過台美關稅協議！汪浩揭拖延風險",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbzl3Z1ExclM0enRsOE0tYTZ6b3phcWJCWldfeFJ4YVV1RkEyY2QwekZ2dDl0NUhHdldzcWpwT2YyQ25nYlBMZml0eG9mQ2RBd0s0T25tQTJTZW52?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-22T08:00:00.000Z",
+      "timestamp": 1771747200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普關稅「違法」台灣影響有限　學者：半導體232條款才是主菜",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nMkgxOUUxQ29PeWE5cUIyMGtxZ0VsRW5uZnZYdEJhTmFXZXN1bVBuNjA3Zld2ZGhsZFZINkNxcnpiYTVuWUhUdnBBUmN1OW1leXfSAVBBVV95cUxQWkZuYjVVand0SVhOUFIxR0RCQW1Kd1VrMk9tNW55aU9WWG5kQWl3SFBaTmRnbE0xYUtLY0EydUN2TkRQZmh6Skh0WDFBSXEwcQ?oc=5",
+      "source": "國會動態・ETtoday財經雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "川普關稅「違法」台灣影響有限 學者：半導體232條款才是主菜 ETtoday財經雲",
+      "publishedAt": "2026-02-21T08:00:00.000Z",
+      "timestamp": 1771660800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由開講》中華民國立法院悲哀 當國家忠誠成可閃避問題",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yaXM3Wmx1TW9PanBGVTRkQTYwZ204VzdadjFJY1dEMTJEY3doRkZLakUyS3ZXSjl6SXdtLXludDdWZTNPNnlMbDgxX0NOVFNicU9UYW9wT2d6RV9tTDI1dWV30gFnQVVfeXFMT0tCOWhlb19LMVNJRzRXdmdDTnFiTnE5cGNFTy1lcFJxSmpGWUExT29HYWl0MXVBR0dLVHBpRWoweEF3bGY0WmtOTEVXN0E4YmRvNVI3UEVoZVl6dlRFS2M4Q3NLQ3FIMA?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-15T08:00:00.000Z",
+      "timestamp": 1771142400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "行政院籲立法院 臺美ART.MOU速審議通過",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sMlFvNkVDSmV5YjVHR3N5NkxlRHBINTRiN3Zlc2dCZW1YNEk4ekM2Tm45Wmh1YllwTjktc2EzUWZIVkEtY1I5WFYwaHlPVlR6VmNwSHhVUWljak5NSE5fZ3dSck5VQQ?oc=5",
+      "source": "國會動態・客家電視台",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "臺灣半導體生態系赴美投資評估",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHF2WGJDaU54YWRfYUh4eDVyUTBHd3JTSWhpSlZERjNLdzhrR0FjNVhaNHNvWFVWYlpUeWZUZVRVR2JCLXlkdlItLURQVTF4SVNjUjhMd1NmZkNhSnIxUVoyRDRIVjY3SS1zMDJvdU9ray1WMVVlc3JYSUttWFN3eDZ0XzJmaXRvdFNQSGFtVGJRNjhGNVFaM0pLekREaDZJcFNj?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-09T19:54:59.000Z",
+      "timestamp": 1770666899000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "先進半導體研發基地建置中長程個案計畫（核定本）",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOallMS29YcUtVTEJmM1ZmdjhneTRmRTNnVmdEYUZ1dG9feUVValQ1OUVFa19lRGYtUVNSR2NLeW10UEVHLTRmNWthMzVONWZBV0Y4eGQ2QUROMjg2TERQZ2tRbjBsMEpPU3AyNk9QTHlQX3JVMkNudWxBa2w0dnZfc0ZZTFZOUEk0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-06T03:51:43.000Z",
+      "timestamp": 1770349903000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "CK楊罕見露面 勉藍委對美議題硬起來",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53VWlLd1RUN2kxMWc5TUJCZjhIZU1PZ0hJanQ4MF9NSklRbVlFOUs0TEJwRHJ6Mzhia05DR3lmU0xEbjI1U2VmNThiWlZ0Snd6REJGVEE0T2dmYlk?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-23T08:00:00.000Z",
+      "timestamp": 1769155200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅藍白恐立法院擋掉？她曝：擋不了",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uRWhOTUdDMDlEX1JWSV9NUE1pR19vLU4xeEx5ZmN2bnN6ZGROYjZZMVhfT0VfSTQzVENtdEp0RVdCTlk4Y1VjdmpuTzQ5dUEtSEZJTURzNlZCb1B5?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-19T08:00:00.000Z",
+      "timestamp": 1768809600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美談定「對等關稅」條件 國民黨立院黨團：2500億美元信用擔保錢從哪來？",
+      "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQVUpfUGRvNUsySUdxTmhVNGdpX0ZBZERhWU9ra0xiVWZyVGl4UzBoaVdfdTRqanpGUXRoWXF2cmxYMk5ia3dXRlhjV3AtS0w4bDlkZUNqeHRZMDZjY0YzZVlfTmh2S2RuUDc0SmJETS1zalUtQXZDcGxWdF9qeTFJNjY2TUNYbmlxSk90RjFxNmZGRW5mQ2lHNnBoNzhaVUgtY0FwV21qSDhwaVhKcmk5NTJKa3JsVnNfSGVjTzBEbTBfbnJjdGRGcmQ1b0llQ2JQYkJZNVlfcEJiMTc5U2FmVEVYTmtIZG9CQ1RGV0t4VWtDM1BvV2ZSanlSTm1IVDFVaVIwQml6QnpoSENsRTU1elZocG1aRTlNYXVYYU5raVB3bDF2RUN3MU82ZjB6ZlhtZjhodGVxTm5zWjJHV0RhZUluNWprRGlaWDVsZ2tnOXNmRUliajQtTmNMSUxOeWNLTm9lUTBFRktmUUlZR2JXUXAzU2d1RXJOdUp1NnhpY3ZVMVZ3c051dW0ySDd0VHMwZkYyenJkUlJnTnZFMTk3RjlsTTQ4dVg3bzF1X1BERVJaMFI4UnlFNnlLRmIwX0tpTU5uWmdyWjUycDc4YXZ3LW1n?oc=5",
+      "source": "國會動態・台灣好新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-19T08:00:00.000Z",
+      "timestamp": 1768809600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "BBC拆解「台美貿易協議」五大看點：立法院會接受嗎？是掏空台灣還是深化台美關係？ | BBC News 中文 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXVWd3d3BsaVo5THBrSndrcDhwLVR6M3hUVnljQThLUmdPV2xmYkREaXhGRDdOZ3JkR2N5QTlkSUN0ODl4OU03S1E4SXlUdw?oc=5",
+      "source": "國會動態・Storm.mg",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-17T08:00:00.000Z",
+      "timestamp": 1768636800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "審查「國家安全法部分條文修正草案」 書面報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUm5DZl9yczczRV9Xd0s5bFJ1R09xQlNnSGRmbFBndWxVVDdjUnE5bEpNdlhIaU93RTFqdzBhQzlfeW1idnI1c3FUZmxTUktmaFNFXzZuWEg0MldNSTBqeFNYeFJqOWsyV2dpSEtjZVZ1cVV6QkNqZC1lbUFHd1lZcEE3VE9TeVdDWlFKS2lHaGQwUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-01-07T08:00:00.000Z",
+      "timestamp": 1767772800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "林志潔評評理》藍白立委正在將立法院人大常委化",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WSU9mQXJSeEVLS29YUWF6NFJwbnV3R3VveFcxVlVLaUJMQ0tIeHZlVEJBWjk3RmhLYUtUMGJzc2dYZ01pdW9FRUhVVy1PNnRLYXJVeEFDNWJfd1JnNmwxVjRn0gFnQVVfeXFMTWRIN0ViWUNuRzlKWUJOeS14TGlEZkUyU2FYNFdXMUdCZFFTaUZ2dkpCdV9ydi0zbEg3SUFkOG9Fam1aMVFOMzg2ZkRzX1dVanZ3cGtJamJiVjhOX2hxMmJTVjJINjNISQ?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-24T08:00:00.000Z",
+      "timestamp": 1766563200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKSE1FaEZWOXB3bTZPOHE2SFVXNm93MmJkYmNPRFE4QWdWbGpQMmhlbWhybjdQZEZHQlRzc2EwQmt4R2F3Qkp1cFJOLVVCTnBXeTdfNWNR?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2025-12-08T06:41:59.000Z",
+      "timestamp": 1765176119000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "我訓練美勞工換關稅調降 鍾佳濱：欣慰 半導體產業舉世公認成就",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NT2FsT2xvOEpGQ2wxWm9icHNjdFBrMHdfRXJsa01jSmVJTHEwd2hwMXF0OVFPUmdGekZSWmw3b19ZRWpxVWFXZC13MkFZRkJV0gFWQVVfeXFMTWhsdEpiRjJ5N0ozLXVfWk5kaVpHTjk1UjdRSnh2SlZFaFJKb2lHX3JuYncxRUxQMUdIcWV5MFVfNGU4RTFJZ3d2WHptcWd6TlEzQkN2NWc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-04T08:00:00.000Z",
+      "timestamp": 1764835200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台訓練美勞工生產先進半導體 白委憂核心技術恐被迫傳授",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91TG1qdW9oNndLRTdpbXNYQ2RQdTJhb0lXSG9iN1hObjNqWkhWTkRySG01RUszMjBrZl83ZHFjZE01bllQajBMRlVvc2EzdF9y0gFWQVVfeXFMTmw1bUhNTlZZUWNDd0k5RTFwR1Q4TDQ5V1A4dUFlUFNNeUVmTHZlUHExNDJVUkFKM0N4d21YTUJwcUFwUXp5cXBqYm02WEtKM3NfVGJGNVE?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-04T08:00:00.000Z",
+      "timestamp": 1764835200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "幫美國訓練半導體勞工換降關稅？楊珍妮：不在談判條件中",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YN0ZYLWVDbDJHV0lNdHRGUnV2bDQxTWpEOVQwWUdjbmttamNOQllLS0x1cDk1V2Q4ZXlycVRSZ3k5NmRsX1JJS2E2UmvSAVJBVV95cUxOVUJKX0N6SmRMYks1R2ZCMHh6Q1dWVGJES2xFOFJYV1l0Y2I0aEVDMmdkUEllLXNTSFd3N05zX2pBZWRSMlRaRGdlVnBVdVI0YTBB?oc=5",
+      "source": "國會動態・NOWnews今日新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-12-01T08:00:00.000Z",
+      "timestamp": 1764576000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "封殺地面型光電，等於斷了半導體業綠電來源！民眾黨提案修「環評法」盯光電，綠委：個案式立法像亂拆屋",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWhfUUNFNnZsR1BuQzBDSURaQkczSmlXYjBMVngxSDg3SkY3ZFFfODVLdjQ1aUozak1ibHQ1WmRUS3JiSTBDWVpkMmJ4ZjZGRFczNE12dW9McXNqTngzY3JranJQQjNqOWMtZVJMeDdrTHRzUk04bXhjdTE3MFF2VQ?oc=5",
+      "source": "國會動態・今周刊",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-12T08:00:00.000Z",
+      "timestamp": 1762934400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "川普亞洲行及「川習會」後印太區域經濟、安全情勢對我之影響",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QLUxLNTJHazREM2dCSnNnbnJ2SVN6Wm91RkRpT0x6V1ozYkVxMEJwNzJmbFVmR05fdHdTT2kwRXpmTXNFVWZlSTV5cUpYUVlqUS1uaGMtNWRKaTA1b25IeGs4SGZoaVZUNFVN?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-05T08:00:00.000Z",
+      "timestamp": 1762329600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "打造第二座「護國神山」 王金平：生技是未來四十年戰略主戰場",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0Q0pxb252UzFNWmdRVDNlMXlVV3BSN2tnaEcxbmk1WGRRdE5tVnVDa1RscHlaVXhfQ1N2aXZFbFJwSnRmT1ZfMkRBT0I5Z1VsNU5CSGtjSWw?oc=5",
+      "source": "國會動態・梅花新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-24T07:00:00.000Z",
+      "timestamp": 1761289200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "別只靠台積電！王金平籲創第二座護國神山 急尋「這科技人才」",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oVVh1bHk1SF9McnpKRjBUcHJOcjFKelBkNUY3Vkhjdzl6UW9idGNfUWppbTFPSmZ5SlgxTkJPRzFseEZFWUdEa3AweEVEYklCSk5z?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-24T07:00:00.000Z",
+      "timestamp": 1761289200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中國祭稀土出口管制！台灣半導體首當其衝 龔明鑫點名「這產業」風險最大 | 陳奕銓 | 全解析",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JdmFvN1I3ZF9NQ3FRX2psOVhuUl9UNE1aSkhuYmNyQWw1Z0ZUVjg2WkpkSkhDTGg5SldHMHRZQ1VORUoyaWVXM1RCYlJwZw?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-13T07:00:00.000Z",
+      "timestamp": 1760338800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院副院長江啟臣訪荷蘭，回顧四百年情誼 - 國會外交",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGQXV1dWNNSVNkWkVUU1pLMWJoVjNjQWJxRWdNekRDaTJCMGlrRmhPNHlSRmNzdkRwNmR3UFZPb0gwN2pNb1V4SVRuV1BYdnNPS2J1bUVCV0J6bjczNjVLcUxXSzRpMnowejBYc2N3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-09-10T07:00:00.000Z",
+      "timestamp": 1757487600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣半導體不怕競爭 劉鏡清︰三種模式與美合作",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vU2Z3blY2T3JpVTFidkI0bnRVb2ZUdnhUbWZrYXpWTml4RUNrUVBsYmFGNFBXZVlYVDdaWnZQUUVTUlFaLXJJT0ZFbHBEd3ZQV2NTNkxPMm0?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-08-08T07:00:00.000Z",
+      "timestamp": 1754636400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SVHo3RjhMMkxTcW81OGRCN1NVcGFsTWJZLVlJVFpDc2FKRXZQZ2J2MGlMOEp5bm5TUGtUaXFoU1RvUkFYRURWM2I2aUJvRC1KOUIyVk5R?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-03T07:34:25.000Z",
+      "timestamp": 1751528065000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、政府規劃發展五大信賴產業，允宜具體說明推動策略，並審酌疫後製造業仍呈不均勻復甦，",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2VzYlljNm1FeWxfelpRbWJmangtZml0M0UzT3IxY1prMUpqbEdWTE5WN1R2enRibDRmaW90WFNRejRCb1pDc3UyLWxybzJ1UzdkQVQ4a1dFSnRHNDd0Ry1XeUlFOE5sb21xTHNGQWQ4WGRDdjdUcG1mMHU1Uk1XU1M3bGplaE96MUZDVFpUWElISHRz?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-29T05:13:40.000Z",
+      "timestamp": 1751174020000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、為維持我國半導體產業競爭優勢，新增辦理「龍潭科學園區擴建計畫」，允宜妥為規劃辦理，並研謀提升計畫收益，以減輕基金營運負擔",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoZmpoRWVZcXAtbHllQ1NqMXlaeEdlTGMxQVBhRWNHcVhDcEplLVZFWE51dDhSNG5vQUxtcnJVUWRVMXFJVHhjRmJ2bHhFWW1pWWRsT2dtNGx6UTdCS1ROZGdmX3ZhM3lYQXFRd0o4bGk?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-09T03:01:55.000Z",
+      "timestamp": 1749438115000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "三、新增補助國研院辦理「打造台灣高階光學與半導體自主之精密光學系統研發基地計畫」，允宜如期完成大口徑光學鏡片研製，俾提升衛星計畫執行效益",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZOXFHVnNhT2UyS29wblBOekNKVGNQb0V0bDBZeGU0QWhDX2xTRkJaMjdhZVpNemdHeVFiVEFiUmlJeWRFTE03NG5yZXAzcjFIemcyNWJwUVI5dEJzbFVta2ZkcDZ0cGZQZW9NSG1TNXQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-14T14:24:42.000Z",
+      "timestamp": 1747232682000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部114 年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeTVTNExWYkRIWnk0d1FDTkE0TVlpVVZpN0l2WUdUYWtXZW5RZ2JudXdHdUg2Sll0ZV9DQzF6ZXJNZ1FZalZJSGktRG9tZzBBVzBRbVpwLUFKWUxLX3dKQ1N4WTQ4NW5QZzBUdVk4WGszYUhPSVRadnRHWG1mWk5lRF9uVW1uMmE2Wmt0X0ZxSkdYVlVM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:40:34.000Z",
+      "timestamp": 1746906034000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "外交部主管114 年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmd6c3VBRVNnR2JHaTZnQVM5NlBCQVlWQ0Z6dWFxa0dsa0lNSlFENW9XTTcwVmpLR2xoWHZJYnl4ZXdraUE2V0pzRjFMcUtic1YzM0MzVUM3WjNmYTdZUnlLazlVemVBdmFvRnA2clI5WThQR1ZobnRTLV9IamhxRVJQMV9hRlNMa3VUR2dtT2FySHFz?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:39:32.000Z",
+      "timestamp": 1746905972000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "七、在推動與中東歐半導體相關合作計畫時，允宜密切關注該合作對我國關鍵技術及產業的潛在影響，俾兼顧本國利益",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBclVFNnZZYkZqQ0FuY19iLVFVV2FGbkpkd1NTM0F0dVFOUTdBSW14aVdIekdEc0VKdzYyeFJwV29BLTdrYnk0SDlBT3dLZW8yQ2YxczhUR3luWkM2cWdoamF5QkVaZEN1cV9GVEoxZnc?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:08:14.000Z",
+      "timestamp": 1746904094000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "九、配合政府發展半導體、人工智慧等五大信賴產業政策，「科技專案」新增辦理8項計畫，允宜持續強化科研成果在產業中的實際運用，俾加速推動產業創新升級",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Nmw4TkpyRm5OcWVuUWZXNnRRalBSNUNhRU16NHFVRFpneXZ6YUdtdGEyaS1TY2w5MjBoeDE4TXUwVktCM2tUX0puenBtVzBOVDhtOE9CSTc3UklUaEMwSVNpVTNIWG95UWNiR05VUnI?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:06:03.000Z",
+      "timestamp": 1746903963000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-一三、新增辦理先進半導體研發基地建置計畫，惟計畫未及於114年度預算案送本院審議前完成核定，且與國科會相關公建計畫之區隔等尚待釐明，允宜賡續妥處",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RSjVvNzJva1VCMWdteWVHSlU5WmtVWWVJdEdSREY0RWxoTW9kTV9iNE1xMFZtVHV5eUwxUld1dDE0czNNR2dqcTFvMjRWQUhwV1VFWlhJMzJKXzc1NEEwYm1ZRURUZ25tNFdyTFBMV1E?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-10T19:05:56.000Z",
+      "timestamp": 1746903956000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、為因應我國IC設計等半導體產業專業人才需求，允宜積極培育及延攬所需重點領域相關人才，厚植產業人力資本",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LbHJ1XzM0dmtSd3RoWVpubG1acTA3WVpWbHViQU16QXlrbDg4MC04V0JpWml6VEFhZC1rdVZrVFRmcjVDYVdWQS01UHZ4MUFaQ0dKTVMyOUFrRXhPRkFxUFZqVUZxaHhfa1duSzFBZHo?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-07T03:12:19.000Z",
+      "timestamp": 1746587539000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部就邱委員志偉、沈委員伯洋、 黃委員捷等提案之「國家安全法」修 正草案之說明",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb1ZYTGpvVWhIbFJybXNhTTl1UjVxU0kwRXRZdDNCMm9SR2p6UURYUXVRbnJ5ODRTVHR1S2Z3ZmJYOVVyZkhSdVh3RFg0YXA0cUtrN09kUGJNSGphc19lU2ZaVkZYZEJwZzVjX05lQmdfWG5ONGtUMU9CZFp1QzVadVhNcE1RRGM3aE1mdXdVUU1lM3cyVzFfdmltSEh1V2dNVUZJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-01T07:00:00.000Z",
+      "timestamp": 1746082800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "美國實施進口產品國安調查對我國產業之影響及因應之道",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1p6RFZ0dlM5RHhwQ1d6WFg0Wm9TaW9KelpNNkx6T2p6eG9wSWl5STFDZ2c2bHFZdjBPM1c5U3pjdXJ1NHd4MGFubE9iVGhMS1ZzdGVyY2daQzBpYmduWGtXWHVhdy1sYU4zdW95Q25mX2hUb1FZX05Cek1ZVW9OSC13TjVKVVVuWjFmTVQwZDljQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-23T07:00:00.000Z",
+      "timestamp": 1745391600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美關稅貿易衝擊 學者呼籲建立長期抗戰準備 守住半導體主體性",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lN2FkZmVMS3l2Y1F2TmxkRXkwUWhQbkVxNmVTblFSMDJra0JESVB5SmhzWS14d3A0cEVoNTA1WnRWdzhRUWMwQnhLX3FKaHFEcXRPTkd2RQ?oc=5",
+      "source": "國會動態・Rti 中央廣播電臺",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-22T07:00:00.000Z",
+      "timestamp": 1745305200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院教文委員會考察竹市科研機構 鄭正鈐籲政府強化AI算力與能源建設",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DS3BSVWhUY1ZzakZ1dDMxWU9Zcklncko4QXJVblhfbDRkVS1MZzhwVHY5aWFRRXNPb2pMMEpqcFRETTR3QXFBYkhfYjdjUmRBOS1WajM5RE8xVWl6Q2hkYg?oc=5",
+      "source": "國會動態・勁報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-02T07:00:00.000Z",
+      "timestamp": 1743577200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院考察新竹市科研機構鄭正鈐籲政府強化AI算力與能源建設– 資訊總分類",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyMkpDYVVWc25BZjRZQ0ZlN0RGLXdzakc4WHFTb0txejQ5czlVWV8ybU9Bd0REOTJ3ZlhiMjB5VzB2eGhqU29VY1RQamROSXR2?oc=5",
+      "source": "國會動態・taidaily.com",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-02T07:00:00.000Z",
+      "timestamp": 1743577200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -鏵友益科技新建廠房推動智動化",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OeXBiQ2JVY3AzUlRpZTVZbWxoYlpIZktCNVIwLW5uRWVEb21MdGJydmN0VzQzeUl0YnB4MGhaVDBKZHc0SEJBUkYtRllVZGdhY3AwVy11N0dMdVRqUVhJUWFUcGp1MjB2T0RZWnkzazJDUmpk?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-25T18:34:51.000Z",
+      "timestamp": 1742927691000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》漫畫：立法院的暗棋",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tWUdWNTNrWmlLTndMSlFlMV9yWkhoeGQxVkItSEFWVWpCamFPalFWLXlqOTEwUENuODlwekd3Njc4UXE1R2dZNnA2SWlYSy1wMEtzZTljN1LSAV5BVV95cUxPejd4WEJTVUp0ME54N0hLZlVKVkpmM1lmTGhIdDNONklxeTVJME43dVF0UmJCNW9NODI1SFlndEpYYk9Sb1IxVGQzbGRHME5wYTh4U0dzWEpWNmI5ZWdR?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-17T08:00:00.000Z",
+      "timestamp": 1737100800000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院刪中央預算 國科會：晶創、AI及半導體大受影響",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkTmdWVmJCV096R05HaW16NkZDNzJVc0lEckhVZjI3ZUlrdEpHZm5mcmcxa0F4RnRudDA4THRmRzhHVG00YUc0eFEwcDE5NXcyUktmU1M1dm1ZTGdQWjVr0gFkQVVfeXFMT21kbzhPNmxNZ2lNQXgtT0lZejY5QjZlNFNhUk1ORFNZb1hTN1lUMDRyT2gyNlFfZEtGRDNiMWhxeXpuWFZLUkE3UTRIckZNWWJTajVpb2lOa2dxVUF5R29oT0szVw?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-16T08:00:00.000Z",
+      "timestamp": 1737014400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "財畫法通過邱臣遠：首重用在竹市交通建設與改善| 時事",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SY256SkhZNUx6M253bWtLN0RIVF81QjZDWUdYZ1JEdG90MWt5Z1JkUldVQWdMd0Qtdllob2hueEttRnhLMG9nSjJB?oc=5",
+      "source": "國會動態・聯合影音",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-12-24T08:00:00.000Z",
+      "timestamp": 1735027200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11 屆第2 會期經濟委員會",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWOTJIbndGMUEwNk5QMUNnd2xPMjRPdU0wRk1QcWZXN3A1QzFVeGNNenc0d0kybGJJN0tUMUstREhINUtVVUtfXzZaeGhHaThwLWo2MUlOQUQtMmZ2ZWxQalR5YlUtd3ZBUnpn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-11-07T08:00:00.000Z",
+      "timestamp": 1730966400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "有關葛如鈞立法委員國會辦公室請本會提供「晶片驅動臺灣產業創新方案」之計畫清單及114 年",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0w5NUgwSVZ5YTBsWERYT1BrVjl4S0lCcDFLYnhxU0dvLWFHWUxXcnEtWGZYcXY0QV80eGxzZEg1c0tlb3pFMVphYnpmVDFOTm9kZ3poWmFQaVFrV3Y5aG8tQ1c1bUV6ODNyRWM4VDhTNFVDQU1uR1BtdkxnWkxOQXpGa1lmbUNFLWNpUWw1dG0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-31T12:11:02.000Z",
+      "timestamp": 1730376662000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台義國會議員聯誼會成立 義國盼共享半導體技術與成果",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WTDlab216eGVwdncwN0dad1ZycGx3RkxZR0k4LWFXYklmMHdCOHM3eEFJTjRnZ1U0TmxfVlBnZXBMU1o0MkVfMXYyVmM4RElIMlNEQlk2YTJKM1N5cHlXTGRrWXNaVmJucXfSAW9BVV95cUxOZGNiQ1hyME85THFPWkUtUmpXRXJjR19YSFRraUoycXhSRmMxOTRQRjR6cHdBVzRmUFhrdW96elVGZEdtWEVKQVFoMHpGaEpvbVEyREs3aUEySHdxU2NrSS1SX1QzOTBBbUVablVpSms?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-10-01T07:00:00.000Z",
+      "timestamp": 1727766000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "「五大信賴產業」明年預算增！半導體達122億元、AI產業倍增",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YSE1PTDB2Yi1VZk5SR2dXa3JOZFFpV1J2RkRmNVNrTk5IUmJhLUEtTjhnMHY0VDRtVURfMXM5bkpGMTZjak1mVUVKajZRZw?oc=5",
+      "source": "國會動態・遠見雜誌",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-24T07:00:00.000Z",
+      "timestamp": 1727161200000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "未來 5-10 年半導體自高雄機場出口之需求評估",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPREZPWEI4cVpvSTdBTnBnWkxoT3puN2xmVGQzRW5YalRzU0dncDdneG5GVG1YS2pWZ2xidnM1LVdHRElLeHJJak9OVV9UMXdzSEkzbkZXVldJSnM1VXAzaVJSdmo0Y1dvYnFERk1tZHY3bDloWHdxYXNKeGgzMGVJTTJtMmlyNHNkR0x6TUlBY190Zw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-04T22:38:49.000Z",
+      "timestamp": 1725489529000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-二、「智慧機械」為產業趨勢並已初具成果，惟半導體設備國產化比率偏低，允宜研謀對策，善用國內半導體完整之產業鏈，以利設備在地化",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Vc2VOQzRrRV9WbU5tUGNBRlFldkJzZEJWclZuSFg5MHpTRDJmckFFZUszWEZDMjk3NFg3YkxPOENGMkRpa1hEaFRCdkFxMXZ5VXk3YUdyNW5iNEJ2d1h6WFFMQ25YekRqNlUzSGtlcHQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-24T18:17:18.000Z",
+      "timestamp": 1724523438000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國發會如何協助打造五大信賴產業",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEZDVUpqbjM4NUJ2c0w4RU8tTmlkZUNKVllwYXZYVlN3UUllNmJDZFU2VGtxaHBlYjNka3kwRzZqd2Zkd3lENzBYRzF4VkVtUkxQVU1FbHhkVTNiR0d2U2pFQndxNlhKa2w2MEtzVlhMZTkzWGVUZ1UybmRBZEZJTGVRb1Y1R3VYRkJNaDBma3l6Zw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-07-04T02:01:43.000Z",
+      "timestamp": 1720058503000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "自由廣場》大家都上當了!／我國的立法院並非國會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PSW1tX0l1RHFoUkVKVDhmMHNHcnJ2ZWtXOXpzUW53dkY5ZFFsV0k0emwyZFotVlBfMkdoeWh0c0FBaU1aM1NobVdrajdobnRIaE4xWVBPalPSAV5BVV95cUxPM01scjd1NTRoNml6b2FTd0J3S01Wa3hyelJFVjBYVDNYczd0Q0tOdlV2blpvdVdtRGUxUlNQNTB2RmFNUzhqVllMVUdTV0R3bmhzUXFjRXBIc1lXN3VB?oc=5",
+      "source": "國會動態・自由評論網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-06-22T07:00:00.000Z",
+      "timestamp": 1719039600000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "議題研析 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObkx0QXl4aG4tYkZ1LS03TWhIdEI0SG5WeFJGQXo1eHpldVptbUZMODY3QTFiam54akZjUTExdVJHbzFNaldaRE9nZk11S25LUXo1cWZab2t6TWdmRmY5NmtKUW1xajZmWmlYX3gzWS0zX2prUEZUd2FTM0k4Ykx4NE1acEh6ZU1IcWlJREpmeEFFdUJk?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "議題研析 立法院全球資訊網",
+      "publishedAt": "2024-06-19T07:00:00.000Z",
+      "timestamp": 1718780400000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "函，為112年度中央政府總預算決議，檢送「台灣半導體研究中心提升貴重儀器使用率」書面報告，請查照案。",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wd05SdzNYLTBlMHIzeWl1S0ZZZk1xSlg3bnZoUEdOY2pvNGlpWngtaDNwZGxLMnFqckp6bXdGUDRWVlVFYldxcDA3SDdWdW1mOUxGdDAzWmdEeVVIdDQxSXlvYnpmQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-05-10T10:54:55.000Z",
+      "timestamp": 1715338495000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -1110704考察國家實驗研究院台灣半導體研究中心及國家同步輻射研究中心",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5aHhwWEZzVVYwV3BldnpRSktPQkpwUU9lT1NVVFRlbVZJMnJqQUFfcmJiSGxUakQyY0hfM01oZFRNZ3RYcEd1OHljaGpHeEp6aGVycDdoVnRWUEwyUDVzUlhNRQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-13T21:31:57.000Z",
+      "timestamp": 1710365517000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-張裕榮副秘書長出席「亞東國會議員友好協會」",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TaU9TNlRBZ1lJZHQwSVE0MzM5MDYzTkpKV2IxNHotVUE4NGQ4TDI4YVVJVktxQlFIX2JRSWJzemh2RVdzNXVOQlJKQUwyaUxsdUpyUWZGSkFFVXpXbHBRaWlldDlvY2JNWnEtdmU1Zw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-11T00:49:05.000Z",
+      "timestamp": 1710118145000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -半導體產業相關法制研析",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnekFtczlIaGFGUWxzSXB3LVdhNHB5QlNNSC00MEtMR0dmMm9hYWVIZlJyNUc2ZUI1SGNFUTRSODJmeG5WQnE1UmhVX3NHajY3dDg1SXhfSlpnZ0sxNzBGUndLWWJNTHN6VVNNcTVGX2VzTV9z?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-08T04:20:03.000Z",
+      "timestamp": 1709871603000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "台灣半導體戰略國會議員聯盟」、「臺灣與亞太國會新能源推動聯盟」及「台灣與帛琉國會聯誼會」共同成立大會",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CNlRvbmRBa2twUWxJT3NEWDVueUpzZ09lT2M0OEkzdUdsRno5eEFrbzZWNzBvVnBieDZVRG5aZlhVUXdSUUlHQm4wZFc2dm9ITkZoemMycmNIMlRWT2FBSllTSnNlTHBfS1QxOE13?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-01T08:59:25.000Z",
+      "timestamp": 1709283565000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "夯！ 立法院成立「半導體聯盟」 美日德等國皆派代表出席",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZXlJTlhkRmZTcnRGNkJuRERtN0N5UlVua2FwVW1hOVlDZ2R6cnp6aVo3UlVWQ19hdmxfTHN5WEhHRVBRU29IeGpGY3FVbHNHdGhjaHc5ZkpJU1ZXM3ZR0gFkQVVfeXFMTmxjZWxNN2FfRnNmYmlrd0tnVnFjbE9mWFUzeDdQcGhJMG5pQmZkTTVUdlpob2JKTXlsMk1EV255Mk9kSXdUMWViaFpNQXFHenNhTkFwVmowVUNvSHJHVnZ3UW5pZA?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-03-01T08:00:00.000Z",
+      "timestamp": 1709280000000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、新增「半導體異質整合封裝設備產業自主化」等計畫，允宜加強盤整國內缺口及與技術領先國差距現況，妥善規劃計畫推動優先順序，以利拓展新興應用機會與市場",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51dUtra1VhemdTczVXZGZ1R293RktYNFJUOTN4TGlaa3ktcjRhVkI3YkRUdV9YNERKZWRyT0ZqREpOTWNxUHl5dzZadmRmaWI2czcxWGx2Nk0waW84Q1NXZ21HVWYxQmZleUpVVEw1dWY?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-01-28T18:19:23.000Z",
+      "timestamp": 1706465963000,
+      "matchedKeywords": [
+        "半導體"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "keyword": "水資源+海水淡化",
+  "keywords": [
+    "水資源",
+    "海水淡化"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-12T09:29:11.384Z",
+  "total": 233,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 300
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 22
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "中華水資源學會第十一屆第一次年會研討會登場！（天地傳媒，通天透地，貫穿古今）",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IZVFQUF9HcElReXFMcXVuOVRsZWdueEVKQnhjMzdjTjJaN1RyQks5dEFlZDhyMU02OEpLdE5FaEF1TTB5T0hZOS1WdVVTM28zUkU5OFJxVnlWYTQ?oc=5",
+      "source": "天地傳媒",
+      "sourceUrl": "https://tdns.net.tw",
+      "summary": "",
+      "publishedAt": "2026-12-12T05:30:55.000Z",
+      "timestamp": 1797053455000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "桃園水務局滯洪池導覽今年已辦385場 吸引逾1.1萬人次參訪",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LR1cyZlk4Zy1mcXhIVmExWkVLQ25KcXh4QXRNRkVrbnhaN2p3ZjBjOGFxc1FqMU1uV0RTNlVtQnBFdnljaWlfbjM0YjNTU0hiT0E?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T01:18:30.000Z",
+      "timestamp": 1797038310000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "工業油水分離器市場展望2035：法規與水回收推動成長 - 新聞與統計",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU1otNlJCRjhnaVdlbm96QUx5TXNlcUk5endtWTJuUUVpRUxrRkVubGgtNzBGTlNEbFkySXNYR3RkOG1Bejg0VlBYVEFpdlBjWkptZm40OU9JRHpMVThxYWdZWi0zTFhaRVFXZHBXbm5lSlFUN0JFUHItLUhxTVZDRFRacmlFMTR6bmlVcjE2OVZ5UHgwbXQ2RGZjTU5ReVcwSE9RUnFpc054eEtOS1JvU2F1LTFQVUQwanFocUJLNWZwem5DdjZFZE5NdFktdW1JdVhxTURzckY0YWc?oc=5",
+      "source": "IndexBox",
+      "sourceUrl": "https://www.indexbox.io",
+      "summary": "",
+      "publishedAt": "2026-12-11T21:41:05.000Z",
+      "timestamp": 1797025265000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "矽谷水資源機構啟用廚餘轉能設施 日處理量達 150 噸",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNT3gtTGJraGNfOFV4V3laSF92eUZKaG16aTdqZ3VTV1FfMnQ2Q0prYkxGWnJlT1ZEY1FYdXpFaW9kRGlpZFpHV2c4SlpOT3h1YTJyckRIVmZRanRxVWtRNEhkR0hrd1dXWDE3dEw0c1cxTXJBZVNGbjBwdVlVWXJFQmpTQkFodTRtY2hZZFRXRTdMTnpKOUJJTVd2OVlsYmlVZ09GaUtBMGtPNkFleGdfMnJldjhCMC1uMmpqbG1KbGpqdTZQZ054cVBiSjZuYzF6aHA5bDJoYUtIajdGVTJFcmpqRjNnWEUtTERIeUVsX3dqRW1pM0V3ZlpOMmVGbDFaZi00d182U1k0eTFQQmRkNkQwenRWakctbGxVdE4zUHd1VzRidjBkRi1CQnFPRmplQmtsanZXWTJhdXp4ZE5sYWM4OGt0UGVUb0EwU2kwNFVkd3cyZ0NYcmYwVzZXM1ZGOWx1a1otZ3NKMkxqM2ZVY19tYWlybHRaQ0p3Nw?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-11T14:40:45.000Z",
+      "timestamp": 1797000045000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "AI資料中心耗水翻倍威立雅攜手施耐德搶攻液冷商機- 科技新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlNGeDZFUTliMzVLY2lzZ3pPRnB4MFBGcjBNbEc1TDJKS2FUeGpqTVZSak5Vb0o2WXFPNTJnWFJyeU1qSUs3dkg3V3Y1QmxTVGNHc0h2TUQ0a3Q0MFJhS1JCTUttUWhlU2ZMWERRMFl5dm92SjlLVUNsVHBocWNnRkdKNVJvYUVJeXZTNQ?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-11T09:39:49.000Z",
+      "timestamp": 1796981989000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "從治水到興水惠民母親河越來越美--經濟·科技--人民網",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tVjY4aXZEbmRCZ3gxc3htOFFFcUc0U1RmQnF0enJDN3F2eDJmMjQ1OU9UZnhSRW1NTmlQbW1sQVdJZ2RjRXZYQUxjV3BFVWs4VGJBSlZkRTludnVNZGZrRXkxSFJGX3RVRVNUQnJSM3cxZ2kz?oc=5",
+      "source": "人民网财经",
+      "sourceUrl": "http://finance.people.com.cn",
+      "summary": "",
+      "publishedAt": "2026-12-11T07:17:00.000Z",
+      "timestamp": 1796973420000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "聯合國報告籲綜合管理土地與水資源",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdXJTaHUzY0RVVHpQM0I0b3ozRlQyYi1EcEp4anp6eXIyT21iNFc5ZUYzeThWeHhfNTRRUkdOOWJ5WnExZFVpVU53bmNrbUtXVDJvUDAzWC16eGU2OUNmNUVISWFreXBsNGtia05XT2NtQl9PZ3FpMktnczJ0YVJiTjR1dC00b0Jqa3lUYjFSZ0w3c0FpMWdMZktnRldLNlJGbXR6WHlwUVoyb3F5Q2dhQkdGelZZRXA4SC1MRTZxLUlab3llTU5YWXZXd2p3ZEF4M0NOMHp5QWdSS3E0WHlMTUZBOFplYkZMOV9yUzJyd3lhUWVoMHd1Z0p0OGJZallxanFTMVJsdmJ0T05uUDl3RkNzQWFQbnBUc2w1QXhJUTBIQ00xX1E?oc=5",
+      "source": "巴士的報",
+      "sourceUrl": "https://www.bastillepost.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T06:43:00.000Z",
+      "timestamp": 1796971380000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "ADSFF 2026 將水資源、普惠金融及性別平等置於可持續投資核心- 國際新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFRLRHpRRGNfY19kdjJxREh1WXhHSHRSbi1aTURYYVBaVE5qWExZVGZCTlJVMC1lOXZYSkRiVFdmTVVyWklMWm5NeUs4NG5TSVNCWWxRT2FEZGpzeVJ0eDNXZ2RqNUEwZ3RfWmEwZlEzZldvaDdHRnVIVXdTVlZSdHlkV2VybkZFa0lN?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-11T06:19:00.000Z",
+      "timestamp": 1796969940000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【專欄】河岸除草，豈能斬草除根？ ---從民生水資源中心周邊景觀，談臺北市河川維護與水土保持的平衡",
+      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxOQnNSYzVZRXY4WEpKSF9BZ2FMSFRwTV9NTTVFVHVoUWNFX2pTNUdLLXRLaXJ5ckJWYV9sQ0RGTFg4QjdGdzhicTFvZVd2SVAwMVVfY1dCNGFYSUs3WUpuMDJSWXNQbmxkSENmVVhITG50bmhDcGJheDJweklmM3l6UmxvdVlvMVQ3dTRRZ04xU1prRWxIdm01UWRIQjlJaFNGVXJUNkplX3hNd2ItcVVHYUdTTm94S3FXQkJkWWZiN2tqRTRTbUZoelFVQlppNUdSTk1tM2E1U016WDhLcEN0NHo5OW5taVVwNVJKdENyeU5TZmdURWFTblFGSzc5c0oybHdzczBBOVc3RWsxNjNXMGRQbmpSS1otTkd6UUpaU2ZadkpvcWJoMFNlX1p4Z1VhR01GVHhfeTUzRkVCekNQMDA1eEtjRTdxSHpUVGFCVjgtVVBZRlFhNUJqMmExVWZjaUZtRVZKYkV0S3hlZTBncXRrRDYyQ0k2Q3ZFb05pVkk0d0dhRGZMc2dsZUR0MFdjel8xM0oxX1lZWWY1U1dpUDRRcjFWazRkN2xkSUs5eWExcEx0eldCWVE1U01peFhHQ3N2QVlNUkFJNXFpT29CSEZCNzhhRHFucWUyelpGZ2NXM0Z0VXJEV2dYWE51LWVDQmJLTW9veEIxOUNhdkhXeTN1ZzhUa1lMdm95blBpcEprSFg3MXQ5M0lORlU0MWFRWlJaZm9ETE9nU2ZaVnFXdEZKRE90M3lr?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T01:57:50.000Z",
+      "timestamp": 1796954270000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "尋水之心- 社會新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMndZX1hxR2t3UW51WHlRekdKTjZDYVU2QmRVQ1BWWkFyV1o0ejNDV2lQRzUtc09obmJZNU1kWUFkNVRLWC1JVE05dDlFaUFscUtTMXZYUHNRUi05S1YtdHZtRXJQZk1BWmNJNS1pUmxCLXFNVFNodEN5am54cUN1dzV5aTdvWEVFZExF?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.m.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-10T21:15:25.000Z",
+      "timestamp": 1796937325000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "阿拉伯聯合大公國在2026年聯合國水資源大會上匯聚全球領導人，共同推進水資源安全與婦幼健康事業",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPNkNEZk14QVFueDhOM0RvbWxMVnFMSENlbHR1eE95RVlKVVVUQmd5VzVGbUNxUThsUEdNODJmOV85bkthakthVEluMmRKVmgwa3NWQ1h0eGZseUhESVpiMHNONHozV1h1NXNHS2ZDdHhFdnNUQWNiRVdXY3BTdmtGUmVrbEY3MUZiSUZ2RkV6OUx2M3RhSlc5QWJISWRqN25TODAtRzF3cWc1SmxwU0x5azVINjFhbUhBUEwyelNSck9ONHlaUFZ4b2g5RlM5akN3eEdzOE9vekUtLU9JOVk4UTJUMXUwMEYwZVQ3LTVwdjZMc05Ca3hMTC1BbE1ucy1fWnZHNWhDX2ttODh6VXpUcjJ0ZjdaRmhFWmpwOWgxZWhtUXBoaTZUNVBlWXRkVl9wTVZqTlNnUTBDaUpKdjdTU3g0a3FJYUROcGZUZW1MVmtjWjZ3R0hucXJkNGo2SjluV0VPUlJQeVZDUC1PMXNmSjlMNHpuNXhBaTQxeVhPcXptcUUxT1d6eXpOdV8zeVg5Z2Z0LV9scnM4Vmp0dEV0X2lOTnM5dzN3SVNGRTI0eDJIVVA1NXVuZS1OZ3V2dXY5QU1GODFLQk9QemN4TlhOT0t5MjRpTk41R0FLTENEYUs4YVpTaWhvMXhIU2hrUzhJOWNwWndsSWEydzhqeExuYVJnUm1pendWV3l2Ykg5MUczUmpzXzFBOHZyZExHQzh4cVc3eVJMLUJ0cXNGNEtUS2kzVnpLYkZqdFNEY3ZYbFZYT1VFTDlGSENOdGxlbktJOHRVa2hPTFN6QQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T16:02:00.000Z",
+      "timestamp": 1796918520000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "巴斯夫再獲評CDP領先企業 氣候保護、森林保護、水資源管理均獲評「A-」",
+      "link": "https://www.ctee.com.tw/news/20261211700989-430503",
+      "source": "工商時報",
+      "sourceUrl": "",
+      "summary": "德化工大廠巴斯夫表示，非營利組織全球環境訊息研究中心（CDP，原「碳揭露項目」）再次將巴斯夫評為全球領先的森林與氣候保護以及永續水資源管理企業之一。巴斯夫在氣候保護、森林保護和水資源管理三個類別均獲評「A-」，再次在所有類別達到領導地位。",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "timestamp": 1796918400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "問一次AI耗電2.9Wh、耗水11mL？OpenAI首次算清了這筆賬",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoeF9DdVBMUlFiOTlCQjY1OGhaNkx2cVFGSndKTFBsQjBPNFNVQVhORjZYUWVtVVpDZkxhTVdFbmN6UVFZeGNvMDRxaWZjb2M?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T11:00:06.000Z",
+      "timestamp": 1796900406000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "問一次ChatGPT會耗掉多少水和電？OpenAI公布真實數字",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WVGJaRm1uYnpyNmI2bi1fcVlTR1NOYndkWkhBaXFERnMtZUpXRHY0UVFxUEtleHJuSFg4TVdRVXE2ZzdJUkpwOWkxNTDSAVJBVV95cUxNY1pLMzF4b01tVHEyOWJHM0ZfZE9hdGI3N1dmbkJ1VkFqYkVMdXRTZThWVFMwbEFWby1DS0p2QnVTY1d1WGIzYnpWNGozMm5LZmpB?oc=5",
+      "source": "NOWnews今日新聞",
+      "sourceUrl": "https://www.nownews.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T09:35:56.000Z",
+      "timestamp": 1796895356000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "聯合國秘書長古特雷斯呼籲各國攜手應對水資源危機",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOdi1hMW51d3JTNnhHUWdTU0lmMnM1VHdmSTlPaXUzM1VHMnJySmg5eWo4cWRHR0JlZ0dQQlhOYnV5aVVPM0JhVFI5U2J3c3dMY043aU5veEMwUWRDV094d1JkVXZyT3FucGdjdUxOdV9ack44Y3R5TF9jakU2MTYwSUJjUHJjb0tIRHNzLWJkeWtUeUdiZGlZTk1oM3VJMkNqZVppS2xVRmNiY2FCYTlLY1pWZEt3N21TdzVxVjlzbU9NWWhnVTg2QlZPdzh5R2NHQjJoOGFydk1UYUU0S1c4a2NlNnJkMC1YUkc4UEhId21uMUhFbVY3YWdaeHFRVUpZbDZFZDVfa01CdlNUX3FUNXVrRkwzSWE3d3dwT1BuM2tpZWpNUXpTQVlPbHhLSmRHVmVHNklTdlJxdVgzcF9IS1dFRXpQMVBhYUZKVkZPTkNBY1Jmb0xxOHhqdXpFZDhyOVhVc0YwV3hkVDVub0E?oc=5",
+      "source": "巴士的報",
+      "sourceUrl": "https://www.bastillepost.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:56:00.000Z",
+      "timestamp": 1796892960000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "轉作雜糧節水護農 農糧署推動農業永續發展",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5JVlZIZjcyOU5HTU9zcVlMNlFsd2l0QUQxYjVpSzFidEN0RVdndk84NXFpZXpBOUs1Mm1jV25GeURLdw?oc=5",
+      "source": "墨新聞-MORE News",
+      "sourceUrl": "https://more-news.tw",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:42:30.000Z",
+      "timestamp": 1796892150000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "《美股主題週報》全球水資源短缺—AWK、XYL、WTRG",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E5%85%A8%E7%90%83%E6%B0%B4%E8%B3%87%E6%BA%90%E7%9F%AD%E7%BC%BA-awk-xyl-wtrg-081500838.html",
+      "source": "tw.stock",
+      "sourceUrl": "",
+      "summary": "MoneyDJ新聞 2026-12-10 16:15:14 數位內容中心 發佈水務投資焦點正由供水量擴大到水質合規、回收再利用與營運韌性。美國EPA加碼PFAS治理、鉛服務線盤查與更換持續推進，半導體擴產也帶動現場廢水處理與再生水需求；同時，水務數位化已延伸至AI監測、數位孿生與OT資安，缺水成本則開始被量化為基建投資依據。 --- American Water Works（AWK.US） 美國公 ...",
+      "publishedAt": "2026-12-10T08:15:00.000Z",
+      "timestamp": 1796890500000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "卜力斯深耕高效固液分離技術 助攻企業水資源循環與淨零轉型",
+      "link": "https://money.udn.com/money/story/5722/9932148",
+      "source": "經濟日報",
+      "sourceUrl": "",
+      "summary": "隨著全球高科技產業對製程穩定性、節能減碳與永續發展的要求日益提升，水資源循環利用已成為企業落實ESG的重要課題，並帶動相關環保設備持續成長。 台灣卜力斯（PASSAL）長期投入壓濾設備技術研發，憑藉自主開發的橡膠材質濾板技術，在固液分離與過濾設備領域累積技術優勢。而近年推出的淨化機與淘洗機，結合高效處理能力與智慧化操作設計，協助企業提升廢水處理效率，回應國際碳中和與永續製造挑戰。 總經理呂明旺表示 ...",
+      "publishedAt": "2026-12-10T08:01:00.000Z",
+      "timestamp": 1796889660000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "世界水理事會主席 Loïc Fauchon 於 2026 年聯合國水大會倡議「新水資源綱領」",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPY21FaWo5MlFuUE91N3pWVGF2V1g1MTl3cnVCYWJfbDlUTmdYdW1UUG82VWpMWE5ubDdBdTExS0FZaEFiTzlGcUZoalk3UVhIRjNMcjhGSmJlajUxUThoNXVFV2tNZ01sVmFNTk05dEp1MXRtSm9STWZxS2NMZUNHWHhMQXVBZ2hOc0ZEX29kcWx4b1JkRk40UmZnM3dLbHRPS1NnRjl2ZVJMTkhWY3hkaFFiSVVQN0dBQmpNdF9wRENVTy1wOVR4eTgzdmNjelNXeEJ0eGdIS2Zra1A1UkUxaWxnRGlMaEZUWXZWbEJCUWhvXzV1VlVVREZQTmdQajRJcV9hYXpIUXJEak9kYUVDY3BKNldXbzRvdG9xb2RteFNnQVRzOXVVYTNWZ1QtVHBVOTkyTlhVd0lnNWh4TU9wdHVIWjlHRVBSV3dPLURKb1NxOVhkYlFUY2F4ckYzU2dwQ3lBUEtqaUR5U0p0NUhCNldmLTFCeWxRLWNNenFwYnBqeEFIM2pxQnlLT2VwSG5nNnBEYVJR?oc=5",
+      "source": "BusinessFocus",
+      "sourceUrl": "https://businessfocus.io",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "timestamp": 1796889600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "放流萬尾白鰱魚苗 護石門水庫水質",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWNCSHJQdjVaY0hmQ25MRW9DME96SktwUjJJN0ZkTUtvaEhSbDRXaVVrX2hVenhKYXNMVnpaaUtKQ0FGdVVOeERfZUpQUGEzQ21PdGtVdGpkN3JGZC1IVWZNWXkzNHVXRU9aNFZaeEJ1VlRkemMtd1lOYWNGdlJ2SnNiSDdnQ1Ra?oc=5",
+      "source": "中國時報- 翻爆",
+      "sourceUrl": "https://reader.turnnewsapp.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "timestamp": 1796889600000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "台南再生水每日供應6.1萬噸 供半導體聚落規模全國最大",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfNFFTVzZ2bTlUYm5UWW9fdVFLRVExZWhyRVpKLUxHWGhvemQ1N2pMS2h2SlVYVGNQSnd6ei11Y1p1anFUY1FKcUtKX1hkTVFUQ0E?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T06:42:15.000Z",
+      "timestamp": 1796884935000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "問ChatGPT一次背後有多耗電？官方揭數據：相當於看15秒電視",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzY1JSTU9IZkNENTQ3WjJPOGVnWW1RNngyRm9GLU5qb0wwWXl2OUdXZnEtR1hJUjFzUC11cGhZd084Ykx4aFpv0gFMQVVfeXFMUDJwMWl5dDRhVGZqSlhvMVlIbEkyME9XVzlqekl2MkJvT1hOUHJsTUFiRWZYUVFjVGdOQUVObmVsVHVaa3FKVFdHc095Zw?oc=5",
+      "source": "自由電子報3C科技",
+      "sourceUrl": "https://3c.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-10T04:15:00.000Z",
+      "timestamp": 1796876100000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "問ChatGPT有多耗電、耗水？OpenAI公布數據：1瓶水可問25萬次",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByZDlJeFVneFA0VkZnWWN1RE03d0pSVnBIeHNqd0RSTE4yMERRTm9XSG9DR0ZvckxIaGtQOWhZaHhmYUpYbkdLa2dTcFRYZC1iQlhiNGdXU3I3ZFQwTTV0ZVFxM3I4UdIBa0FVX3lxTE1mQ1dEUE15eEdvV0FSS3Bhd3VhaXZINm5Ea0hlbUFHQ3B4aktJSEtuc2gtdkw0S2hCMXBuVmR0UTZyX3FaclZqNW1TNmo1aTNaVzNLY29DdXhsU3ZpYXdnaFNtb1pzamJRdDhv?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-10T03:24:51.000Z",
+      "timestamp": 1796873091000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "OpenAI首度揭露ChatGPT耗能問一個問題耗電2.9瓦時| 民視新聞網",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zN0ZSeS1rS3pPajBydkVaLUtlZnJCNGJSSExRTWhoWXdnWUwwRFVJd0hibmkyV0xjaWpRajhoaVE2M2J1aHFOcF9xX3F1QXB1N0FldnlPcFVwUldwSmE2Z3hoaGw3eU4yR0NmekUwel9wUDJm?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2026-12-09T23:12:46.000Z",
+      "timestamp": 1796857966000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "阿聯酋召集聯合國水事會議推動水資源安全與母嬰健康",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOMDBzM1hRWDNNTU9fekFveUVBT1IxVFJrRFdLQjNvZmU4cl9zSkc1RjJwbEVNRmlacG9wQ25QeWVubHkyaU9SUnNNTkk2UTl0ckpHeGZEYlVJSnBvV1BCU3pxOWFicGM1UFQwRHdzMlZQTURsOVk3cGtmbVc1NW1LVmxCOWQyVDU0cEx1cnVIWTlLamlJZU90R2ljcmoyNWliZ0tyLWdpV2x4T1Z0VmljMGlCU1pLV3lwc0pPd3FlXzB5UlJMUnFMN3duRkxBcUNfR1pQeWR0djd4UjFGU0FBM1RkRGFOYlJfTXliSWFpTmxSRWR0SmtyMTU3TTlwaWN5VVR1bzRwQV9NOEZPeXBMMlJ4Q3RWaFpIaFhRal9SaTBhUFFfSmgwcnV4TE1XMFFscGQtZ3hZd3k2ZlpPN3QzaUtZUTRyMGhsajV3VElfVUhMeXptM0o0X2lZbDJpdExtS0kwXzUwbmlGdG9QbEE?oc=5",
+      "source": "巴士的報",
+      "sourceUrl": "https://www.bastillepost.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T19:02:28.000Z",
+      "timestamp": 1796842948000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "OpenAI 發佈 ChatGPT 能源與水資源消耗數據分析｜AI 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yZFh4NzVuT2ZhRFZ6MncwZkZLSTBZOUN0UEdWeWQxRnFQVHZTNlpTVVRTd1JYcTJBcDZNeFJrODhlTDhlUGRldVpSMDRJR2szaUt3U0RqRE4tcWFkNjRqSkxB?oc=5",
+      "source": "Techritual",
+      "sourceUrl": "https://www.techritual.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T14:07:09.000Z",
+      "timestamp": 1796825229000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "山林水擴充台中外埔園區廚餘處理量能 明年達9萬公噸",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1SlNuSk1kcGJYWnFWbWlWVDhzS0NMUmxjX3hHdDFaSlFPbl9zXzg3YmFMZEdPUDFFRWl2VjB0dzlsYlpvR0Zua2dtRklTTEE?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T11:43:21.000Z",
+      "timestamp": 1796816601000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "南市積極推動再生水建置計畫 目前每日供水已達6.1萬噸",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNWkpVNGpRd1c0cjluM0w1Z2Mxem1ocWFOVC1DSXBzNUpQeE5fNkZZOW50NUdKWEV6SjVDN3RPMVBmVmtWUEdMZ2d3a3g4emNwLWdIdkJrd2pxVXU5SDd2Z19JSmlVbmdMTHRSNGN2bWFick56UmpPNGhFRTV4OUVlbmZEUjMtaTZIcklmSEdJTXY2bVdHSVhvandreWRWR29XajBERi1PYjNBVjhTQWVqVFNXeEJ3aVI3OFFSWWgyZjNLNDdyTFFKX1N3UFFSSk9HU1pvY2VNdW84LXhrb2lBeXpIWEU5Mi13LTQyV2otRS1OcVc0VXBLaXFEbHAtd0pjSm1GOWRWUmdLcF8temFHSnNBX1dWVEQ3VVlyeHY5QTRYNFZia1J4NmFNMHNfdzNBcGtST3AzRGlLQk1oMVVfcjhKazVTenlYcUFJSlRUejJ0cFM0ZWh6eGhrZEpYb3dZd1VBNktHLWtHUkpYOGk4OWN5R1dJcHhlM1V6THpnUTV2c3U0MGxtOTh5NTlaaUk?oc=5",
+      "source": "台灣好新聞",
+      "sourceUrl": "https://www.taiwanhot.net",
+      "summary": "",
+      "publishedAt": "2026-12-09T11:13:27.000Z",
+      "timestamp": 1796814807000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "台南市每日供水6.1萬噸再生水 供應全國半導體聚落最多",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dzB4TzhCbmp3QjAwQ2E2YTZrU1BaNG54ZFdEcmhRdkFJUjcyeE9YakRyOHRsdjVOT1pFQXBMQ2EtX1RIMFZOczRWeUpxbU8zSkE?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T10:59:48.000Z",
+      "timestamp": 1796813988000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "南市推動再生水建置計畫 目前每日供水6.1噸 全國供應半導體聚落用水最多",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXMFdWeUN0QTNnNkpPSmotTXFTbEIxN1diMmcweThCcEtEcjVaRHlBRUp2eXVjUG44WWJiMTNDYVlObjJFaU1wZHMyTWkyMnNpTXRMR0kxSl9LTnU5VG9ZM2hYbElSN0Z4?oc=5",
+      "source": "視傳媒",
+      "sourceUrl": "https://nvns.net",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:42:10.000Z",
+      "timestamp": 1796805730000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【11:41 即時新聞】國統(8936)盤中走強，市場聚焦AI電力與水資源管材布局",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wMVBKNGZ3V1htN1c0MnR0Z2VtYVNmc0lpMTZYX1J3cUowQUJYcUd2WlE4RWtXS0gzQUZvTVUwa1F1S2ZGOFByNVdiX1hwRGczTUZscTQ3X2ZNdUtRMXp2ZDBFRi1xWG8?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T03:41:35.000Z",
+      "timestamp": 1796787695000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "高價瓶裝水外銷，斐濟人苦吞世紀乾旱",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWRkbTRjSXYzNGdodmdTN3NTZW1kVVdkS0RDLXQ2SkF6aHhQWWluaVBDUXUxRS1wQmEyZnV1QjNzQWJHTlVMVmlicmN3UmJfcVhhRVBENWpYRDhjWU5YWGxfYjFVa3d0N1NwU0R2bFV6ZjNhejZTUmJZa2o4MlR0b1FLTE5tMVpnLWJmUXRaRW9aUHo3eTlvNXVhNHNmeEVYdHNLdWxCWmlYcEtu?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T01:45:05.000Z",
+      "timestamp": 1796780705000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "EtihadWE完成富吉拉4億美元Riwaa海水淡化廠融資交割 - 新聞與統計",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVV9TeVFVb0wxLVh2eDU3aXRVbFdSbVBxOC12SFpaQmxGT3BkMTMycVVyMGxySWQ4am5BQTBwNVNUa0ktNG5Wd2VpWFZIWEoyXzhFdVJ1ZU9wQ1Jodm9SUWl5dlcweGVPd3ZiX0tlQVE3aUlXdF9oRkc1NWlzVmdtdlVoWFJRS0kteFB4OW03XzkyRUR6bXMtYmpIejMzMmQxNjAtRGdOQzlvSGdZbDkzblJVQW5OblZzMGtBYXpMZw?oc=5",
+      "source": "IndexBox",
+      "sourceUrl": "https://www.indexbox.io",
+      "summary": "",
+      "publishedAt": "2026-12-08T16:11:16.000Z",
+      "timestamp": 1796746276000,
+      "matchedKeywords": [
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "她從 6 歲開始每天走路取水，家裡四代女性都這樣──永續水資源，為什麼這麼重要？（一）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVlNkZG83VEZKemZqQVdhcDZBOFVUMTNDWHFUcS0tN25VbzVYazNJWDFtRDI4Q0ROMFFqWmx5clpCMFQ0QUdBY3BPVDh1T3h6UlE?oc=5",
+      "source": "換日線 Crossing",
+      "sourceUrl": "https://crossing.cw.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "timestamp": 1796745600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【即時新聞】水資源概念股Core & Main(CNM)第三季財報出爐，每股盈餘0.91美元擊敗華爾街預期！",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRks4NVdmMU1oZzNaRmVHd1AxdUg0TEE5WFlWRjB4R2xGQ1k1S0RfQTZWV0o3akF2dEhLQWw1eG92MGcwLXh2UjVnZWQxOC1GeWlPZmxSSFJ5dFVjTGR2MlRXVnE4OEFLTHI3RzB0cnVYcUR3ZldfT2FWWHVBa0hDY3N2RGNqLWtMeGEteFNMeFA?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:43:46.000Z",
+      "timestamp": 1796741026000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "ENNOVI 在 CDP 氣候變化及水資源安全兩項評級中均達領導級別- 國際新聞",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlBuTWRiZVBfUDZwTWlUcVR4NzVmNWJkWktYNzVmd3JtWTdZaHNpdzJfUEJxY2Znak0xSzUxNHFHdWpOa20zZzJBSlY0WVRUT0t1Q1N5eEpld0NhRjZkV1pITkFtVmVLX0tRN09xTjZuLVpNTkdmRjBnOUNnbmNBSmY0a3RlT1NvYnY0?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "timestamp": 1796727600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "ENNOVI 在 CDP 氣候變化及水資源安全兩項評級中均達領導級別",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56TDRuOGhsYjBnQm51Zm4yMlphTTRzblMwSWFGc09JblRpZlVJdlVSSVdsNDZ6TFFPUjV1UnlzSGZ5dWRLNEt1UXhXeDdfRTBvNnJlcw?oc=5",
+      "source": "新頭條",
+      "sourceUrl": "https://www.thehubnews.net",
+      "summary": "",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "timestamp": 1796727600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "內湖三級汙水廠啟用！北市處理率飆37%比肩洛杉磯",
+      "link": "https://news.ebc.net.tw/news/living/584561",
+      "source": "東森新聞",
+      "sourceUrl": "",
+      "summary": "這不僅帶動 台北市 廢汙水三級處理比率從早期的1%大幅躍升至37%，台北市長 蔣萬安 出席典禮時更宣布，目前北市水質處理水準已比肩美國 洛杉磯 ，接下來將把「2030年達成全自主三級汙水處理」列為第二任期重要施政目標，全力推動水資源循環再利用。",
+      "publishedAt": "2026-12-08T10:33:00.000Z",
+      "timestamp": 1796725980000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "薄膜過濾器市場2035年預測：水資源短缺與工業需求推動成長",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHd0X3dtTk9mOS1oSVRCODBPZTFsSjM0czNKNG5aTDdsa2UyQzR4eXpaeElaUW5mZkpVZzZvTlllUk5FbmE0YlJOem9JY0NxVHNqaDNYM3h3LUZianJyVDloanBxVmVfMy1tb2lyYnljc2xGLWRqRk85am9YcnA1ZDdrckFFNUVvWUZMNy1fb2pzT2RBejVGaE90UldsZTduNTdPUEF3Y2gzMGRzbHdaTms0TDBNNmpwekd4VXZhc0V2azg?oc=5",
+      "source": "IndexBox",
+      "sourceUrl": "https://www.indexbox.io",
+      "summary": "",
+      "publishedAt": "2026-12-08T04:36:05.000Z",
+      "timestamp": 1796704565000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "傳統水泥變身循環利器 亞泥氣候水安全雙獲A級",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MNlFGc1lkckRiUHlfV0VGenNPNFcxOUVPM0FYeDdpMlRaMERISEdua2FrNHJFcXdpQVpYY3NKZWZyZ0o2MWh5V3RaRUFTRjlVNUdOLXZHVnBISjhFd0tpLTFnRk1oUGNNZUdYbA?oc=5",
+      "source": "報新聞 Mega News",
+      "sourceUrl": "https://www.contentplatform.info",
+      "summary": "",
+      "publishedAt": "2026-12-08T01:55:25.000Z",
+      "timestamp": 1796694925000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "水資源股旭然擬以發債並發行現增股籌資逾3.6億元",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95MmVWbWdxRy10bkJEdjVoSFRXWER3NGhVOVhoUllpZkt2OERPWTRjSFEwYVlXR0F5Q0x3Q1NWU3FOX1JjRDFxRWo4SlFRb00?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-08T01:22:37.000Z",
+      "timestamp": 1796692957000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "聯合國水資源大會阿布達比登場 力拚建立長期跨國合作",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hRW51ME4tOUktVU1Gc0hVTWRTbWxsMjZ0ZXFUc0RyQ0xpcV9ZR0Y4TzZialJnQUs1WmFTUXB3Yi02MUxqYVVncGZqRnZncnpRSDhpanMtMEV4Z0h0dmo0bA?oc=5",
+      "source": "民視新聞網",
+      "sourceUrl": "https://www.ftvnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T14:43:21.000Z",
+      "timestamp": 1796654601000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "新市污水下水道系統啟動布局 台南斥資101.2億元建構再生水供應網",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTHhGenRvTUVadkw5bFcyUnc5LXhucEdYbHdoX3JXTnBhLXhMMVJyNEI4RENGV1hGazlZNFQ5SWU1dmNrYl82M0NKOVhHNHlIMlE?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T13:55:33.000Z",
+      "timestamp": 1796651733000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "台南新市污水下水道啟動 101.2億元打造再生水系統支援南科三期",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pWkJKU21ndUh1d3Q2dDRYVmtILTYwdjZEMzR0OWtpdzNrWUMzbHpCWTdZVmZHRGZacWIySjJndm41UWtoeHlMbVl0MGhPa2hnM20zRzY4Zw?oc=5",
+      "source": "焦點時報",
+      "sourceUrl": "https://focus.586.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T11:57:09.000Z",
+      "timestamp": 1796644629000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "嘉市水資源回收中心參加第26屆公共工程金質獎選拔 榮獲「公共設施維護管理獎」優等獎",
+      "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNc3ZYdVN1bmsyOXh5ZDdLeTZLbGowZzNEckJjRnRjMzFMUmc0c1BMUklQZHd6aWdxeWRicVMzMWw5M24wS19aWEMtS3hsczJNWk03X1lGV0JpWUNtWXlKMWdzeC1oY01ScjJHeVdLX1dWWHYxZHl3RHBwUDI5UkMyazV1YnBuYUNINGNrUXNrLTNpMXFLbWJmSW03YTdySlozaWhDamNPRl80TlNHR0o3TUo3TFJkY1Y3YS1sZW9JSEhaZndEMEtUeTBnV0gwYWFNU1JQcnp0RmdrYVhxUjRIbEk1dTZOOTdfeFVGaFpUN0JrTEtOakh0d3JCbUpDaTdVM194ZS1NOTZ6S3Z1Vy11NHZKZnU1QVdSb1gtUi1pSWJTanNVOXVkdkxkbnBOa0U2TTVOQlF4T2FramZoeThoQjVPR0xNSk13VDRoVzA4TlZJVGlCcUEzc09vejQyS2xtWV9jVGU4bWF6RDFZV0lORXVsSG52SUg0eEIxWmxCRjRWeXFiOHBjR19tanRGWVF5QzlpLVozZWd6dXZEei1Bb3B0cDdaaHdwTHNvVURuUERCWGJlR0xMdFlkbTVPS3dXbF9qNFFiSk9iNTlwaUFWMmNra1RZOFVXTXY0WnJNMGtyV0x3Z0xnX19SMDhtMFF6VTg1YXBjSUwtMHhyMUJvc191bjlnUHQwX1E?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T09:53:54.000Z",
+      "timestamp": 1796637234000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "南科三期擴建帶動用水需求 臺南新市污水系統總經費逾101億元",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0dnRTX3NEek1VYlhPT2N4enZIWU5COEY4VjlPaFFTV203Q1lwaG1TRmlKN1VZUVFaZlZ4bU1HX2VyeERxeUM5ZWZaNEtMbGIybGc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T09:37:48.000Z",
+      "timestamp": 1796636268000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "嘉市水資源回收中心榮獲第26屆公共工程金質獎 落實智慧管理",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DaGpjZF80d1l2V013eVJ2TnVTWkctN043d2dvbzZPbS1iQ08wT3pUNjJLLTV2VUI1aG9QaFd1blRRVTNvQWNiMW9rMHFWQXBzc0hlQ0lR?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:06:33.000Z",
+      "timestamp": 1796630793000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "2026 永續水資源國際學術研討會",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5raUd6WUdtemNkeXpRNFZ3OGUxNWY3Q0RyakFrRXRrNGQtdXByYjlqTWU5Z2g2Tlc4MDFUdVhnWTJpYU4teGtldlhGckkwMjQ?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T06:42:26.000Z",
+      "timestamp": 1796625746000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "臺南全面啟動新市污水下水道建設 串聯南科特定區開發 打造產業發展與水資源永續雙贏",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iVHdpRUh5VXVsc2V4dWF2blk5dnJIeWRiQVRNeGdQcjF1MFh4UUh0TExrQ1plcUJ1X2RHczgxdkNkTjZwUUdhcmZtRW5neDd4VkE?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "timestamp": 1796601600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "廢水處理薄膜市場展望2035：工業水資源再利用政策帶動成長 - 新聞與統計",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUtiS3VzR05Ca1hNVXJ4V0tCY3Z6cU16cmxLREJNSDRjRFprd0JMYkpzNGRFTmpRckkyZDhZWEtoQkVUQlNqMnU2ejF6d1RQVTBvcnhfV210MUJBOGdSeWNQWHBpVVBDY0RVZXFBem1aMzh2T3h2THFtNHFSczlEaVBXX1ZDT0lpUlRkYlhZOGJ3RDRaTEx1Snc4V2I3Tm1xaUpFZzZfbXN2eFV4SnI3b0N4X0NpZjkzR01fdVYyb2NSVmY2QURWZklBRFdnRUU?oc=5",
+      "source": "IndexBox",
+      "sourceUrl": "https://www.indexbox.io",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:41:23.000Z",
+      "timestamp": 1796596883000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "霧峰阿罩霧公園野餐日登場 水資源教育、藝文展演共譜慢生活",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByRkdBVndaUnZjSHR6Y0JzRGZvMjR4ZTROeFhvNXRfd1FMbGs1RmNfUEdadjB1eVkxOXVjdHhtcC1hd2ZuR3ZsNEYzSDNJbU5pU3hyNU1hakRkM3AwUmFIbW5QdVAwOWc?oc=5",
+      "source": "新華報導",
+      "sourceUrl": "https://ccss3172.blogspot.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "timestamp": 1796558400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "2026台中市民野餐日走進東勢 珍護水資源、客家美食與歲末歡聚一次滿足",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TU0dtc2RiQjFYNHR1dVZmOF8zQVhSVnpTbzlPMHA4R0R0MzlBN01MdUZ2RnpQODl5ODhBOThTQmI1X2hyd2VZQURaMkQ0ZVFFTXVHX1dHX2JmTU0?oc=5",
+      "source": "新華報導",
+      "sourceUrl": "https://ccss3172.blogspot.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T11:06:00.000Z",
+      "timestamp": 1796555160000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "南區區議會與水務署署長交流 x 參觀將軍澳海水化淡廠",
+      "link": "https://www.kinliu.hk/news/%E5%9C%B0%E5%8D%80%E8%B3%87%E8%A8%8A/%E5%8D%97%E5%8D%80%E5%8D%80%E8%AD%B0%E6%9C%83%E8%88%87%E6%B0%B4%E5%8B%99%E7%BD%B2%E7%BD%B2%E9%95%B7%E4%BA%A4%E6%B5%81-x-%E5%8F%83%E8%A7%80%E5%B0%87%E8%BB%8D%E6%BE%B3%E6%B5%B7%E6%B0%B4%E5%8C%96%E6%B7%A1%E5%BB%A0/528546.html?id=61&from=home&bc1=%E9%A6%96%E9%A0%81&bc1to=%2F",
+      "source": "kinliu",
+      "sourceUrl": "",
+      "summary": "南區區議會主席兼民政專員張佩珊於11月18日聯同一眾南區區議員，到訪水務署將軍澳海水化淡廠，了解香港首個採用逆滲透技術的海水化淡設施。水務署署長黃恩諾分享建廠初心，指面對厄爾尼諾現象加劇，需為香港開拓不受氣候變化影響的策略性水資源。署方團隊介紹選址、運作原理、節能措施及供水範圍，並以示意圖和模型講解逆滲透技術與濾網運作。雙方亦討論南區過往供水事故的應對策略，黃恩諾強調會秉持「行多一步」態度，落實「 ...",
+      "publishedAt": "2026-12-06T04:22:00.000Z",
+      "timestamp": 1796530920000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "8936 國統- AI成長下，水資源短缺與在地阻力挑戰資料中心擴張- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92SGVURlBYV3FBOWFNb2lqX0tXcjhfNG1jb1p0R2xzT05PX0xQNTFNU3NRWlROTTkzM19hVGVPXzVxS2RkUGpyN1BmQWgwZnUwN1hHcno5N2c?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-05T15:39:46.000Z",
+      "timestamp": 1796485186000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "Invesco 標普全球水資源指數ETF(CGW)成分股、持股明細總覽",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xaWNhR2lYOFdTbTRBUzBWcFU1WmRxWHZmWGc3MWJmTTg1Yy1VVVZ4NlUxOHpiaWt1SE0zZmVlVlgzNlBXXzdFVg?oc=5",
+      "source": "口袋證券",
+      "sourceUrl": "https://www.pocket.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "智慧技術助力綠色未來：循環經濟視角下的廢水處理",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04SUVILU5WcTdjRmN6LVBSOWNlN0NCZW5TM3dfVmpTRV93c2VsamNjSl9XTF9XM25URXNQRkRTQTNrZG9TMjRLWHk1WTZtSFU4VWNKci1UZw?oc=5",
+      "source": "海基會兩岸經貿網",
+      "sourceUrl": "https://www.seftb.org",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "新竹海淡廠串聯檢廉調與產學界 推動海淡技術創新及資源循環",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTGMwTWJJYWxjbGlTTFFQYlNzLWlIUi1hY1k3cEltaEZNS3JCS1Nlb1hGblhxeXpRMmdQQmwydXRFb2ZITG5ZVnlHVFUxckI5OGZLWg?oc=5",
+      "source": "新頭條",
+      "sourceUrl": "https://www.thehubnews.net",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:53:44.000Z",
+      "timestamp": 1796309624000,
+      "matchedKeywords": [
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "開創水資源永續新契機 新竹海淡廠廉政平臺促進產官學合作",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03Ynd1UUVqMnc5V0NKWGkxbkxJTTFwUFo3ZHZZSmpoeXU0RmV6ZGNyOFdvVTdiNVMtOG1Mc2tfandfTHd3Ri1IMFZUY3YtblZMeHExYVk4U3gtUExaRllZUdIBZkFVX3lxTE5tYkxjZVV1MjFyNTVlU1pVdkxuamtsYlBUWlpwNGVucjA1WTNvUG5xalpFZERkN1lJWFNhWWNLcW9NcUxWM0VxelhFejRJaFhwM1R6a1puakpoaFlSczZsbHFWRlk1dw?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:11:00.000Z",
+      "timestamp": 1796285460000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "新竹海淡廠進度突破86% 北水分署廉政平台會議聚焦高科技產業應用",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sMmhBelpnWEsxeWZ4cURsVVZWT0xWSmNlUUVXQnlJUjBGMUJtQ2ZfUk5jeDgxMkNXQTI1alpQMkp0c25RN2VIVkpZVjU?oc=5",
+      "source": "桃園電子報",
+      "sourceUrl": "https://tyenews.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:56:49.000Z",
+      "timestamp": 1796281009000,
+      "matchedKeywords": [
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "珍護水資源、共享山城好時光！東勢歲末聯歡+市民野餐日12月6日登場",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9haHVWVDUteVVnSHd2dlIyVkxNNEdMQmtrT1pMQXNIbElESXlBNTlKanZBZnlrcmRzUE5uMlc0WXQ3ZTRnRmo3bWlGR3BLYUV2TExKTEUzT0ViQnU10gFiQVVfeXFMUGZ5enRSQ0k4dGRITmp3SkZpSG5ZNFpmYWx1QThscEp5Z2VqZ1Ryd2otS2Nsc0tqeVRjVkxKdVVrc2wxU2o3QzNVRUFRNHNPMUZ6dEpYYnJTOWhwdFF0VFNBdkE?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T02:51:37.000Z",
+      "timestamp": 1796266297000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "松機旁濱江水資源中心變更環評通過 地方憂：汙水匯聚別成淹水區",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12YXY3UlZvdFFuSUNZSTVkYVVPOS1uc2ZjenZQTmdWR09BalRXdWZ1bkxfZXBLdmxOaF9jcEtHYnZ1aTlRUlZYcnhnblNNbWFJam5pc1h2cm5fZ9IBX0FVX3lxTFBMckhEQXE1a3ZvOGlqenRPTmpnS09JeWdRWG91cU90ME5NR1dwNHo0c0J6dHh6UzB4amdoZDdsSGVoZnhnZTRySXEtTkpEaW83ajRfUERVWFlJTzdQcDZJ?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "護國神山不能斷水 竹檢聯手台積電盯場新竹海淡廠",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNQ0MwNmMyaUo4OThib3NROHlBNFFiZlhLOFhiRjNTaDlOQ1dONzRUbm8wOVV5U2w3Y1QyMWwydk0zUWw0a0ZGbUpQSnhDbjdrMlJYWmx3UzFHdzBKcTVBUzcwM0FPSC04bnZQLXlhSWpZN3duV3lYb0dTZkdueWxKeEh6Zm9EMjZtNm40WU8tVWtzeDZYMkd0MW5uZXJLTUFGXzV0YkNOcW9GVUZOZ1ZtTm1IaUJscm9VbE9yV1dfdmxtd25yc0pYLUpPWXZGMVd6WkppaEk4TXVWU2NzSk1GcUEzRktuYlAxRTZRekx6S0lITWk2MU9MYml3U2FpUnZfU2tPS0lMdGJpdHlnV3gzVHFieHFJNXRYVDhOSlN6U0x3U0FCeGdiMU45YUdZcXNiTjFiUjFtaGZxVzhVT0FXem55Nk9jLTRGV0ZJdnYwbWMyR0hHODFBTXJaVFo?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "濱江水資源中心環差案修正通過 要求書面回覆綠覆率疑慮",
+      "link": "https://news.ltn.com.tw/news/Taipei/breakingnews/5660597",
+      "source": "自由時報電子報",
+      "sourceUrl": "",
+      "summary": "台北市環保局今（2）舉辦環評會，討論「濱江水資源再生中心新建工程環境影響差異分析報告」。審查委員指出，報告中提將會提升綠覆率，但又稱這次變更沒有更動綠覆率，要求報告單位衛工處以及開發單位以書面回覆，中山區新福里里長童勝輝也希望可以減少區塊淹水狀況。會議最終決議，環境影響差異分析報告審查修正通過，開發單位於一個月內依委員及相關單位所提意見進行修正。根據衛工處報告，濱江水資源再生中心新建工程案件已通過 ...",
+      "publishedAt": "2026-12-02T05:45:00.000Z",
+      "timestamp": 1796190300000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "日勝生水資源事業前三季貢獻28億元 高雄88.5億元科技門戶動土",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14djFYb1JmRXFZR3cwdEtxMXFiRUxrdjNiRnZ1ZXlaQ1dyQXhRdTJJN2ViY184Sy0ycm9qRFk3REpLZkdfWTRmcEtTdDhCaFJ4cFFqVjBmZzlHZEVrNmdDYnEwbTliYXFuX3BBcXFlaDlGSEg2bERwOVBB?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T01:06:00.000Z",
+      "timestamp": 1796173560000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "桃園再生水資源多元佈局 張善政：因應產業發展提前加強供水供給",
+      "link": "https://tw.news.yahoo.com/%E6%A1%83%E5%9C%92%E5%86%8D%E7%94%9F%E6%B0%B4%E8%B3%87%E6%BA%90%E5%A4%9A%E5%85%83%E4%BD%88%E5%B1%80-%E5%BC%B5%E5%96%84%E6%94%BF-%E5%9B%A0%E6%87%89%E7%94%A2%E6%A5%AD%E7%99%BC%E5%B1%95%E6%8F%90%E5%89%8D%E5%8A%A0%E5%BC%B7%E4%BE%9B%E6%B0%B4%E4%BE%9B%E7%B5%A6-071653161.html",
+      "source": "Yahoo奇摩新聞",
+      "sourceUrl": "",
+      "summary": "桃園市長張善政2日上午主持市政會議，省水務局「桃園水資源多元運用與城市永續共好」專題報告。張市長表示，穩定水源是支撐城市及產業發展的重要基礎，面向航空城、龍潭科學園區等重大產業佈局，以桃園航空城為例，目前航一、航二污水處理設施正在加速建設，除完善污水處理系統，還將拓展再生水利用，為航空城長期發展使用，為航空城謀求穩定水源。張善政指出，桃園產業規模逐步擴大，水資源配置也須與城市發展同步。市府將盤點再 ...",
+      "publishedAt": "2026-12-01T16:00:00.000Z",
+      "timestamp": 1796140800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "日勝生法說會／啟動接班計畫 水資源事業躍營運金雞母",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WUlha2h3bVN3UnZOX3VlalV5X2xmUGhIYk95MDhWSXNISUw5bjVSclgydDlWb3Z5RHhDQXFneWFRMWdMeWpUQ1RMcVg5RERXVnVrMjU5Y0hud9IBX0FVX3lxTFBFSHRnSmFGakttMnd6UE1PaXo2dzVfdWVXSjJyV1hzNUJXLU9LX1RVZWloMXhqOFNuQUVFbzBiZWE1TmE5XzZvSDJFN3lmZzVvLUJzZHdoTGJjOXVqRDc0?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "timestamp": 1796112000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "日勝生轉型奏效！水資源前三季賺8.39億元、營收占近4成 跨足北中南TOD布局",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51RHNzZ0tsRHFKWDVkdklzQkRKMHZSbU9TX2MtZXI4dVRwaFhsOTkwdlVDS2tqMXBMRG55WXNSbVBGWENSQ0p3aEJRRWI3MVFQYW9KUEY0Q0hBZW1wTE0w?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "timestamp": 1796112000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "IDRA 海水淡化與重用手冊2026-2027 指出，2025 年水重用新增容量每日達2,110 萬立方米，是有紀錄以來第二高",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRTDhPcnpfYjlZWG51ekhTdE0yQ1VNSDdpOFpHZjNBWjBfQ1M3aDhpaVB4dmRmNmhxMnd2ZS1pSkFoYTZITFhISzZoUDV4eGRhbWNr?oc=5",
+      "source": "奧丁丁新聞 OwlNews",
+      "sourceUrl": "https://news.owlting.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T13:14:15.000Z",
+      "timestamp": 1795785255000,
+      "matchedKeywords": [
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "【11/27 產業即時新聞】水資源族群漲勢再起，高科技廢水處理需求強勁帶動類股走揚",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVZlZkczeUo4OEl2M2dPemZNbXl3aHoxVFFKaVE1dUExcUFvMFdfZUw5UlQzMTY1c0VUZC0xSnVndU1FME8wdkFHMndsS2ladEZ4d3FOMl9PWmdfVnJkd0NidzV0d0RBT1RMZUc3TF9aaG56V3MyN0pOeXJmODl3SXR2R0pZdmJmbm4wYlJB?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【社團法人臺灣農村經濟學會】農業水資源永續治理發展與實務座談會",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01eXotY2hZOVBCeE1NaFRsMV9pMzFZcm9NZGkwRlgtZktwemNCMXltSGZIQ1d5c3hGWm5zNUc3Y19LdEw0SXlTSnRB?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "搶佔水資源循環商機 惠民子公司接獲高科技廠RO薄膜清洗訂單",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0RVR3LUFaYVNKS0M0N2NWT2NVbkVhOW5yZG1YUnduaV9FNDNOVXIxMVg5dUluM05PamNKaVNSUlJVYnBOaGE0ZTlFODhRMjRZdG9FcXFtX1ktLXNwWl9r0gFkQVVfeXFMT2hwNFR6akFvS2J1NDlidENKWGF6Q3ZmRzRlUXE3eHJrR0pWTG9jUXh6V1gwcDBSb1A2eHZFclAwdUlIOUNGanJFd2VfaUF2QkoycDgwRVoyNWRMbl8xLUM4S0QwZw?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "佛得角以可再生能源推動海水淡化 從缺水邁向水安全",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiV19tbGFIUmlEbFo1bFhpS0pXZUFVWk9fUnB5Mm5BcXlwNWZhV1dpZEViYmhVbm5WWUh3cnQtelJudG1QQUFSUWZEWDFGdTZsUk5BTnp0RV9Qa3VpdUs5amhveVhqSXo2R1E?oc=5",
+      "source": "中葡論壇",
+      "sourceUrl": "https://www.forumchinaplp.org.mo",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "學者：中國將湄公河水資源治理安全化擴大中南半島影響力| 兩岸",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54cE94WXE1cXZlQ056cm5PWmtxYlNCOE9BWFNzUWxqbUk2VGJIdUtXVURLcE13aUlkcm5fMXRQMHJmVDc1TkE5NndWR2RzUTlfMGtwbHRqVTYwYWY0R2c?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "timestamp": 1795507200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "陳春暖赴立院爭取卓蘭水資源改善 三大水利單位高層與會協商",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CcG1UOEVFTW9vSlYxR2NfbFZIOGRqU3J5QWlhd081cVhmdDRFVmFvYmFqcC1zTERzUFFoclN5Zm9ST0wyV2NDV2hTZ1VldjEwNndPaXpJczNPNEwyUGs2cWVRSWMxdzZ6aVHSAW9BVV95cUxNdlN2NnV1ZkFoUWJDSHpzaHN4X0ROa2xiN2Z5WmhkdTFTeFlqNExSU0VXM0tfNXdRZUloX2t5YUpMVWpCd3h1Zjg4MFJUVTRrVTF3QVRDOFVUbHJ3SkpJRmVnYWp0NmUwMWpjYmtBVGs?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "timestamp": 1795507200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "國發會通過嘉義海淡廠計畫 估121年產水強化供水韌性|新創臺灣",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CdzB0WWNqaFRWVU1oR0hSMWc5cnB4dUtvdF9FVURwa0wyU3RNU3ExU29oemtXanZKVjlzcjR1WFR6WWhkQmZseTlXNA?oc=5",
+      "source": "僑新聞",
+      "sourceUrl": "https://ocacnews.net",
+      "summary": "",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "timestamp": 1795420800000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    },
+    {
+      "title": "Invesco 全球水資源ETF PIO",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pQVo1UHVsXzRuUkJpd252VVhmWDl6Z1p6QUV3QVgtUEt5bXNkV0hHYl94WWdpNndwZWloLXB5WWhrb25veExscVFnTzRiSjFENWNyaGxMVE8?oc=5",
+      "source": "口袋證券",
+      "sourceUrl": "https://www.pocket.tw",
+      "summary": "",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "timestamp": 1795420800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "湖西鄉立幼兒園師生參訪「西衛水資源回收中心」",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSUIwWDZzcnJNVm80T3RtX1pqTzZNRFNISEpIZFRfSTBQamdwOE9IUHZSM0puMUpxTVdnNThQZFd2Wnk2SDI1VlJYTWFRdldUcVVCVDljRDV3WDdQbjVqNTFFYTZBd08wckpPREZLOWxlWEJQZ1RySXNycFpBR3p2RzUtQ1VNeUZqb2wzZjNFcTdfeWpfUXhSTHNOWW9wbXh2NjRZZGxBU1pOUWdWT1FERHo0WEM1OHl6ajlZNXU2WDMtWHpaNWZsbmEtVURDQWNQT2Jzc0FzVFZXV29aeHRHMU5La1JGUGpXWkd4MWVVdnFHQ3lFWVA1QTZNbFJOTDBwdHBRSXVqdzN6UFpnc3ZwbHp6S2Ytd0dHNkhhV080NHJkMkxhNDFhOEE4QXY4bmhPUWJycTlNYXoyTkx4VmlfRzRR?oc=5",
+      "source": "澎湖e傳媒",
+      "sourceUrl": "https://www.phnes.net",
+      "summary": "",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "timestamp": 1795420800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "參與公益路跑 正視水資源公平與兒少生存權",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9menF5Z0hBdkc4QVl5eFdWSVdjWm9UMGhiX2k0UFd2NWJVQlcwX1JLWGR2QzFBREZVeWZxOGdOTUJDZlo4cWFQYkdDdWVNV0hYMUJsaWxlMEFDZw?oc=5",
+      "source": "TCnews慈善新聞網",
+      "sourceUrl": "https://www.tcnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "timestamp": 1795248000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "澎湖科技大學師生參訪「雙湖園水資源回收中心」!",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQLTRmRFd0ZFphN3hCcUU2U1pqUTRDUFlNWGM2NGVhTjF3LTRhakNnaGl6T3RtLXBWTVZ3SVlRRGtzLU5ZVElLanpUeWRTdjA0cDhnNzdTcWo1Rzh5VWQ4VlQ1a2cxQ2UwM1FfRTMtWFNYUHRyR1E3RWJFWHBuOUp3cHgyRHpodjd3VWpQTnZxdWNPT25HRS0td2RWVlY4LWQ3QnVEeEJETS1wN2hhOVYya256d3R0MTcwbE1kRjlGUUdlVUdQbmEtRmR2Z012LVFHeFBUbXhnZHFjR0hvanZlalhJT0RDVW44ejFmdEF2eVlFanBZR1ZwdjU3N081TnhhNXo3M2RES2x1R3JpTDlpZGE4MTdOYnlIUjdGVlplaHZtRy1aTzFXUDVlZFFOSHlsN2hVNlNKMFRmVnd5SnI0YU9wS3U?oc=5",
+      "source": "澎湖e傳媒",
+      "sourceUrl": "https://www.phnes.net",
+      "summary": "",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "timestamp": 1795248000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "搶救南科用水 首座大型海淡BOT案過關",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yVVUwb1VHREltYmFYcXFkVjZSeUVaUjlYNHh0ZFJSbHhwRERRZVY0NUtEY1FhNUlicWxYa3JFU09sQ050MzVtUkJ2VGJJSzhHRDVzZkZxZjJXczFqZERMd1FOWkc?oc=5",
+      "source": "台灣房屋",
+      "sourceUrl": "https://news.twhg.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-20T01:53:17.000Z",
+      "timestamp": 1795139597000,
+      "matchedKeywords": [
+        "水資源",
+        "海水淡化"
+      ]
+    }
+  ]
+}

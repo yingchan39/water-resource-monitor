@@ -1,0 +1,1533 @@
+{
+  "keyword": "科學園區",
+  "keywords": [
+    "科學園區"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-12T09:29:14.191Z",
+  "total": 104,
+  "counts": {
+    "all": 104,
+    "official": 69,
+    "bill": 0,
+    "interpellation": 0,
+    "press": 35
+  },
+  "sources": [
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 0
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 35
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第6會期教育及文化委員會第13次全體委員會議",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU1BILVR1cXctOHphVmxsU1Y4dEJfN2VMOVhnRVdCdmQ1NHU5clRFeV83czBPM21XUElPSmNYbm54ajhiNE14ZHFzNDktM0RCVjJyNmZlMnRSZGd0ajcwV2lXSExhTVU1SjE0ejgxdUtlN2NBNGs0eEREcHkyaElZeVZKQmZBQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T12:23:29.000Z",
+      "timestamp": 1796991809000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "歲入項目說明提要表",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0RHbENqRlpmQXpRdkVqSjlvVHdEdWhCRWJqRC1YZG1nbHhMT0FIcVU5al9BYWp3N1VLRkN0dkx3d0VtbGdiX0RleVJfdnE4NFVXYnBIUzJKeEVVRjY3NW1yVXdIOTRZeFRmY3IzWEE2NTR6c2V5NTUwVGhscy12VFA3WEtFUEg1cmVzU2F1VXBjVFpmYUJ1TnQ0aVJySF82MlluaWtn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:53:14.000Z",
+      "timestamp": 1796979194000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "歲出計畫提要及分支計畫概況表",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdlJTUDVyUVhLd2RjWUNQdU0xMERjT1g1X1dobVZoaThhdFFHY3ZYT0l1Wnl6WFIyc3JfUjBfM1piWEZ3OEVDZkRacWFFZ2FfeS1idW5uU3JKVkQxSnUxaWxiOHplZ0h5NGdXbHJaQkZVYjh4ekdWR3NpVXk0NjNrUG1BRWFHeXNUdlNaUlVYWldLLWlWR1RUWjNTdFNkdHdKZHRhdg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:22:52.000Z",
+      "timestamp": 1796977372000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "捐助經費 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU0NONXhTZTFGaGJXaHZ5NHg2S2Q5OTBsd053T1NxbkVJTURHTlhQUld6aDZNZXk3SjI0Y1NSSFlrQnBUWGJZZDdCWXlnSkVfR0k1VGczNWNZQkhsMkN1RzFVRVliRGdIaW9rUnlPRlpiUGJnT1h2MnhTaVViSmNwOEFNZ2Z4OTNHSUtNZGVHU2VPSENkYldYcGtfTVRGWXJQSGRz?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "捐助經費 立法院全球資訊網",
+      "publishedAt": "2026-12-11T06:12:52.000Z",
+      "timestamp": 1796969572000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、施政目標與重點本局之使命為加速南部科學園區建設，強化廠商研發能量，吸引廠商進駐投",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUZHBFdlNiYmtRdDRBdGNWZjE4V2dlLW9HU256QTc1aWZ2WG9NZDlyVWt1QUk3VDFJbmcwa21NbTFqNnM3VXN5b3NKZXZoZDhHV3RiTlJST0RmZkNLZjFocHJKYks?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T05:57:53.000Z",
+      "timestamp": 1796968673000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "中央政府總預算案科技部南部科學園區管理局單位預算",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcWhqYWpjZi1kZDZrbWE0cmRxdF9CbkVGemo2RkZrWnh1T09aNXlkZ1l3TGlkZXBxbl96MXdDcUJVaDV0SEZzcVRmNWNlekZ6NFFYaDh4SEFPS0ZFMjJ2U0JvMk5vTjN2VUNHa05QakFLVFRYY2IxcU1paU1EQkliVHoxdzFtN3FuejBSN09qV18yS2tULUlRcEJtSXNldldlY190YkN3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T05:47:56.000Z",
+      "timestamp": 1796968076000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "歲入來源別預算表",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oaUZfS2RIOXhyQ1M0dExmcDdITDEtUWR2LWhPYXFoTXVXSjVVZHFMQzZ0b1FYd3FkT3JHWk5PVmtOX1psS0M3YTJPNzFHdTQ1RjZkeUJfMW5QOGQyc2VFNW1R?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T04:30:18.000Z",
+      "timestamp": 1796963418000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "明細表 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0xONkJKdGtCNWFNajk5UWtqbGFVMnFtZTJCVUp6NjZBeU1xU1VLOGQzNzRiajNvRE9yZ1YzUmlyTjY3UzVxWW1NUTRUdElnajhYNmxVVmhzRV81b3dVSVpHZG0za3pTWVA5Tkk3bHVJYVpua2RqTVByM2hidWFvWGNFclNKVy1ITGl2RjFnT2dXV19VMkFwOGRNdnQ2QU1jZVROaWRB?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "明細表 立法院全球資訊網",
+      "publishedAt": "2026-12-11T04:11:44.000Z",
+      "timestamp": 1796962304000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科技部南部科學園區管理局預算總說明",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSHNuVXA4UnZkd2dxVndtNjQyTENqaHMwVkVabzNDV2p4MHUwbnkwNDNRZDE3RE1jZ1hlM0NvaFFfdTRZLXNQQ3FnNHNxZjVSZlRvcm85Vy1qNVc1ZTZlOFBSTzY1S3BtSkpmTjBCSy05c3V1QlhNdkY4R0JhcG50VVluUHNtVmtrQmJqMWpXX0hqekNDdUVxMm05NFdzY1pxNEotRg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:52:23.000Z",
+      "timestamp": 1796961143000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "分析表 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55c0xFMWxXVm42ZkNLUTZsV2NJVDdkdXA5Z3ZRcDhhTlFwZHJLOW1Dc25McEVxb0hOcVVNQ1dZTDVxYjh4SmxXOUhnUGxyc19nanVNZ2s5WXRuS0xhc1JYclY3SUt2NWM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "分析表 立法院全球資訊網",
+      "publishedAt": "2026-12-11T03:32:04.000Z",
+      "timestamp": 1796959924000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會主管114年度決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xUURZN0VZZzc3OGlRX2xpU2pvMERzX0l1MnIwenpUQjE5UWlyVVp6LUlWRUVhZ2M3NEoyVEpfM3BCMzI0Zk1zTVM2OHdtbmZxYThEUlNsQlEyMDgxU19N?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T02:41:19.000Z",
+      "timestamp": 1796956879000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科技部南部科學園區管理局",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83R2FQZ2FYemZfcVVCZm5tX0FCZkNIbXVtSkhMSzR2QS1SamtsdFhIaHlwSHpKRk11cm0zbzVRTzlqbGJCTTdBNkNHenNFTlhrTjFwVzlzbW0tXzRmenpKVVV3dTAwdWs?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-11T02:02:20.000Z",
+      "timestamp": 1796954540000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "301 - 立法院全球資訊網",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82ME5RR2JVbFAtLVJtMEMtTkJqb3lUZ0pVSUVueTRISWUwTWhQcjVLMzVQWFE3WDByaktGc3JEVXBJb1JjbHRYd0V5eXBtZGxjT2ppRnJrdDZVa1UtMEpZ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "301 立法院全球資訊網",
+      "publishedAt": "2026-12-10T10:43:08.000Z",
+      "timestamp": 1796899388000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "第198項農糧署及所屬196萬6,000元",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3hSVGcwa2N1dUl1R2IzWWJER2hwWEtySm1XaUVrVks5QWNFdUFoWXhSdEE4Z3d2SUJLQWN0eHIwdzRJQ21uSzR3eXBFT3l2SUswREk1MmtqY3RZQV8xWmRrcndsTFA3VEJ6cC1lXzVYVjRFY1VtVFB2TUVWTGVoVVNmZVJ2U25SME1RMUtCendFbFY4QVVwQlVmMFpsbTVSMGd1RFhTZzAybEVvVTVr?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-09T03:29:32.000Z",
+      "timestamp": 1796786972000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "尤委員美女：你們聲押的理由不適合給被告了解，那被告要怎麼抗告？",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRElPbWlwV19kZWJXM0FOSTBhdzYxMlotNDVRNFh5VGpFUG1HZVNQQ2JHLXRzdDQydjhZb05kOF9CVnlLcHBSZ3YzVW9vZmUtNHZuWnQ0MUcyVURaLTZTX25fRWhSa0R6TlJhTGNvNk9qbjFZb21tYkpKLTdmM3B0NkVCbFk5bGQtMGtuM1JUQ2tqSnRIdjdrLS1OTURNZ2pCYWdNVWZBSWpFU3dNM2FJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-09T02:09:40.000Z",
+      "timestamp": 1796782180000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "關係文書DOC",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHVDbmJ5UW14SFpLNVp2bzVsd2FVV0dCNnJnd2o0bEg2eGNmY0JPRFNLWURPbHd3eUdPcnlFSE4xejVMWE51c19Zd29DZW5oVC0yUVZFLXdqTWdhUDM1Y0kxNmxTY0NzajJBZS1mWEJkb2h3bWdqTFAtbC1lRHpIYzFnMWF2R0RKdlRGZg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T22:10:35.000Z",
+      "timestamp": 1796508635000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "併案審查行政院函請審議「科技部新竹科學工業園區管理局組 織法修正草案」、委員蔣乃辛等18",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUtrcDllRFVMaTJWdXNRdDAwam4xZlM1VHpmemkzMTlmeFNrLThFZ25ObFBSWFhEeTF1WUlnVDV6TDhvVUcyVWtJYzZsQlp0OVcwZmJhRlp5ZS11NDM5REJDb2RWLUhnWEE3UnNoQXFBTXJMRDlrLTN1bkg4emEyMTRwRnN4VG8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T20:04:32.000Z",
+      "timestamp": 1796501072000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會業務報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWnlSWUk0dVIyMXNBV1dGWm42WF9NdzY4VFp0ZVhYa3czZV9lNTQ3Nk5SNE9QY3E0RUpRbkZjX1dNOGRLc2hFNklNZllqM3l6VHRhR25icFVVU3ZkRWh1ekxDaElxbWVJOTJpdkFnSTVpS21BTWxNbGRIczFXVG9iZWktZTMxWEtWMEZiWnBJY3NSUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-05T17:08:07.000Z",
+      "timestamp": 1796490487000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "雲林園區要變科學園區 陳駿季：須國科會認同",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GcWpDQ1N6V2o5NVB6NDU2QWlEUklpYXJFWUVlMlUyTXQzTW1id2pzcjVJWkdjWklqcE9mTTI4d2R5ODZzNWJ4NkU4cTVwLTF5NVE?oc=5",
+      "source": "國會動態・蕃新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:35:48.000Z",
+      "timestamp": 1796398548000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "嘉科恐有10座先進封裝廠 陳冠廷爭取新港產業園區",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNeG5zbzQxMEU1MnpkYUlNZmlNOGdKajdkaVpzVEdST0dZZXk1LThzZGVGRDBYT2VYcjdJNWFoQlg3QzQycnhuMDh3NUlxeFotSW54dDBlTXZIRlI0YUFlYmFDTjBCYm4yZnNGc29lYnhKQzZsaDJVUk5hUkh1ak81X21MM1hFbE9HSEQ0YUJLMGxFME4tdVZiSWJad05DdUdwMmY1UFRhZjdZY2psOWJUeVU0WG93eUVmQnp5Vi1RdGdFMDdjTmJ5OUJBS2FYbFZWekNhWm9VS1BNLVVJY3ZqMFZYSW44NkxwS1Atem1RbmZpVVRiSjI5d1B2S2hIS2Jtam9DNjEzSE55Tk40TGs1bGdib0l5SFoxcVVkaFRhSHoyT1pMQk9jczJXNW4tVi02endiWi1KR0JESW5QdVN3VU5LaVR0c21JZThQQUFrLVZyZGFhOXowVXFQUU1ibzIyMDZWRWZpRDFiQQ?oc=5",
+      "source": "國會動態・報新聞 Mega News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-04T15:34:28.000Z",
+      "timestamp": 1796398468000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部所屬(中小及新創企業署、產業園區管理局及所 屬、地質調查及礦業管理中心、能源署)115",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORlRvdDFObDdJV3Q3SmNtVXdoeE94TkpDY2VFbnJUek9LLWtNaWVUeTRadDZGTG01eDhoOHlISEtMQng4Ni1qVUQ3aC1abUN3ZW9BMTl0MGhrWGo0TkRfZnBzeDBGZk1BaDA2bWZPa3k0Y0tIUmNWalJEMGRMTncxWXg0SmkzbDFjbnBRblVvMURjcDhI?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T22:26:14.000Z",
+      "timestamp": 1796336774000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "卓榮泰批龍科三期停滯3年　藍委反控中央延宕核定：公文已送行政院兩個月 | 政治 | CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QeEtuLVRNUGhRMmVONE1PaEFSOHVseWU3SHZzZlpkZGp1SVRsa3ZGYWNMTXJKN0ZLMjg3RUd5Z0hZdGlWQUFONUdyV21DaFHSAVRBVV95cUxQME14YjFXczV6NnRpWURleG9KWWxldFVPX2Noc0VMZVBGZmVkbXhRNVdtTVdHT3F1dnd6VmVONmpxQkV2VFFTU2EzZ1g1NFZYYmJDX0k?oc=5",
+      "source": "國會動態・CTWANT",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "卓榮泰批龍科三期停滯3年 藍委反控中央延宕核定：公文已送行政院兩個月 | 政治 | CTWANT CTWANT",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會主管113 年度決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS19fME1ZekZoMGxfTWFPdHN0aGV1NkhyZ3ZVUlFyOUpxWHU1Y01jdmlnVGpqd3BZT3ZQTFA4bExkVzBONEdLX3FQdWNSX2MtNFlqZnJ4OEo4RFphN2VxREhyRE9kYmxvN1FNNlBuTXVMVWp2eF9neUtDemtWRFEzUDVlUGNOMEQ0S2F4bm1QdElWUWM3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-15T07:04:21.000Z",
+      "timestamp": 1794726261000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "蔡易餘立法院總質詢全力爭取嘉義黃金十年！力推嘉科三期、新港新能源園區 打造科技觀光雙引擎",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Ya2RHdG5CRm5KQmhNTUlma3JzN2tRVjYtd2tKUks1TzVNdjhXbi1ta2QxX25ZdU16RXg3czhmNnV0Mk9UTmo4?oc=5",
+      "source": "國會動態・台灣新聞雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "timestamp": 1794297600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "國科會116年度預算列審查 科研、園區及太空預算納議程",
+      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPbFNwRGN2V2RTSjQtLWJWNU5pQWprUjBzOGpCLW9wRHR3OGpVdGVZcW02bFJNVjc5dHdKZXBKYl9TM3lhVUNRRDdSamg3NTRKbG5HZVhkbGV2MzRBZlhYd1BmVXB4NS1zR1IxWDY4Qm11NnEzQmktY2RLdHdhOEZhWkxZLUVHM2tVcG83NlMxMVptWG9fZDQ3SFNjQXd5RVdtc1NNczFzYjF1QU5IdGs3OGZPaTZBOWtGM2pxdkd3UlJyakFhX0c1YjhaNXg5SlQ0QnBxaVotVnl2djBHMEFrQWRSelpiUm9uc295Z2NBbzZuSjI3ZThIcFZ3U0lpYk8tWFBWdnpIWl9zU1FjOVpwNEs0V2pPLXF3Q0tlYUE0RUlqdElIQWRBNE94bUdldXRLemZhRHFDLTJxVFJEcVJVSi1fTQ?oc=5",
+      "source": "國會動態・https://www.yesmedia.com.tw/",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "timestamp": 1794211200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金116年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pcXNJRk1YamE3TzR5dDlJUnZKSDgtdFQ4blZfVUMwYjlhbHAxV0U4RmpaR05wSzNwZUNQZzBQZjZVNVdPVkotU3lMUnlFYndRNnVJQUl5YzBydzhRbzNv?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-06T21:10:57.000Z",
+      "timestamp": 1793999457000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "南科4期沙崙園區要攻1奈米 吳誠文盼二階環評明年中完備",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDNmRCWDQ2UkM4cVBsWFU4M1N3VmV1QVpzSHloTkhaT3pFY1dPd2o5MTZ4OEJpdTZFcWNkbEFYMmRZbFc2M1JXYXpLZkVVN1NROGZCd09EY2lwZU5iZlBB0gFkQVVfeXFMUG5DajczVjBXejR6UDQwY3VtTVIzYjZuRmlxaHY5SHpjZ0Jvak5DaWhxaHRRUjdVQ2R1M2RKTG9JdjN4MUtIZDJfQlo4RG5XNzRNTS1qZldvMThiSVJDNkM2RFpqUg?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "timestamp": 1793865600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一０一、科學園區開發計畫修正頻繁，致近10 年開發經費增加445 億元，且多項計畫期程延後2",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQWQ3ak84S3JnYml1dFMzbE9Sd0J1S1c5N1Q5djhCbTcteklIbDdUQW1yWll5ZXFROWV4cmVFa0l1RG82X3Rlb1l5UmlQd0t0a0Nja3QzNm1rTURIQ0k2X20yX1NNaEZpTFdQRXQ3VFFHektFWGxhaDRxZlY2VmloUl9nZHlYZlNmUUwzd1pjTVlGQkRh?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-05T01:46:31.000Z",
+      "timestamp": 1793843191000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "蔣萬安拋遷移松機改AI園區 劉世芳打臉",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAybWQxYVhSLTRraTV5d3MwNzNMNXBsd1pnSkNocFlPZ0xZTkdXREVzRkJ6RzhQSmdQNlByVXVSZTVWM0lFTmhjM19aUnM0UVBvbVhfcVFiOXRvYWtL?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-21T07:00:00.000Z",
+      "timestamp": 1792566000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "屏東第二科學園區有譜？ 立委徐富癸建議南州、崁頂、潮州等地",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUDdhT0xOVG5NSWpTT3d1a18xeHp0dUhZdmx1RHFfM00xeVBUdmY2OGNmRnd6b1pYaUdaLXJuT0ZTTTdBZTZ6OWRMVjBleVpXOUo1Y1pwRmxIQdIBX0FVX3lxTE0wdXlNY1VOeWN4SVE3VFdwazdURDZqQWUwRlByWnY0a2Y0NGY0SmJscnRzZjEyQlktZzFlemFqci1xYVFRZUl2V0dtaGhOcjk5STYwUm4zNDBXeDFxelg0?oc=5",
+      "source": "國會動態・經濟日報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "timestamp": 1791961200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一００、115 年度科學園區管理局作業基金債務總額近1,700 億元，平 均每月利息支出逾2 億元，",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWNWdEE2RFg4TDhXb2Q4YzlfYVdxMHBUQlo5MlYxX1BYS2dvRlQ4Y3dCajVBaGU5bFp3S1c0OHN3eHBIUDB5OFlrTEUwZV9GLTYwV2tmV3Flc2YzcTNoMVppU2xYLXpCckRqY0V4Wi1vY0N4Qkdoa3cwSS03bER6clhPbkhCa0pwNlhOU0M2eWFlNG5I?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-10T00:14:21.000Z",
+      "timestamp": 1791591261000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會主管115年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1JNUmp6em81S1Ztc1hhaHpxWVJBQjZOR3BRN1oyZWNlTC00TlFrcEo4cThnZ082SUlVeXZHeVJMODF0cUY2RDktTHpFeXhhN1pJQ05tenN4UjdvUzVWcVBySnJkMElNZ0NneTZEcUpvWEs4cHFMNXBFamNoc3B0ZTNpd05Xd2RyQnlyWUNJNFFvTTFk?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-09T03:27:16.000Z",
+      "timestamp": 1791516436000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院長韓國瑜將雲林比喻為武當派「後發制人」、等待高科技進駐劉建國強力回應：雲林鄉親已經等得太久不能再繼續空等！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OaHA5UHRqdkk2Z3hnLWZfTXJqWTdmRkhndDRxeFZ6WkgxdkVWQXRIWnk3QllvUzJNWUFla0RfT256bWhYQjZKRUNYeW1kd3lVcFZNOHdWM1dsWW5KU3NLbmQwUDdhM1JtQnJ3?oc=5",
+      "source": "國會動態・台灣華報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-04T07:00:00.000Z",
+      "timestamp": 1791097200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "中科23週年慶 再創兆元高峰鞏固半導體先進製程共築永續綠能園區",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5SNWYyeTRlQ1ZGY1dyYkZqanJVdFNycDREYzFoLU5UM1Nkc0REZXRwckNXNHREODNUZUxYbHl3ZGJmUQ?oc=5",
+      "source": "國會動態・墨新聞-MORE News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-12T07:00:00.000Z",
+      "timestamp": 1783839600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、科學園區管理局作業基金財務計畫",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BSmg4anY1Q0pRdDFPbnNZX3hwVW8zOTBpVXlXb1lPSnBzTlA2VFNPdDQtc01sY3I4Qmoycy1nMFBtWHl6V0ZWSTA3Qk9NVDRla3piUWFMcmhNOUhqN05hR04wSi13UkdyblhCM2RGNzg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-02T19:38:30.000Z",
+      "timestamp": 1780429110000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "三、近10年科學園區管理局作業基金收支餘絀情形",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ndkxCQWQ0ZE9sRy02WU4zQTFWZHpEdVlUTHRkeFZ6enVUclVmYTZxOF9pWm10czN5X25CeWJ5bkh5aFpSbkZHRVBYVnlISGo3QmkxeUw4VUswc0sza1VuVG1UdVZFb1FIWnBQZ2llOVA?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-02T19:36:19.000Z",
+      "timestamp": 1780428979000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院經濟委員會考察雲林農經建設 聚焦虎尾與褒忠產業園區推動進度",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0WkQwODBFaXpjanlYeVl6c2N5SGM3U3dON3hDMEJ1MkhqUkVjTE5ZanFoTjUwWWl4ck41aUNqdFdKZw?oc=5",
+      "source": "國會動態・墨新聞-MORE News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-01T07:00:00.000Z",
+      "timestamp": 1780297200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金114 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVU84YW5MUFpVUlR3Z1AyNzFIczZQUFNSMmkwSzJhYUdtTkJaZi1ZeUw5ZnVYOHBDY3Q5VXV3RnVxTkhRSEJNR1RHRE1ERVk3UUlnQnJGRi1Zc1c1dzlTNzI1YTNnNElqOURLcTZLTnZ4LWRTc3ozTHlMZnpaS3kwX0JHakJMbkk5c2VjTUdEelpuWjhN?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-14T19:44:04.000Z",
+      "timestamp": 1778787844000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區財務及營運相關問題之探討",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakphTy1kSmh2ZlQtNHZQLWVxSG80TTRXSGozSFFXN3dGaDlFdDN6UnJEdWlfQkRsbXd6OHduWWluUjhkaHVFb1dOZ1N0RXVzeEpyYjdINTlKei1aQ1VhZEEzT053WFV0eEVUSjI4eWk2QlRvbWNrUExQU0FaZVRpSUJQMGhaUG1PRnU4WVQ3V3RsMkls?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-11T10:12:38.000Z",
+      "timestamp": 1778494358000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "會議隨選 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14OVVPa0F6a3IwNjhsMlpjbE9LcVVGam1wSGpERzBNTk45d2dnRi1mWWZOSm9CMmh0Nmc4cDVBMWtKQkM2OE5LWm9zUVI2NVBKbDJCQUhpdlA1QmpGZXlxV2xuWF9BOHUtU1ZYQjFxU1kxdkp3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "會議隨選 IVOD",
+      "publishedAt": "2026-05-06T07:00:00.000Z",
+      "timestamp": 1778050800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "吳宗憲立院質詢～批賴卓治國都在騙．籲政府重建公信力 【影音新聞】",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XNUZqc0VDalVzc213VDEtQzdQcUVuZDBNOV9EcTJBeEltZGx0cjhDU2F2b1pNUnYtdUhsLWk5WFhEU3o5UE81Z0tPeHJuU2E4Q192N09YRHd3UkU?oc=5",
+      "source": "國會動態・葛瑪蘭新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-18T07:00:00.000Z",
+      "timestamp": 1776495600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "國科會主委吳誠文：科學園區天然氣、用水審慎樂觀",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsVE5ReTk0QzAtdFFpUkFlamNvSFBaQW5za3hFeXBSOGJSVDRrdmExMjctcjMwTE9fSTBWSkhrNXU0NjRrRmx0d0ZaaGHSAVJBVV95cUxPSkUxU1FKWkVBLVhFMXZvWmNRT2g4WDZaeVBNMmVLTE93alhfQnI2ZXBGelZyU0JrSnktRzZ6YVp1Sms5Y3VESDIydFhMYjNyU0NR?oc=5",
+      "source": "國會動態・NOWnews今日新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-08T07:00:00.000Z",
+      "timestamp": 1775631600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "橋頭新市鎮三期民團有異見 邱志偉促中央加速交通建設",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQaUVpblYzejZSekIwcmlOVExUU3RQeHFtQU5vUThPSFFFZzdybERkTFFDaml0X0tmeDNyYjk0YTFpRkQ0YVZwY3lvY09ndVZCNHhUdlpVdFlqSFh3RnZMUTlQZWLSAWpBVV95cUxOSjFONGhMa0k1V1pCSmptYlBpQ2RSd3MxVTFMd1YwY1lMLVFrbGV6cVdGR1FiLUxhcEw4MU9BR19LZUU4UU9Ec3ZiWjBNZENIWl90X2pabE0yRk9VaUFVVGtiNFNnbWZjZWln?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-30T07:00:00.000Z",
+      "timestamp": 1774854000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "高雄又有利多！南科管理局證實「台積電P6廠用地都準備好了」",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwMkhHcHVvUmMyOEJqQVV2OGpDNEFVQTlTYTVEeHFPRmxtZk1jc0NJYjRpX25CdjJEMThLLUJoM21yajd1Skl3aWNIR2tXUzVLSzhLQTNRRllFUdIBX0FVX3lxTE80RGw2bnl2WnJ3blVzbmF3SGlabUJrSlZvYWczUzZZWm1pT0dTNk1qWVpxcHpTajRxSnR2RFJaWjRfTE5XeTJDMWs4dDNveVdHQzgzWVFqaGhkWWpNZW84?oc=5",
+      "source": "國會動態・經濟日報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-24T08:00:00.000Z",
+      "timestamp": 1763971200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金115年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvb0l1RVhsMWdLT096VFREdXpUcHlTV1hZcUhxVWE5YnVNcFZxOVY2NjVoNXBWYzZ4eUlQYzdCckFuQl82WjA0TGVxRFhaV0hweF83NVpHaFJGRmVXVDl3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-11-11T23:09:22.000Z",
+      "timestamp": 1762902562000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "龔明鑫：「類科學園區」是台灣能量延伸 1 個月內提「輸出」方案",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GY1FxOFUzMmptLXhGOWFYQWJ6T1ZJN0NQd3V3VXhrWC1ERWVjZ1JaOFlHRlFsUUVZZlZpSmYwSTU2ZGNDbGJFUzBFZmMySFU?oc=5",
+      "source": "國會動態・鉅亨網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-08T07:00:00.000Z",
+      "timestamp": 1759906800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "在美建「類科學園區」是掏空？ 經長龔明鑫：複製矽谷反而更強大",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAycEFwVTZua2FwZ3R5YjN6eUprQUV5VFNuNlBwa2gzVjlQLW02MzlBZVVZajJscU55MlZNNV9jcTNLdTJEenhSVGlWV3dQXzhCVzdQN25ZWVB1X0E?oc=5",
+      "source": "國會動態・鏡週刊Mirror Media",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-10-02T07:00:00.000Z",
+      "timestamp": 1759388400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "嘉義科學園區衛星供應鏈卡關　地上權無法設定廠商卻步",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91MzhNYkozRTNWQkI5QlJ5UzZVRmNNTHEyaEZ0T183bXctZ2tjQ0M2UC12TnNxLXQ5c09ZRGJKRTUyRUF1NUZUOHBYcWRNNF9FbjU2bFdGR1g2WER0SFg2Q2stRElJYVhHV1Nn0gFwQVVfeXFMTjl4bHJlekM3TjE1OTBCSndKWHNDd0pzNUtZeHBIU2tFbF9kN2xMaURBeExXMy0xakZncVJvMUdaalNSNUhFbFJSUjR2dzBIaWE1eTBwMW93ZENtVkN0Uzh6MjVNMFJTdU1OZURJdWtUVQ?oc=5",
+      "source": "國會動態・好房網News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "嘉義科學園區衛星供應鏈卡關 地上權無法設定廠商卻步 好房網News",
+      "publishedAt": "2025-07-03T07:00:00.000Z",
+      "timestamp": 1751526000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "馬稠後半導體供應鏈園區招商有瓶頸 立委要求加強力道",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wOTFGbTdfNlB3RF9mRHVkSnJVVnJJZHptNl9KYW5jb183Ry1vX3RJYTdCdDNyQ0hNRW9qc2RGdXJwTmtaNFdoWjlVRXFIXzl0b1FVUUZaX3NZOVNwM2dj0gFkQVVfeXFMT0UzcDVPeW95VklQNXJYMktJM1pCdnMza3ZneGVSampzQUlTUHI5aXpJNDVqZjZ4TGthSlAtUEZkWTdBLW9taXZhc0RzbjNiQTc1UFRBMGEtdkJpdWozaVdVZG9NdQ?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-07-02T07:00:00.000Z",
+      "timestamp": 1751439600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金113 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnppUTZjTlBuczBqVUNvZEtpczB3cUJpV2VubnlyNWRfQWRXQk84ZkNxbEFSa2NPaUV5cDhzb3BZaGJGNllZb1JEenA2ZGE5QzBJNGZkWnI4cFZnLUZiLXVVNV93X3BLM3hERmttbVYzSUw2VC1IYTFXQlZMUnpYampNTFE0eW1uaHYydlZRYV81c0Ns?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-09T03:45:30.000Z",
+      "timestamp": 1749440730000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金113 年度預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2QyLTQ3bUFldDlTcjh6RXhfQnV4YjhNMVBPZW1NMU1LaWpHeDJacXVwck14V3Q4c05McFRRaWVFaWJUWW01RDFVSDRTUXFHUk9XZW5WTFpFaWpac2NsUXVEdWxiQ1Y3SmRNQi1RVTBvMk5yeHViQnVJN0RGNm1ZRElTcGY5aTJNWUNoLVl0OTBsaFN3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-09T03:09:31.000Z",
+      "timestamp": 1749438571000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院全球資訊網-二、近年科學園區實驗中學雙語部整體招生率未及7成，且收入尚不足支應營運成本，允宜研謀強化收支控管，俾達成收支平衡目標",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TcFRUZVExNVpETVBZNHN2MEEzSVdWZlRPeDY1T2pST1BQMS1GaVFZVDNWWHFtYnd0YXJDc3pBc1l6d2FWZjdLdFNjZ0tiQ2VtWGRRMTFFbUlVTFVrWTlNakZQYWRIVnhEa3RnTTRRaEg?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-06-09T03:01:39.000Z",
+      "timestamp": 1749438099000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12bnFtRkR0eS1fTEZja0tWa0ktMFBDTlRyWGozQlA0MFR0UWQtX3JtUUpBSDhDdXVLbFJOZDdxeWEyeU5wd0E5ZE50LUdzWFhqX0VaUEln?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-05-12T13:17:42.000Z",
+      "timestamp": 1747055862000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -農業生技科學園區",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41RDNBMGZRS1JqRm9ydE1HTERTZkU2bk5KdVNKVklQdVlkcjNSVFJ2b3BwTXM0eXhDaFluNnhET3QzY21kQlhnMkdZOE9Ja3ZHTUk1cUtVOXVTcHhKN1MwR2hrUldPX005UlBfWEtpazJzQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-28T04:43:07.000Z",
+      "timestamp": 1745815387000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院經濟委員會考察高雄 賴瑞隆緊盯產業發展",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDUmJsY2V2ZzRqVFozejRuNzF1MXd3MlJyRGMycTU1SkxsM0JWTk5SNm55RFppRks0VE9HblJyUWZyakhKeHZKUGxzeUVkSjRBS0HSAVJBVV95cUxQQ1JibGNldmc0alRaM3o0bjcxdTF3dzJSckRjMnE1NUpMbDNCVk5OUjZueURaaUZLNFRPR25SclFmcmpISnh2SlBsc3lFZEo0QUtB?oc=5",
+      "source": "國會動態・今傳媒 JNEWS",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-21T07:00:00.000Z",
+      "timestamp": 1745218800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院教文委員會考察竹市科研機構 鄭正鈐籲政府強化AI算力與能源建設",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DS3BSVWhUY1ZzakZ1dDMxWU9Zcklncko4QXJVblhfbDRkVS1MZzhwVHY5aWFRRXNPb2pMMEpqcFRETTR3QXFBYkhfYjdjUmRBOS1WajM5RE8xVWl6Q2hkYg?oc=5",
+      "source": "國會動態・勁報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-04-02T07:00:00.000Z",
+      "timestamp": 1743577200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -黃昭順爭取高雄捷運紅線應延伸至高雄科學園區",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HVDVCSTNkRGdURTNLRDZ1RlhKVkpXSHUxRlIyOThNYTM5WFJaaGJ4Nl8xQ3YzSU9LQ3dsc2NVXzFGdjRGdy1MQ3ZFWjdNc1pzVVNFM2JsTUhsOEhQTDRlUmM1aENqX0k0ZGw0RktWcmtFZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-27T15:06:02.000Z",
+      "timestamp": 1743087962000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Legislative Yuan -科學園區放無薪假國科會否認",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85VmhZSnk5djBXenY0OWp6b01DT0trUTJTVl9LMDV4YldnZl9NSG9xNF84SVo0ZlB5U0VLa1hqZ2xyNzhicDBxV2VOMHpIY21CYnZTMUtvVTRlQk04SHRtYjFraVVnTS1CSkZzb1E2eDNKZ0hp?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-03-25T19:08:23.000Z",
+      "timestamp": 1742929703000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院三讀通過總預算案　國科會曝受影響重點領域 | 財經 | CTWANT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5odFV2cmJYeTdTX0pmNFJtMk96U2VqWTNucDFOb1JyVTVLYm9JSmVZdHotdlRCMTU1amRKWGJaY0NjcVJSdVVuNEFPSTVBMFXSAVRBVV95cUxQaXpuNFRBYmFkdkF3QWVXOFFySkZRSVhZWEZBMVVHcEE5Q3BzUC0xa0tPWWNhRVVENGgybkRldWtRYk1HZGl2ejRJU0tldlNNMGg4Sk0?oc=5",
+      "source": "國會動態・CTWANT",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "立法院三讀通過總預算案 國科會曝受影響重點領域 | 財經 | CTWANT CTWANT",
+      "publishedAt": "2025-01-22T08:00:00.000Z",
+      "timestamp": 1737532800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院藍白聯手刪近940億總預算 國內外差旅費、水電費均入列",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3VnJlZXZIR05sMTBEZWp6N1pqNnBCUGZyY0IyQzFwLUVXZ2tSeV9TU1BITkpvandDMTVHVUFMNjFkSFlEc2tWXzU4N2RTa1E?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2025-01-17T08:00:00.000Z",
+      "timestamp": 1737100800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家發展委員會函(稿)",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWI1UTFmSEt2cG1YS0tObzZNeHE3U05oTEx0alQwaUttTkx3T2p3Y1hlWXZpRVNoZlBYcTZqN1BPUGJQX2NnbFEtdGJEWGpleGFMaUI5Vk9keGdWZ2NLY3hiU0xVaGtua1d2ZEpXZFZUNVg2eVdrVEt6WmlZV2xwWllpQ1BDQ0JEVHBIVWJ0MGdkUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-09-04T22:54:59.000Z",
+      "timestamp": 1725490499000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學工業園區設置成本及轉型之探討科學工業園區設置成本及轉型之探討",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWdkTi1jTjBMS0F6bXY5empWRWJablVOQXNQYy1nNXc4NEd2bmJsOUdFZmgzN3FRR2RFVks1LVJYX0c2bzhOc1VRUGZFd1Y5ZU1ZWElGTU13UXlmVDZYTnE4WldOX1lQQVJlVVFKa1BaV1JxOXdFRUtlMFNNZW1qNE9zSTl5bVdFS0x5MHdJTUFlQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T21:21:59.000Z",
+      "timestamp": 1724620919000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "二、科學園區為我國創造就業機會，從業員工人數占我國就業人口比率呈增加趨勢",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80eU5zeWFpQ25jTjhJSGt6TWZudXhqTVlCMGxwVWd1OGkxQkg2VVNjNm5hVVpnWGxVM1lNcGpBWHpBMFZfd1pHN0NyWmh0OGxBczR2S3BhMjBvSU9jWTVGOHFFc2xKbkRpdkpDWGFvQko?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T18:54:50.000Z",
+      "timestamp": 1724612090000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學工業園區設置成本及轉型之探討",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUQ4emt0QUJqX2dGLUpsU1N3cTBBTk54VzNfZnkwSXdPd2wyeXJuZDczaDVzVTJ1Z3VQbUhTbmttaVRIV3cyUTlJakxsSkJmdUpTRG96eGtzeVFGclBhRE5UQ1hXS19rMG1NeGZycmdGQUlHSlFUaF9DY1ppclIwV2N1aG9OLUlpeTI5eUlNeUVfZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T18:23:24.000Z",
+      "timestamp": 1724610204000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "三、科學園區事業享有高額之租稅減免，得以降低生產成本，提升競爭力，惟相關租稅減免轉由全民負擔",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WZ2h6cE5rN2lZNmRudTlzMWtJRWdvd3ZNcmZMTzhHX0hYamh5aU1LcG8wYlVxdWdLQ2ctN3BjeVJScEJPQ3p4N3RYejZFRm9NLTBGN0ZIZi13NWI1TnF2ZUxxUm5aQ1h2cWQwa2lqX0s?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T17:56:15.000Z",
+      "timestamp": 1724608575000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "肆、科學園區近年推動創新及轉型發展計畫之探討",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QV09ORkxXSGptZXlzeXM2TGpVcDdseWJ3akh5X1NYRVVYaUgtTy1KOVBTd2RSRzlfZlZjbE1KMGRXUHJCYmQ4VUxsek9VUDJVNmFQdzNFTHJNazFTdzg3eDZPaFhXemZMRUt6T0tXY1o?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-08-25T17:47:55.000Z",
+      "timestamp": 1724608075000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "北高雄地區規劃新創園區評估報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM092NmJSekZ1akNZVTA0TmxXLVNaMms2SWMtS0FrVW1FbEk3b0NqejhVLXMtY3U3TjRuZ1djbUJaRDl3S1Y2M2wtSkF6MjNBX1laai1fTTBHNURmRmhqbDlYd1lYZkJLTmRvYnZodHFzMHp6b293X2xNd2w2WXhEbkxjdTViUkxPRzN3Sjl1cmtwZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-07-28T06:27:05.000Z",
+      "timestamp": 1722148025000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院交通委員會赴嘉義市視察 黃敏惠市長：期盼中央支持與鼓勵",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGT3A4SnJJamNsdGRiZC1DZ0dPOGNjSUFTbGJSOGJpNFF3TnQzTFFVcl8xWnByMjBzbkdkUW0yaDBlS2NiNFZSY3NXcUt1YnNuNXRfVnFVNFFycUQycVJNYkJSM056SndjRkE?oc=5",
+      "source": "國會動態・嘉義市政府全球資訊網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-07-18T07:00:00.000Z",
+      "timestamp": 1721286000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "洪孟楷堅稱沒要台積電內部資料？還原立院「逐字稿」 開場就提台積電三字| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQk9ZVmxwaVU2M3pjTDdwSVE1cXpMN3JfQnlWWnROVkpBQ1Q5Q1R3UzgtSVdkVTNZRmdUckRPaWwxeGNlSmx2Q3lia2FFWTBNbjRENjNkNklwUQ?oc=5",
+      "source": "國會動態・Newtalk新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-06-25T07:00:00.000Z",
+      "timestamp": 1719298800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "考量新竹科學園區為全球科技發展重鎮，園區每日15萬人通勤所造成之聯外交通嚴重壅塞，如不進行長遠運輸規劃，恐將影響科學園區之國際競爭力；另新竹地區人口增長速度高於全國平均，預定105年合計即超過100萬人，符合交通部所訂定「大眾捷運系統建設及周邊",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RUNQTUthUU9LZEQ4aDF2bXA1LWJGakJ1YllVVUJiekRwTDhrVGtfZjVqbGRUTDU5WGhTYXFVREhwUmNZX1R1X1dVSHFmdDdaUTJXOEpQb1dtNXZmR0Foa3RiZ0JWXzQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-05-20T12:29:13.000Z",
+      "timestamp": 1716208153000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "八、部分科學園區溫室氣體排放量概呈增加趨勢，且園區廠商之源頭減量作為仍有待強化，允宜加強節能輔導，俾達成溫室氣體排放管制目標",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aQ1pFTkRUbWdJTkRzUmwyU0ttVjRsOUVsTU5hUzlMX1NWWkFWQ3kyVnBnODRwWDhSQVVLc1RlWFJjbERlZG4tQTNseVNncmthUUpJWkh2cHVwYVpmb0dQRk5INGdnSUxJUDFSTWZxUzM?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2024-01-27T13:55:06.000Z",
+      "timestamp": 1706363706000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "三、部分科學園區員工宿舍出租率及出租收益尚有提升空間，允宜因應廠商需求調整各項設備配置暨檢討現行收費標準，俾增加基金收益",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jNlFpRkpDMzRyOVloQ0c0azBDTjJzWENJUHBoVkctV3RkZGowdUVzVlBJbVliY1VvSEFia0hEZ2VTNEpCMmNpZ0xTalZ6RTZ3VnB5QmNLWkFCeHNGX182Wi1QWEVzOG9DWnMyNDJxcV8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-10-27T16:03:20.000Z",
+      "timestamp": 1698422600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金112 年度預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVkc2LTRYSkJ2dmJxSlZVUnhuYTAzTHpyeV9jajlPbUZQV3BIdXRvVVR1ajRpalJBOUxuT3d3TWFkQVNaN3hPSWh3cDJ4bVlfdUhNSmNpU0haNDJyaWFKb3ZQTHhKX1JNLWlnRHFNTkpKS3VaaW94VVdnNVFFT3VLTGVqbzZuTE1TWlRSMVJIU0VsdjdT?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-10-26T07:31:00.000Z",
+      "timestamp": 1698305460000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院考察與多位縣議員要求加速高屏第二快速道路興建 將高捷大寮屏東線納入最優先路線",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqNjVKWGxUX2hTZGxLbnl2VjJKM1Mya3Rnc081bE5Sa2hXMllNalBIMjd6eWJESW9CMlFvNmpIcVFKWGhPRWhPMHpGX1RVQ0c2QWc?oc=5",
+      "source": "國會動態・蕃新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-10-23T07:00:00.000Z",
+      "timestamp": 1698044400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院教育及文化委員會考察新竹科學園區及周邊公共設施之完善情形紀錄(涉及交通部公路總局",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZkhsWHJJXy1IUzhOT1VsT2RTVEVnLXRuMjhKT3NuWWZXNUZGXzlLQ1BpOF8zcjNNZXNZaGlkUzhpejVEaW4tQmVxck0wN1BYVlRUclVPazJiNEhpbDJsZ2IwTHdVMVJvMFdYSndGdEtNVnN3RHZSSXpIeHFfYzhwTDBfNkZSS0NJa01TeGFvdnpfVDNRc0Z5QnZtY3ZZYUF0UEpJ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-07-22T11:06:10.000Z",
+      "timestamp": 1690023970000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院教育及文化委員會「考察新竹科學園區及周邊公共設施之完善情形」涉經濟部及所屬業務",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR0h4TW1jZ1lQZm94d09wVXBsb0t5MDNzQ2RzR19wc0M2TXNuZFZKRFhCZHh2N1drR2ZpZXhySHhQdlJrNlJSSWFXbWhTVGd4TEJDTjRGRFJkd2ZOUTM3cXBxeFNhd3FZdHl3OFpLMWhPTXRjZE5TdXlmNDA1cVRTdVVDc3VISHJnclRKbW96bzFLTW5pUWU2djlodFVGUVpUWHA0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-07-22T10:56:26.000Z",
+      "timestamp": 1690023386000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會112 年度科學園區管理局作業基金附屬單位預算報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeklQdG1iRHRzdnVXQWJNQVZWUmZ4VFBqZVVTM3RqSTFiRVpyVFF5NHpyM0FZaHpBZHRUWldubFZVcEUyWElyb0VyZUVsZjZHUS0za0ItUnctZ3U2b0RtbkZ2Uk1WcG1wUW5tOHNsTFlTUi10Y21iZ3Bva1BwQnBnRmVjTk9iUDlyVi1sdWNKc1FNQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-07-19T10:52:01.000Z",
+      "timestamp": 1689763921000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "九、新增辦理橋頭科學園區聯外道路台39延伸線優先路段，允宜配合園區開發進程及台39線規劃情形，妥為擬訂相關細部作業流程",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1X2VuLTFtdnJCQkFvV25IbUFpX0NaWFZyT25JTnRrQWVsV3dIbHE0c2JpaTRtRjN0ak81ZnR3R0hEcjVTV21fdVZ5REUzSVRHdEwtenVGT25ncGhVRk04bmhqeUp4NTJMWGE0aGpnQjE?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-13T23:49:22.000Z",
+      "timestamp": 1681429762000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立法院考察竹科水電交通 鄭正鈐爭取光復變電所地下化 | 方詠騰 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQSUI2SG91YUwzLXZ6S1k4UDVfdmFuUy1XTmN5eGg4SllldVVSbkJQcWhfd0I3amxNQ3o5YmNIVFFhOHdFcENDR01HeWo?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-13T07:00:00.000Z",
+      "timestamp": 1681369200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國家科學及技術委員會函",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcGpHMUk0cnR4RmxTR3lLWjJaMkxoTGJXVDBRblZOeF9aanBraHRlUVFyNW9Rd2UyZUJtc0xra3U4YWY5R00wenVkV2s2SWh5UW84bkhueG16N1NpMVJEbnJlUmlwdkZzdl93UW1mNW5jMDVsdGlBSXN1RFV5Z0p0eGtpNTZsd2RaMVM4WmNZa0RXZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-11T07:00:00.000Z",
+      "timestamp": 1681196400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科技部主管107 年度決算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHFNMU92VGlOM0RxX1U1cklCaHQ2Q3dhQzVWTkVPeVExWl9MenRFbFBvbENYZHlmYS1HRnBPaVlNRTQ0TFhMTGVWbk5ZYk1ueFNaaEc3NzNKVHhOZWNueWNReGNHWFVZSmtpck1YVl93bzh0Rlp0WU1kT185bUpxQjRLSGNzVDZtZ2VIR04wS0pSZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-04-08T09:21:30.000Z",
+      "timestamp": 1680945690000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "九、竹科園區交通壅塞問題日益嚴重，未來科學園區推動擴建或新設之籌設計畫宜為殷鑑，縝密規劃各園區內、外大眾運輸系統，俾減輕交通負荷量",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92ZTdJUVkwTXQ5aHkwUWJBbUNVd1hWODFQVzFlQUxzczVoRDB1N3BablU3ZzV6TWpjdml4OE9OZHNwX2hrWWQyQnFZdUJpTzFIMm1BQVlmOWJGdDIxc2M1dU1SWmhyQ0RyUE9uMEpORFc?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2023-03-28T15:43:40.000Z",
+      "timestamp": 1680018220000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台積電水電夠用嗎？全台科學園區日供水近55萬噸　靠再生水助攻",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4OHpqeE9GSk1NcV9Ka1FaMF9abVN2aksyYWxJWjN5LXFQZkl6RW9Jc3hRR2tFMlBrSGVWV1lFWWs3cGJXVzVXODNWME5Db19hVFHSAVBBVV95cUxPNTRqT3FqZVFfcVk0SmJCUHJIU0x6V281a2ZObEVGeW9iSFJvRHBQZU1uOXNKNUJCb29IU0VPZFBqSDRKc0R2YjlKUV9KMGpXQQ?oc=5",
+      "source": "國會動態・ETtoday財經雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "台積電水電夠用嗎？全台科學園區日供水近55萬噸 靠再生水助攻 ETtoday財經雲",
+      "publishedAt": "2023-03-27T07:00:00.000Z",
+      "timestamp": 1679900400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金111 年度預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblVwQTVxa0daVHV5cEE2V1U4djYyWmdtY01PZHc1MDYyY2tsXy1hMEpibWJ4OUdJMl9vTjlpZUNvRzRnZmY3TGU1SkZHb2h5TXBwWnRIdUJZd2pwNGpkZVdkVHZVdXNhN0hTamVUSkFwM3F3bE5RcHdoMHNnMFJTeV9HOEVLTzRBQjY0MUlRaUZGVTZy?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-12-31T06:13:01.000Z",
+      "timestamp": 1672467181000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金111 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQjBYV0FPTjA1ekNlclFzclVBR2hkaEVlQUctNURGeTdVYWtKOHRxUGVLOHlFUml2TnI5T0xOaUhTUFhSRkVkTTlydHVpLVVkeTVHeVVvaF9GczRpVE84Yy14Vzg0Q2lYM2JTcXluelFkYzFPTFNuYW1IWmdoLWRMYWRmN3JLT0tYRjRreFROUWx2R3kx?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-12-30T20:00:32.000Z",
+      "timestamp": 1672430432000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科技部主管單位預算及科技部主管單位預算及行政法人國家災害防救科技中國家災害防救科技中",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeUhjdUxEU1pua0JmR2o3QVlYT1lweGRyLWtpX01fYkVHdjVGZS1LQWhMQW8zQU1fNlpoQlVfVnAxTmJQVUlQblVvdF9mRk9LaE4yWlVxNXBNR19VX25DOUE1eDVLM1VzM2l4Q0J6ajI2NXlER3Z4eFFlUlphY1E3blFEanZsNUpnTXpWZ0Njd0tVMHhU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-12-04T11:49:20.000Z",
+      "timestamp": 1670154560000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金112年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qemZfNFJibUZfbGVMQkNJNGJmZUNxaUFMTHBiMkU1TUxSNWdwOG9XV0FUUTZzV0xld21JYzU3UDd2dG9XbWp5SURpX3RaUkoxYTRUdmk1bG1IaTdRV0Z3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-10-20T16:08:49.000Z",
+      "timestamp": 1666282129000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "九、科學園區刻正進行多件擴建或新設之籌設計畫，允宜殷鑑過往環評或用地爭議，及交通壅塞等問題，縝密周延規劃與完善溝通，俾科技發展、環保、民眾需求與經濟發展兼籌並顧",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12bl8tV2FqN1B6ai1LWlVJTkVlMU9wZUVZSWRKYVpDdXdURTNmS0NNamFWYks1ZDgxazFmRlFzNzliei12c2pTbmNReGV4ZC0wX3VLN1V4NlA0OGVJd1NNSU9ET3RObnJYb0VnWFNYSFo?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-05-20T01:59:42.000Z",
+      "timestamp": 1653011982000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "預決算影像調閱",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObEtUVHV0MHdQbGlOZ3gyV3lfTGtYd0JYZjBGQlVubXlnMDNvUzNJSFdpQ0FQUm9rcGtxWjBxY0Vob3F5dkF2UHRpajlVNDhRenF3Tk9qdlBWdnR2Ukt4Z1VCRU54MV9sTk8zVDlfZFV4Y1lxc044UVhkV2tyOUVNdUNiaGZ0ZWRQWDFhR0ExT2d4UWFRTkkzZ2g3NUxZak1pRTdmNkdINnpOaGdhZEVFV3RvUmJoNF80eUZSQUJn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-05-04T07:00:00.000Z",
+      "timestamp": 1651647600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "(110年)科技部南部科學園區管理局單位預算案",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeHFlZlljd2VEQU9XZUN5bk1zd0RLa0FyVlZ0U0M4d2kxblZ4dXpjWjdsdTlRbFcyajV2SW9tdTdYaGlXX013Z2R3dzNXYXNEcWpkZDFtUVF0NGh2Zmw4a0Z3WEdwOTB0VEo0UmJSWHZVV1hzbTN4SHV0QnNYTklWTmZ3SzJZMWRQOFdQcGhaWVI?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-05-04T07:00:00.000Z",
+      "timestamp": 1651647600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金110 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmNRWjBzYW0xRGlrZzZQckhtWHV6akQ2RTFUUzZ4Z0Q4NGVjT1o0MU9LdENjNUhFeGI4aXFiMkJwa2t0am9yMFQ3bXFCaFRBS3JhMFVTN2lfajRZNnFleEtzNVk4cFNsWjVld1VCT1djYmFBSi0yaFNweXVjYzdXNU0zcGdOMWxCQ3ZxWEdUUnprQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-02-17T04:33:31.000Z",
+      "timestamp": 1645072411000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "發言紀錄 - IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFZzZCcWdFa3RraEVzcTJQSm9hZVQ2b0xfdXhacUpwb3BHTGtXUEVwTXRObVVxMWZTYS1lWE00YWZVYkp4S1ozTEt2cDNDMjZ6UE0yb1RR?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "發言紀錄 IVOD",
+      "publishedAt": "2022-02-12T08:00:00.000Z",
+      "timestamp": 1644652800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "宜科廠協會創立 游錫堃吟唱「龜山朝日」祝福",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xOXl1NDViVTNDODkwVHBYb3RDNmhIOEZyOGYzajFwaHJMUFhfWjF6elR2eC1jbUxlZGxCdktuRDNoTU5Vd1ZfVEtTNFRnUFpwcW43VWxJYWEtVmtGLVlRbnFyZUzSAWpBVV95cUxOMGtwSExCWkhjcFd4VS02bHk2ZEFQRm9vcWtoa2E1SjFpLVZuUGI0LWl2VldsZndLbmJ2eW4zaFNiZEJ4azVfb1c4ZGFMUjg5NkVoZFBMb3RVa3ZzTzFSdUNkMVZrNmN4T1Z3?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2022-01-11T08:00:00.000Z",
+      "timestamp": 1641888000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金109 年度預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTRINHB2UFJJVWV0cVNhblBOTjZpcElQQmR3dFBncnZ1T1RpWURFOGZ3UEg1eS1FRlNEOWNJcThfQU1SVHVUd2RnTG1YbmlWbTZrQlBzYXV1d2tKVDZfZUJrUU5kY0dJOWd0ejE0U0VWN3JlZFU4QWhjMkJMeFAwQlNTdGRibVJCRGpXb2ptSWd2dw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2021-10-06T08:50:40.000Z",
+      "timestamp": 1633510240000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "六、推動科學園區之擴建，允宜基於長期產業發展，妥適規劃必要開發之時程，並積極招商，俾發揮投資建設之效能",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vREJwS29MNkFha2REeTJIaUl0ZEl1YXNjcHRyRXBxemdNZmhYeVByam1OeVZXb3ZXOW9HUk11WndZbTZmMlJPbjdvUVk4LW83RVY3cF9oSjZQcFlQcE5YemhEbW52ME03YThvWXFsVWs?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2021-09-26T09:48:54.000Z",
+      "timestamp": 1632649734000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院法制局法案評估報告編號：1428 法制局林鈺琪撰中華民國108 年 3 月",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQnpseTVxQ3RySHdOdlRCRmd6RVZFOXFDZDdCQm5Wak5YZGd5cjRSMkpHZnIzTXNNaExIZ0g5cWZjTkNGYTc4OGlHZDNMZ2d4b3NyZmlxbHJKYTFoUy0yRmItMU54dU43ZXZnbF96ZElLMWVMeW1SdEVSZ1A0dnBmcE9XWW9TdFEybWdZcXloSmFhdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2020-10-21T20:36:48.000Z",
+      "timestamp": 1603312608000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "科學園區管理局作業基金108 年度預算評估報告目錄",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BQVZBYmJ0WWFRYmpmWlhIVjBPeVFBRzlpQmh4OVFqS3pzVDhsVFpsMTh4WU1RSmQ0REJDRmxIY1Z4QkgzSmxfMjVOMmdobHVWTFlLWUg2MWFxZ094WUJBRHNXSHB4RE0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2020-03-13T12:37:59.000Z",
+      "timestamp": 1584103079000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴品妤立院初登板 質詢科學園區防疫應加強",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FVW1VbFRTUXNQQVhELTdSc3MyY2wzNERHd3hiRzZ3Z0FOYnE0ZkIybjFXTUhvdzBsdnktcFFldVMxUENXQUhlVzcxM28xRDh2MXNSWlZPUU93MjM4WlJCZVZCUW9yMkRhbkHSAW9BVV95cUxNSFRJZWVYcktrRERUeHV0eXUxdmktdXdPdU9RNzRfaElFWU9rOVEyZWpNa2ZPUk11RWJ0NndzWGZEZUpjZmM2SDZWTVhPX0pRRnJUVGNCTnM4dHB5RFlEbzdRTHhwekQzY3oyTTJnTGs?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2020-03-04T08:00:00.000Z",
+      "timestamp": 1583308800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "南科歡慶17歲 正名為「南部科學園區」",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyM25OZ3dHZ3pmcnQ2dF9FNEhCU25TTVprbXlKWE9oalAwWlZzU1Fua0lUMWVRZGdEV29BbFBOWXRPclRydWxPdUtEbw?oc=5",
+      "source": "國會動態・台灣好新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2020-01-06T08:00:00.000Z",
+      "timestamp": 1578297600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "因為這件事 藍營美女立委讚賴揆",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yWXdISld2ZHIwZHpDT2lOWlVFeWJTajBuSnBBR0FZWUNacWJqYkxpNjd4MVkzSTJqbWRjZ0hPZVpvLXZadFl6MkJXbVBZTVlKNy11cExFZFlWcHR2RDNzeDBhaWxmYmVSRmfSAW9BVV95cUxPYzFISVdhMlJJY0lpZVR0VFlCYmlROWZmNktfWE0xbldXc1FjQTJaX1J6QWppVnhPVFRKRUtmcHkwOEVES2RrU0VadDRyTnNVa3ZGSk5wdWgzRkxiOGRZZHNlYVJlNDRaZE1FVE00clk?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2018-06-25T07:00:00.000Z",
+      "timestamp": 1529910000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    }
+  ]
+}
