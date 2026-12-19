@@ -1,0 +1,988 @@
+{
+  "keyword": "水資源+水庫",
+  "keywords": [
+    "水資源",
+    "水庫"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-19T07:49:42.891Z",
+  "total": 230,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 300
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 22
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "「珍珠串計畫」水利署引進 AI打造供水韌性網",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41NUIyTUFwdml5bURHN2tGd0pCNlA0TzhHcVdKaElHRFg0MzBuVWlQZjlkbG1yNkhXUzNSdnhjYzlrZUFYeWp5OWhFQUtnVHN3?oc=5",
+      "source": "芋傳媒 TaroNews",
+      "sourceUrl": "https://taronews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-19T05:25:30.000Z",
+      "timestamp": 1797657930000,
+      "matchedKeywords": [
+        "水資源",
+        "水庫"
+      ]
+    },
+    {
+      "title": "告別百年大旱惡夢珍珠串挺進關鍵一哩拚2028年完工| 產業綜合| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ibm44azQtT3hyeXQ3TThyQklieElEazctcXVjZ214dEVhdkJoYmRGY1dNSGRtRnA0RFZaelNaMnNtSnhVMDQzZGNJdjI5SW85?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T05:13:17.000Z",
+      "timestamp": 1797657197000,
+      "matchedKeywords": [
+        "水資源",
+        "水庫"
+      ]
+    },
+    {
+      "title": "告別百年大旱惡夢　珍珠串挺進關鍵一哩拚2028年完工",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWjNEbUxIanpOU3lsbWd5WWJpMTJSYWtrNzRrQjd4YjZxSmVfWWZucjVCQ2hfSmd4dENCZGxZejNaa3h3aXF0b0JXODlqS1ZYU0lzS19RRHFEOGhNajVLTEx6bUNPYlBqTzdOVWJkX1AwRDA1aDNscENDc9IBX0FVX3lxTE9nNUUwLTFtMEpSOTN0WHo3SGRyNGhKbzYtT0xlejhGTjhaLUxVWEJtRDFEYkxpdWF4U3B3cFpGb0NyQURmUkpHVkplMTFRYzlaYW1jSUtIODJGbmZSdTU0?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "告別百年大旱惡夢 珍珠串挺進關鍵一哩拚2028年完工 經濟日報",
+      "publishedAt": "2026-12-19T04:54:25.000Z",
+      "timestamp": 1797656065000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "珍珠串計畫打造供水韌性網未來導入AI強化調度效率| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXemZQbVlxTTJFbWVoRkI5eW5WcDc3LXZ6aHNMbjdqMld5ZDg1cHhCaTJmMTl2b0JBVXpfcmc1UWFnUFAtdUpIU3hQeWhxRFR6dEpvTFNDVHRLeDh1Wnc?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:40:00.000Z",
+      "timestamp": 1797655200000,
+      "matchedKeywords": [
+        "水資源",
+        "水庫"
+      ]
+    },
+    {
+      "title": "企業憂缺水卻步？揭密高雄市府如何靠再生水與抗旱水井逆轉勝",
+      "link": "https://www.chinatimes.com/realtimenews/20261219000010-260407",
+      "source": "中時新聞網",
+      "sourceUrl": "",
+      "summary": "就在高雄市政府努力「款水」（khuan-tsui）的二○二一年，台灣遭逢罕見的「百年大旱」。新竹、台中的水情紛紛告急，轄內的科學園區等用水大戶亦陷入供水危機，高雄市的水情同樣十分嚴峻。",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "timestamp": 1797609600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "恐龍現身中埔大草原 秋之盛典打造全齡歡樂派對",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1QyR2lFNHJFRnJiX1V0MTZmM2dIUWU2Zno4Smw4RVZzcXBkZGI2Wjd4MGMwRFJfa1RjWFh2Y29EM3MyTGtCem1jV1R0NzFvX0oySXc3bmFULV9hUTljX0ZZZTQ2VS1TVGd3MnA4U3g3MnZOd3dmWHBLOXdhdlI3dXo4MjVhdVNvNzFNbkhFaEZoVnc?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T12:17:57.000Z",
+      "timestamp": 1797596277000,
+      "matchedKeywords": [
+        "水資源",
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板執照 全面暫停核發",
+      "link": "https://tw.news.yahoo.com/%E6%B0%B4%E5%BA%AB%E5%85%89%E9%9B%BB%E6%9D%BF%E5%9F%B7%E7%85%A7-%E5%85%A8%E9%9D%A2%E6%9A%AB%E5%81%9C%E6%A0%B8%E7%99%BC-201000174.html",
+      "source": "Yahoo奇摩新聞",
+      "sourceUrl": "",
+      "summary": "水庫型光電板爭議將暫時告一段落！立法院會18日通過民眾黨團再修正動議，要求行政院在完成水質安全與環評法規檢討，並赴立法院進行專案報告、經立院同意前，停止核准任何水庫型光電執照；形同全面暫停新水庫光電案的核可。",
+      "publishedAt": "2026-12-18T12:11:00.000Z",
+      "timestamp": 1797595860000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "印度清奈水庫蓄水量剩3成 民眾生活用水嚴重不足",
+      "link": "https://news.cts.com.tw/cna/international/202612/202612183113558.html",
+      "source": "華視新聞網",
+      "sourceUrl": "",
+      "summary": "（中央社記者李晉緯新德里18日專電）印度清奈水庫蓄水量近期降至32.51%，當局已採取限水措施，自來水改為隔天供應；加上地下水鹽分變高、桶裝水變貴，讓民眾面臨無水煮飯、洗澡、沖馬桶的窘境，日常生活變得極為不便。 「商業標準報」（Business Standard）指出，清奈有6個水庫，目前的蓄水量只剩下總蓄水量的3成多，有關當局不得不採取限水措施，暫時以水車載水給民眾使用，並持續探詢替代水源。 根 ...",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "timestamp": 1797591600000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "印度清奈水庫蓄水量剩3成民眾生活用水嚴重不足| 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Fakdyenh1d0NQTWZ3cFI1UDhjZGdBa3hydGt0RmVvRGxhNzJVSnFBSENkcUM0aXM4RWxPSUlPOUVuczRvR216d3JDR2ZuSjhKbEFFT29wQ0t0UE5HLTBz?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T10:57:00.000Z",
+      "timestamp": 1797591420000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03RlVVaURLaThOdUgzSlZ4UnRYUlM0bERzMTZ0YjVGbFExOXcwaUp2cV9xbWZZWTk1T0lFTV9jbXFwem1hSW5PMVo2a254dw?oc=5",
+      "source": "iThome",
+      "sourceUrl": "https://www.ithome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T10:23:54.000Z",
+      "timestamp": 1797589434000,
+      "matchedKeywords": [
+        "水資源",
+        "水庫"
+      ]
+    },
+    {
+      "title": "立院通過民眾黨提案 國會同意前停發水庫型光電執照",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0ta2tpZE9hRUFUaHZvYl81M3lnSkFiVWlRMkRJMmx3QnVrYU05VVpzenVqSi1oVUktQWdvZXYtSkJoV1RWSzR5M0lZUzFwMVVkbDRBQ293Q0QyY21MWHN0bEJ1ekdGeFZhTzFVLWNB?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T10:09:20.000Z",
+      "timestamp": 1797588560000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "立院無異議通過暫停核准水庫光電執照符合要件才能放行| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zZk9VUDBjVkpMRzRuTHBYYVRTbDI5bzhvek5lejdxNGF4M3hYLXpnQVFwaDJCa19GMXNybW1KZW45OVhrcGVxOWtMWEdiS0M4ZHpBb1NfYkpzN1pW?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T09:13:33.000Z",
+      "timestamp": 1797585213000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "嘉義中埔「秋之盛典」12月19日登場 摸彩送Gogoro、Switch2",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96M1lUNWE1WEwzdnAyM3UtaXlmTVFMbWRoZXF5c2tZaG1qRlB6d3R2SDhMTHFGZVpCUU5Fel9LVVNEMlZrUW50RDJPdktjTWl40gFWQVVfeXFMTVhsbUhiT24xMFZ4ZDFPcTZ6U3B6LXZ3blNfVDVhU0U4RGdha3BVODBhZDhYMl9fQURpUE1KNVV5dW1kQ2ZwZlAzTDh0Rm1kdzJnMWlHcGc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T09:13:24.000Z",
+      "timestamp": 1797585204000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "西藏林周 黑頸鶴在卡孜水庫越冬 - https://www.taiwan-reports.com/",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tLXZ0eDlfSERqNWtxcHY0NXBlaXNGVEJrd1F0MUp3Q3JhRHRPeGN1RUhvbXRmYUxCOHZWRDZsLU4waTBadFphWVU0VjJ1ODhHQjh3c081eEQ1UQ?oc=5",
+      "source": "https://www.taiwan-reports.com/",
+      "sourceUrl": "https://www.taiwan-reports.com",
+      "summary": "西藏林周 黑頸鶴在卡孜水庫越冬 https://www.taiwan-reports.com/",
+      "publishedAt": "2026-12-18T09:12:43.000Z",
+      "timestamp": 1797585163000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "民眾黨團提案「暫停核准水庫型光電執照」 立法院會通過",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jS0JvVjlvN2dlSjg0Y1d2RVZIeXlGTlhzMmtBRUdJYmZyRXFmV1ExWnI3X21keW52T0xqRGVmQ0lJclFMdkZreVRjdEJfeEpMQXFlODUzbEJqNUdrYUlDM0FMQ1pRS2Z0X1HSAW9BVV95cUxPYjdMRExITW10NjZVV2Z3OVp5R1FzTzRXRGpfZnBLWkFWSFJTSHhiUUREZE9jRGtXenZ2VldudGpiZGo5cjRzVmVqa2ppYmJYR19iSWgwLUJNT3VUZGRwbDlzQTBQaHNZQWJZZVM0dVU?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T09:03:45.000Z",
+      "timestamp": 1797584625000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "立院通過民眾黨團提案　國會同意前停發水庫光電執照",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yWEtzT3oybEFlblhjWmxRekphMHlhdkxLQlNlNlJaWnFKSVF0RmtLekFlWjQwUmh2V3pCN3p5QzVOd3VnUDBzU04xRXpYLS1YM2VjY1ZRREpLd9IBX0FVX3lxTFBhVUEzNWk1MjlaZFRqNHlxaG1JX0RKeTBmSV9MVFIyMlRlR040VmRVdEZKVUdiX1NJdkJWOWx5andkSEctanpLZGl0a29XREZUbUZlR3liY1hWeERqeERB?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "立院通過民眾黨團提案 國會同意前停發水庫光電執照 經濟日報",
+      "publishedAt": "2026-12-18T09:00:27.000Z",
+      "timestamp": 1797584427000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "【有片】卑詩水庫神秘浮島續集來了 體積大幅縮減擱淺岸邊",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQYkM5VGRBME9HWmdNQzc0czhuUndEdUNlRDFyampOelFlOTRmSC1lV2VmSHZsZEQ2RjBULXRLUU1rYVE1X2JiLXJOZjVWazRENUZYSlNYVWNLbEtKUmVqMndxTEwtb0lfU1JkYVY0UVhoZGFtRVYtRVZBS2pPb2dpTTlscXlROVpmdXp4c3ltZjQ1dlBNbFJzZ3pHTW94ekMwbVE4TFVReGJuT2FuTHBxSGFtWWFRSDF4V0JFNzNyZVAwWDE3cTlUbmMyUWFxV0NtMVp2dHpNVFpJLVhySzBhenl6U3VHenRNQ0hQOGtjZ3dyWm1zX2F1b1ZodXdqTFJtclhGWkdnQ1ZFZWVEVHBILUhoazR0UUxTNlhGckEyM2dsTTVCVno0UmpobXFBUHBOY00xUlhFRjliV2JkRG83cFZULTZrODhiNjM0U1hrcTFlSFdYUk1nSHU0ZlJVbWRUTnlSOHdLT05BRzRGYXVBQjVBc2Q3b2NxUEpfaWVGaTA0UUU0cmNzbGVkc0tRNFB2UGFtSXJ1eDFqZw?oc=5",
+      "source": "singtao.ca",
+      "sourceUrl": "https://www.singtao.ca",
+      "summary": "",
+      "publishedAt": "2026-12-18T03:43:04.000Z",
+      "timestamp": 1797565384000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "興大深耕里山十年有成 攜手農村水保署榮獲公共工程金質獎特優",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13a0pGZ1NHU2NyWHBsOHg3U1lBVHRvMG9sSTBHMVpfN0FlcnNoblVSMUtBUTVrcmgyRF9QbHQyVXg5b21qNXRYaEFXT3U1bFdvNEE?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T03:37:20.000Z",
+      "timestamp": 1797565040000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "OMA 韓國新作！大邱媒體藝術館把水庫變展品：靈感取自山寺亭閣，曲線建築預計 2028 完工",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtTWxCeXp5U2V6RjZqMENMOHhSSTBEdlBTZmtiU3dzbUxUWElSSHZqend0bVZpNlZZRTNiMDc1VXY2Q014elZ0U0loZjluQ2V6Q3BvbkFxWTVXYm9FSkE?oc=5",
+      "source": "ShoppingDesign",
+      "sourceUrl": "https://www.shoppingdesign.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T02:55:00.000Z",
+      "timestamp": 1797562500000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "黃偉哲市長任內8年臺南水利建設成果亮眼，打造防洪韌性、優質水環境與永續水資源城市",
+      "link": "https://www.mirrordaily.news/story/104546",
+      "source": "mirrordaily",
+      "sourceUrl": "",
+      "summary": "面對氣候變遷與極端降雨日益頻繁，臺南市長黃偉哲上任以來，將水利建設列為城市發展的重要基礎，持續投入防洪治水、污水下水道、再生水及智慧防災等建設，透過工程建設與非工程措施並進，逐步提升城市防洪能力，改善水環境品質，並建立水資源循環利用體系。8年來，臺南水利建設從傳統治水工程，進一步走向智慧防災、環境永續及水資源循環，具體展現「治水、淨水、親水、活水、智慧防災」五大施政成果。黃偉哲市長表示，治水是一項 ...",
+      "publishedAt": "2026-12-18T01:00:00.000Z",
+      "timestamp": 1797555600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "國發會通過屏北供水改善計畫　120億元強化高屏水網",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RckpqUU9Hd3l6dUNvNkdKNkZLUnp3V21JTXFieElnMUZybGZLUXA4TVd4a05iLXZiNnVfQnoyQ1ZzendiQjlXQUhtVGctSDF0Vi1EWUdSd0Ztd9IBX0FVX3lxTFA4bWZaa05vSHVyM2lXb1k5SXRyWnE4ZHFvM0ZtOElJQ2llVTMzSDVZUXpnQUxDZTZFQ255VVFyZ3N5UUJrS3NMbWl4dC0tVFBVdTBPMzVEelNfdkE3YXZj?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "國發會通過屏北供水改善計畫 120億元強化高屏水網 經濟日報",
+      "publishedAt": "2026-12-17T04:12:50.000Z",
+      "timestamp": 1797480770000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "國發會通過120億元屏北供水計畫 為大南方新矽谷備妥水源",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0JJSDVIem14RTFXeHpLdkVLYzg4bVo2Mk50R1NfWWVBcjh1SjhEb3RZVkdNb1pwazNWbWRjb1A3a2RVR2Z3QlNROVUxN2ZsMkNMMmZ1OXdhTTBfNVhZQ1Q1eDczVlk0eTVVdzdUbmh6WGtQTjI5WktjNm5Lbl9udVRKd2RRWnROdTdTUGdSYS3SAV9BVV95cUxQN2g5X25mY3Z3M1ZQWnJWQk5JVkhFYnNrbFRXUjBaUnlOTmlzSjUtVkdJQU9tOTVLd2s4UmpvZTI0SlAwaFFSR1pSaEQtbnNtNV9OX3hIRzc5MVhmeS1hVQ?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-17T03:51:04.000Z",
+      "timestamp": 1797479464000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "污水處理廠變身減碳尖兵！中央地方合作創造5.4萬棵樹減碳效益",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd01wMURYQjZjUDNmSVRsYkwwRmgteVVycEVzNVEwS21FcHNWSnZXR2Y1a3V5ZEhiWnZaM0k4NnpWdkZNaksybTVjbWRTcEdadHFKcWhvQ09RTXRuMXBBYXNRUnRrNENqQi1mSjVSWUQ1RlF0aXg4SWg2Y1FQY29GZXhWNnc5SEJTb3I0cg?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-17T01:29:29.000Z",
+      "timestamp": 1797470969000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "王維洛：沖巴湖水庫是西藏最最危險的水庫",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqSFpRM2t0V1dfZ0pwcUlRYWNoVXhPbzE4U3FGREtKNUV0LTdkeVZYeWZmMk9ZaHlKdVVNeXZJdG1zd0VBMjFwbUx6M2dpWnpOUE4zdGtuamNsbjNMZ2RNVnhR0gFnQVVfeXFMT1dsYWU0UkRiVDdGV3Vsc1VkbUxlZnVjZ1pnaFpSdzI3YUlRM0tGOXJCV2NxY3B5a2JlNUhjdVpEbmpyMGFEcGdpdnJfdjNTYU9iZDBDT3NUZ2daemF2bVJQb2ZZZl80SQ?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T19:27:00.000Z",
+      "timestamp": 1797449220000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "員林市污水處理建設啟動 乾淨水質環境新起點",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uaW1zY0NabHJOMHFvMi03QXE4Tk5VNXhuTzlYcEFzYTZtQTRMa3lia21QaklIRFpGMHNOOUNDTkdaajBHM0RhZlJyY0k3MGVGcWc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T15:57:33.000Z",
+      "timestamp": 1797436653000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "世界展望會6公里公益路跑明年3月登場 報名至12月31日止",
+      "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxObjVoRG9yMXZ6eFFUbnBtcENOS1VsQ2FSdFF5NlN6V0ZEQ3d2Y3dRbDU2QUMzTmR0RnVWWGlCampqT1p2N3lMSVA3eFBBTWFDTkpsellkTzNodDEyS0Y5S3N4Y05BaXBETk43TkNnanBSYUFLNjd2U3dfc0tZZ2dXUWE2N2pEbWxFb2xLN0w1NzZTZDFtRW1uTm5XNDdBbkdQODlOMmI1OGRPNTFRTUJ3UVh3WlBQYk1Sb25hRDRWVExMTWRLTUxuRnFZLTBYNHBBa3FCbTFXN21SSXBPekhtdnZZb0trU21waVpUREhOVnJWZTZLWUVzU2ExWC1IMmpXbUxnUDl3VzFsWDM0ZFJxV0hfc3RKZ2dzeUdsa2Ywcl9TRTZqTy01a19sMUdWRjNXYi1KXzNtYm5Od0V2OWR3aWZnWkl4TnkxNVlYZXctdks1Ym1FVkJHM3lyUDE1cENsSkVV?oc=5",
+      "source": "報新聞 Mega News",
+      "sourceUrl": "https://www.contentplatform.info",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:16:06.000Z",
+      "timestamp": 1797423366000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "AI競爭力決定台灣未來！專家籲水電、算力與區域布局同步升級",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNnd1UnZzVU5ndlBOaEFQQlFoZWtsZXMyYlBHRWNFdXVkVi0yY0UzVnlJQ2xMeDBya0dtSHJvd2EwU215UDllQ1hGM2VmTHQ4ZHgxUldGdEI0VG82SlhGVmJ4VEVRT3Y4UGNr0gFwQVVfeXFMTkJHQmN2cDFUcDAwM3hTVmYxVUtSWl9LUEN0OGlRdXJpZTNtdmtZaFFZLTJMY2xiY1pXNkQyVm5IYjdJbGFoTy1oVHFGWE1wS0NCYU05OVBxR1ZhUGsyLXlicXZoV3JrUnpDS09KQkZtOQ?oc=5",
+      "source": "好房網News",
+      "sourceUrl": "https://news.housefun.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-16T10:15:00.000Z",
+      "timestamp": 1797416100000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "「惜水學堂」頒獎典禮圓滿結束（附圖）",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aX2xsOTBQWWJfbWJMMUswekI1QlhXLTdLLWlmZl82akdwOVpxZ291VXZDdGFDRU5FTy1DN3MwVXdobU1iRUhQbG03cXV3SW1fTlpLWURucjhzd0RSdlU5MUx4WG41TXllWk1kSDY1LXZIQQ?oc=5",
+      "source": "香港政府資訊中心",
+      "sourceUrl": "https://www.info.gov.hk",
+      "summary": "",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "timestamp": 1797408000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "台灣世界展望會Global 6K For Water公益路跑報名倒數邀請家庭、親子、企業組團為永續水資源而跑",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82ZThCNGxUMW5raW1OWGJpOEdoNndDZnQ4NWZDNVo2Nk1McUNUcFB6NTZ6cGl1Z3FwczhMaWRjN3NJZkVLTkpiWkJR?oc=5",
+      "source": "17news民生好報",
+      "sourceUrl": "https://17news.net",
+      "summary": "",
+      "publishedAt": "2026-12-16T03:58:24.000Z",
+      "timestamp": 1797393504000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "澎湖環保局輔導海淡廠 碳排查助推永續水資源",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tSTJxV3NmMUctZUx1YkxrLTBBbnRBaGtLTGEtYkZ0VVpid2hha083UzRHQU9FSW1zYWNVdEtzNGZwRXo4YlowX3JaTXlfcWtiSmc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T03:04:52.000Z",
+      "timestamp": 1797390292000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "阿拉伯聯合大公國宣布施行衛星計畫，促進海洋監測與水資源安全",
+      "link": "https://www.msn.com/zh-tw/%E7%A7%91%E5%AD%B8/%E7%92%B0%E5%A2%83%E7%A7%91%E5%AD%B8/%E9%98%BF%E6%8B%89%E4%BC%AF%E8%81%AF%E5%90%88%E5%A4%A7%E5%85%AC%E5%9C%8B%E5%AE%A3%E5%B8%83%E6%96%BD%E8%A1%8C%E8%A1%9B%E6%98%9F%E8%A8%88%E7%95%AB-%E4%BF%83%E9%80%B2%E6%B5%B7%E6%B4%8B%E7%9B%A3%E6%B8%AC%E8%88%87%E6%B0%B4%E8%B3%87%E6%BA%90%E5%AE%89%E5%85%A8/ar-AA2jFZ86",
+      "source": "中央社 on MSN",
+      "sourceUrl": "",
+      "summary": "(中央社訊息服務20261216 18:18:56)• 這項衛星計畫將監測沿海與海洋環境，並開放所得資料供聯合國會員國參考 Mohammed Bin Rashid太空中心 (MBRSC) 與阿聯規模最大的應用型高等教育機構「高等技術學院」(HCT) 宣布合作開發一項專門用於沿海與海洋環境監測的立方衛星計畫「Ghaith-SAT」。雙方在阿拉伯聯合大公國與塞內加爾共和國聯合主辦的2026年聯合國水資 ...",
+      "publishedAt": "2026-12-16T02:18:11.000Z",
+      "timestamp": 1797387491000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "才剛連任！「北海岸最年輕里長」彭瑀筑爆涉貪聲押 20萬交保",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13R0w3WVpQRzIyRmxLTzkxY293bk8xRVMwNE5QaVVIdDE0aU5tQ1o1dW9Fc25vbUJQQVU3R3Q0VnRMWjBvMmxvMlUtaEVzQ3M?oc=5",
+      "source": "TVBS新聞",
+      "sourceUrl": "https://news.tvbs.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-16T01:07:00.000Z",
+      "timestamp": 1797383220000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "新山水庫觀景台環境變美",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObDUxVDJnTHlXaGotbm1RMnRabDBqS0xfVlN1Smc4SC1zcUZBeUZTWFRNWFVqODFiWGxoTDhXNkI4ZzkzX3BWd3ZQN0t0V3VteUdxNFhjc0tVWVlvVC1sUFBXNkdweWNUMXdiZmljTlV1ODBQaUtBYWdXYmhJd3BaOVA1eW5RcFFNd2VaQ2dZYjZ5MGg5UEg5bHAwVktsbTd2UnJiaVZHTDNoYmU2UEt3bnF5UW1BVzF3UFMtT3hnbzdVT1ZfUFZvcUo0MVAxWFlvXzJtWU1JYw?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T12:14:20.000Z",
+      "timestamp": 1797336860000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "上海市副市長盧山視察民生水資源廠、赴動物園看小貓熊賣萌笑開懷",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kaVV3NnZWOFY1WHBndEhJS3o5Z1dUYU55TzVINEJYTnM5YVBfbVk0am90RTVwc3A1M3pYTGMwZkdJbWR3OTE3OHNNMEFNamdVYWRCYmlMcGlnUXVHNHg5RWw3UU9zMEF6?oc=5",
+      "source": "元丰傳媒",
+      "sourceUrl": "https://yuanfengmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T10:07:18.000Z",
+      "timestamp": 1797329238000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "上海副市長抵台首站訪水資源再生廠 再赴動物園看小貓熊",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAySC00c2tLOEViSUVXdThoNU1hMEhHdm1jcVRQSTRSdW5IRHBTcTdzTzZ4R3FDcm16WFdSSHhzT0ptcGlQSWJhNDV2NDZvN1o0U0dqeUg2dw?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:05:27.000Z",
+      "timestamp": 1797325527000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "上海副市長盧山率團抵台 接續參訪民生水資源廠、動物園",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNNGVQSW5IeFZtN3N0WXNoSjBOQlJEQUl3VmRzLTRjMmEwLWRpeGV6bTVrLVY5c1ZPUllsbnhJSWxnS1hyOTZnQkx0NU9lSWRYaTBTLUVHLXE3UFpHb2s1NWtQbnBrVDFmcnJGOWdMWUxPRjNCTXkzQVQxMVAxckxXZ2pTQjVSczhhTERNTEYwT3JDbXNSbEhCVXFxbGVINmZJQTFycE9KMzJNZlZTOXE0WkN6WVREM1BISmN5cjdtQ0NhdDVnN0EzNTVCZEJpVFNETVMzSUZiQXlQVTZKcUJOYjRDZW84SDhENkZzV2VGVVlGUXpkSl9MMmlRa2p5aEhJTC1vWkVQMmJsYndVTEhROWpKckhiMGFBb1lRTFh0ZjhRbDdUWDU2Vnp5T2I4allDYnhjbG9ZUE55RnRhOVFzOWFqLXlpclRCdVc3dEI0MEJxMXRpZDg5OW1tNTdCUnltdGhWZFduY0hwUjlsUGhJZFpYY3N2UQ?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:57:00.000Z",
+      "timestamp": 1797325020000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "下飛機就參訪 上海副市長盧山首站赴民生水資源廠",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhRDQ3VEZkcVBUYzZXREFxakE3UHlfTmlLbEl2Q1B6VDQ1MDRNcFoyckg2V2FQbnhyRWUxOG9SMEpucE9YNThHT1RYd3laN2h4S2JR0gFYQVVfeXFMTlpyQlRvaWNYbjZTa2N6MlYwNDZZYlJjeklRQUE3a25URFduNFg1b3ctUXVTajlocWlnbTZKc01DWUNWWGVrd0syZFhNZ0ZXZEdkb2tFMUZBWQ?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T07:18:15.000Z",
+      "timestamp": 1797319095000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "雙城論壇明登場上海副市長盧山率團抵台 首站參訪民生水資源再生廠",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RS090LXVYb2o0LTczRjBqdGliTUpuNlhxX0c0OXNWM3Bma2ZrWGN3czRwRTY1LTJfbWYyeUthd3Q3M2JvTGpSMG1COFg5bDN3RjZV0gFYQVVfeXFMUDVob2JHeDlHQU8tMnlMOHFpTm9XeGowSW5xRTdHMXhETXo5ZWhxajk3ak5hVTdxZzRSTUwyVGFhcmdoRHE3X3VtenJJM0duSkhjNDFvSWtQeA?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T06:31:11.000Z",
+      "timestamp": 1797316271000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "桃園石門水庫楓葉轉紅！四大賞楓點與溪洲公園落羽松一次看",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByN0JhX1diQkhlY2lwdUFzbGtrNkRYRVNEVXRCd2VsNlNUNkpCSVFrWHJteVFtMTRsV2c3YU50Z3pnVmFlRi1yclEtcnFyMmkyRGRHM1F6c1FOZXlZRW1N?oc=5",
+      "source": "ShareLife 台灣旅行趣",
+      "sourceUrl": "https://taiwan.sharelife.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T02:58:06.000Z",
+      "timestamp": 1797303486000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "美濃種水之路 讓農地替河川留住大水",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuMDFzSVp6MzVCVG9QOFA5cm5CTnJvQm1kNDJDMUd2bHBWTUpDVmpQUDBvQlF3SUo2eXZmdzlkLVdwZTBldlJuRWFwZ3BOa3ZlRUVNbkN3?oc=5",
+      "source": "農傳媒",
+      "sourceUrl": "https://www.agriharvest.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T02:19:41.000Z",
+      "timestamp": 1797301181000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "冰雪消融的代價，人類被迫興建更多水庫",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlRyM18ybktoZWxvWDBGZ1NPY045YU5LTUQ2ZFEyLXVkdGhOX3lPZkRaOHFhWURhTS12UGZZVFpNOEpSV2g3RWRzU20zdlNiR1F1V0o2eTZ5Z2FGbHZCRnhUemVWZlduQXQzall4S3RaQWFrY3FwZm8yLVFhV2Z6TVBUZFBIWjl1U09Rb1lyQk9BQ0h6ejI3RnVnMGY1RVpvczdXY2llOGhDMzVVM1E?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T16:15:53.000Z",
+      "timestamp": 1797264953000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "2.58 億學童在校完全無水可用，女孩們被叫「髒鬼」的殘酷現實 ——永續水資源，為什麼這麼重要？（二）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvaENEdHpHQ3BzcXY5M0NRZnhBbDZIYVZwel93cmVUWnQweUM4YlRqQ255SWNwY0MtSERDSy1zbnB5UkJVb1F4M3E4ZnlfWUtNa0E?oc=5",
+      "source": "換日線 Crossing",
+      "sourceUrl": "https://crossing.cw.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "timestamp": 1797264000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "法巴水資源基金C(歐元)",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcG01U0FwdFZ6cWN1WS1mMUcybmRRM1pWR3pkanlHbUNvS0lyQTFzOWVWQWR4QXl6WmFqcHpzcURLSEs0RDVsVjZlbUhjeU1Lb3YtMzRRT0xVZlgwUUZzRS13d3hFc3V2NlhqMUlGVVRUMW5HWFUxT0RpY3ZHSFVXaENUeTVzMjA4X21VYUZMOHdsTkhNMDlGb0EtQjMtZFg3SkVjMENXaXQ2aTVSSGxuRmZQRjdzbS1iM1ZQME1yY3pENGNxT1h6RXI0Q1NUdHNU?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://invest.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "Invesco 標普全球水資源指數ETF(CGW)成分股、持股明細總覽",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xaWNhR2lYOFdTbTRBUzBWcFU1WmRxWHZmWGc3MWJmTTg1Yy1VVVZ4NlUxOHpiaWt1SE0zZmVlVlgzNlBXXzdFVg?oc=5",
+      "source": "口袋證券",
+      "sourceUrl": "https://www.pocket.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "水庫光電傷水質？ 荷蘭研究作者親闢謠 趙家緯籲別因謠言喊卡",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aRWFPY2VXZ19mLUowOERXODlVaTBzZUY5OUlWUFVuWUlsZGVvU3RkRi1GT3puRGc1LUJqWm4weThuNVZ3RHpkMFp2LXhtUWk2Y1h2QzVoM21haFRKbk0zMXFySk9ucDhFbmfSAW9BVV95cUxOYVRVb2hoUmhBZHFDcGNZdTI4dFZRWk9faWZLaExCRDJyb2JkODlNT0tjd2RkWlhaMDhnZWd5LTkyZXViTlYxcEtON2plQ3ZSblBMVU9pSHZyNmk5S1JHUF9lWUpSVGsteDZpN0JyOEk?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:27:09.000Z",
+      "timestamp": 1797229629000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "曾文水庫馬拉松開跑 4356人參賽",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DX0xWSVpPUTNLcEhEVjRrOWdYaDg3MDhCZkRBTmlMMy11Y0J0ZTVQNmxlbFlTX2M5bGM2RnlVNTZPVzVhRXQ2SW1lOFQxcUFWNnB6RHR2cWRPSk3SAWBBVV95cUxQQVVvX0puQlptb1F6QWtUSEdNUEhScFBTMjI4eTc0XzBFR0N1UFZ3RTh4UllFY25pYkgwZE0yNEg0TG5QNWRTUDdTTFJSM3Y2VzVzRDRsS2IwdllqVGx6Nmo?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T21:30:00.000Z",
+      "timestamp": 1797197400000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "臺南全面啟動新市污水下水道建設 串聯南科特定區開發 打造產業發展與水資源永續雙贏",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zT2dYMXMwLWhSMlBVbVhQZk1LT2M1MnBzRjdFSVRqTGtlUlFpSk1raVhIcHByc0pFZTQ2ZnVrVHNJUEtUZ0lfUnhXVnFWb1NfVndWTEItSTBNaHVORTJwWDNtUkpscHgwdnJCaTF3?oc=5",
+      "source": "臺南市政府全球資訊網",
+      "sourceUrl": "https://www.tainan.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T13:52:47.000Z",
+      "timestamp": 1797169967000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "曾文水庫馬拉松 18國跑者參賽",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQczZvM3VFeWt3YzNaMGVhNHN0RGw5MElSaTRUcnBCNVNQT3NVcnBVdFRuZEtEUE4zaEhROUN5YWlTeGdXekkwdk94ZkowU1l4YTduQnphV18xSDItZVNKOWcyZVV0R2k0aUdiWGVNTk1nYVo1SEdWb3RCUmV4ODB0aEVsdU1tWjFGT2l4TWlfM3NTS1JXSFluZDJ0TzJPUEdrVVdJN0hWOVNMV3dCd21USk1OWWVHZWxaRjU3ekF5Rm5YYl8wTEdaOWpqU1JKUXRVdkpkYjVGcC0td0poeVhZNnE0TEw4U1k?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T11:35:18.000Z",
+      "timestamp": 1797161718000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "藍白擬修法「暫停發水庫光電執照」遭拒！政院被批選後不認 經濟部闢謠",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQWlNwbmhNNzZxOVl6aTMzanp1b2p5amhtUmFjOVBQdWFQWDdwSERvdlJ4RV9yS050YjRjWGtleVdOYm5yaENfZDNIbmhnZEF1bEVDMU5vMmxVZHM?oc=5",
+      "source": "Newtalk新聞",
+      "sourceUrl": "https://newtalk.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T11:07:33.000Z",
+      "timestamp": 1797160053000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "曾文水庫馬拉松 4,356跑者齊聚湖光山色挑戰經典賽道",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNWDZsRVZPNXh3R0dKc1M0OUVvMTVpcjFIUjVTWlhNamp0c1pHVlVfZWl0LUo1ZFlqaFQwaWg0UTBVdTFqQkJWbDdCUU56dXF2dXFEbUNIVjYwME1iOFpNbjl3dkpSOUFoWnpDVTE0MFRMaGZaNEJDU0F6M2pBMk91VVQ3dE8xVlRXaHhGWXBYOEZKSjczeW5xc3VjZkdKdzNXbW8wcU5VUlp1c3E4QTF5ZGthYWktVWNIS1htbkVxRXVMb2pVX05GbUoyNWZESkh0bjhMVkJuMnJhMnloTEt2a2JYSFJoemdXc3FXajZvSmY1SGhoc2J6TE1fZkdnektqcVA3V3ROR3RHclZ0VGkzQlJUdE8xN1NER0JwTWVKUk5RVk1PSHZqaEl6UkI4Q05Qb2FKOEctM192Y00yVDJuYW1jQ0oxZ2xEaDJBeWw4Q3EwRHpvSjBn?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T10:01:56.000Z",
+      "timestamp": 1797156116000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "曾文水庫馬拉松4356人熱血開跑 18國跑者齊聚台南山城",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KUG04WHhsalRaYmVJMWZpODJUeTlDVldTTVJheDBqTS1jTjByNVRJeF9JQ3B5QXhqWXBXNjF2S1RkSWpIWmVHN3FEaEd5VmdhWFFV?oc=5",
+      "source": "中天新聞網",
+      "sourceUrl": "https://ctinews.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T09:48:32.000Z",
+      "timestamp": 1797155312000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "雙城論壇將登場 先遣團今視察民生水資源廠、赴動物園看小貓熊",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MV2tqcFhRNlkwU2Jnb2E4N2ptb2RwdHpUcnZXaWoyYldYc1NzRjRuM1I1MkRhdWh5V19DQ0YzNEdmdUZCZF9hX3J0WjY4S3dnaFpneEVENA?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T09:05:29.000Z",
+      "timestamp": 1797152729000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "雙城論壇上海踩線團訪民生水資源廠接駁車倒車引議論| 兩岸",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HWEZjRVFzVW1LeUdwVW94ZV9jSE1RdFRLMXh3SlNPaExTZHAtMS1xXzBsSGdWcWY2WlRFaXFJajdlU2NjNlZCS3pHYUwzNm9BVHkxbHdwTG5tNEhIZFE?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T08:30:00.000Z",
+      "timestamp": 1797150600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "雙城論壇周三登場 先遣團今天來了！下午踩點動物園、民生水資源中心",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CX0J6amtYZzlqMHoxM1d2azBpZlBtR1J4WUFnbGRWdUdOSTNzT3V6dDZldFVpVXg1YW9zVmx2Y2Q2ME1YSHphUjlnSGM2Xy1Kakhn0gFYQVVfeXFMUG9LQWMybVlhbVBCZVJkbzlwSVRWZ1l3ajRtZ1ktVzdsWFVQV2RmVF9xdW9KbEd4QlFfR1pyLUthWHdVa0dTU1JUamllWmlnaHkwU2pHei1Wcw?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T05:39:07.000Z",
+      "timestamp": 1797140347000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "第43屆曾文水庫馬拉松開跑 4,356名跑者參賽",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGNUNyVG9wZHVtX21mNEhGbC1UeGg5bmNPYWl4SE5lRTJTdUxyNjhGdDFVZ3k4d0Ztd21RU0hGWmlNU19hVmktR2VIckZfeWx6T2c?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T05:01:13.000Z",
+      "timestamp": 1797138073000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "否認選後改變立場 經濟部：各水庫無新增光電案、水質均符標準",
+      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPSUZHeXNLaWdadlNmWkJ5Um01Smx1MHlBVktPVG9RSjFWZnJkZk9rODgtUEFsT2RMVWxNbjlGajl6M1M1bTQweUtNa1U3MVprM1hqX2tfMENSZlJWdnVmUzdZLWRVNVJBQ2RrbkppM2x0SzcyLTk4Nl9oRmRGSUhaTG51eWwyNXRZSU12aExta3hNS3BMbXFkTk5mUGhYMGNnMGI0V0VOcGpkS2ZYNTRBMTRKZWxjTEN5a1k3VjREUGthRjVObEI2cm10eDRxdVhxQ2VBRU1fUENPekxNb1d5dk1kNFZkVmlwcmk3bUt4QS1kSkxRLTIzM2l6R0ZNM0NMQU5kSllLT3ZYMFNVaVlEVHpDV1JNQkEzY2JGQVJQSEtBZ1ZXZnp4cEU2eEdldVk3VnE2X1I5N2owQkRNenlwNy1hOGpKamFKYlB1M0kzWFZucEJUUFBQa0wtUU9Jb2U1SlBvWWwyMzRNTXBZdGdBSG9yUW1EbHdmYXhGX2lLMExHM3hrLTRnaVBlZmJoR0ltdm16TXlsdlBIUXV4Rlp4RFl3?oc=5",
+      "source": "台灣好新聞",
+      "sourceUrl": "https://www.taiwanhot.net",
+      "summary": "",
+      "publishedAt": "2026-12-13T03:48:40.000Z",
+      "timestamp": 1797133720000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "第43屆曾文水庫馬拉松今開跑 18國4356名跑者參賽",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvT2J5QlZnMHktS3RGNmlqNlE1WjBjcGtCbUN2ZVNOaDhjLTBMeHVhczdlRm9jVlcxMkN5TEt3dXVqZF85STE0T2tyXzFuWnNY0gFWQVVfeXFMUDVPa3JueTRwYldJYVRLdm9LS0ZJNHdDVnI5MEtQWGFaRjVRRGVqeUNLZlJfenA4d0F3bTVkUW9KUV9aM29KXzQtMVl2SThnRzBDWjZremc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T01:49:17.000Z",
+      "timestamp": 1797126557000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "曾文水庫馬拉松開跑 4356名跑者參賽",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aYmdvUnBjSUF0TktnMWxYS1VzS1pjblNuV1BreXcyOVAwWm9kOVdPQXpfTDdaLXBIWW41MXFHbHg1RE5IcDhGQ21GdGU2VlZIMFZaY1NqUWVvd3U5NHEwQ0drUF_SAWpBVV95cUxOT0VHdVRDdmZnVTA4N1pMNk90dDlUb1FVN3VGUlhLaEljbVJqamlraldFSjJ0ZmJQQU1tYXdXeWJDaHR1bzRNSjM3VUxDSUVKOC1INFc2VGl1NWpDX2tneFAwLWhKSVF1UmF3?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T01:01:38.000Z",
+      "timestamp": 1797123698000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "大陸發改委拚九大工作 明年將推動老舊水庫改造",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hX2E1LTd4dW5aSzhQRTZ1cUt2Y2FfTDNPSjYtS0tXdGhtMTZrSDhnUTBwSnNHN0V5cUdaR2RyMzFrVVJtVHIwS3VqZllybjFN0gFWQVVfeXFMTUxkSFFmRnZVZWd2TGpMcGM1SWNURFc0YmFkZTNmWEdTNUUzWmk0TUlkenhGRHlaTkxILS1USEd6M2J6MklkcmNiVlNybktCTklQSkVJYnc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T17:20:50.000Z",
+      "timestamp": 1797096050000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "選後不認？經濟部開保證：目前已無新增水庫光電設置計畫",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5ZDJ3Tjl4aXdFSWFUdDU3X1JJY2t3Q3l6Q2V3OUhNZ1FucHkxZnhFeUpaSENuMVdLeEgtT3BZS1ppcGZoYkZzRkRDLXhpWTZC0gFWQVVfeXFMTTFNNHdUZldmOWZnRGpPMlNfXzFRUW1PSS1VLTZvMEt0Slgzb2FhTmFCbXdzX2lVYkw4NmU1bGdINGVTSU1RQk0tMHR6WXZ0dndpQ1VadlE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T05:37:54.000Z",
+      "timestamp": 1797053874000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "政府重大宣布！未來台灣水庫是否「繼續裝設光電板」 答案出爐了",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNWXZabk50eEQ3dURPRm5ITlUyQ0ZFY1E3WXoxdzkxdlpoMXJZWlNfZE5iNnpwc1lXLXRpTWE4UE1hNzNMMk1ZTG83Rm5XWHpiOGhmUGlmLURWQ0twRUlESWJETFFPZkZOX3hRX0VsQnZDSzduSkJLVDJoOEhILUx1NmJ0dkttTUxBUFJvdlNLbHNjTVZrTzRtdThoNmZnd080eUdaSzhtNlpERHY0clZ0bFBGYkdYTDBZUEN4NWtILXRBcmlrRGFvVEd2WHFQeUZZbUZsLVJfaGptbW5PdUJCUEZHam52WC0tMG9ONDFmVWNSNTFxMzZDejZNVHpFbExodUU3Tjc4Y28xSDc3UERPSTliTFViZ0cyRjVMVEJkc3p4ZXBrNWhSOGJzSkNDcjdxbzR2cTZNUnJyRVAzTjZaUmVDU0NQRUI2WVhsdGpaZWJjay1yYXNFOWVXTjZMSkp5dzZVS1dTN1hqbUxEeUJPVF9Md0V4Y0k3MWlEczNNRjM0Q1daeHVJQnlua3Vpc00?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T04:58:13.000Z",
+      "timestamp": 1797051493000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電遭疑選後不認！經濟部再闢謠",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NeF9JNzB1b1FYaEMydFVEZUg0cFBWalNCUnlWZExMLUp6X3ptVVVnWUxSUWJ6WWtYSjc3TnpqMHM4SW42czVSZWU0aVJLdFJBdjN1TzlIT21qNjN0cG5r0gFkQVVfeXFMTTJkbHZsdC1pb0Y5cFRnMXh0cG1ZX3dVbUpFTFZiTjBUSVFtc1FhYVpmc29MNFBBa3VoQUlsZzNVVGJTaEx4S1NZZ0s2RzV4U2wtdHVDbm9hdW4yVVZZM2FxZTNkTA?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-12T04:00:15.000Z",
+      "timestamp": 1797048015000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "經部澄清政策未變　目前無新增水庫光電設置計畫",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKUVRtZ1p3WWRwTHVPSkVaUUFXOFpmdDB6S3AwNnFmQXphNUZzUDVKQ09ZTmRhempmYWNRQXNTYmo1N05sOHpmLUdZc2ZZSkVQdGtDeE11T0lscHhPREpJ0gFfQVVfeXFMUEpRVG1nWndZZHBMdU9KRVpRQVc4WmZ0MHpLcDA2cWZBemE1RnNQNUpDT1lOZGF6amZhY1FBc1NiajU3Tmw4emYtR1lzZllKRVB0a0N4TXVPSWxweE9ESkk?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "經部澄清政策未變 目前無新增水庫光電設置計畫 經濟日報",
+      "publishedAt": "2026-12-12T03:55:03.000Z",
+      "timestamp": 1797047703000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "選後轉彎？經濟部駁：水庫無新增光電計畫",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONzZ3cXQ2cGhOT1JmVUZ5RFdmN2lZYXNMWDNESjJWRUV0SmdydFotbGNvVlVSTkprSnNOa25pMGtyM20tNll2d29jMFdKZ3J1cTNiNE0wSm02c1NxaWVOclJRUG42QkJ1X3FRcTdsVzNoRFhpMDNQM1JWVmZ2b3BpRlh0T0xiemxnMi02ZWpoSFNIMHRQTTl6OWNsZ1ppLWNNd0RUUC1qdElmTzhYQ0xaU0FWNHBIMV92WUlJem93U0lLVzVSbUVWQmUwbk1xNnFkcmktQmpLVkh3cmZiVHBKVmlnWGdiWkItWm1rM2g3QnNuMXFBbGxJdEZEbGpnMmwtdXZnVEVVYVRiTGtMV0o3T0habVViV2RRbTZkYXI2al9LZw?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T03:44:22.000Z",
+      "timestamp": 1797047062000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "選後改變水庫不再設置太陽能板立場？ 經部今澄清非事實",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZZVFFdE5JbjhzUm5RQUJIdVF1bWRma2NyQ0pDRTRGWWRlUE1JX28zVEU4NzBQSnV4TVEwLXlBMVUxcDlvYWxhdW5BQnJFS2JoakRxN0RuWGdiZjNCTHJUcTEzTVNlYTREbjlOMU0wOA?oc=5",
+      "source": "知新聞",
+      "sourceUrl": "https://www.knews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-12T03:32:00.000Z",
+      "timestamp": 1797046320000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "選後改變立場？經濟部嚴重澄清：已無新增水庫光電設置計畫",
+      "link": "https://www.nownews.com/news/6900220",
+      "source": "NOWnews今日新聞",
+      "sourceUrl": "",
+      "summary": "九合一選舉期間，光電議題成為政黨攻防議題，不過近日外界質疑，政府選後改變水庫不再設置太陽光電的立場。經濟部今（12）日澄清，行政院與相關部會政策立場一致、並未改變，目前各水庫管理機關均無新增水庫光電設置計畫，所謂「選後不認」更非事實。 我是廣告 請繼續往下閱讀 經濟部說明，水利署已在113年完成全國水庫光電設置潛力盤點，此後未再要求各水庫管理機關進行相關設置可行性評估。目前各水庫管理機關均無規劃中 ...",
+      "publishedAt": "2026-12-12T03:30:00.000Z",
+      "timestamp": 1797046200000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "經濟部嚴正澄清：目前已無新增水庫光電設置計畫",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0tlME5TWTVtOGdGTmR3TEJJQklnR3FWbjB0cXN5cFZ4SG02TTAzMU9OOVlOWHhUcnNQeWhrQ1JmYkRLWmxqcU4xR3dLZjc4VmVpZXQxTi12RHJXRmhtM19MbzJBWXNnaTFzNHk0Nm9lcjF4djhDZVVTNExjcldiS1ctVE9BRVhXREViMA?oc=5",
+      "source": "經濟部",
+      "sourceUrl": "https://www.moea.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-12-12T03:10:00.000Z",
+      "timestamp": 1797045000000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "桃園石門水庫楓葉陸續轉紅 4大賞楓熱點與交通攻略看這邊",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ia0x6ZUZZN3Y4TWNSNlJXMGhDanhvLWVrdTN0UG9CTVFPajhRZ3pLZ2Y3STA3SjJVMUZDQVRqclp4V2NJZTRZalJRUXM?oc=5",
+      "source": "桃園電子報",
+      "sourceUrl": "https://tyenews.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T03:00:40.000Z",
+      "timestamp": 1797044440000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "上任首要任務 陳亭妃：啟動專家諮詢平台監督烏山頭水庫水質",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MNExjN2hVeG5TaEJVZHJaOTlSVTc5cUpZQ0hhLUozTlRLcmpBa3gybkh6cllBMTd3SUo3ZHhxbjhyQkQ1dnRQemxFVXRsZlVWdEJJ0gFYQVVfeXFMT056dmYyM3doWjdnM2lGOXJPaE9Fc3NkUW84VHFocF9lb3IwQzQ3a18zLW1LaFRYRC1uVG1zM3cyYVlEdXNnSDN3Um5oV2FqSVd4RjJDcFk3bw?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T16:02:08.000Z",
+      "timestamp": 1797004928000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "守護烏山頭水庫水質安全 陳亭妃承諾上任後設監督平台",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uM0NzZ3ppX0hJcWNFMjFZanNsRkkxenBqdTBJR1pQM1NuZHA5M19QSy1jUGRfMzIyNkNBZkVCY1A2Vk5pUXUxVnZZQTkzaFprbGtj0gFYQVVfeXFMTklrZHduSm9lenVnb0luclpleGl4eVFOSE1YemRHemdNS2xta1J5NEMzV1RwSzl4OGc5YzZOVXd1TmVheGJ0YkRjSjlKMlhwQXVKTGZaNVU1WQ?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T05:47:43.000Z",
+      "timestamp": 1796968063000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "阿拉伯聯合大公國在2026年聯合國水資源大會上匯聚全球領導人，共同推進水資源安全與婦幼健康事業",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPNkNEZk14QVFueDhOM0RvbWxMVnFMSENlbHR1eE95RVlKVVVUQmd5VzVGbUNxUThsUEdNODJmOV85bkthakthVEluMmRKVmgwa3NWQ1h0eGZseUhESVpiMHNONHozV1h1NXNHS2ZDdHhFdnNUQWNiRVdXY3BTdmtGUmVrbEY3MUZiSUZ2RkV6OUx2M3RhSlc5QWJISWRqN25TODAtRzF3cWc1SmxwU0x5azVINjFhbUhBUEwyelNSck9ONHlaUFZ4b2g5RlM5akN3eEdzOE9vekUtLU9JOVk4UTJUMXUwMEYwZVQ3LTVwdjZMc05Ca3hMTC1BbE1ucy1fWnZHNWhDX2ttODh6VXpUcjJ0ZjdaRmhFWmpwOWgxZWhtUXBoaTZUNVBlWXRkVl9wTVZqTlNnUTBDaUpKdjdTU3g0a3FJYUROcGZUZW1MVmtjWjZ3R0hucXJkNGo2SjluV0VPUlJQeVZDUC1PMXNmSjlMNHpuNXhBaTQxeVhPcXptcUUxT1d6eXpOdV8zeVg5Z2Z0LV9scnM4Vmp0dEV0X2lOTnM5dzN3SVNGRTI0eDJIVVA1NXVuZS1OZ3V2dXY5QU1GODFLQk9QemN4TlhOT0t5MjRpTk41R0FLTENEYUs4YVpTaWhvMXhIU2hrUzhJOWNwWndsSWEydzhqeExuYVJnUm1pendWV3l2Ykg5MUczUmpzXzFBOHZyZExHQzh4cVc3eVJMLUJ0cXNGNEtUS2kzVnpLYkZqdFNEY3ZYbFZYT1VFTDlGSENOdGxlbktJOHRVa2hPTFN6QQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "timestamp": 1796889600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "世界水理事會主席 Loïc Fauchon 於 2026 年聯合國水大會倡議「新水資源綱領」",
+      "link": "https://money.udn.com/money/story/123828/9933371",
+      "source": "經濟日報",
+      "sourceUrl": "",
+      "summary": "這項綱領以「保護、儲備、服務」三項原則為核心，呼籲在開發水資源、管理用水需求及為後代保護水資源之間取得新的平衡。 阿聯酋阿布扎比2026年12月10日 /美通社/ -- 世界水理事會主席 Loïc Fauchon 將於阿布扎比舉行的 2026 年聯合國水大會上，闡述該會對「新水資源綱領」的願景，呼籲各國從根本上改變管理、使用及保護水資源的方式。 氣候變化、人口增長、城市化，以及對天然資源日益激烈的 ...",
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "timestamp": 1796832000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "民眾黨團提暫停核准水庫光電執照 協商無共識 經部：無新案且已須環評",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iQkNuUnZnblRCUVcyZ3AyNGxiSzJ4SG1tUW9FajhxUjExWjBtN3dUa1g4T2hzbDQ0WWItMGFXelZOU0Q0OC1kUU5ORHJoZw?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T03:24:28.000Z",
+      "timestamp": 1796786668000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "從水庫到你家的水龍頭，每一滴水都有把關！-資訊圖卡",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ReEtaNUY1ZTJJMVB4TFdmQm85TEUwdm5pTk4xaE0wUXhlVWp1clk1RnVoY0Q5QWtfNWM4WWdrYlRaeUpaQ1ZWeW1feWNONWFXSW9XSldNVkVFblJfYTNZV1ZuRDA?oc=5",
+      "source": "環境部新聞專區",
+      "sourceUrl": "https://enews.moenv.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水資源股旭然擬以發債並發行現增股籌資逾3.6億元",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95MmVWbWdxRy10bkJEdjVoSFRXWER3NGhVOVhoUllpZkt2OERPWTRjSFEwYVlXR0F5Q0x3Q1NWU3FOX1JjRDFxRWo4SlFRb00?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "她從 6 歲開始每天走路取水，家裡四代女性都這樣──永續水資源，為什麼這麼重要？（一）",
+      "link": "https://crossing.cw.com.tw/article/21226",
+      "source": "換日線 Crossing",
+      "sourceUrl": "",
+      "summary": "從 93 歲的葛蕾歌莉亞，到布里絲特拉自己，這個家族四代女人都在同一條取水路上長大。潔思敏是第五代，也極可能是第一個不用再走這條路的女孩──因為村裡的供水系統，正在興建中。",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "從源頭水庫到家戶 環境部一條龍把關飲用水安全",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96eEg4TkVOakl3TFdKU3JsWV9rc2F4OXhIZGpaM2tYM1ZyNUlpdU5YSGp3VElUaTlTTzVDaWdIcF9qUlhDQ01SMUUtNE5YM1R5WWxSOFd1eDdJblZHT1JGd29za2U?oc=5",
+      "source": "環境部新聞專區",
+      "sourceUrl": "https://enews.moenv.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T02:57:22.000Z",
+      "timestamp": 1796698642000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "嘉市水資源回收中心榮獲第26屆公共工程金質獎 落實智慧管理",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DaGpjZF80d1l2V013eVJ2TnVTWkctN043d2dvbzZPbS1iQ08wT3pUNjJLLTV2VUI1aG9QaFd1blRRVTNvQWNiMW9rMHFWQXBzc0hlQ0lR?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "2026 永續水資源國際學術研討會",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5raUd6WUdtemNkeXpRNFZ3OGUxNWY3Q0RyakFrRXRrNGQtdXByYjlqTWU5Z2g2Tlc4MDFUdVhnWTJpYU4teGtldlhGckkwMjQ?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T06:42:26.000Z",
+      "timestamp": 1796625746000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "水庫光電板年發電量不及核三廠一天 立委籲中研院投入核能研究",
+      "link": "https://money.udn.com/money/story/7307/9924536",
+      "source": "經濟日報",
+      "sourceUrl": "",
+      "summary": "核電公投通過後，國內能源政策再掀討論。立委葛如鈞7日指出，全台六座水庫光電板一整年的發電量，核三廠不到一天就能發完，呼籲中研院將核能研究納入「淨零五支箭」，成為第六支箭。中研院院長陳建仁指出，院內並無核能技術研究人才，承諾一個月內提出相關評估報告。",
+      "publishedAt": "2026-12-07T03:01:00.000Z",
+      "timestamp": 1796612460000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    }
+  ]
+}

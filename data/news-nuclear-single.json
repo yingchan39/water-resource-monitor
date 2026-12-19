@@ -1,0 +1,982 @@
+{
+  "keyword": "核電",
+  "keywords": [
+    "核電"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-19T07:49:45.555Z",
+  "total": 104,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 99
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 12
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "漳州核電2號機組發電量突破100億度",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WSXEyUVd3a2NGTnAxUWowOURLRlpaRWZBQzNDR2ZtWklEZ2NVYkc3QWg0a1UwWFlfMWtZckJyMVJvOGh0OHd3Rjd3QTdNQW04UjRzU003QlFnNzRDM2tMVDB3LUVBdkZ3d3c?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T06:21:07.000Z",
+      "timestamp": 1797661267000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "再跨關鍵一步 台電核二再運轉計畫送審 與核三重啟並進",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DV2hBVFY3TXlleXZSWkFkanVKWmxqY1g0VFRTZnVaMVM1Z2ZiaWp0dl9Xc2pscXlPc0xHcldNUU5xUS1nWXBhNlEwOXdoajFFZ1JYcEtCZTY2YUY0bnhiQUhB0gFnQVVfeXFMTW5TcXN2V1dVZnVzQWNWNlhSNldYb01Ib1A3bWFNdjFsRkhvOTkyV3AwMGhwbERvZmdFd1ZBeWRzTjNYT0JPU21zQ05wOGtCTU9lc05val9rSjZ6TUFhTVItZVd6XzZSOA?oc=5",
+      "source": "世界新聞網",
+      "sourceUrl": "https://www.worldjournal.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T06:20:00.000Z",
+      "timestamp": 1797661200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二換照申請與再運轉計畫 台電18日已送核安會",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNc2x4Sk1fblBxckItc3BucENqTW5iS2p0T2pjamFJV0FyOEZjbG1vWDFHbXdEYkpOeUlHWGg3MGVxak0zYnU0bHRiU1ZtZWphZ1FremQ1dmVuYVpnY0FhVHNNUDFYVnZlOEpSRXdiRUNLZ3dsaE4tVWwtUTg4TzM5bHEycWtYQkVmVEU2ZWUzUFhrRjE2WUM2b2xibGo1TE9DSF95OVBSTUx1QTFFMEg1S3MydWc3WEpQZG5iV05hdkxTM01INWJsaXZJQ0lnVkhWVDMxTVhRc2czZjMtUkMzd0ZCb1JBdnhTM21oak9hUlV2ZkR5ajdjYXlnUHJjUXd4RDFZcDh2U0J1M1hEM2ZabkpDWE1Pbm93bTFqY19HWGt4TWFDSDZoakRIeW1NNGhWbm9TSkdKa3VMeWI1T2RUZEJJRHlySEU?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T05:22:44.000Z",
+      "timestamp": 1797657764000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "亞馬遜擬投資Vistra賓州核電項目，為AI擴張鎖定電力供應",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wLVg5Mk9vb3g4UnQwb21VcFl2LVh1U20ycGJ1bml6RHVYR3FhUDlQaG9YOWtVMG80UC1Gb2x5RzNXbklSdDk4bWNYYzB3M1k?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T02:05:06.000Z",
+      "timestamp": 1797645906000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "AI擴張推高電力需求 亞馬遜(AMZN.US)擬投資Vistra(VST.US)賓州核電項目 作者 智通財經 - Investing.com 香港",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qSjJkM2tYUERNeEthOURELWxWNmp1UVZHckFxUkZKTGM2b1oycm1uajc1VTctcGpqZnRsWU13R2lCajZkd3dmQ2ZBTE5YVW5EM1IxTFRLVTljaE9qRzU4WTN3UkJCWkdiR3pUbDIyVy0?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "sourceUrl": "https://hk.investing.com",
+      "summary": "AI擴張推高電力需求 亞馬遜(AMZN.US)擬投資Vistra(VST.US)賓州核電項目 作者 智通財經 Investing.com 香港 - 股市報價& 財經新聞",
+      "publishedAt": "2026-12-19T02:03:18.000Z",
+      "timestamp": 1797645798000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二再運轉計畫送審2029有望重啟- 上市櫃",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xYXNiMDRnY0tQb2dyaDIwT1pKcUpuU2NBelRJU29ON01wVEswOVZBRF8zaW1WOUtleXY2VVNoYTFJU21zY2hsVjZHRHVwdUdwQzB1WFJ1d3pBWExneEgzVDZXQWh6aVFTMEE?oc=5",
+      "source": "旺得富理財網",
+      "sourceUrl": "https://wantrich.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T01:15:19.000Z",
+      "timestamp": 1797642919000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "亞馬遜擬支持Vistra賓州核電項目--彭博",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1WUh4WUY3UkhWLTdWcjhxSXBub2dxcHFjRUxaU3R3cjB4V2xEbThyOEZIMGhLRm9PTzFxaFYxMmF4c0RSTW9lUXZJWWRUc01UclNiREZ0M29lQ3JUZE1IQ2ZhN0dQMlBIV1ZWRGNpcmJPQWFTQUx3?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T01:06:58.000Z",
+      "timestamp": 1797642418000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "亞馬遜擬投資Vistra賓州核電項目",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12NEZyNjExLXNFRlN6VjZVNWVFbW1EdzRtTmlpMnFqWUJocUxVRnd3Z2JlZll3bzJiN0hYYVQzdU9RRDItY1pRX0MwMVZZcEhXZGlXUEVDVklwc09sbkVqSTM0cHdpaTRsZkE?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T00:42:01.000Z",
+      "timestamp": 1797640921000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "亞馬遜擬投資Vistra賓州核電項目美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXIwQW4xbHItOTY0SHN2THBsTmt0RmlXeUw5QUlHQ0JWb24wT0ZWNkx1eGNRWDJhME9LWmVOdjlnU3NHY1FaR1RPelBPaU10WVNKY1hlZjdxSzluOTRvQkV3MjdDNmdlTWMtQ3VNWXE3dHVDX3hsUEZYWFdjQXVpTXBDdGQ3MFpoSmc?oc=5",
+      "source": "AAstocks",
+      "sourceUrl": "https://www.aastocks.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T00:38:00.000Z",
+      "timestamp": 1797640680000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二廠再運轉送件了！「不等於重啟」民眾還能表達意見- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJOG1kTVNRbF9kMmlNdEhGX0d1LWNwdmZpYmo1RktYcXNOQ0ZzbjNmN1lKeGRRMW1rSUxWeVB6LWp6aWNRa1JMQ2lNZncwSVNlQUg2R2kyYzA?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T22:01:31.000Z",
+      "timestamp": 1797631291000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二廠再運轉送件了！「不等於重啟」民眾還能表達意見",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOTVBtTHdOazJkS0Z0M0FQcnJxRUpUX1VyMm1rSk0yTllNaDBrcExoQUxad2hYclI3UnhxMGZnTkJPajMzSkJqWm0tOGpSOUE4R1h3c2tJXzJKZHFoNVg4eFZKUDlRVWJ1YXRSa3ZyQzBMWFY5V24wVlBGZDFzZjRFaUdKQTB1UnhkeWR0eDNiVWxtTTRXcURjdUR0SVd4Um5sV1VDYTVrQ3lGWTdadG9RNXdvWHB1c3lMa054a21YQlJ5dlJ5aDlDdnFBYWFYWXBMTHFJU1R6YWZPbm5aWlA5Vmt1ZDNiTTBpVmY0QmhORXE1SXpSbzZNaW1RYk1zTnh6RFNoeUxHVUppNFNMbGNxWkFaLXFfc1p1WTVDZmVjUUFCYUlCVm5PM0NTTTQ3Vzl5U04wb254ckdyRS1nU2t1ZFJDMVpHUEhZd2hxRksxOHVzZFR2Tmc?oc=5",
+      "source": "TEEPR 亮新聞",
+      "sourceUrl": "https://www.teepr.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T21:50:15.000Z",
+      "timestamp": 1797630615000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電廠重啟再跨關鍵一步台電提交核二廠再運轉計畫- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tQkVWam5ISnBXNXdPb2Rlb3RKX0MtYXFNYUlyamRIUVQyRUdudUtiUk4yZHNNSVFfX3dBVWxhMVdwTTVHZWRudmNMem1FWGlCVlBTZDA2cTk?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T19:04:05.000Z",
+      "timestamp": 1797620645000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電廠重啟再跨關鍵一步 台電提交核二廠再運轉計畫",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JV1lWQmFtTDExU1paeFlaYVVhVUZzV0hwcnc3a2xVZTVtY3ZLd2UxRzloZHRQUWNCa05TbmhkbVpPODhxQWFaMjlDY2hhbVZZ0gFWQVVfeXFMTXdqOFBTQVllNTJ2Z2VYR2t5X0hDWTdiUU5yZVA4UzA5aGd1YXJJY2dxYzkwaTlWck9aUE16SExGcUNlU1VCa0tkY0VaVUF4RXlwV3lUWnc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T18:39:16.000Z",
+      "timestamp": 1797619156000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二廠核燃料移置 仍待解",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tMkFTYkFiSWhyQWY2RVRZcEFMMFQ2anVCVkpuSUQ2OV9leFlZRkJHeGlRUFk3QTZTeGdQbE0wbk1lVEFkVlBKaGhSbEtLN0xpZ0Z1UnRn0gFWQVVfeXFMTi0yQVNiQWJJaHJBZjZFVFlwQUwwVDZqdUJWSm5JRDY5X2V4WVlGQkd4aVFQWTdBNlN4Z1BsTTBuTWVUQWRWUEpoaFJsS0s3TGlnRnVSdGc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T18:37:38.000Z",
+      "timestamp": 1797619058000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "智庫試算美核電融資藍圖 槓桿內部報酬率達14.6%",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3hfVms2dE5rbDcxcW1vMTJGNlpsYkNwZnI0VFZpZm03T3RKTExqZ3YzbDVsRFNOMFZZemhCTzkwSjFWeDBDc0ZLZklmLV9UUmgxQVdlaE05am1QNFd0aGpjUzZSSkI5bDczQy10T1NpWkdNekIxdFlLeWVRQ0NpbkFGbGdzeXlDUWlBZA?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T18:11:56.000Z",
+      "timestamp": 1797617516000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "台電核二廠再運轉計畫 送核安會審查",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByNWVFYTJCcmRjNzJqVU1pd3VmOFVseE1CTFdxaGRqMzZyQnlNdUVMTl85eDV1UUY1UnRtM3lreDVrdXBIaFRPZFlDMGdBY0JE0gFWQVVfeXFMUEdtQzZwRVNIeGFOajNKdGcxU3JXeWk5cXpBSk4wcWlsTkgtQ1l5amZNMlJWajdYQlRKV1hfc3N3eHhCRzZHSFJHUGpINXBEZFM4cW9IX2c?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "timestamp": 1797609600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "中國核電首獲零碳電力證書：2027年起按月核發，暫不能交易",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPV1FyR05kc3pZQVliWEp6Ykd3THlGbERodGtlZWFfYmZ3TTI4T0ZLYkhXZzdHVjBpNVlzZi1HZ19STzVoX054WVBvcGRfLXFiRHVVT09BdTlOcXlVeERwUXNxSXlfOFlUTlFmM2U0OFFwbnZhcUZKYUNR?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T15:25:00.000Z",
+      "timestamp": 1797607500000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "賴清德政府刪除非核家園 蔡英文辦公室主任開火：國師級人物拿AI替核電背書是投機",
+      "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQcXNkZXFDX2pPUjFWM3VNQ2FJSGZ6RVRVLUlZdl9JTXNZR2JDRC1Ha055UURHNnM1Zlp5eEk0UXdJVWpZVUt1dHh5dXJuN1BhZWl5WVpIUWtIMWNNMVBmRXBQcUlwMDVmVjl3V2YyNDFwNWNfUk52QTZEOHBnN3hfOW1HZTZtU3ZocTJpVjd1WEczNzNnTkpBcmJZT0NLU0RRT0ZEVmJEMU9wUHhXdk0tVGZHSVlhWWs3SXY0bkdpeVlRa3NJMk1UT2czeE9GSllEanlWMzItM0VNdEdvam42U0otQkl0QWY0Q0Y4cDZwRFdXZDNSSHphcTNLNDlmMmp0a1hoN0NTa2wyMDJIaWRsMmhlOEF1WFRDLTFvSjZFVzZsTFFGV3NFSkMyTFluNkpoZWdhYzhsd3VOZUZDdXg1OGNabWFqSmZ3R2hDSjI1Um1OdGdLZlFuLUtzRjdQZHJOcmtEdzF6enA1ZlFQYl90MG1yRTNwVHRLenRIcVZaaUpUVWFTMTdSNzh6QTRjVFNHeTY1cVZUZlBJcFZQZVdpbzk5RmZKMGQxbE9CVzQ5MlNXY0czQnByTWxsOVZmTVNrZEs0R2ZfcFplc2xncnJCOEJrc1dGX0dEZnRBYXNwRG5lTUFGUF9OLWtodWFjb2tHdk51c2JSQ1hOWldf?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T14:25:35.000Z",
+      "timestamp": 1797603935000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "【內幕】廢非核家園牽動「英賴心結」 英辦主任發長文轟童子賢反智",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KcEU5dGRVOW9sWUR6cFFOY2Nmek1wLXpBMEFOSnpKeDhhcWlScEd0bUMtNDJXRVZmSW85REdyQ2g2Z1VYdGZLLTlMY3VUdGVMamVNVnJfUjNNWUVFQUJMN2c1X2ZYb2M?oc=5",
+      "source": "上報Up Media",
+      "sourceUrl": "https://www.upmedia.mg",
+      "summary": "",
+      "publishedAt": "2026-12-18T13:50:00.000Z",
+      "timestamp": 1797601800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "資料中心開發商Tract攜手X-energy 擬建兩座960MW核電廠",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zMWR3TVZhdENicTN0VmpsckV2T2psVFJqcUpQS0ZXLVlobXFQQmNRUG1Ld2RFYXkwa1owVGxObVRZcTA0Vzd5VVhmTzlBMVRpdXc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T12:25:37.000Z",
+      "timestamp": 1797596737000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "賴清德政府刪除非核家園蔡英文辦公室主任開火：國師級人物拿AI替核電背書是投機| 劉庭宇 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jT25TU01XT1ZhWkwydFdFUlh0Rzk4dF9xNDd3Yzk1c0o2Xy1sN3lTekdUczBFMHlaUkRhVjVTSlNoZ1NDeWJZWGtrdWcydw?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2026-12-18T12:25:00.000Z",
+      "timestamp": 1797596700000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟再推進！台電送交核二廠再運轉計畫曝5大審查重點- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Rak8wVW95WGFHRm9KM1JqR0luX3ZBZE5sYjJ3RGNHTWNZLVJEU29HWHBiUjFqSnNOTHJBTHBKYll0bFo2R053NGJDSHBQRXM2Q1VhSUFVRFM?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T12:11:48.000Z",
+      "timestamp": 1797595908000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟再推進！台電送交核二廠再運轉計畫 曝5大審查重點",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VTXFqLVIxR2h4OUxPVlNjaE5VLXVySU5CMkp6VTJjZXd0ckJSSDJyS0Iwd1VPUGJDeExTMVhCZlFlZ1JCaUJ1dVZ1NWl1TEE?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T11:45:05.000Z",
+      "timestamp": 1797594305000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟再闖一關！繼核三後第2座 台電今提送審查「核二廠再運轉計畫」",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNWTNVcXlDcTlfMWl2c1VvcmpsVmlRb3YxdHo0ZlNjWV9CN29WQlVaSjFiWnZZS1pmZWJiRWhfX3dQZ0FqZkgxWkVhREQyd014cTlnTEVHY0k2c2VfczJQbzhtWXBtbTY0Nk9SSnUtS2FsNFVQMXRTWDFDVE1SaGNwX21aN2hsSGtVMUxZUzdHd3R3aFNRQV93R0ZvcXFNSThOYVlqdWluN1l2YVJ6eTNPdkExdmVoSkt6czU3UTB5czlLdzZ1ZVNxd3ZOOU91ZW9CS3k4UWN0RWZaS0VyR3FaRnZsUlhyaDJKb1dSTldTaks5Q193MklUeklBYjBnLXAzV3plQXVCbEFVOGUzYjNWdGtUeEFtN3VwbjhiaVhBSG1ocHltdldhZ09LTG9ueVRkSGpFUVkybXEwOEpxei1UQUhrX0czbVllUWRXSGNwVTlxb1lDeVl6QU5vNDRqY05VVkZMUFk0MWwycGN3WndMRHFRbHVsR2s0aV8xVFAzU2ZWWlFsZTdQeGxXWTJ6bUd2TjdSd1k3QlBVUHJRUV9IOGJwem1CVjh4Q0E?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T11:07:23.000Z",
+      "timestamp": 1797592043000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二再運轉計畫送件了！「還有兩關」要闖才能重啟",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPU1hCMm5yU1FmcDVPZGNQWEZUSnVzaHFpZ1R2UEFlZFlLZk9sS0dNaG00MVJHbU5id0VuV1lvTW9CTndheWRJd2JFeHY2OEZQRVczS19pZmNjUzhESHZzeDdvUmRJVHRQWmlBdlhjaGN6cmdNWU1YeGhOdmg0QjRydWJrUXBONFhTeFN1b0ppN2xqMjJrLXl6WnVsMldFQktha1ZvU3R0dW9vX3UwbjRvTmJGeEc1dkNCZWpWMm9majBTWVBrelpUNUxyOHNOdWY5b3N2b0g3T3JqVXFaaXNhTlVOT1BwYW5Vbmo0a2xwN0JLdk1PRHQzTWVjQU0zN1FESVdkMEI5aFo2U29fVDZYeE10RENXWlEyeVZvZnc2Qi0tUjBLM19IX0dERHZZd1N6VWtndzVQWTN4RWttN2FzZWRrZ2IzTFZCVVJ3Rw?oc=5",
+      "source": "TEEPR 亮新聞",
+      "sourceUrl": "https://www.teepr.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T10:35:15.000Z",
+      "timestamp": 1797590115000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "繼核三後核二也送審，台灣核電重啟再邁一步",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZEt3THYxaDhwRWlBNmpzY3dIYXVFbklFRUREaUdsMUF6UDhEY3YyRTdSOXpBQWhRNVFUbE5zM1NNb2ZVNkd3Wlgtc3pySF9ISnlMbjFWWmJiNG9pYnNNTTd1Z0VJRmZsNUI0YjVUeDdzSjd2ZlpEVFdWYmVyazUxNTBYLW00dw?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T09:07:43.000Z",
+      "timestamp": 1797584863000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "拖公投後才出手！核二再運轉計畫今送審重啟作業起跑- 產業",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZZ0MwSURjYnlLaFJsYkdqck14ZzRvQjFheXA4SGszOUdPaXU0T0JLU3pCN2p4VU5WN0NkckxhZHVBQjF2M0NmS3Fiem9ERFRPUXdPMjhSdHpuWUJ4Y3A4?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:54:00.000Z",
+      "timestamp": 1797584040000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二重啟邁出關鍵一步 再運轉計畫今正式送核安會審查",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OUlVPWTcyYUg4QmNOMjdQTlhWOFpUbW5fYXh3djBzZDBpLVNXY1VzZ3lQQWVKX3psZXZfMnBmc3ZWOUd0STFranVyLUgxV3NS0gFWQVVfeXFMTlE5UW9EMWVkU1RkUjBqclVJWk1rNUludjM0UTRmamNkbjVFeDFuQ211SF90cUVEek5fSzNRLVFHbmlfbmxNbkVobHVYODhsQ0Z5YVJUX1E?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:51:26.000Z",
+      "timestamp": 1797583886000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核二廠重啟有望？台電曝最新進度",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNZXcweU94NmU4RTJOTTlBU0h4MFd1VVZ0WDU5WjVEaGJXN2VVbkh2TlBIOFlMSmQ0ZXNUNEI2V3djN0VNMnFWYVFfdWxyeUEwbXVzUw?oc=5",
+      "source": "東森新聞",
+      "sourceUrl": "https://news.ebc.net.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:51:00.000Z",
+      "timestamp": 1797583860000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟近了？台電宣布核二廠再運轉計畫正式提送核安會",
+      "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPdmxuVHM5U254NFhJNU4zTUMxM0tLdlU5ZXYxMFdxWkVMLUV1U3N0R0tTa0FlNUpxQVV2Z1hJS3BIR2hvTHVndXNBX014M0pWaEhxSW9leFl6b040RnZCdGVoV1phbWVBQVBtMTBjNzhQZ0NtZTN2dmF1VWVRallRNUdaczRNaW1RY0hSakN1ZXZzdjRFQ3YzTjV4R1Nvb05IOFdmRG1XdmFxV1hSYVcwWldMWGJrWFR4Sk4ybDVPb1l0V3JrbzBiZGFmQnM5ZW8zQW5pTFdoMUgzSXloSEpuNEpCNDRZMVZmZHc0c1hBdkJuM2ZuYkFTQkZLWC16aUQtOVBHWWxFZjY2cnJ0OFB1aDZ1aUFuTUlVMmcwTFBnUlVyTE0xckZhT2V1VmhoYXN2blAxQV8xY2Zra01hbERXMWlFSmszLTVPdzRTZUVmcUd4SEZyeFdHQ1g4Y0JTTmNncl9PRHlUNl9PRmxXcDVaZVRic1VreVZPTVNmLTkwSTY0T1FqSXQzdUZiMFFQbkV1LWpn?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "Yahoo股市核電+1！台電核二再運轉計畫今送核安會 尚有2大關要闖 自由財經核二換照申請與再運轉計畫 台電18日已送核安會 公視新聞",
+      "publishedAt": "2026-12-18T08:43:36.000Z",
+      "timestamp": 1797583416000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟關鍵一步！ 核二再運轉計畫台電今天送出核安會證實已收到| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44NVA3WFJPS0NKenMzWEdkWkxDZ2NNSGJidHNBNGo1SDl0SU1LVXpCNUloSFNZbGx2WU1FbThTM21NRjU2MmhOOTR6ZEZZZEV3T2JoVy1rMTdyWnMt?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:27:41.000Z",
+      "timestamp": 1797582461000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "快訊／核二再運轉計劃送出 進度曝光",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82NGV2UXB5bFZrOUhYZmI3ZjhQQXhOMGZqTURrdjNPX3ZCWkZOdWJfY093dE9LbjVDS0F0dTBudm5sNjNFLThZalItVQ?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://inews.setn.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:20:44.000Z",
+      "timestamp": 1797582044000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟關鍵一步！ 核二再運轉計畫台電今天送出 核安會證實已收到",
+      "link": "https://tw.news.yahoo.com/%E6%A0%B8%E9%9B%BB%E9%87%8D%E5%95%9F%E9%97%9C%E9%8D%B5-%E6%AD%A5-%E6%A0%B8%E4%BA%8C%E5%86%8D%E9%81%8B%E8%BD%89%E8%A8%88%E7%95%AB%E5%8F%B0%E9%9B%BB%E4%BB%8A%E5%A4%A9%E9%80%81%E5%87%BA-%E6%A0%B8%E5%AE%89%E6%9C%83%E8%AD%89%E5%AF%A6%E5%B7%B2%E6%94%B6%E5%88%B0-082741171.html",
+      "source": "Yahoo奇摩新聞",
+      "sourceUrl": "",
+      "summary": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 加入首選來源（另開新視窗） 核電重啟再進一步，台電今天正式送出核二再運轉計畫，核安會將依程序審查。圖為核二廠 台電公司今（18）日表示，已正式提送「核二廠再運轉計畫」給核安會審查，目前核二廠已正在進行自主安全檢查；核安會也在同一時間透過新聞稿表示，已收到台電公司提出核二廠運轉執照換發申請案，將依程序進行審查。 台電表示，核二 ...",
+      "publishedAt": "2026-12-18T07:13:00.000Z",
+      "timestamp": 1797577980000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "電力早報／南韓為半導體與AI用電，建議核電占比最高近五成 | 優分析",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwSDY1QTN5dDFXVFBwd0o2LTJzRUxwY0RTM3F6cUZjRTYzaXVnR25nSHJUcElIeTdYMTQ0eUNvMUpJZzdVWENIcXNycGVwZFd0MzJoenF3?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2026-12-18T05:52:04.000Z",
+      "timestamp": 1797573124000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "【財報電話會議】PSEG雙引擎驅動成長！核電高產能、電網韌性抵暴風、穩住2026指引且瞄準2030大幅成長：",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHo3LWZNZjFURWhERzNsaW9hMWRHb2lwREd3NUZsSy1LeXNaNVU3Q2ZtQkdpZ3ZSOWR5ZUdScktzdXZSSlp5ZWRyeFYtcFlaY1hfRy0xQy1UM29CbmdqZzNMbDU0dnNlLUtGcHJxUjRYWDk0QVU2OE1VSEpaamUwRDE2SFo1S2JBeVdUNVlR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T05:13:43.000Z",
+      "timestamp": 1797570823000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電+1！台電核二再運轉計畫今送核安會 尚有2大關要闖",
+      "link": "https://tw.news.yahoo.com/%E6%A0%B8%E9%9B%BB-1-%E5%8F%B0%E9%9B%BB%E6%A0%B8%E4%BA%8C%E5%86%8D%E9%81%8B%E8%BD%89%E8%A8%88%E7%95%AB%E4%BB%8A%E9%80%81%E6%A0%B8%E5%AE%89%E6%9C%83-%E5%B0%9A%E6%9C%892%E5%A4%A7%E9%97%9C%E8%A6%81%E9%97%96-084416417.html",
+      "source": "Yahoo奇摩新聞",
+      "sourceUrl": "",
+      "summary": "廢除非核家園公投以有效同意票達 743萬票通過，台電公司核二再運轉計畫於今（18）日正式提送核安會審查，台電強調，將依法辦理送審程序，提送計畫並不代表已獲准重啟；根據流程，台電提送再運轉計畫後，核安會審查通過，台電必須把執行結果再送審，同時自主安檢也須送核安會，即後續依舊有兩大關卡要完成，核二才能正 ...",
+      "publishedAt": "2026-12-18T00:44:00.000Z",
+      "timestamp": 1797554640000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "電力早報／南韓為半導體與AI用電，建議核電占比最高近五成",
+      "link": "https://uanalyze.com.tw/articles/6158964159",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "",
+      "summary": "南韓核電公論化委員會17日向氣候能源環境部提交建議：若2040年用電需求達750TWh以上，核電發電占比應規劃在30%以上、50%以下；需求低於750TWh，則以30%至40%為主，也可考慮低於30%。",
+      "publishedAt": "2026-12-18T00:42:00.000Z",
+      "timestamp": 1797554520000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "港股概念追蹤｜核電零碳電力證書明年起全國核發低碳價值有望加速兌現關注核電產業鏈(附概念股) 作者智通財經 - Investing.com 香港",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1eUtZenZGcExkc09pWUU0U1RLM1dwLU14b0RlbnJJNjc4MkloODRFZzN6b2taOWZIRk5lTHNYdFBBVHR4MmthUWFHanlVUkY2NWtLSG52c0Z4Zkw4Vnc3aVdFY3paU1lTR2tZLXRLVjI?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "sourceUrl": "https://hk.investing.com",
+      "summary": "港股概念追蹤｜核電零碳電力證書明年起全國核發低碳價值有望加速兌現關注核電產業鏈(附概念股) 作者智通財經 Investing.com 香港 - 股市報價& 財經新聞",
+      "publishedAt": "2026-12-18T00:24:29.000Z",
+      "timestamp": 1797553469000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "歷時三個月的核電公共討論，得出“可減也可增”的結論| 東亞日報",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mSWRWbzFSdmdxcE4wdDNaRGk0c2hxaEptWnJlb1hjakFCdE9vdDJmcjZOcmVsMFhSN00zSGFPZDhycm5tSGhDRjNQWUtvRjhWQUk4MEZMdXlnSkU2Z1RpQzh6OGpUQQ?oc=5",
+      "source": "동아일보",
+      "sourceUrl": "https://www.donga.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T00:04:18.000Z",
+      "timestamp": 1797552258000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "美能源部擬廢除核工輻射防護規定 鬆綁法規推動核能 | 民視新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14bzRtaVA4OWFNSnFadHYzU0NMVy0yanQ0cTdoYUY4NEFUdEkwanZ6R3F2S1ZJWVFNenZKckpoRHJEdEo1eEl6U3ZHRVZOWXhUV05Yc2ZB?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2026-12-17T22:55:57.000Z",
+      "timestamp": 1797548157000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "莫在活動斷層上豪賭：從地質科學看核電重啟",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SZWtxaEI3M1VTN1JzTWVqVUYyZ2VUNF92UWtQYWVYZ2M4UTV2YUtXXzZFLWthNFFPX3N2OGVYWXpLVnQtZzNNZmJnR1ZsRVpMcjVvRnRHMA?oc=5",
+      "source": "台灣醒報 Awakening News Network",
+      "sourceUrl": "https://www.anntw.com",
+      "summary": "",
+      "publishedAt": "2026-12-17T09:40:49.000Z",
+      "timestamp": 1797500449000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "兩部門：在全國範圍核發核電零碳電力證書 作者 智通財經 - Investing.com 香港",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CNkItLVR4bDd6dkw2anNUaUdFejMzZl9uYmlIckFaY1VyYlBJYUxpVXMzLXBwaS1IRHpkTW9admVna2dNd0hrYko1eEU4UmkyVVQ5YW9uTG5WQVBYcDREeDF0QTBPUWpSYlluOUR5VU8?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "sourceUrl": "https://hk.investing.com",
+      "summary": "兩部門：在全國範圍核發核電零碳電力證書 作者 智通財經 Investing.com 香港 - 股市報價& 財經新聞",
+      "publishedAt": "2026-12-17T09:39:48.000Z",
+      "timestamp": 1797500388000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "歐洲智庫CEPS點名韓國核電！施工實力獲讚卻卡美國智財權！",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tMkdzajNPU0x6TVVyeTRpV3VDRjA0TkZ1Q3h2cmVQeUZRd2ZhN0pSbHVfaXI5TEZEM0p6RWNfRFNyYXpFdmxXanlmaHY?oc=5",
+      "source": "JUKSY 街星",
+      "sourceUrl": "https://www.juksy.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T23:22:19.000Z",
+      "timestamp": 1797463339000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "韓國核電獲歐洲智庫點名！施工實力受肯定，美國智慧財產權成絆腳石！",
+      "link": "https://www.juksy.com/article/158460",
+      "source": "JUKSY 街星",
+      "sourceUrl": "",
+      "summary": "歐洲智庫對韓國核電的評價出爐。歐洲政策研究中心（Centre for European Policy Studies，CEPS）12月16日發表分析，肯定韓國企業的核電施工能力與經驗，同時指出歐洲核電供應鏈對美國反應爐技術的依賴偏高，美國的智慧財產權正是韓國打進歐洲市場的障礙。 韓國核電進軍歐洲卡在哪？",
+      "publishedAt": "2026-12-16T23:22:00.000Z",
+      "timestamp": 1797463320000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "自由廣場》小核電是AI時代新選項 核電公投通過後的新思維",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQTHZweS1hMkpkSTNGbzRXelpDdnVRdi1IdDBtWDlSWDFQU2pZazRRZ1BIWmFrU1YwaTA0ZF96R28xMnJ5clpZUXl3c2NMOWthdmFsaU1NZzjSAV5BVV95cUxNQTZaamVxQUxKZnNGczIzMUd5WUhaZDFMRmI5TDRCSnVHbHF3UEV0bHZPUi1wZjhoT0lqdXEtWjBCVWJiaTFBV1kydG1hX0h6UFMtTmpoX3dfYWt2RXNB?oc=5",
+      "source": "自由評論網",
+      "sourceUrl": "https://talk.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-16T21:30:00.000Z",
+      "timestamp": 1797456600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核三研議公投通過 三三會提三建言籲核二、三廠應儘快落地重啟",
+      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOaGZoaUhvZXBMbVpKTFk0R011UWVGVGNYQkhMZWRJWFM1QW1LMm44cUxXMGdQMkw0SmlESC1fSkU1ZVlQckFVN1EyVEFlOGRvV1JqaXRuMTZ4RlNEbkxSVXFsc2hGZUdKX2lfRWlLWVdjSlZpTU1oUjVWLXlyaHFJSDVXdjA3aGZfM0dPVmt6RWxaRFktaUEzb1k2X2lKdER5TXlqbmZ4QXZ5UzRmY3ZyMGk3bHc5TFJFeHdnM0lqTURfVk5SUmtHRFR6NWdXVFEzWGJwM0ZoVTJoNmVKaU1YeG5tNWZ4a0xEN0dLdnYxc0NQeDZ6dVVrZkd3ZG4yZ3NYMFRaYkRsMEJreDVCck1oTXozOTdsZGxHNWpLek9xY2ZJc05Gd0pVaU5qVEtiLUJ5d1RZRG5FQnZBZHpMLU1lNWhRcWFSbUZTNkVDaVczYWdzVHJLckhYWW5UekpNTkZMOWxqQlR1dkREVlZCNlh6aTcwVW5Nejc4dUNlaFUtbGpJR29JUS02YjNQZkhRMGN6SXlZWmJiQ0dDRE15SWhvNGtR?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T09:46:19.000Z",
+      "timestamp": 1797414379000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "林伯豐認同張忠謀缺電警示籲加快重啟核二核三、允企業興建小型核電廠| 產業",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91RE05X29zaVRpa2xnNW9Ea21MbW1sbDR5aGNiZGwxZ2dmOTQyQ2ZuX0xld2VSbDVjMkRLMG9wUjVaWXVObDh1RXJtQlBVajl4bHhlLTY5TjNhRC1X?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T06:23:19.000Z",
+      "timestamp": 1797402199000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "三三會理事長林伯豐：央行不應再升息 核電占比應提高至三成以上",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45aTBLcWRidjJSNlZNUldVQ3FPSjB3MXQxY2E0TXBfZlZRTUJQWXZrSkRCeE5MbjRiUHRqVEYwTVNGdlF3alNiVkxLNllTNWZtd1EteVFlNWMyZ9IBX0FVX3lxTE5SanlLUVJRVDhMUzhyQ0g5UFZ2TFg5Wl9oM0lYXzVSR21UemlyMzQycm5tdEtrQnhnZkZ1QmlucVcwNWpLQXpSOEFpUXFEZk8wN1BfZmFQbkhHdnBuUHBv?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T05:11:31.000Z",
+      "timestamp": 1797397891000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "【12/16 產業即時新聞】核電/SMR 族群強勢走揚，重電雙雄帶頭衝，AI 綠能長線題材發酵",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHAzVU1ZYTEwRTZVNGFCaC12QzlyTjdjaDNuQ3RRczR2R3dKMWFDZGxIQUtRNVYzVmU3LVJrenNxa1UydlR3RUQyZElDMFhkR3JBeEVfM24tM3NiYjhkVFZmTDZMR1c1RW1Ud0JsWUU3SkZSVlVKdFVNaExQclh3a014NmxBZC0xVFYxY21B?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-16T03:00:51.000Z",
+      "timestamp": 1797390051000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "首次併網…三澳核電2號機組 發電成功",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qSExSRnZQYUVLV1BpVTRMQlF2SmZRMTI4T0JvdVlsTlEwNWxkMmh3MEV6ZGFSeEVlcnlnbmRuOEsxcEk2Y0NvTFh0V3lKTFR60gFWQVVfeXFMUGkxQmZ6V3JFcjhPdFJ6YkRDTF81MFNFUGJSZDF0Y1FXUllDdHJYV0k1aU03MEpDQ1RiMjI4Z2VWWXBLTWdyc3pyT21URHpoQ0NlX2lhVFE?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T22:28:43.000Z",
+      "timestamp": 1797373723000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "追趕法國…大陸核電規模 明年將躍全球第二",
+      "link": "https://udn.com/news/story/7333/9942382",
+      "source": "聯合新聞網",
+      "sourceUrl": "",
+      "summary": "據美國核學會（ANS）統計，2026年大陸已有六座核電機組投入商業運轉。以今年1月1日淨裝置容量計算，法國在運核電裝置容量6,137萬瓩，排名全球第二，大陸為5,532萬瓩，排名第三；計入今年新投運機組後，大陸增至6,196.6萬瓩，與法國的6,300萬瓩僅差約103.4萬瓩，美國則以9,695.2萬瓩居首。",
+      "publishedAt": "2026-12-15T17:36:00.000Z",
+      "timestamp": 1797356160000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "公投通過，不等於核電明天發電：台灣能源韌性不能只靠重啟核電",
+      "link": "https://newtalk.tw/citizen/view/75681",
+      "source": "Newtalk新聞",
+      "sourceUrl": "",
+      "summary": "「廢除非核家園」公投以743萬4,677張同意票依法通過，政府必須正視人民要求重新檢討核能政策的決定，不能只用一句「尊重公投」交代。但公投通過，不代表核電廠明天就能發電，更不代表台灣的能源安全已經有了解方。真正的考驗，是政府能否把民意轉化為有時程、有預算、有責任分工的能源路線圖，而不是把公投結果當成 ...",
+      "publishedAt": "2026-12-15T14:24:00.000Z",
+      "timestamp": 1797344640000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "卓榮泰：乾貯不算核廢有解 社會若接受核三核廢暫存「也有解」",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZQ1Njcy1HWExxWlNBbmIwNG9wcGt4MEdHcjVzZ1h5aVNwZlNad2JTUzU2SmhRVjhFUHZLVGxBeXpxaVl0OUUwSEljMERIUQ?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T09:17:53.000Z",
+      "timestamp": 1797326273000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "李敏邀戰陳建仁：台灣該辯論的不是「核能成不成熟」，而是「核二核三安不安全」",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83N1VsVTlfNXl1elEwdkowNi0xZnZwOF9yMjEzYnRETFdKTnFLY0hZOVZyVEJQTGNFLXNZTFpoTDJHVFZJeUhVaS1RS3h6OVowelVLMA?oc=5",
+      "source": "TNL The News Lens 關鍵評論網",
+      "sourceUrl": "https://www.thenewslens.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T03:00:00.000Z",
+      "timestamp": 1797303600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "三座園區爭取小型核電廠？ 國科會：目前技術未成熟、尚無廠商反應缺電問題",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5MFdxaHY0X2RIaGF4Y1IwRkE0RnpwUnlaUWFZcGRyTDdvT09oMExWcEdXQWtUekRSRWlual9sRmkweHllNlhBYVhlMjEzNEU?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T12:05:08.000Z",
+      "timestamp": 1797249908000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "八年四次核電公投：「廢除非核家園」通過，同意票創歷年新高，後面能源政策怎麼走？",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9oVTh6clpGOHplTUJJZlpJN0NGbjdQNEZuQW93emZBWXZYVEhzYTlESFZWX3lJU1dCeUp4TXlLMTRKWGc?oc=5",
+      "source": "CSRone 永續智庫",
+      "sourceUrl": "https://csrone.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T04:00:00.000Z",
+      "timestamp": 1797220800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "環團批政院修法美化核電 卓揆：持續與社會強化溝通",
+      "link": "https://news.pts.org.tw/article/839716",
+      "source": "公視新聞網 PNN",
+      "sourceUrl": "",
+      "summary": "配合「廢除非核家園」公投案通過，行政院昨（10）日拍板通過修法，刪除「非核家園」等文字。「全國廢核行動平台」今（11）日舉行記者會，質疑修法是在美化核電，可解決氣候變遷問題。不過支持核電的團體則認為，政府應該是因應未來供電吃緊，在政策上有所調整。面對環團批評修法是讓能源轉型政策倒退，加上台積電創辦人張忠謀近期點出台灣電力挑戰，行政院長卓榮泰今日說，政府會跟社會各界持續強化溝通。",
+      "publishedAt": "2026-12-11T12:11:00.000Z",
+      "timestamp": 1796991060000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "反核團體質疑政院修法美化核電 擁核方：因應未來供電穩定",
+      "link": "https://news.pts.org.tw/article/839597",
+      "source": "公視新聞網 PNN",
+      "sourceUrl": "",
+      "summary": "使用核電、廢除非核家園公投過關，行政院回應民意，提出修法。11日上午全國廢核行動平台舉行記者會，有律師指出本次公投，並非屬於法律複決，沒有修法必要，行政院此舉恐怕是以公投之名、做政治卸責，也有團體質疑修法在美化核電，可解決氣候變遷問題。但支持核電的團體則認為，政府應是因應未來供電吃緊，在政策上有所調整。",
+      "publishedAt": "2026-12-11T06:53:00.000Z",
+      "timestamp": 1796971980000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電重啟有譜！龔明鑫證實政院已修法 親揭核電再運轉最新進度表",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85MXU1aTg2cFpCU1pLT1A1eE1tU3BodG1tSFZzVzQ1cS1sUGoyWmRuYk9hR1ZqYU5UVFNJSzRTN3h1NjhKLTl6VURzazJSZ1E?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T03:38:45.000Z",
+      "timestamp": 1796960325000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "公投通過，核電難題仍在 - 想想Thinking Taiwan - 想想台灣，想想未來",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MdE82aXA5N2NfckROZnhkc0dMcDktV3Vaa0F2Z3FmNTZUamVTNEQ4Nk4zdVU5Unh2dnhibjAyVXpMT0RxUUNNR2Z5UFc5NVN4RnFtNGp5Z0c?oc=5",
+      "source": "想想論壇",
+      "sourceUrl": "https://www.thinkingtaiwan.net",
+      "summary": "",
+      "publishedAt": "2026-12-11T00:00:22.000Z",
+      "timestamp": 1796947222000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "終結非核家園後不能只算核電占比：借鏡美歐改革，AI時代國力決戰在電網",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkVndVRFpYaU53VEQ5ajNQSjJYcjFvRDlqaS1LSEFGeUNNT1ZXTmhPczI4andlUWwxZlBFV2FkM1p4Yl9CSVl4dDZuZUkxRGdlSVFqTA?oc=5",
+      "source": "TNL The News Lens 關鍵評論網",
+      "sourceUrl": "https://www.thenewslens.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T23:58:00.000Z",
+      "timestamp": 1796947080000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "「核電廠何時能重啟」 廢除非核家園公投獲壓倒性支持 行政院、核安會表態",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MdnlHcDZyWGdfc1BpT3R4dmlTekpFYUNCTEptbE5mNmlBRmtzRnVfRy1rOVBPTDlmb0lITE1hc0lISWs3NWZKS19iQW1YZw?oc=5",
+      "source": "新新聞",
+      "sourceUrl": "https://new7.storm.mg",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "timestamp": 1796889600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "侯友宜談核電重啟2前提核安、核廢料須先解決| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tek92LVFESnNMa1BoSFE3bFVMZnZSVWs5SUR2dEQ1WlV6dW9TR1NkSXFZbXVnbTAwbkhDV29IUFd3Q3lDalR2V1ZuUVVMbVEyRDRLNGNmMklyWEtzRkt3?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "公投過關後續因應…卓揆：若核電再運轉 會調整能源配比",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzLWc5cjYwd0pSXzVDb295V2dLUGZxMC1aLUpRZkJSTDlxQXZpNFlEazRicWg4LWtwSGJlUTdERzlCa1ZQN1lSOU5MaklxT01k0gFWQVVfeXFMTjhJZ2VxeTVzWWlobzVfeUwxWkdBWmZxeXdsTzdZRUd0azI4b3ZoSkUtNDR4ZFE5bEFZalJIMVZpLTRYdkx5VXJKcmZienBNYWMwNEppc0E?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電公投過關「重啟有望了」？龔明鑫鬆口談：核能綠電可以並行",
+      "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNa3d5VmJ4dXRHNHNjYTM5VWlxb3ZtNGthWlExTVRfeEdieVVXTGRkM0FtbTdGZWF5UDNtdnZDbEtWeW9WVGV1TUp0a3F5cmxObl9CV0hLVEtwX3lSV25JNTkwWHlPVzBQOTJCNnhNejNHdmJUTkJVOG42OVFjZ3ZBQVFqNmtGMnhqM1hUTWJuWkkxQkZfNDVWR2lYcTB6U0VzNGtNTC1jRW5GV1B0dG9qaFhJTVRkdzU2ZWVuVV8xMDVBUlZoMlhZNG03M0NKZm5QZnczMktDRFdVWENKMklpLU0zckN4cGxvNE1IUmFMTHd1UmdZeTc4eExNcEtaSG1JN1luM2tWcXJYanhnZnBhaUVqTU5HVWhfUFFwM3RrX1dwck1NaFFtY0pwY2VMcXBlWmRLaDNGTmgtVDZVaFRqNGxLVkZlU3Q3QzJZSG9xcXRrR05sZElFXzZaMVdXTHJycXI2d25qdkdOMkdaWWhsbWp6dnRvZjV4d0t5RnA3eWlETEV3Vi1RTlY3VG1wMW9iWGtSc3VpZDlpbUFwc0JfWDBiaS1tWWNFTW5WdDhQbnItN1dZUWNJ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電納入發電結構？卓揆：2035年前暫不規劃將視核二、核三再運轉進度調整- 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ET1RYTkZ0XzNsQUk2T3dwTU1Zd0hBV21sczN6elNycmgweHkzaHkwR0JWYjZnNHlPZnRhNHlpUFZKMUtsY0ZISmxuSzF3QmVfbXEwMXcwb3dYdHYtM1Vz?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電公投通過 核安會：尊重結果做好安全管制",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4wMk41NkgzakJNTHZTOTc4WjVNX09xTUx6VkV3WnBNemlSVjNnUkU2cVpnM2lqc1U4R09ZZUpXc1VsMER6VGc?oc=5",
+      "source": "原住民族文化事業基金會",
+      "sourceUrl": "https://news.ipcf.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T11:06:00.000Z",
+      "timestamp": 1796641560000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "公投過關後迅速備戰 中鼎卡位核電重啟千億級商機",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vVFVaZUlraE40VDRocWgxUTZYY040NEhROUJsMkNuQkJqNVhmTzAyaUJLSGt4WC1YOVpDVjZvZERtX0p2dkFiLXVnX3d2NGNCdGFMVENPTmFEQdIBX0FVX3lxTFBEMDdQX0tNdzY0eWtsR0tkamtQakgyMi1pcEg3Z0hhaXRlTDhSSFM3Zlh2ZDB0ZW5ocEEwRnNpWTBBeEhvNTlJUzJ5ZHIxcHlPWkFoMjJKM2N3ZHZjM3Zr?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電公投通過核安會明年編核二、核三除役費用 羅智強：實在很矛盾",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGRG1ocmo2V2VDVUZrb2hwSkp1NG9xREN5dDVxLXF1ZGFXTzdIMl9mM0dESXJDUUp5bU11SW9haGF2ck9SR2V1eXA0TnRha1ZH0gFWQVVfeXFMTl9RMDFia3FpMVQwQ1I5VHNwTG8ydGtTUmY4SkY1RlJ5V2NES294UHBQZ2I4aUhWRjdpdmhnX0oxbEhvVlZCM0FkVl9haVplNjZiZmI2UUE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "全球七大核電廠排名出爐韓國韓蔚居冠中國大陸4座入榜- 國際",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQmtaNXlDRWM3NmEwbnF3OTR5MG9CdFdzcnVZQ0lyV2E2cmRHN0lpcDdyclB1T2dMS21tZ0hMQjFvVTFpQ3VRSGFTSkpVek96Ynd2enhFblJoaXRsUm1aLWNmNkUtb044Tm82bXNn?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "timestamp": 1796544000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "廢除非核公投過關 卓榮泰：核二核三再啟用與SMR納選項",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGM2M5ZW9Yb0dDZWp1Vk5QbjJQdkUzZm5oeHdlMW5oc2tpckdwZ2p6VWtISEVpek94T0l4OEkzRWRvSUdLU3hWUE4xcXRLVWJS0gFWQVVfeXFMT0xoVjRpOWRIRWFSYWtMVGdHYnlHQzY4UFVSU2VoSkEzVmI0cGI0V3pLUXFhdmVxNVJ3WC1rWUp1dFo3VUx4U0lKU2UxV2hrXy1NS0txN2c?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "AI掀核能復興杜克能源核電廠拚延役至2050年後- 新聞",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWlmYzNGaWNramRiVkhrUWVZN2tNOENYVVZiMXVJR21OYlNZS0VSWHdKRHFOT1N5T2ZFblQ4LUhwNmp6Y0V6azZndXpIV2ZZTjRWTlgtU3l4cUYtWWRaTzNtOTA4VWI5Y0lvLU9wbF85bVZJTWE3QWd3cTZOY2FqcDA3RVVNbWwwVDQxNDNCSTN1Zw?oc=5",
+      "source": "MoneyDJ",
+      "sourceUrl": "https://www.moneydj.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "743萬票挺重啟 台電曝核二、核三最新進度 SMR也沒落後",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTdHY0bDJ1VFQxZk54WHlQWjdvVnduWkxaTXdBXy1EZDIzT2tGRUt5V2JXTkFwd3pGZEh5bS1ZTWowRjhwX19Ta3BEYlFyLWRkcFoxZzFwV2FsWmVRODNB0gFkQVVfeXFMTlZ0aFRuOVhuWHpUXzZqZlh6MVJoejJxTVowOEVPQVhhNGQ3STRrWnRNazJuN2RhVDRORFFjQkhXY3BLV0FMcmQwMC0yVWpObU44RkNxajNia0toXzN6Ty1fXzRrdw?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "「廢非核家園」公投過關 卓揆：核能政策仍需社會共識",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ia01FRkdJdEltcWJiZVBGOEtodzRLMGY4WHdmZlkyMWhjWDM2ZGVYZGFjU19fZ0ptVXN4X19waU41eFVGSF9pdDJVT2hRekpncXU00gFYQVVfeXFMT1g2VXJsdHctdHBDYzhjWVdZMVBsNjNVLWdlTV9oYkhfdE5LQk1pWHdQbkN5azZYa3U4OGtIbWFKZFNfRjRQYk5IM3JRR0hpbGVjRW5vSGlJVg?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "李其澤觀點：743萬張同意票之後，哪座核電廠值得重啟？",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16TXBERWFYWGhLbUVUN2EybTE4cS1tc1pTdTZPaG5lSXd3UDZKZG54OGdBNTBhNjVHc1FxdndRYUpYY3M3eXcwUHVwNUxQUQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "timestamp": 1796112000000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "台灣「返核」浪潮：核電公投高票通過 ，如何影響2028總統大選？",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzU0FpVGl6ZXBiS21YYjE5cjJ0TmhrMmNHbW9FVXFWNXV5dm9Lc2l2Q2tBenc0U2FrVUlhcVhVaHZ4amhQZU9nWTNrYkd3WUtoNVZBUGV0Q2ZBWXF0TEMxeVQ3dUtfeTjSAWxBVV95cUxNYWJpX0pOZWxqVjNpZ0hpcW5sb3pydm1mNFJUbTdIamI2cXRLenhmVHhUMExpeDZkU3dVdDhGVjVVLVhiVXBJdmY5MEJIdk5HMm5XaXpGQVlBZE9lSW55Tlg4dWlNak5RMmxITTU?oc=5",
+      "source": "BBC",
+      "sourceUrl": "https://www.bbc.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "【投書】公投無法終結核電爭議，更不應成為核能政策免於監督的通行證",
+      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1ScHk4NjZUTXNSbmwwZkhrQ2pVNFJUM3RYWlZFbGlqR1I0bEx4S0c4bTZsbVdzZFF3NFBKRTQtWQ?oc=5",
+      "source": "綠色公民行動聯盟",
+      "sourceUrl": "https://gcaa.org.tw",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "2026核電公投：廢除非核家園通過，5個QA看懂政府回應",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xa2o1R1Y0TFpibC1LLV9sc2QzaUVPdVd0VzkzeG43MFN0blNWa1RhZ2ZkT1ZsX2ZPVmhsQVE0RmxrblRiT2ltdFpmaXN3QzJ4eHhWZXdnOW52V2Zfc3M0aEtQaDY3WU1ZU2tPZWhuc0J2UjRid0FV?oc=5",
+      "source": "Reccessary",
+      "sourceUrl": "https://www.reccessary.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "廢除非核家園公投過關 民進黨團：不是過了核電就全重啟",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtOG13RmJPVFlCTU5qMV9nUDdIY0hxSEYycXpSYXFzcFhPb1BoU0pQTDJ2eXFwMnpUbE1YdGN2MGptd0xnaFhyN1djQlRWdkNz0gFWQVVfeXFMTkVKajRCeWx0bksxOGlnTDFqZHc1cEplOXdXQlQ4TThuV3gyVHB0a252aUtsRGZTOWpNZjQ5WC1qajlUcTZFNkt6YkRjQXRud3ZMLTFEaWc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    },
+    {
+      "title": "核電若重啟 台電年省816億元",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lbDdhWURTaDRyMlI5QkR3cDlOdVZnQkFvUWRraVBpd01ySXVoYUI3SFBwRDQ3U3k0eFFLNFJuNXlqWFNQb2k3cGtQd1IwTjZf0gFWQVVfeXFMTXFfbzNjNkR1M3JRbVpLUU1XemZNZ1VvMnMxRWotVkVkcXFHSWpQNVl4UGFES19YdEVrZlZxNWt1QnVPcXlyOVNPXzRDQUdJdjFjNlNKdXc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "timestamp": 1796025600000,
+      "matchedKeywords": [
+        "核電"
+      ]
+    }
+  ]
+}
