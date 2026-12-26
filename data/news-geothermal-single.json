@@ -1,0 +1,982 @@
+{
+  "keyword": "地熱",
+  "keywords": [
+    "地熱"
+  ],
+  "mode": "or",
+  "fetchedAt": "2026-12-26T12:53:48.840Z",
+  "total": 96,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 100
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 11
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "寒流來襲 宜蘭清水地熱、礁溪湧入人潮",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE52eU5XS0xJd1FsNXlBMFNPS2cxdmJybjY4eFNRMTIxNVd1Q2wwY2RGWDd0MGdDR0R2NXUyOU1ENzByZw?oc=5",
+      "source": "墨新聞-MORE News",
+      "sourceUrl": "https://more-news.tw",
+      "summary": "",
+      "publishedAt": "2026-12-26T10:57:27.000Z",
+      "timestamp": 1798282647000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "寒流發威！太平山3785人追雪 清水地熱停車場爆滿",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZXB0ZGR0UXAza1o5UEhIeG5jbUZNRklaTm5zdVFrWXdRVHppMEw5SFh3bk5EYzUwcE5ZZ2lOb0JUTjhoOUxMTm9ITy0xM2xyd2Nhd1hxT1RyM2p6WV9hUmxMRk9vRXI5TG9GVi04eFY2M1VJcFhnUmh0UjhsM0ItSWZoTdIBYkFVX3lxTE5JWVRpQmlXTndHWUplTWxjcC1BQWloOWVnUzhQMWpYaElSN3A4Tk5OWU54a01XS1l1UlM2aU56YkRkUGVLcHRQTWF4ZXUxOVVIaEwwT0ViRWpJOWtfVmlhVW9n?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-26T04:31:28.000Z",
+      "timestamp": 1798259488000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "寒流發威！太平山3785人追雪清水地熱停車場爆滿- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43dnhIVWRxdm52RkZvSU5Cbl9hNFM0eXpUX1AwR09lT2xCc3JNS0RKd2JCMmlCQjRZd3BlbGlhSExoeXc5b19zRjVxMVBmNUlBRWpNTmFDQ3I?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-26T04:06:47.000Z",
+      "timestamp": 1798258007000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "寒流發威宜蘭礁溪泡湯夯 大同清水地熱湧人潮",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OSXgzMUhfUWx4TkdaQmVYa3FNQm5SOWkxdzV1Qmd1aHQ5bEJjTjNjdkFwMXdLV0k3OEVXV3piSnpVQmFGSF9UYUJBQ1phb0ktYkhzNWRWNndvUXZxbE1fcEZVd23SAWpBVV95cUxNUjNaMmdVcDdqMWlEa0hrcTJSZkUza0pLUzY2ajg2TEY2UC0yNWd0WkxEdTkwWnBJeFNEYTkyZ05EYUhWLUUyWWctbW1YeUF4elphMExsSlcyWVZaSHhlek1vUnFwdVJ1M0x3?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-26T03:47:44.000Z",
+      "timestamp": 1798256864000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "宜蘭聖誕連假交通快訊！太平山入山管制、國5午後迎北返車潮",
+      "link": "https://www.travelnews.tw/news/%e5%ae%9c%e8%98%ad%e8%81%96%e8%aa%95%e9%80%a3%e5%81%87%e4%ba%a4%e9%80%9a%e5%bf%ab%e8%a8%8a%ef%bc%81%e5%a4%aa%e5%b9%b3%e5%b1%b1%e5%85%a5%e5%b1%b1%e7%ae%a1%e5%88%b6%e3%80%81%e5%9c%8b5%e5%8d%88%e5%be%8c/",
+      "source": "宜蘭新聞網",
+      "sourceUrl": "",
+      "summary": "行憲紀念日連假進入第二天，宜蘭太平山降雪吸引大批遊客上山，清水地熱也因遊客增加，於今（26）日上午10時50分啟動停車場總量管制。太平山考量午後氣溫可能持續下降及道路結冰風險，宣布下午2時起，一日遊遊客僅能前往鳩之澤，往太平山莊及翠峰湖方向則僅限住宿遊客通行。另一方面，國道5號及蘇花改午後預計出現首波北返車潮。 太平山下午2時起管制一日遊遊客僅開放至鳩之澤 太平山今日清晨開始降下冰霰及雪，截至12 ...",
+      "publishedAt": "2026-12-25T17:24:00.000Z",
+      "timestamp": 1798219440000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "太平山也有＂地獄蒸＂ 用天然地熱蒸氣！ 澎湃大餐上桌",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KYXFrRUNBclZKLXFpenhxZ0FIY200RHJuZ2M5QnhtM3JOelN5N3FWeEc4Tl9tYjhOVFExYmZJekxraDRKaDFYR0lUb29ZbG4xZk1ieXhDdEQxYmRSbTdUbQ?oc=5",
+      "source": "民視新聞網",
+      "sourceUrl": "https://www.ftvnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-25T15:10:22.000Z",
+      "timestamp": 1798211422000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "太平山也有\"地獄蒸\" 用天然地熱蒸氣! 澎湃大餐上桌－民視新聞- 民視新聞網",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAySDVMc1VBNlFLWDFCRHNUM3FBcUcxbHRPUXFyYm1raXF0NHBMSlQxdTlyOFBpZ3hqS2xmblU2YW9TVm1aRWN5QWQ1T3ptaHlmYUJJbXNBZ2NsRU9GUDVIeUR5SHZDRGs?oc=5",
+      "source": "民視新聞網",
+      "sourceUrl": "https://www.ftvnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-25T10:49:17.000Z",
+      "timestamp": 1798195757000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "太平山也有「地獄蒸」用天然地熱蒸氣! 澎湃大餐上桌－民視新聞",
+      "link": "https://www.msn.com/zh-tw/news/other/%E5%A4%AA%E5%B9%B3%E5%B1%B1%E4%B9%9F%E6%9C%89-%E5%9C%B0%E7%8D%84%E8%92%B8-%E7%94%A8%E5%A4%A9%E7%84%B6%E5%9C%B0%E7%86%B1%E8%92%B8%E6%B0%A3-%E6%BE%8E%E6%B9%83%E5%A4%A7%E9%A4%90%E4%B8%8A%E6%A1%8C-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2kk3jS",
+      "source": "FTV 民視新聞 on MSN",
+      "sourceUrl": "",
+      "summary": "【民視即時新聞】最近幾天氣溫驟降，宜蘭太平山有溫泉業者，效仿日本大分縣，將地獄蒸搬進台灣。用三層蒸籠，擺滿蔬菜、海鮮和肉片，用天然的地熱蒸氣蒸熟，保留食材原本的鮮甜，只要十幾分鐘就能出爐。遊客泡完溫泉不只有玉米和雞蛋可以選，還可以吃到熱騰騰又超澎湃的大餐。 #台灣新聞 #Taiwan #ShortsNews #民視新聞 #FTV新聞 #Taiwan #Shorts -- 看新聞：https://w ...",
+      "publishedAt": "2026-12-25T02:49:17.000Z",
+      "timestamp": 1798166957000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "宜蘭冬山深層地熱測到200多度 中油擬續鑽生產井",
+      "link": "https://www.contentplatform.info/articles/638622/%e5%ae%9c%e8%98%ad%e5%86%ac%e5%b1%b1%e6%b7%b1%e5%b1%a4%e5%9c%b0%e7%86%b1%e6%b8%ac%e5%88%b0200%e5%a4%9a%e5%ba%a6%e3%80%80%e4%b8%ad%e6%b2%b9%e6%93%ac%e7%ba%8c%e9%91%bd%e7%94%9f%e7%94%a2%e4%ba%95/",
+      "source": "contentplatform",
+      "sourceUrl": "",
+      "summary": "地礦中心官員說，未來五年聚焦北部、宜蘭、花蓮、台東，預計鑽探2萬公尺，並設檢核點降低探勘風險，資料放上地熱探勘資訊平台供業者參考。國民黨立委謝衣鳯關切探勘精準度，問「會不會有測不準，你打下去都沒有」，地礦中心回應，會集中在地熱分布較多的地區。",
+      "publishedAt": "2026-12-24T04:17:00.000Z",
+      "timestamp": 1798085820000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "清水地熱發電",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVlxLXptampsS2VzRzB3ZEJSSUZHZjB4NTNyQTdHR25tVE1ralMxdGJ3bnRGWEQzV3lhS01sck5aUnphVTVwaEJzalBCeTY4bDlsRDBLdWlTZ2pZSFdQZ2thTjk1a2tWeGhqZFNOQWF3c2lKcEFoRUxEdkJ4VDJ4N1YwOVFWbUNWdERaTjhyeEhYWnNp?oc=5",
+      "source": "宜蘭新聞網",
+      "sourceUrl": "https://www.travelnews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-23T03:26:38.000Z",
+      "timestamp": 1797996398000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "台灣地熱資源發展協會 推出《地熱鑽探實務專案治理》動態指引",
+      "link": "https://money.udn.com/money/story/5722/9956870",
+      "source": "經濟日報",
+      "sourceUrl": "",
+      "summary": "台灣地熱資源發展協會2019年成立，在理事長李昭興帶領下，持續匯聚國內外地熱開發商、鑽井承商、工程與管理顧問、學研專家及金融保險機構，長期與經濟部、能源署、地礦中心及國營電力事業協力推動台灣地熱法規與產業發展。",
+      "publishedAt": "2026-12-23T02:19:00.000Z",
+      "timestamp": 1797992340000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "打破風光獨大綠電版圖 地熱與沼氣點燃台灣基載新戰局",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjZ0bDJlVXdFZUJJeW9IVVduX3c4NllaM0VaTnJaMklPYTJvSlRLQTdHTXhDZmEtNDA2Q25QUkVIYV9xNTJrVDdkQ0RBRXNEcW92aGpZbnUteGZOUXFGYnlRMEhrQ3ZrVF95aW5WeEN3QndYUUYyREJELW1vbUppa1EtMEhxVE9GN0hlWjF3?oc=5",
+      "source": "DIGITIMES",
+      "sourceUrl": "https://www.digitimes.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-22T17:20:33.000Z",
+      "timestamp": 1797960033000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "南韓上市公司斥317億韓元 收購地熱設備商Abtun七成五股權",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRFJSTC0wRm9hdy1RTUxrYUVnTEdFWHdCVWkxN0Z0eHdXZmFPZlBFYUcyMzhUa2wzUktKalMybDE5R2FBOWdwdE1lR1JKRW8xLUxBRWw1MktORmd6Z2twVndNMlBuM0Nmc280b3JmQTU?oc=5",
+      "source": "理財周刊",
+      "sourceUrl": "https://www.moneyweekly.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-22T11:22:20.000Z",
+      "timestamp": 1797938540000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "南韓上市公司斥317億韓元 收購地熱設備商Abtun七成五股權 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQbmdGd0c3WDFDeUhFQUxTT1pSSnlEd0M3T1hKTU4xbVYzTldRNnhac1RFX1lFdldCLVI3eWlmendQMVFReUswQ3BsNXFOMktqYlUwR1J0bEo1d19JekR5YVNaU1FROUJlelljWHhXSWYwMGdzY25YMnFEdjhUMjAtcEtVU2lMVExObE1qODJqVGM1dUhaT2JGQXRiekFWdkNqd3ZrV1h5dGZZVFh5b2JRRmdGR2hVMjlEQnJ5UFR3dE9NMFJucURjaV8tazdwWTBWQVZjMjZZVC1ra1JfTzd2V3llV0JTOVFhOTFHcUIzWUFsWU1BRFZXLUV0VUk0OUhka3FvUllRV3lDQ3BVZXliSEVoMEQzUnRoTWFOMjlNbXIyRUtnMmpaQjJxa3ZGd0M4WHRqZTRZaGRQSWFuS0ZLZFA2bkZYSEJ6OElNM2RXeVd1bG1VOFI0QzVGVVZjVDd3d3hYQmh5NUppc1VfMWxVdUdiRHc5dmhSQWZBR0tOeWZNMUNBMEE4?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "南韓上市公司斥317億韓元 收購地熱設備商Abtun七成五股權 商傳媒 - SUN MEDIA",
+      "publishedAt": "2026-12-22T11:18:34.000Z",
+      "timestamp": 1797938314000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "美國2026年能源版圖翻轉 核能與次世代地熱逆勢突圍",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CVDlubjVQMzBsUE9CNnBNazNZZU5OaG9OWVZpaTB3NWRNeldjbTBFbzBLSlFiZFJiZE9oUmQtTkpaeFJRNUIzcEZHMHhhUWFhbGpoVEhCc3hDakRJMWxSSTZObEZGWkRhZ0laYldEZw?oc=5",
+      "source": "理財周刊",
+      "sourceUrl": "https://www.moneyweekly.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:50:06.000Z",
+      "timestamp": 1797695406000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "將捷拚2027 年 IPO！ 董事長林嵩烈揭三條現金流布局：地熱發電成第二成長曲線 2035 年挑戰100MW",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95eDZkenBnSlhpOEhKUW14blZRcks0aHNUS0VDemkzeV9qY2RUNDExRU9EbVliaWlpTFBsT3QweVcwcF9oSnFwQ1Bxa2NxSUFYaU5QT1FMOA?oc=5",
+      "source": "Business Insider Taiwan",
+      "sourceUrl": "https://www.businessinsider.tw",
+      "summary": "",
+      "publishedAt": "2026-12-19T04:49:00.000Z",
+      "timestamp": 1797655740000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱不只是科學？如何治理看不見的地下世界——115/12/18《共議未來》新書論壇",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PamhLRjVkS1p3eVFTQldSZFo2d0NBQVNqa3NpeW1mOXdGeENsQ1hob21Gbm5mZzVDLXBvRzFYVldWSVFwdG05ZUZEd1doLU9JOEJBam9iTXNKNnkycEhxaTFoV2V0Q1U?oc=5",
+      "source": "國立自然科學博物館",
+      "sourceUrl": "https://www.nmns.edu.tw",
+      "summary": "",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "timestamp": 1797494400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "【即時新聞】Google(GOOGL)包下AI資料中心綠電，川普政府砸43億美元挺地熱新創",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOelFPR2Vuc3F6VHg2ODctZldtaVhWXzFIZGI4TEpScXJZS3N6MFRHT2pxajMxeDd5ZElaS1M5d3ZXU0tHcEttYk9wUC1pUEdOMFFkT2pkZkI3WTF2X2gwUUJiYmZMYW9FRzQ4UTdEdlhFN1dYdzdSUGFyblJRQ1R1ek0waDdTb1U0RDV6ektCczI?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "timestamp": 1797494400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "美政府擬注資 43 億美元扶植地熱發電 供電 Google 資料中心",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR1psUUowdmdINlNwZjNSbkg3bGtiMDBZS2swZjluYnNIYW1McHR2TzFhQkltN3VUTmFNT1FHRmNHWmJVc3VvNjZvdzM3UnhpQWFkY3dFYnhWb0RkZm1yX1ZFY0tJMUQ2dXJlb2hZTXRDTURWY01mWnR3UF94amszWC0zaW9OUTBQZXZzYw?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-17T03:54:39.000Z",
+      "timestamp": 1797479679000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "美國加碼地熱能源，Fervo 獲 48 億美元貸款承諾、股價大漲 22%",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWhZTGRSS0M1a3hvV2JraWJyZUVxSW0xZlBYaFBUYUV5VU9mRlhvWG5kNWd5WXVvTkVGVGlJb2xwSW5MdE50RXcyZ0pzN25VU3FpOXAwMWZLTjRhSU9mRlBNc2ExbnUyMVZ4eFVXMzRpRVZRRGdsRjQtRnBrYjBVOEVWQ2h3WW5O?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-17T02:17:09.000Z",
+      "timestamp": 1797473829000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "美國擬貸Fervo最高48億美元 猶他州地熱擴建最多1GW",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GM09rckhkVWRiUngteXBDYWNjYXAyLUpKOFYxenIyLU10SW9adDEzbTFMdzltcHFTcDlEZnE3U1hNUkJSai1mQ2xyV3h4a3R4XzFEVkZR?oc=5",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "https://uanalyze.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-16T14:53:00.000Z",
+      "timestamp": 1797432780000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "特朗普政府支持Fervo地熱項目獲48億美元貸款",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45ckdtMENNMUlwdFpXMG1aLU96UWFSUUN2TmQzTi0xNFc0N1gxMlVCc0xqTi02Z0JCYUpCOXV4SXlobE1kN0xRVXJCSmJHMFRlTXBoenhpU2ZkVW43TU9aUVZzZUwzSVFILTIxVC1ZRGVCdjhUR2d3?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://tw.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-16T14:41:25.000Z",
+      "timestamp": 1797432085000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "台灣地熱如何走向規模化？業者點出四大瓶頸",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHloUWZRQXBDUUQyMnNDTlJBeGJ5NnVtbzk2b3k1cV9IMGRlbElYckllRVZ2ejhBREhRU0JCeE02MHhiUmI1d09OQVlscTNfa0pXOEIwYlJ1VDM4a2RuZG53OUI2U0FNT2FEUlFMN3lwbXJUUUZlTGRZS0JxdExRbEc1MTVvV1hQYjVscldn?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-16T07:49:45.000Z",
+      "timestamp": 1797407385000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "高科技產業用電大增 立委追地熱開發進度",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12a2haTFBUUWJlanM5QXFpMWROcms3RG45Ym5QT3MtU21LekN3V0ZRUlFpVEVIZ0daNE5vMTNtSGQ5QXpQZnc?oc=5",
+      "source": "原住民族文化事業基金會",
+      "sourceUrl": "https://news.ipcf.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱發電成效不彰　經部成立專案辦公室擬提高融資保證成數",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBad1d1VGlWYmw5bUJ2ZVVYTWZGbmJGdGFaSFNmVEkyVF9GbEJpdEdyWnZManNLTlFqNWc4SEdBcnBocV9VSVRGMnFhWDJ4U19CRUhLd2tmc3NjUdIBX0FVX3lxTE96LVNSUGZkSEdweXNSXzZtei1qUFpQSkRvTnZyZWU1WWZkQlN4UHlUNV9jQ21tVndBTUowaVNnQk1wSzV5VmNWcGQwZ0REMENaQ0xHU1N6a1lhazdDWFBJ?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "地熱發電成效不彰 經部成立專案辦公室擬提高融資保證成數 經濟日報",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "推台灣地熱發展！經濟部祭去風險化措施 融資保證擬升至8成",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tZHhKc19Uc2RoQWxfMVRKdTNlSTJadWRrY0lfWmEtWDQySXpURjItTHFHV2pCcmh4cXlzRkFWYUpzUjlQZHNhZ1RyZXVxUlFFcGhBSlRfV0xwcFhfazdBcURQaTF3UHhKWkgxajlDdw?oc=5",
+      "source": "知新聞",
+      "sourceUrl": "https://www.knews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱發電目標「2年縮水17倍」惹議...經部次長出面曝最新進度",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQWFBtQU9HNUdLd3VTUi04bGlpMWtRUkk2ck5MbnAtVWZCb052c0NCUGR4S3pjNHlyX2FHYmJBRk1od00wNWdkVXJXaEtmSzk5dWtaYndhZ0dyX1pCX0lac0JNNUZta3FDSkRGOUFmd2x0VktYVk1lUVJ5TTNpay1hdmRYTUdxdVN6Z09UODNXeTBSZHdobGRCYUh3MkVONUVoY3hwUUZBY2h4WDhiblFtcEJkem9QSU4wUW1ZMFpTMWlYWV95N3hKcnE0am9JSUVXY3d0NFp0MHVDZDJ0elZoUzN4WGVpd2MwTnRGX1RrNUlHcUFzMkp1X0JxYVg2SXZLQWotc05GUjhqUXd3clpyckozSlVwWDl0aHllTUQ3bkFiV0pkd2F3VGNQMzdPakw2cVBrZ3J0RFVHQVVjT2N4aFZJeHU4TVk0YkNJNDB2Sy1jWDVpVHRIM3EwSFZ6aHo2bFZacHdWelhjZFFNWVlxZHZ3OHd3YU9Qc3NSbDVNTFZyX3g5M3p2TWdmVQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "timestamp": 1797148800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "陝天然氣：暫未獲知控股股東關於地熱及氦氣資源勘探相關資產注入上市公司的規劃",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JRjR0SXgwTmFtSjFVRkZuSnplVnJQOGh5bUhRR2tvNDNQbXBOOFVZeHdhWW1Da2M0aTdadUo3UDJxUEg5RGIwSmwtcUpKSkRSMzVILVJEd1hndjZUckpCZnYzSUpWQ0xXLXc?oc=5",
+      "source": "TradingView",
+      "sourceUrl": "https://fr.tradingview.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T20:34:25.000Z",
+      "timestamp": 1797107665000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "AI 資料中心太吃電！Google、Meta 轉身投資「地熱發電」， 變身科技業的新金礦",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXF5ZUJlWG05ZzJYTzNZdkZsekVvd1N4Y193X3gtM20xMnR6aTBzdC1ZdEx3bTBlUzFSbkxydVB0TUUtbmpnc3Jrajd3dGxNLWtRVHdBanE0SDdnSnR6aWdYZGRsUEEtaGozM2hkM0pfTTZTbHkzN3R6RS14THBOZXBn?oc=5",
+      "source": "T客邦",
+      "sourceUrl": "https://www.techbang.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "timestamp": 1797062400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "和熱共榮：人、環境與地熱的永續對話",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3lLeGlxUTRzc2V2b21qM3R0NTl2Tkhpd3lCLWJ2MVQxbW1za3VZS1dFenRlUmZKTDVBOWFTd3h6dkVGOWwzTzBOc2pKQkFmRkQ0alRaR1oycVpVNlRBSTdiLWJPR2lHM09qWE5aZ1hySzgwdmlLRzN2d3J0YnV6dG5sTQ?oc=5",
+      "source": "國立自然科學博物館",
+      "sourceUrl": "https://www.nmns.edu.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "走進地下，打造綠色能源：中油地熱發電技術",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WSl9Dc000c0xkQW1aVURCN1VDVjZYSXZ1TkEwOUlHMmJkdDJlMXFEZTNRbGtCSUVfaDdTWENjT3JyR0lVRVAzclRid3hTekdvYW9WbHRpX2s5eGlMNkE?oc=5",
+      "source": "台灣中油全球資訊網",
+      "sourceUrl": "https://www.cpc.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "【即時新聞】地熱發電指標股Ormat Technologies(ORA)擴大發行規模至711萬股，盤後股價重挫5%",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVlIelhzamVpVTdjVmZaSnpJVy1LOVFXWDBQQkE2SWRNTzRWeUNZbGFRRU5xaTVZMENRMWVCWmVIZHl3cFlta1UyeG5CS1lWSWp1dE1OdGI2U3NhTnJwclJwN3dxT05NQWRya25pQm9obE1fZFhCOW5CUUo1SEJjRUQyV0lOWlVpSERlcDliSG8?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱發電迎重大突破 超高溫深井單井發電量衝傳統十倍",
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxPWUNoVzZGV0FucVB5RkduMWtwNE41N1FsMy1DbkRPY1JjTnRHdFdLNHp1cUttclRLb1pOWTNsdGtXcmtsUnNKcWNVb3MtQk1qYzE2bHIzbkdId3JlaVI2QWY2UU5qU2Nfemhkb1VlT29fWFRIckpTdFhCajBhcVpZYm9KUDBFVUYycWNYc3VDdjFfTEJXamFKcXppLXdtLWVwSmpqeDc2YTdMeC1OVUllaDZ3T05kYU5mb3hYQ3ZNQS0zbDBoM0FTcE1RZE94UTlUN01hNHNpbnRueDA3VEpPdXpoYmh2RnBNSzNCdnZTWko0bkplTHNoai1WSXJmeGtjUVFXMTVpM2xacjBTNTQxejZiZUFoTGRDZUF5WkRtYjFVVzladDdXWmliT3VlTm9Cb00wc2I0OTdQTmUxMTdRckhmMTJsenNWdEZEWHBmTTVrTlBUYlZ6Q2c3SVNKd2dzcENzR0pfaEZkOVg1ekNCU3BQOVg2SHBRQXREUGhNWXUwaGY5OFB1Rk5KWVRvenlvZ3pmSw?oc=5",
+      "source": "商傳媒",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T07:51:51.000Z",
+      "timestamp": 1796802711000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "クラフティア進軍日本地熱發電，出資熊本縣ふるさと熱電",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ublc0cUh5MFkyQ0xjUElhLUdtYmI3VUZyekpqcVJ2cmVqV1dzVWthcGxiN19vTTg4V0JJMG54eVRVRjBuSks1SG45MkpIdFdPZmx5dHVoZ01zbGZZclN6aFFENnp5MGJhbnNfQ0llWlg1RXFIZVJ3R3Rn?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "【即時新聞】Ormat Technologies(ORA)簽署最高1GW地熱發電協議！跨足資料中心股價卻跌逾1%",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlZRMEFsbnpmZGVVT1pRT3o0ajMtVjhVYmlWeGJJZjZFUmhSTTFtNkZrQ1RVZU05Y2RkX3dfaUx3YnBVTnhFNmgyd01YeWRUV1BfajBIQjhMUExxRzJTQUZyWl9qQjJsRTJjZHNIeDNYSTIwNldXWG9BNU9tOWNOU2QyaU84MWN5MXV3T0VYNHQ?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "中租插旗地熱發電！陳鳳龍：年供電逾330天 具基載潛力值得開發",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52cnhmMElkZHA3OXFFd3RQa0hWTkVDZmlieV9XTUZ3YlVzM2prX0FNMFYwNnRHQ3JILWlyUm1ZVUhIejZGOXM2c04wOXRRZXNnOFRyc1pHdi1sWWVZQ25mZnlyQzZyRldzaVYwSk5rWQ?oc=5",
+      "source": "知新聞",
+      "sourceUrl": "https://www.knews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "全台最大地熱案場獲准籌設，結元能源與科技龍頭洽談售電",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjZpMnZualJ6YWg2aWUxd1lXZmlPeEZjWWdfd2tQZXhiYjhlRFhUYXRYTnlhSlBNQ3d1X3I5OEFLMHEyWFFhaUZpLThqZHFkNDl6Q3BEcktFNmk5cVZQa0czR0J1bXNtUFdBMmw3UGdsUUpDM3M0dHZqZFc4bTE1dFd0Z0E4ejdmc1VOQjlCUWM1RUNKYTZya1FDLUtEdjdOOGxzdHJ5RQ?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Ormat簽約評估最高1GW地熱發電 機房可蓋在電廠旁，開發不必綁在一起",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMnlIR3hJWU1CRmR1Q0Z1NFVjSVRzaGF1X2xFR0d1NVJROUNCUlFfQ3UyS3V5R2pGVEs4SE1Qa002UUZKT3diWnVQRHk1dzZBZnVKRzN3?oc=5",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "https://uanalyze.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "將捷地熱布局再推進 四磺子坪二期19.8 MW電廠獲准籌設 | 熱門亮點 | 商情",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aMl8wcXh0cE1wUFBYemN4Vl9WeHhuelhVeEZfNUp3RW5iSEd0WWxjVERRZjl1SXNQV0EyRkQ1UFZYWndqVDZuUGRhMjZxRmUwaFliWnFBSWVEZw?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "北投不只有溫泉！從百年梅庭到藝術眷村感受老聚落的創意新生- 瘋台灣",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WRGVSNWVBLWVickQ3MjRnWDRnUDR3Nm5sblZnRlA5ajRNLXRGaXdnUVV4d19ROEJGUWlFcGNBQ3BxcnRZckE5a1RuOGp1NHBEeHd6ZnFXRFNTdXc1V20zalViMUlrMVNkSWF3Qg?oc=5",
+      "source": "觸mii",
+      "sourceUrl": "https://truemii.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "將捷19.8MW地熱電廠獲准籌設，拚2030年併網、布局百MW版圖",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUExKOGdYQTdaZUpTaWJqSEx0bVByb3hSWDE2c3cxTkd0azUtTHVTUHN4ckxhREpiNWZtWlc5d3VHNnN1WnQwNm9ZNzFRd3Z3WW9iWjJaT0pEMlNjMXR3UmNRR1lIZFp6WDdOYkVFRG1HNTFiY1JFWnhSbVByRW5HOEhjcVhWVkNxRzFUSC1KdXhxUm5z?oc=5",
+      "source": "Reccessary",
+      "sourceUrl": "https://www.reccessary.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T06:24:38.000Z",
+      "timestamp": 1796279078000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "墾丁海域珊瑚遭刻「看三小」、全台最大地熱案場二期獲籌設許可、歐盟純電車銷量首超燃油車",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wRWNpd3czRHUxbzlveHQxZVFuZHEyV1poQ0dFVElSV3FJZ3ZIREY4SmlKVnBHWnpqaVllNERZcDIzdGFITzVROVE0dHJUQQ?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T02:41:08.000Z",
+      "timestamp": 1796265668000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "全台最大地熱案場　將捷四磺子坪2期電廠獲籌設許可",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EdVJxa3JZRXZYOTVtYTJCdW5ZMjlCb3NlSFlPNmxmczB4bkVMQUdQNEx1YjcwV3JOM3haNkE4c1I5ZFFERlByUU9qcDNTLW1FSFJaMXNXMmFvZ9IBX0FVX3lxTE40MlpqODJRWHdZSXc4dTdkaXVNY0FqU1Bod3ZaeDlHazRhQVdGNkNKYVd0a1dZZEZJWU1VNWxxM3RCYWFxdWZ2QW1fakt3ckFXTTNJb1dqdlVhOU91cFFR?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "全台最大地熱案場 將捷四磺子坪2期電廠獲籌設許可 經濟日報",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "將捷地熱事業再推進 四磺子坪二期電廠獲准籌設",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zUVNTV0lNb3ZES1pxWkdVOEZOYklBcldUdzB2d24zRV81SDBFVTRZRXpkRlhoYko5NjRFTFItYjNGWGF2dnhsMTd0UVJGRUk?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "將捷地熱事業再推進四磺子坪二期電廠獲准籌設- 商情",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GdkRKdElZZWlSR0tibzI1QUlpWFFQNngwSm9lY2MtUG5vX2FmVk9peFhtNjZFUTF3ellBYm5aTHJyMDUxS2diZ2JZOTFSU2l5S05VNWlFLU5rUFAzbXVn?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "打起火山的主意？Google簽約採購熔岩地熱電力 為AI資料中心找電",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zY3NOT2ptbGNFcVpXTF9PZE5ySTlSSDJUeHRYdUFBdWRsS3JGdGZBOFAtX2NUdFVWaFdlQWpDeXhXbVlTaWg4Rk43WlByRFF4SEJ3VDdnQU5mU2x3dVBn0gFkQVVfeXFMTk9MOTJBaExUQXBWbGZvQUtPMFI5U0hMdDlFTHZVbnRUTVZEQ25EbEtxeHkxN0FGWWVRY0lmcEFyOThBU2dwdUY3eE9QWnNLUlpMTWRLWG9MT2RWNW1TUlcxWXYxeg?oc=5",
+      "source": "倡議家",
+      "sourceUrl": "https://ubrand.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "iKnow",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mVE1Ea3hTcFU1NnAwV056RXR1V3FrYUFQWXRLQVBVQlhDLUNlbWZOclpoVENiWHdqRW5BSUpJaFNNQ0JDTG5TNjF5bG5wWG1MR2JoMmprS1A0Zw?oc=5",
+      "source": "科技產業資訊室",
+      "sourceUrl": "https://iknow.stpi.niar.org.tw",
+      "summary": "",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "台灣電力大考3》地熱開發藏兆元商機 工研院揭四大瓶頸",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSHJwbWJhRGI5N3pQMi1TN0NjN3ZxdFBHMlh6SGdZa2VyUVg0TS1Ob2NxMjlQNE1WQ2taVXJUeDV6a1gtQlNxdmNNNlQ5NnJINUpUWnBVYzdQXzVRbUd0OG1lWkw?oc=5",
+      "source": "民報",
+      "sourceUrl": "https://www.peoplenews.tw",
+      "summary": "",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "timestamp": 1795420800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Google押寶地熱發電 簽約新創導入火山熔岩技術",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyV2ZIQ1VjWEVSNUttbWs0U080UVlZZno1WFhweEZlVGE1bjZzQjNjRF9CVFhVcWVmZmNKNGplVGlrTEpSaFdYT1NYRmhlbXRpZng5MHBfeU9EQdIBX0FVX3lxTE51V0JVbzNvZzA4Wkd4SktqVjF4bmdUek5HTlAzRXhMTWdlNGlMc0RSRTcyWXI1VlRjV2doUEVLWDFRTXZxM1hjWUZBSlRlNzdXNlNtSVd1N0oyTG90NXN3?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "timestamp": 1795161600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Google擴大AI供電來源 簽5億美元地熱購電協議 - 頭條新聞 - 新聞",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkp4NHRhNF9hQ29qMy1DUXFEMnR4aGliRlVuRTVGdzMwSDNpdWdFQ2UtRFk5TVVpbkNuQXV5WEt5QU9PVTJIbHpDVUdPeks3amlLNEpFdFliUk1ZSDRiZUt0V2xtWndmYnNnY0ZWdENidWVJeW9LWl9PLUpzRnNnUFRid0E1LV9VcGtBd202MjdkQQ?oc=5",
+      "source": "MoneyDJ理財網",
+      "sourceUrl": "https://www.moneydj.com",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Google 向火山借電力，砸逾 5 億美元開發「融岩技術」",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHN5cEVaNnhSXzk2UnlpcUVxeExuYUJZZ0Q0WnYyVE9VV3pQMGFGR1hsQ1VFMlVzOFFJNjFMS2FTS1VsMFJOQThDU2FjYWkzRTJhcEtoMEx6VHRZZTlCSXEtZnpZVUtRZ0llN3FnaWpZaXdRUVNmTEtFU0E2bGlfZGR2NlgxUFJvYnhJcXN2VWRWLU4tRGo0ZmZGaVhKWEtoUkE3djdQeFhGY1A1eW85dG9LVE9hZ2YtclE?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "timestamp": 1795075200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Google 再簽 50MW 地熱購電協議，超高溫地熱最快 2030 年供電",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPODBhajluaERPV29meXByenJtLXRwaTRKeDhjVFhEWjlkam56LW1keWMyZklQeV9Na3J5NUstUTFLb0tESnJ3OEVzTmNndndZd3VGbGdqT2xiSVlUUnp0aHBOT2Q4b3JlUjA0dXQ0VGZPVHJsUUNKVFNBa2JRWV8wVmVIVjhRSHBNQXdwLU4yZlRXbEJZOXJn?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "timestamp": 1794988800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Google簽全球首筆超高溫岩石地熱合約 最快2030年供電資料中心 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOTXgxUXN3ZkRIYkFtSHpvVUhRUVFrcE1YbV83a1NJZEc2aThpRXdoRkR2cnFCZHdXODQ4amlKYmhhRVdTc2VlUG1Eem5KTkNSeFBUZG01cGhhWTNaeUt1N0txZlBtUU5jMlJjaHVGNlEyR1B1MXB5aVFFdXROaGdXeDkxdFltbU5BbDlaaTF4Mjlwek9kM1I2T25HV0FxaHgycmc2RjM3cFNzckJHLVBWUjZYdFBlWU4wZlNDQTdic2p1RmxKTDlxczlEUkJTYU1QY0RaM0ZRWU8xelI3LVdZQUg4LTloanpLOHoyTW5qNlV2UXZDUmR3WmRHSTdCUjFpT1phR0NjMWtORHAyd3pCWkF5Rlg2MVZsM0phOElvU2kyQ1IyalVUX0dhWEx4ZnJKV1BlVVdPSjM5ZlJaTTU0dWs4Z3FkT1RxQVhxWmJJMER4c0pFX0dSM0E3N0RLWU5LbVM3ZVp0SHhjMkFuNFRJSUpuWXk2TWdyZlcyN3c2dWNyNUtPVEVhYg?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "Google簽全球首筆超高溫岩石地熱合約 最快2030年供電資料中心 商傳媒 - SUN MEDIA",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "timestamp": 1794988800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "《探熱記》影片觀賞及映後座談：11/15 宋聖榮 VS. 鍾孫霖",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKTC16UkRiZUVnc1VzY29iZm5XUWtoenR1TEJQR05VNGdMa011S0hoUDZNWGVSdnRjQXJnTy1laUxVck1GQ2FlVFotaVVrYkRUMGVNV05OeTdEQTdKaUhfSmRhZHdoOVE?oc=5",
+      "source": "國立自然科學博物館",
+      "sourceUrl": "https://www.nmns.edu.tw",
+      "summary": "",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "timestamp": 1794643200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "115/11/14-15「看不見的熱，看的見的未來」聽聽地熱系列講座及對談",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GUDhWTmRoQVlZTTBKLWswaHBtdDdyYXhiTDg0dnN6UUZSSTFJSHAyNVhVMlhWZldIM1F0cWtvWG5qb3ZPQmtrVjVhdm9uRUVFdVAzU1Y5Tm1OeHBPWGlRUVlKZF9ZZ1k?oc=5",
+      "source": "國立自然科學博物館",
+      "sourceUrl": "https://www.nmns.edu.tw",
+      "summary": "",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "timestamp": 1794643200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Fervo下修今年地熱建設支出 Google供電案仍按2028年時程推進",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzdVpRT1QxYkhiejNLNFZyRmZaX2hOTmZ5bnJ1NzI5bTJNOHRaT1k4anBFZVRrNmp5a2U2N1NfWUpMd1NkX2hjOUdfOXJYYWpLT0RVMGVn?oc=5",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "https://uanalyze.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "timestamp": 1794297600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "為AI數據中心搶電！Google押寶地熱新秀 Fervo，挑戰天然氣發電成本極限",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdi1sZzFrVkE3YnVjZm1admJJT043bHUtMVRrN2x1bnBBaDdDdE5SOEhINTUwSV90QXY0U3FTSEtzOVBwOUh4MmtWbmxKeU5CTFZRcEZpNExnWXdoRFdfWkxfWElBUzZFOWhwdGQ3dnNnQnd6Qmp4dEJham8zc0I2N184OG9JVzhzMlZLLXNB?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "timestamp": 1794297600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "Google簽下396MW地熱合約，Fervo Energy簽約收入規模躍升至119億美元",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50aTF3ZWpBbGcxOUVUM01Ta3p3QWF0a0duMUNSUUFqUEZoQlNlUFpUT1l1a1dwQTlDeG5Ba0prOWo2ME9NQ3lNdk5rNk05cVIwWER3SE9WUFlmRFRqQlcxRm4teXZWSDJySG85Q0hlUnpIem9sR0FxTWdR?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "timestamp": 1794211200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "太平山、清水地熱輸了！宜蘭最強景點狂吸150萬人，遊客讚絕景不輸國外、 全家放鬆玩樂首選",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xbXUtR1dpanBja0VmNVY4MVp3d3ZxUTd6RUVTVFhuRVJPLWNxOGUtTlNaVkVHNTRoNkFkZXpQeFpTVzBvVVFqdG5mMXlJQkVP?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2026-11-07T08:00:00.000Z",
+      "timestamp": 1794038400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "【Mahalinga好好講】 完整節目第132集｜大地的吐息—台灣如何走向地熱共生？ ｜原住民族電視台",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYk9wSk81b0JGUXlOWEd1Y3o1c2tlcUEwVnI2Rkx5c094QXNvZ2kyRHpBV1plZkJVNFVWeTV6bThkR25zbVZENWttaEQtcFc3b1dNbkVxeEQ2YndGZGdUQUFCaXdHbzk2WDNvSTI2NGM0V2laZzdjOWpJRUpDYWVpT2F3?oc=5",
+      "source": "原住民族文化事業基金會",
+      "sourceUrl": "https://news.ipcf.org.tw",
+      "summary": "",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "timestamp": 1793952000000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "不只玩科學！第7屆臺灣科學節本週末開跑 科博館推限定地熱咖啡、探索流域濕地",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41T05WRXhDblhEVFdUYlJQZ0NYU2c1MmZDclJYZThheEVoTEo0RVk1eXUxaFRuUjY0bEg3aktzWXFtT296VXlkRUlJSDdoR3dmV3BtSVdSR3hKT0V4aHFPbjVYODNoRGs?oc=5",
+      "source": "國立自然科學博物館",
+      "sourceUrl": "https://www.nmns.edu.tw",
+      "summary": "",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "timestamp": 1793779200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "台灣地熱資源潛力豐富，開發仍受地質與成本限制",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnJqeklXcGs2VFNzZHRpVDNOUUtDM1JhZkUxQzh4TXZyLWJNT25pWUhjUVJ0QjlzWkNiRG1xdmNUZnFjTzA5X3FNSWVqblF3NVFUaENGRWttd2tnLVczM29PLTR3WkQ4dUZBb3hFb255eDRJYlQyMHE2eldaRWdqdGMwQlpTall4LS1wUTVRMzZITjRiNmFj?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "timestamp": 1793779200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱國家隊鏈結國際能量 熱啟臺灣地熱產業新局",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnp4RWNIZ1QyZ2NMcGdQVFRzQllMUFkyMGNwOE5BdjBwOGZaVFdfUklQREZGcTRndXVWQ1Q4VkYwZXY2b0JteHZERFo0TllpM0NHMTRadVpVcWVtZjd5aWJ5ZmJWYzB4Wnc3S3VOM2ExcU02Q3BXTnhZX3RXaTJpeFRxTVMzMC1KVzFDVg?oc=5",
+      "source": "經濟部",
+      "sourceUrl": "https://www.moea.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "timestamp": 1793692800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "經部組地熱國家隊鏈結國際能量 開創我國地熱產業新局",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Wd3A3aWwwdmM2bk1TTUpKeHpLdGFjZlJfMFA2cUVXV0M0YU80bEk2YzJwdHhLVUVkS1V4UHZhWWpackVwbzJlcUFwT3V1Nks50gFWQVVfeXFMTnYxbURLUU1GSURXZk1rSDAyVDNQUk5vdUFPSlJGTXIyVmRfZ3BXWGV3bDc0Z0FPcTlXQVF4TUl2R3M1UHJ2bGZSMmVvZERTVzNiZTYweWc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "timestamp": 1793692800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱開發迎AI新解方：探勘、鑽井風險有望降低，專家拆解融資與土地門檻| 新聞",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqM29XaG5HQXg5OVdpa1hnMktFMzJicG5oMU5iV0lUb2gxRndYVm43bXlxUFFOMEJ1VXpNcDdxR29LVmNBZGROVVdaWXQzMld6QU5VbVhhUTdPMlNTNXQ4eTdSR3F2ZElCZTJyQWoyQ2p6UjdvOE8zX1I3MHF3cTQ?oc=5",
+      "source": "Reccessary",
+      "sourceUrl": "https://www.reccessary.com",
+      "summary": "",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "timestamp": 1793692800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "仙氣飄飄～地熱谷",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EWllWWG8tWFRiRkhIVkZCUzRCLTZzZzNnbVZnTUwwU1V2RldYQ3FKX2d5T1oyUlpwZjg0OGNvM1hBZkJWMTdDbQ?oc=5",
+      "source": "PeoPo 公民新聞",
+      "sourceUrl": "https://www.peopo.org",
+      "summary": "",
+      "publishedAt": "2026-11-01T07:00:00.000Z",
+      "timestamp": 1793516400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "新加坡能源週2026：電網擴建、地熱與勝科進口電力",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2NFQ291dEQ4MjJNcjRJTm9rWWtPWk1SNjF6ZHlOT0RKMFpRM2tRQ3NxMHZ5dXhRMFN3eHotSmc1ZWEtdTBQSUMwejdqMkk2bzI1cnByWlZPaXV5eW90cTdvNjdQeEsxQ0VMSEVZbmdNQWppMENqX0xqdkJvU1B2RDI5M0ZrRGZEZWFOVnlkYWNFdHk5ajh5Ti1vcDNKM19D?oc=5",
+      "source": "Reccessary",
+      "sourceUrl": "https://www.reccessary.com",
+      "summary": "",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "timestamp": 1793084400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "遊客丟棄的垃圾，竟讓黃石公園地熱池出現奇怪變化",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hOWtZd3pQT3hmZVJRbXdSUmFDSUJ5WEYyM05tQ1dqRWxzcDIzTjUxX0Noay11TUt6Z1pQQU82SVRNMDViQ3VwQTQxYThQRVpiREl5WGhiTTRNQzR4bG1nSEZBRERSSUVKSHkzbTBwdw?oc=5",
+      "source": "國家地理雜誌",
+      "sourceUrl": "https://www.natgeomedia.com",
+      "summary": "",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "timestamp": 1792479600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "臺東推動地熱資訊公開 探勘成果走入地方、深化綠能認識",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FZUFxX2kwVGNxNzZ1bEVYVVA2MWVkNEVvV3RLS24yaVBCNUg5bmlmS21FcmhsSlJKZTBVQWt1NGo0LVRRWl9jakt6cFk1emhCdmMzM3h3?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "timestamp": 1792479600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "全球首次，Endurance Energy 完成海底火山地熱發電測試",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUy1XVjV1X2l1WWJwMXZjcjVZaUxxU0kxd1UtRU5mS0x1ejRLM0kyNWlpVk10NG03Y1RraExRU2IteUdibWhqMHpaNVBKMWdMM0VkLUVwZE81akE1U1BmWmpHdTV4YTNPdVFNNkRUNG50c2hDQkI5MDF5Z0s3U1JxejNsNEc0a0ZQS0NmbTZMaXl3ZXl6UU1vRlVQVjlmdFNfRXc?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "timestamp": 1792479600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "📣【Mahalinga好好講】 完整節目 第129集｜大地的吐息—走進日本わいた的地熱日常",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTkJBR01ob2l4YzVtX1ZNY3RyNWNQcmx0RFFjYzE3Ymw1bVAydG45Z2UyQldVTHh6UU51NUVvUG9vRF9nQk9fLURYZ21wWElkWEU1VTNkeXA4NkgyZkI5Z2p6cU43LUxyYnZZTnQwcTI5endPbXdzMm5wUnJmd1hwUGh3?oc=5",
+      "source": "原住民族文化事業基金會",
+      "sourceUrl": "https://news.ipcf.org.tw",
+      "summary": "",
+      "publishedAt": "2026-10-15T07:00:00.000Z",
+      "timestamp": 1792047600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "跨太陽能、地熱與風電星耀投控盼明年上半年登錄興櫃| 證券",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkSkY1cUFYNF96QVFxWlg3bktxdkQtWi01OEtNd3dVbVpEQXdzSWs2M2RJbld2V3JPOXByOHVIZVNSQl83aDgwUmQwUW1yRkZ2ZDV4ejlBTFBTNEhQTkE?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "timestamp": 1791961200000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "經濟部攜金融業推動地熱開發，金崙案場拚 2027 年初併網",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUN1Nmg1SXdfNWlVcTdEdlp4UmplZzU4R2hIbWtZUDJlTGFnQVRsXy11NldnSjNvNEloeTQ1WUtmOTNMNUt3UEE3WmtoTVBzcTl1RlFYUUdEOS1Uajl5R2FSc2VQcTB5Vnl2cFpFblVVRFJKVFR0SWFIeVVzTmhVbHZONXhHc05wRS1LVUdTckd3UUk4Vnk0MjVfMks0WF83VTQxU1JpUkRnWFhKemJfMUMtN2VYbGJ2Zm5BekdVeWdEYm5hbWh0aGxBZ0Q3SjJodVgxQzBDTUQzY0VxVTZMZWpWaw?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-10-12T07:00:00.000Z",
+      "timestamp": 1791788400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "AI淨零／經部邀金融業訪金崙地熱案場盼綠色融資支持地熱發電| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wV09WRHdwaHFxSG90Ym9ZSHYyZUxiWTRpZ1pDOTY5YzB4clo1eHN6LVNWV1JhQ1Z2TzhCUDFMZW5KSDRoX0IwdHBtSDk4RlA5M1FUSUJNeUY5WHBhWEE?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-08T07:00:00.000Z",
+      "timestamp": 1791442800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "引領綠色金融！經濟部率金融機構考察金崙地熱案場 助攻地熱產業順利起飛 ！",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLUU4eWItbWhLeGdJYXpWbVRac3RHa1UtazZkaHBXTlNnU0c4UTgxWTZ0TmxDV015czd3MzRQeU5QVjhEcUx2NUx2SUxHQlJaSlQteFc4WlQ5b0xqd3BXODNVSUhVYV9vUW1vbFlMN2p6NHZNa2g3cENDMUdIb1VuSV96WThhdkNKTXRGRQ?oc=5",
+      "source": "經濟部",
+      "sourceUrl": "https://www.moea.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-10-08T07:00:00.000Z",
+      "timestamp": 1791442800000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "突破傳統地熱開發限制，Fervo EGS 首批 33 MW 開始供電",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWjVnQXMwbWNBRFF3X1F2dHdMZ3dTRnNySFZpeFNWdFVmZzRJcU5wSXF0TnBNUEtHWF81cG92NlFlWEF0MDhNckgydkp3d2J4QXlsUGdOb2c0eG9wVDdPcjZLUmgtWlNOVm4tTXBjYkFzX2pPeGl3UDJ1M2pld2YtVU1PMWlxaHJnOFdvd2hsaXlzUURXZjFvRGs1a2RGOXVPclFwMEhtUUdiMnBiQ3c?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-10-02T07:00:00.000Z",
+      "timestamp": 1790924400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "新穎地熱裂隙流體精密成像技術-綠能科技-尖端科技-工業技術研究院 - Industrial Technology Research Institute",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1hPWlNkSEwwZERoRHFmeFpKY0w4VnpqZHBkSVNKMEtQOWlFRllyZEVDUk1WcThOeHhXRzc3bXhfbGhBUmtXekl5Q3NDVERJUE1aV2tBZGtLN1RqcmUtQ0NTQ1hKNDlCYktPNzNRcTNLckJIcVk2aGdZZWpfdVJmVUJQSjljWl9IT2hVRll4Ukxyd21wWDQ0ekYybXZGSGVkQS1sS0pMUWowM2wzVFZETFIwaGh3YlBtaDA0VjY1cw?oc=5",
+      "source": "Industrial Technology Research Institute",
+      "sourceUrl": "https://www.itri.org.tw",
+      "summary": "新穎地熱裂隙流體精密成像技術-綠能科技-尖端科技-工業技術研究院 Industrial Technology Research Institute",
+      "publishedAt": "2026-09-30T21:03:51.000Z",
+      "timestamp": 1790802231000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "專訪》地熱從示範走向產業化，結元能源拚 2030 年開發 40 MW",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPenJxSzBOT1V4VHBlSGF3ZzVwcDlVelIxa1FBUXhjczI1cHNiUDNia0FpZjFFeEdQVUFpMWtuUTBPUVBTT0pfUnNWMzNCbzNmNHRUSnRTRGE3THVfdkpGLXJ6MDBxY29lQ2FHeVExOFlhWnlVU3dIVUJhWWxrMFgya240QXViS2tZWVhXTEVsd205QnpTeWdXQmZpWGlVU3NyaHlac0cxSTNTZTNhWUcwaWh1ZWpxQzRBdUV1Wl9FRVRBSGFWMHl1NGZoMWZNaTdxaDZwaUF3ajMxVFBXZm5RUHJDZU9FbzQxR3phMTVtQQ?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-09-30T07:00:00.000Z",
+      "timestamp": 1790751600000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "美國加碼地熱開發！投入 9,900 萬美元推進下一代技術",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0YwNzdiU25MUTNXQzNzWTFJc0drbHpWeDF6MWRNTFJ5d0Y4dktPU3dZTmN4aHV4R3Bxc05oem1NUllSdFJwNlNpQWF1RzBYV1Ntai03UmZTNG0zc0k2TjJ6RHlMdjVwRHF3blJUNkRBd0IwNDlFSzBYMjdNamRSZ3g2TUwyVTNaVUMwNmRDeUxWWDh0R2tnWGQ3QlVldzFjeVlIZnRCRUpXUFUwZkNIUkFhbGVsQzNDOFJfSQ?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-09-22T07:00:00.000Z",
+      "timestamp": 1790060400000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    },
+    {
+      "title": "地熱潛能等同15座核三 台灣為何守著能源金礦發不了電？",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuZFVQM05sLXFHRmdYb193dlBWblRhSnU2MlJ4ME8yOExIcnV1ZC1oNTFYOWRzc0Q0OXFqWlo1WkplYUR4a05kbU9rNVZqTGNiaFVTeVdmemZJRVk3ODBKcTA3TQ?oc=5",
+      "source": "商業周刊",
+      "sourceUrl": "https://campaign.businessweekly.com.tw",
+      "summary": "",
+      "publishedAt": "2026-09-14T04:25:34.000Z",
+      "timestamp": 1789359934000,
+      "matchedKeywords": [
+        "地熱"
+      ]
+    }
+  ]
+}
