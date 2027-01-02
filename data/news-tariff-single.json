@@ -1,0 +1,982 @@
+{
+  "keyword": "關稅",
+  "keywords": [
+    "關稅"
+  ],
+  "mode": "or",
+  "fetchedAt": "2027-01-02T05:58:43.678Z",
+  "total": 109,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 104
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 12
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "川普愛挑美股休市時放大招？從關稅戰到伊朗戰爭有跡可循",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pZkZ0cGJ1cS1QenJFZmQ1TW5NYUl3TzFWRWM3N3VlUFhEbExLclQwT216b2V4YXFJd0QwcVR3R2VnLUNWNXFQWXJiZGRGcTM40gFWQVVfeXFMUDdiVFhhNWEwRlppY3JSVnVJRE95cjZTcG1XeEt1dFI3Rm45M1ZLV3Q3RkR6WVVLeHczLVJHUklaNUFIbnBOa0ZFZ1doODc1SmhmSFNlRHc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:21:49.000Z",
+      "timestamp": 1798863709000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普對精煉銅加徵關稅！銅價急漲，哪些企業有望受惠？(FCX、RIO、SCCO)｜美股評析｜豐雲學堂2027 年 01 月",
+      "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPY0JvSmgyWkZwMVNBVElHUFZ0T1FQNWJPR2hGMmFvb2N3YkRXRnM5QjBKZWdWZXhYMmo5SnV1d015MzdxTGJFRERaUWFtb2ZTWXgzQVNHR0V6bHNGMzlSMUMtMUtlRXVmd3haZEtGekp4T3hhVXViaUN2MC1fRm9MQzgzVFRVSHRiTnBRT1JWLTluUzhoa3RKTXBnQ1U0YWNLZ1ZrRWNyM3FfQWxhV1JRNF82aEFGR3otSXF3QnFhRzVlUXlVTi1qOE1ya0dWSEktTnlpQTJXaHM4NWlKakVnTVo2YkRwRXhyeE1sQTdheldqVGN4Ykp0QlBGT1Nzc3VuMHJxcWFpb3NLQkpEb2J0TUU5NHNkbndUem1yVlUxQTlEQVZQcVFjbTAyeFhIYUp0NENCMTkzSTJUMl84RE1qZjdzMzhTNlZqZkdTcjY4NzBkS0JKdnZIdi1SelJGa1NYVTJHYWNUMmhOeVk5SFhya2lXemhfdW1jM0dhZjlGMW9lS1lkbnNicnBLS2NIODRwQW5ETEV6TU5YempMWUdySDFDMXJOaGFKb0huOFdsbTg0cmFqaTRpQ3YtOEVveHpuZzRFNmlHRDdwQVpyQXBaWGctSFE?oc=5",
+      "source": "永豐金證券",
+      "sourceUrl": "https://www.sinotrade.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:46:57.000Z",
+      "timestamp": 1798861617000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "印尼與歐盟自由貿易協定生效 全面大砍關稅降進口壁壘",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HVEV2dTRvUmNtUEd0TjJ2dC1FMGRaaktzakJsTkY1dGN2UGd2QXhzQk9jTHFSel9aMlQ4djBJbV9ueTBZdnRxczVZc0dUdG1MSGc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:48:49.000Z",
+      "timestamp": 1798858129000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "印尼與歐盟自由貿易協定生效 全面大砍關稅降進口壁壘 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNemhGZXVQQm5ZNHlpMF9qOHktSk92dHBwaGhjWmNIWlVTRUpTa1o0TzJJNkI1RDBXdS1pdDc3QWpCZEFzYnl2czJEYWRuUFpkSXcxWDdud1REUTFuYnB0NWZVdTBjNjFvRU5tdlIzWENpUlpOM2MxUjdOS2ZOUUlCMUZyekJHNzl3bUJaUDU2M0ViWVlEUEItWlpTVnp6M2pxVEh6blZHQWIwNUZTVks3ZHFoczRTTW9EUDc3V2dxbmJNSkhEckpydU9MZUs4N1dELW0wX0ZJMFhCbWVwTG82aWNpQkFTczh2RXNMV21KTGY4cWtNQmhrdHpaWVhpMkxtdUE4dHk0bGlOdjhjQkEyUXVRbEQwc3F3Ti1FaUp0MDVLSTZCTTlucVdoR1BleHdzdlRUdll5TEpLckZRbllfQi1UNzBMblY0Y1oyN1NHMkVNQ2kwY3F4ZXVuSnMtdzc5SGVDQl95UDJ0eHgxc0FIVTR6VV8telpfNU5HRDVDXzdoeTNXaEs5YV8zczlZeVF4WDU2bg?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "印尼與歐盟自由貿易協定生效 全面大砍關稅降進口壁壘 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T02:48:49.000Z",
+      "timestamp": 1798858129000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國簽署網聯汽車禁令提高加拿大汽車關稅- 國際",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zSW9fdWpSdERqNUlqcFplVF9rX3NWOEV3MlNxZnNnRW0yQ1pZbGM0S0dZOFFHcTlxX0trOWlNTTlnZHpQQldCTzh6Y0RzVXhNRS0xMDNYOTF6X0lVUldHQ3hQQkxWMVFyQ1pvandhOVhsSzFUOVBr?oc=5",
+      "source": "香港文匯報",
+      "sourceUrl": "https://www.wenweipo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:41:01.000Z",
+      "timestamp": 1798857661000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美加貿易談判卡關 美擬將加國汽車關稅拉高至35% - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQcE9iZlZPaVJXS0NQOUhtSzAzaWxaSXFybzlOcWhFSUlBd1FRbzNLTUNVck1zc2ltYzQydVJZV1BiREM2aUU4dGg2MFc3TXhnUFljUDh4b09OMTBYOWk4WGhuQXpOMnY4RUlERjdiX1NHNVdoNm9pOTg1cHl6dkxtUDBNaTR2WmlwMmRWbDNJYUJXdjFFQ0tBRmZ0dzh6ZDYzVmE4UXpVNDZPaE90LXI3UEFyQU1qY1ZzaXEyalJ6SnhZMzVvUm5kSWFIUEEtNS1rSDRtU214S21ENnBla2pfa1pFX3hsY0pWUnRmS3Rmem9Pc2RpQzlLbGRmaFZsZkVDTHFRblluVFozMjRRcmx4aUtRbExCcWQ2SklCU01TaXRLak0wQTBwU0lneW90cHRNWHZ2eUMwX1lqUkEya0VmcjNqOXJQNWk1SGNURDhVZmVoNDVVYlZPSVYtbzdOa2tZU0RpeE4zTEtKU0k?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "美加貿易談判卡關 美擬將加國汽車關稅拉高至35% 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T02:33:15.000Z",
+      "timestamp": 1798857195000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美保護本土車業 加拿大進口車關稅增至35%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IdFR4TG1fc2d1cVI5djJEckxWaGUwRUZvQW01dkI3OVA4OFozSC1OV2o4TjkzS2ZlT2t4Zk1PNmhaMnVTRnVFVVZaMnBvT1BfeWtSdllaQ1A4alU2c2RWVdIBZkFVX3lxTE84bjdpYjlremhvbUFqTDR4ZzFvdUhsckx3ZUExUGxUdUVUYmt3ZS1KSTl3N1pXWGp2VHB5UjhBX2xvNmxaWnBEbzF2OGxTcXlfSTl1Nm5HeU56OG5jSjliaUw0S2xSUQ?oc=5",
+      "source": "新唐人電視台",
+      "sourceUrl": "https://www.ntdtv.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:00:54.000Z",
+      "timestamp": 1798851654000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "菲律賓稻米進口關稅調升至20％ 保障農民收入",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMkgzaVpvUFdPVzJySVBHbHpMekFMV2MxcW5TdDFJNU05NUhoRGNfaEdWXzZSdjRTVnI0d3NJZ0MySnNCQi1zVFJpclRhUWhOMUFEcEVHblpZdGdKX01iUktsM0hiQkxSZEw5M1BkLXpEQllDZC1YOEx6SEZyYTdoTXpsVzk?oc=5",
+      "source": "索引新聞",
+      "sourceUrl": "https://news.org.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:53:00.000Z",
+      "timestamp": 1798851180000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美新國會明開議 預告廢除關稅政策",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83NDhuWk1zVTRhR3VYdFlKSU1paUZncDZ3YVl2U1JVbV9ka0o3cFZ4TmJ3ZVVxdDY4Q284VEZMTFJ4ZkFtMzEzdW9Fci1PbE5rbmZ4djhEVDI5c2lOX0hYVHpDWUZqWFU?oc=5",
+      "source": "人間福報電子報",
+      "sourceUrl": "https://www.merit-times.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:52:22.000Z",
+      "timestamp": 1798851142000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普擬將加拿大汽車關稅升至35% 產業界批重創北美供應鏈 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPb04yT3JnREl4Rl9JWmdKVXFmOFZPY2lWQmZUZnBhR244cTlRSUg2VGRlcjM0ZFFya2JCdXZXdkVEd3A1M3VBTVh4UWxNWmtJT2FsNnV2NFUwbHlmVms0dWdscnFvUXp2VlVkZy1leXRPOW1Bam8tUWRJVEpyWnMtSm5ydXZHVjlFTkFNRWpqZy1WWTVxLW5kVVdUaFc0bFAxTEpHcHIwc0dDb2lWZFpLcDVvZjE0bE9NYkN4YjF3SFdGUlp6UllKNlk2cHZVRElWbUptWWNBWlVDRm51QXZ1dDZ1d1F5WXFQRkRYWW9WVURqYUtZZlZZenJWd1FxOFVCSWhaUVExUWhfUUs1YjhLMGFtTVlhZEVHMUVKcU9tQnZKSnBfMGJHNnE0cENlN2M2MzJWdmxXZl9ldThjSzJsNWxGOGgtcjg1UklfWEhrM0RveU9paTViZmt0cjZfaWpOcUN2YmdtYlNwRGVLQTl6d25zaHAwZE9Pc0Q5NThpbHItN2F3OVplSThrdVlYaXVKYW1YYW1HTmVjMDA?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "川普擬將加拿大汽車關稅升至35% 產業界批重創北美供應鏈 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T00:48:35.000Z",
+      "timestamp": 1798850915000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUkFHMDVmY0ZoaTJVTmVFMDA5S2p1dHYySTFxYUFJNXJwLUNJM3QwZ3N5MWc4bzBibTJNd2NIS2JJNkt4Q1o1eG5oTF9OWElPQ1BhVDE3UTdBY3JsMnF0elZYckdlT1paZlF4d29HbzA5SHhDcmdWRW54QzhkcE9ZaTU2ZmhYbGlfVURXVkhSZlMyYlV5VWltUDFUTWFHWlI4Tmc4VHd3WVpwbzlWWUxzUklKaVlXR0ZUMHltX011RUxiSjhIbWs5X0dnYzdBQVNMMU5tQVdIbGNSeU5udEdyUFJKTlFuT2ZHcWlXNWpuNFlCQnFvdXcwU05vWTF4NUNYb2ZkWVNRbF84dHRzekdmY1VQQUliMl9RNjBLTTZycGxMMGlyZzRMUGEyOHU4S1QxcDNOMVZ6Q2xVZFl2VXJSWVNWRHdIZFR0T2xIMjNZZmtUSnZoOXRKbloxb1kyTlR5cXVtajd1UzYwdml1dVE?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-01T23:39:54.000Z",
+      "timestamp": 1798846794000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美股週四連四黑 銅關稅帶動費利浦麥克莫蘭逆勢飆逾12%",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNOWpGZGpISnYzSTFyaHRUZE9pMWoydTlaM0xxM095dlZ0Z0pYeEpRNUR5ZEEzQ3c0UF9PWFhDbEpGOTJMNFFSUkh0eUtnS1VySWcyQy1zYkljekNGNE9TS3VSVDloTXJ3NDdJb2RhZUIwcDdMcTJBNlIwOXBlMUpNSEhWa3FmMWluR1otU0ZQY3RMaVNwLWs4NGxSWmkzVm4tbWpFVmYybDllemhrS09MVXFHSVp6ZWc5QjAzMWMyTndjcUpkRWpyVU9qbjlQR1lvVzFFd3Vfb05obkxRWWdMLS1ldDVxRFoxbGVtaWt4WVlIQk0zaUd0SkdqWVJBTF8wZm8xTFJyMmNsRDYyUDhEOGxxa1BmMTVyUDFwOG93R0VBQ3dQTFpSWjhveXdHWW5RZEVaLTI4Q1Bkc0xndHFMaE8xVERnSGNwa01wMHV5ajlBWWdIaHFwdXhSLTFENjl4V1FQR0ZCbXVtR0FiZjdnTDdoNA?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T22:41:00.000Z",
+      "timestamp": 1798843260000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美股週四連四黑 銅關稅帶動費利浦麥克莫蘭逆勢飆逾12% - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQcDgyWXZLUzRpWHYtMzVrYzAwMERXOHZzcVRFNDBGTUNGQWZHWXRJTDhvMGdWVjRPSi1jWVVpRlA0OXlFVjV6MTMxSFBnck9lTkZpclV3SU1xYUFxaFJnQldfOGdNRTBneFpIa3RIWWE5MkFDd3k5UTJzUmtWNmQ5MDVuNEZCOWhQX1RaYjA2RHNjcERmUEZMVHJGZzFrUGRtUWI2M3dLN0k3QWNiS2Vyd21SWVJnMUJsOFBUc211b0dxVkdTQzM4Y2cyMnhTWU1pZEFFUUlpOGlDWW55cDd3YnhCaWJCa01UNXh1a1JuMmlROHh4dWN2MU14Rk5LWXBRYzVTd0Y2V3ZESTI3Nnp2T3J5bjRCVWl5R0FaZnRvUnpMMFJULXdqanZvaklTU3Q5WGRCY0RlUGwyMEV2a0FXakw4UlFkS0xBT0J1b0dlVkplRm5iZERGMWtLUVE3Wk02MEczT2Y0cWZJaEZFT1B0Sm9VdzVGc0xVdi1zX0NB?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "美股週四連四黑 銅關稅帶動費利浦麥克莫蘭逆勢飆逾12% 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-01T22:41:00.000Z",
+      "timestamp": 1798843260000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美祭35％汽車關稅 加揚言反制",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUzNZRDktZDdfamIwX1prQkZTNW8wTmxvM2pKX2RxMjdvRkY0NXZ4d1FvM2JhZTduTFVJR3J0a0d1S2NJVW1nZFgySFd1cG1laURmb3NySGgtWTZKeHRpZVltNU41THUyTXdnYmVPSGYxRGtUbTRFVkZESGo2WGludVpodmZWQQ?oc=5",
+      "source": "中國時報- 翻爆",
+      "sourceUrl": "https://reader.turnnewsapp.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T21:49:34.000Z",
+      "timestamp": 1798840174000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美對加國汽車關稅 提高至35％",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBibzFza3BiSzhUZURzSmF3Y05iRXRWRUlDYzR4TDFBZHFkSUlVX0NLSTlxSDd2TGwwS0lFSzJNRGlVWk9wM2s3dTNkMVdkV2NFMm9MMXZn0gFbQVVfeXFMT0poc01oZFZZMXhiSzYzUnA1dC1UNzVqRVA1N01vSmZtU3N4UXJfLWhITlZ3VUpJR1ZzN0xxLUlnbkllUU9jQUNiY2Z5LXlwZXZyMTIyUXAxb2tpTQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T21:30:00.000Z",
+      "timestamp": 1798839000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "汽車關稅35％ 加總理揚言反制- 國際",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lRlhKZlNYNXVtR3ZyMjFBVS1Zd210OFFZR2RjRkhveXE2blhDcC1qRExqczV3OEpOOTUtVU1vSTFEaUNLNFhnZmdlcHV3SG9udWVrNkhwREdzaXNiTGI4WEJiUjQxQy1aSlE?oc=5",
+      "source": "旺得富理財網",
+      "sourceUrl": "https://wantrich.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T20:29:50.000Z",
+      "timestamp": 1798835390000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "汽車關稅35％ 加總理揚言反制- 國際新聞- 旺報",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85SHlFZVh4X090VGROOFZNUDlqSWpIdFJVVWl4dVNZVkhLSHB5cXl3dHJ0RDNmVDZBUTJDVC1jcWhLUGVQMHIzVkZQUVlPaXExc09sekItXzRnc3lTUlJxTXVFNjFwRHYybFF3?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T20:10:00.000Z",
+      "timestamp": 1798834200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【財經簡訊】美國調高加拿大汽車及零件關稅 增至35%",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQUWRaVUE3dTRxMmxqcXVrNHFNOW90U3hzNjFYd1VseFkyWDFfSkJfQVlPSkQtelZlMUZjLTN4N2Z5MnFObmJhT0VkaUJTWWsyb1p5VGpUQWtVVUtMLUh3Q9IBZkFVX3lxTE5LQkYtRjdLR2tXODBIdFhWSE1pOV9uWTZfLV9oM1V6emJZcXV4dVgtakZkdERVMXV5NTE5WlhMWURvbzZDQ205VElmd2d4bjFkNTB6UzhWX1N5RWFzRzlMSGlZNVJRUQ?oc=5",
+      "source": "新唐人電視台",
+      "sourceUrl": "https://www.ntdtv.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T19:10:39.000Z",
+      "timestamp": 1798830639000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國對加拿大汽車關稅加碼至35% 引擎等零組件也納入課稅",
+      "link": "https://udn.com/news/story/6813/9975539",
+      "source": "聯合新聞網",
+      "sourceUrl": "",
+      "summary": "美加貿易戰再度升溫。美國總統川普12月31日宣布，將加拿大製汽車進口關稅從25%提高至35%，引擎等原本享有免稅待遇的關鍵零組件也將課徵35%關稅，恐重創北美汽車供應鏈。加拿大總理卡尼不排除反制，安大略省長更要求對美國汽車課徵同等關稅。",
+      "publishedAt": "2027-01-01T18:04:00.000Z",
+      "timestamp": 1798826640000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【財經100秒】美精煉銅15%關稅上路 全球銅價飆漲",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TZXMySEs3SWhEcUhfU09CWjFlQ043LUx6eHRhLWE5YjRtcFBOWmdvckdLY0ZCNUxWNXQzclMtNTVQYlZaZkNtcV9JTEFQb19yS3VZbHYtTERIQXVvSGk4R9IBZkFVX3lxTE1PMFVYRzk3c001VVRkNGhxYUNaTmtOUnBSdGhXUjZzWG9aQllWek96Y1o4bmR5bUJtUVNXRVh1d3dzUUhYclNOdERMZjY5TzVseHRvaTRjTmQ1eDJYOHlSbXNVUEZTQQ?oc=5",
+      "source": "新唐人電視台",
+      "sourceUrl": "https://www.ntdtv.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:52:31.000Z",
+      "timestamp": 1798825951000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美調升加拿大汽車關稅至35％",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhTUpURVZlQ09VWkQyWlllNGN5eGp6angyNWFOTG1vWHdLMDJfWlAyc3hTVGFRYXB6MVlpOXhGNTJjYlBQaGI1cHJfcTZNcmpw0gFWQVVfeXFMT09wRElJNVJZNmZoV0ZQckhjV0d1eFZydXVXa2tudFN0aUc5U2VWcEdXR2JEVE5qSE1SblpPR2EtYVZVNUJsZ2tvdTVjSkRlamp2NkZwOGc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:46:11.000Z",
+      "timestamp": 1798825571000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普出手！加國汽車關稅漲至35% 業界示警",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxSExZSHZUeEpUZXZKVTJtUVdxb2kzaEgwWWl0RHVDSjdCWXNDT1ZjSWZDSzhQajBUd3FkbXBOVmx3X1pob2FtdnFnbklrUDA0SFZqcTBsa2M5eVlIbHVxdtIBZkFVX3lxTE4zMFA0bEJtYUk2QU5JX0RHcEo0TEtTQVRxc0swUHpnVkx4ZFZ0SVVZb09fcm01dHQ4RkhESWh2Z05ONzJVcFltTlB5QkkwZFNncklaUVRlZVJObGhtY1NmY2RXLWRrdw?oc=5",
+      "source": "新唐人電視台",
+      "sourceUrl": "https://www.ntdtv.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T16:54:26.000Z",
+      "timestamp": 1798822466000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普簽公告加拿大汽車與零件關稅升至35% 卡尼批完全沒有正當理由",
+      "link": "https://more-news.tw/807299/",
+      "source": "more-news",
+      "sourceUrl": "",
+      "summary": "美國總統川普（Donald Trump）於美東時間12月31日（台灣時間1月1日凌晨）簽署公告，將加拿大產小客車的關稅由25%調升至35%，並對加拿大「核心汽車零組件」同步課徵35%關稅。根據福斯商業新聞（Fox Business）報導，新稅率將在美國商務部於《聯邦公報》（Federal Register）刊登正式通知後一週內生效；加拿大總理卡尼（Mark Carney）隨即批評此舉「完全沒有正當 ...",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "timestamp": 1798819200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國宣布提高加拿大汽車進口關稅，將對車業帶來什麼影響？",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qeURwSHJVa1hHemlZWXRCWHJJM1FCMmg5UUlXQlZHOTNwMTd3cWRCVTl3SlNPbVNRbG04SDJONFpZWTBXMlRpZm51VWxYMGUwVmx3TXJJR09QeEFO?oc=5",
+      "source": "車未來Auto Future",
+      "sourceUrl": "https://www.autofuture.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T15:11:52.000Z",
+      "timestamp": 1798816312000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "越南米占82% 菲進口米關稅升至20%",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TYWRpTnZScG1PQVAxNFhkeXFXS0FCWGVQeUI5blU5dFp4M0I0WUFXOUNkT1lFYnNtTWZqX3R4N045N3psbUZBb25jMnpwV1EtdGc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:30:00.000Z",
+      "timestamp": 1798813800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "特朗普提升加拿大汽車關稅至35% 美車企反受影響，中、韓、歐漁人得利",
+      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQbkh4OFRDam5xRnMwTXBod0tYRkR5U19yVWRyTWVENmlwbkMyMVpTQll2d0xodXdWUjdlU05KeWNVdmdBSmJ0SFlRS2hWTUw0SFpnXzFFTC1vemFSUHlxUFg5eVNJYXlHcVF5MVlyNEN0U29NaEIyVFlVZExxeURDcHBQNFZFUEQ4T25adnh6R3dQNjNsYmc2MWE4Sm1Mb29zNXIzVEdnUUpnS1FuWjJ6OWk0SndpdjN4clViZ2REQjlwZzh3cFQ2dGRjR1VvcTdCMWF3YlJiWWJpM0NYaTNQXzNVeWZrUkdNN01XZVhnUTRwSWtMc0U0dFM2eWhVdHJjUDRpcGR2WVJZQXRaNUdNTmN4T2h4VFY4ZTI5T2wwTXZxZWRBZmpRWnY5emVUUzQwaEE3UmEyS0JhcU5Kdkd6bzgzQ29aNGdfU3NjZWVTTUl4Q25OWEJDdXctbnNqVVdOY0NjYmJkSTkxRmNoT3B3NmU3WWZKdloxbW9CMlJzcWlGczNhS1lhMU1vTERZZFlyTHc0Q1BjTENhWTlJMFdLV3hWb0hmVXRYcGxFQ2tZVEU5Z0gzQlE?oc=5",
+      "source": "RFI",
+      "sourceUrl": "https://www.rfi.fr",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:26:50.000Z",
+      "timestamp": 1798813610000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普調高加拿大汽車關稅至35% 卡尼揚言反制",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdjcyZ1Z3YTJpR0JRZXJmZDBkTlRsbUdsYUNoelZLeEtjM3hNcFlVM0dvZGN6em9PMG5wbEZmeDZsZkdSLW45c1Y3Zmp6Q3BCbXUzODUwQzJMTGxGbXNnTGxITElobDd3alUwNnA0YjhHcmpuOXRZUGRzVTRyR3lVS2Fnd1VKQUFNSFozeDJrU0Y4RmREWWZrcldoWDhwSjI0T08tQTE2WnZXRXdsS2tCSVRvSjVsQUExN1dPeVRaaC1FeFMyVnp2a3FPckNWaktZczBBWnRCYUs2T3doZlVnWURWZ1hUbXBtTG9kZmFSS2tpZHIwY1R0b1JIdG1CaGd4M3Zxa1RSQWNlZHE2Tjc5dVdYaFVrWjFxNHR6ZnlWSFFWSURzNE5iVzl2TWloY2M?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:18:36.000Z",
+      "timestamp": 1798813116000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "貿易戰升溫！美升高加國汽車關稅至35％ 豐田與本田衝擊最大",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWTRnOS14elpfSTRqc1ZaRkZzaW16V2FYUVpBcVFZaGxZOUxyVl84eGV1ZURyVXpVYVJWWDhLWG84aEc1R01yMEtGMUFLa25HdnJwLW1JakpNMkNtZWdN0gFkQVVfeXFMTjNEV2d5ellUdXpZc3plSDhTb2huU2ZVd3htYm96Z0RUTGhaT3BtS00zbU5ReDc1RFQzMUpMckF4VmpZQUsxV2pWRkZtVXVOM1FBRWhiUXRfTTJPZ1JaSnJHdmxfcw?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:04:32.000Z",
+      "timestamp": 1798812272000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "印尼與美國商定附加關稅上限18％ 守護出口與就業",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQUVhXTWF6ZVdjanhXdkVKQlVxZVdMVEowaTcyakdSeVJ2YXd0ZnJBVUpQaVpzb0J3UmtmREhGVFZIeHZPWEdXYjVyb1dtX016UVQzU0xOdnF5MHc4RVpUeHRWbGhqLWZ2eDlLQWwxaTR2WGpzakppdzdaZm1fOFNNOGRROG5sZHBQWEY0MzJnR216bEU4Rmw1Z3FjR051WEhzdjJMZ2Rqa1RTdElPRUlBZVNwRkdnUVRsU2plRW4zblNNYnZZeDJSdzRNeEtscXdkQzhUZ1dsdGRmejNzV0Q0bS1TMlR2VEtZNjlZdXpoYWxOYWJ0aUNrRkNiZ0xoaG4tM2ZIRzk5MWlTa2s2OUR3Ti1aZUtycWlwNExBOTBUZ25mX1Y1M0ZaY1Q3dzllWmtURExyeVlHdzh2WTl1aks1cWtUdUtadWtZUWRNdlVlTTMtcVJ1ZVJPTFduOU01Z0lrejVxMUN3Ums3dw?oc=5",
+      "source": "報新聞 Mega News",
+      "sourceUrl": "https://www.contentplatform.info",
+      "summary": "",
+      "publishedAt": "2027-01-01T13:00:27.000Z",
+      "timestamp": 1798808427000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普關稅大逆襲：美中歐加全面緊繃 全球貿易戰2027再升級",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSkhIZTkzQmhfQVdDaHpZazZjVXVrMHhHakNUcWdVTG8zU2k0M29WNkh2akZnZlFqRGQwLXhmUkFIYlpLRGs0a0lRS2ZUeGR6MThhQ1dDdGUxNzRxeVVMMmgwM0E4b3F4UlhRaDVXWHR5d0hoN1ZvT1RHMHE5QmpFY1FfX0R5c0k2WlRreTBR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T13:00:23.000Z",
+      "timestamp": 1798808423000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "繼任天堂後索尼對美國政府開告 要求退還川普關稅",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlJvSXAxVmM3bnlXeGltUThubGE1MHN4c0NyVXhXQU1iRHF2UzBuNmpqYTM0MURZNHpyY3lRYlAwSFVsRkJKV3QyR1YwbkxtQ2pncXdSaUNyX0s2clFwdWI3SkFSOU9fOGVWbWpMb2xibXZIRTFUZlhKZlBIR0VnbjBLOFg4OUtxQV9seWYxTFY4Rk9pQ1VuTA?oc=5",
+      "source": "4Gamers",
+      "sourceUrl": "https://www.4gamers.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T12:07:30.000Z",
+      "timestamp": 1798805250000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普送2027年關稅禮！ 加總理：理由不正當將反擊｜#鏡新聞",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeWZubGl0YU5lMWhSTEhNVXMtRjdXWnIzQnNvZlAyYk1HNmxtY2tkR0pFT1pLLTk4Mk5qMHk2eXRTWUhhejRSeEZpQTE4VWJGUndpZGEwbXdTOU1OZ05FdXZsUG16elBXX3BWSGRuWjVSYmZFbl9KY3ktSkR3bkhwQjlzWlAzUVVyOWZ1QWVxc1AzQlBndlpuS3N0RU50Y1pHWnRaRzhJUjdJSFhaODdaUmt6ZWJvQVE2S2VsMkd5aGRpczhIYXBOeElKOElySkE5RGYtbDNGdHdueG5LZHZBZDlvbGo5Y05hRTZ2SERWQkhDOWxDak0xT0pJTFlOYXVDWUd2NTFDTFN2TWdYX3JhbVJyYkF3Wk9hQjBGbENQcXpRTHZDUC1DQXY2SjhUb3BveDJhdTFXYWdSREd0R295WElyb1FzV2pWNWpqMGM0QUlhOUdZSEkzTQ?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T11:16:36.000Z",
+      "timestamp": 1798802196000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普送2027年關稅禮！ 加總理：理由不正當將反擊",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82OFlpbzRGOUZxeHhfcTN2NlZlelM1Xy04RGI0aEVESWtON0hZcXQ4dUZGaXYzVHgwYnIyUXBicGExRmJlZnpybWpNUkZPM0ZNLTd3aE81NVM?oc=5",
+      "source": "鏡新聞",
+      "sourceUrl": "https://www.mnews.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "timestamp": 1798801200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "對加拿大汽車關稅 川普提高至35% 再掀貿易戰",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40QzJRdU9peGFHendfNWNEbEhicjJMY1pON19EWkR6TFJRWUlTRlZyWkRSOWJmejBZeU5fX2JfYkJfWWRVc2NJbERILXRtdElBdFJQZm1wQkhBUkJ0QlZTVFV30gFnQVVfeXFMUHlJSVl1TXZXSjFvajFoWko4WFZiMk9jc3hXeUl0SEZFXzZRSEhlckJNSWtFdFczVDU3QUxIemd3dlY1NG9wbFc2YVZaQkhOUTRSeS1WaTVTLWttYmZWR3BDWlN2UjZ4bw?oc=5",
+      "source": "世界新聞網",
+      "sourceUrl": "https://www.worldjournal.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:16:00.000Z",
+      "timestamp": 1798798560000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "歐盟印尼貿易協定今生效運動鞋輸歐免關稅，寶成逾半出貨來自印尼| 優分析",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56aTExT1k1WEhwZ2Ffa21STnNQS21Ja1BUdXRQX2QtTVRHS2dta1B3Y2pMS2wwQVN3eV9JWHJwOVpCNEE5ZHN0c0JjTU1acjB2blUzbXpR?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:49:31.000Z",
+      "timestamp": 1798796971000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美家具關稅元旦上調 廚櫃稅率翻倍至50%",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GVmdneUl6Q3ZPUjd4Nkw2QjNJa1J2MnZVVmtHVkE0N1RPYlRYZXlMNENFbTBGdDhDSzBmcFRsTnJWTmcwTmRDVHg3d3RRNHIzY3FmbllCLUVCNUV6SVFV0gFkQVVfeXFMUDBWa2o1bUNxLUVGZU1YMzVKd2pYRFJ6YmtwVHJUb2VuVk1fTlVlY3JGOFpIZ3BjdTQxSWdWSDlIMWJ3cTV6TEVpZ25BQlM5WWswcU55YlJjNmpTNkMtSGRXaXNQRg?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:34:36.000Z",
+      "timestamp": 1798796076000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美中關稅凍結延長至2027 年 7 月！台股半導體、AI 伺服器與設備供應鏈影響一次看｜股市話題｜豐雲學堂2026 年 12 月",
+      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNzdXU28yRzQzTHZzZXV2cGU0UkRQSGpTTXNodkxURXN0NWsxYmJEOWxITDhTRmhrQjdlZ05aeGhURFZYcUx5elRsTHBTTzFvOHdRWkx0RDFqMWZNdE9DN3dhUENxbXNpUUpxbFc5Y0RrQTEyQThsWE52SWRCV1B3bjZOMFBaUlRCS29ZekJaZmlqRW03QjBacW1IUk45bG5WSFI4Zk1LekJyOXdONEVXSFo1UXVVWTlIZ3dDVE9kRnREbzRsa1NlaTFWdU96UWp6cTJicEI4WHlDRDZXV1FhSWotV25aYy1XN2hhckVoUm0xQUIxajJYLWJNZ0xfVXdaTkdNR3lVT01rS1E3RWFDM0lwenFGdkdOQ0JBVkhSZ1FvNG9XUmpEczlrMXZFOTRhMmJGYi1VZjZFd3BNdzE1MGRaYWg2REJ6OVlQazZLZ3V4SXprS3lMUm9RYWV1YXlDeVo0bnM0LUE0MG9UXzJKWFFIOHN6aTBIT250cy1Oakk1S0FfUTAydXBYcVhlSUFlRHpqQVh4RFVwUjM5ZE9vWUZuclp6NEZBQzVTYk4wN2ZHUXNTbjlQYlhvYmRaUVJGdEpob0dFUzFMZGV6bV9LdzhNRzN4dHJCWWZyM0x6X21NLVdJMEhDNlFiRGcwWWltdkQ2Rkh1SVVFbjdDVTItX0pQUktFbmNCVS1Fb3k4eG82T3JpTTVrMFg2dC03cGhYWWlNdTR5X3c?oc=5",
+      "source": "永豐金證券",
+      "sourceUrl": "https://www.sinotrade.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:18:19.000Z",
+      "timestamp": 1798795099000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普跨年夜出招 關稅伊朗古巴議題全包",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94bkl3V1hmdGcwRF9yXzhqZ1h1ZzQ4RkFSLTBDNHppbGNtTUVMdGpvdFBYZ25nLUxRMm1oUV9Ec0dzYV9DSkVhUkhCeFAzVElJMTRR?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:04:18.000Z",
+      "timestamp": 1798794258000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普沒課50%改課35% 加拿大汽車關稅落點",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15VzAxQndob21ndGVwNlg0Vlh0dmJsN3FwTldWeWU3QkJ5NnBYWW1LUmRSUUhGYU5UWXFOZXpoOGtWSXRUUDc1TW45SExPc0x0bkUzeG56QmRTMHdkMjAydWpVbUMwUQ?oc=5",
+      "source": "CARLINK鏈車網",
+      "sourceUrl": "https://www.lian-car.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:50:00.000Z",
+      "timestamp": 1798793400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普升加國汽車關稅至35％！日系2大車廠、美國人恐最傷修車都變貴- 國際",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuVWo0a0pVRC1mQi1CUTZtLVZmbEZEbFpjeTU0N2x3UWtFY0pHcVdzcnlpd2hEaVJXQmltTkZpNmVjQl9nQmV2NGRKeWZwLVM1a2pwQ1duaEg2Y2ZFMzNGaWxfQzNWblVtSlZPU3pB?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:27:00.000Z",
+      "timestamp": 1798792020000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "從銅關稅到AI晶片封鎖：華府新一輪「戰略金屬與科技戰」撼動全球供應鏈",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFdjVEd6NzZzTTNUbkItY19qYVdSU05CQ0FGd3RIWmhITmpQTkFTN1FHSVFWUnQ0b3RNSHlZVFpSYmJUZkMtT2J4TTlHVUUxQlh2NXpqSUFhV0Z4M2lsRkJWM3FSemE5X05nOFFlRXZtTDdaVEY3U2hybVJDa1hjVUlRcElUMzZoVDdGNnVR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:00:27.000Z",
+      "timestamp": 1798790427000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國宣佈對加拿大乘用車加徵關稅 加方強硬回應",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Hdm84ZWlHRTdna1hSeVVxa3VhdkFGSVQ2YmNGRHhfWGIyMTZZWHBtb09rTGpiX2ItTFRlYnpuQlFzY2E0aFJRQTd4OXVwVXUwbzhYSmhYY0M?oc=5",
+      "source": "www.crntt.tw",
+      "sourceUrl": "https://www.crntt.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T07:20:57.000Z",
+      "timestamp": 1798788057000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "民主黨奪眾院260席鎖定廢除川普關稅！參院仍差4票恐難成法，主戰場可能轉向監督調查| 國際中心| 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuUG9YUmhWcFREeWJOSEdqNW9IX2lJTHhkUDdEdTNzSnUyVjZGc0pmaWxqUHV1dDdqUFNob1lRamJGX2FDUmJiZWJuSnlnUQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T05:36:00.000Z",
+      "timestamp": 1798781760000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國開徵15%精煉銅關稅 期貨盤中飆漲近18%重燃通膨疑慮",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQYmdKZVlxSGVRUlQ0SUJhNUZOM3BzR1VJZk5SdzVWSm9oV1JLSnU0WTdJZGRvMXpYazVSc1pXTHllTnZ3RnFsZHZBUXFSOFg4d2hsbXRpVUVETFpYSklQTVk5NHp6RHdBQ3lPUS1GVl9UOFBNWVU3aHlsMXlScU9NN2E1VTk1N3hRWmRJc0tTSmNLS0ZGdDBIOVlreGVuSmdkYjZ0TzFkM1dnYkg0TWxLVXQ3OWJvbnZZdG5WOGZncmhISUxSRWV4U2xFbXR6U1B1ajRxRDNaaUloOWxIWDVBOTkwLVczUW85X29KMzByTjFKTTQ2anpxOVlyMkt0dWFvVjhOTHBUZHpFOHdFOHV5TXA0SzBKRTdaOXlrQmxRT0diY2dySTBuSWtpX3BaTERrOHlGZVZmVXpGWm1kc3JTUWJSb295UzFocW1HdFVpOWlMOHhUc0lGRUphWnVMVGEwMHQ3RXlwZG01Z2N1?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T04:04:41.000Z",
+      "timestamp": 1798776281000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "泰國與歐洲自由貿易聯盟協定今日生效 關稅優惠面臨嚴格原產地審查",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQelVaR3Babld6YkR6SkZRWTNmOEJsbXJsVFNSM0k3TWg4ekMySDVDQU5kRWgxb0NjSzRKcFFFWWxCcS1RelIyNmhXVkJBcTBNN1JrT0FZa3EwN3NFdGFRTmMyZVpVTnY4UGN6ZFQzb0IycjBBb1NXclExVHBmV25oNExlRGxzMDlSRTZHaQ?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:56:43.000Z",
+      "timestamp": 1798772203000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美加貿易緊張升級！川普宣布調升加拿大汽車關稅至35%",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kVDhQRVZ1UVBJTUZvV0FWV2pfUFF2VlBBNE5XYmpwSzJ0aV9iRjdlWGxFTFowWEtoYVhBZFozVUhvdjdPOV96ekhyd19vZHBXZzB6NHhUVm1rSkE2Zm5hekhva0xrUQ?oc=5",
+      "source": "民視財經網",
+      "sourceUrl": "https://finance.ftvnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:48:00.000Z",
+      "timestamp": 1798771680000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRXkwMnhHcW1ieTBrRGVKeFlGZkVNZkQybXU3NHpCblRQSktYLXROMWlBTVBJalFuRW55RGYzTXJHZ0RNaWN0RkNSakZjSEdTRjlWaFdlemhWN1ZWVGkxY2kycWxPUGIxTE8tdExBb1Jmel9nQS0ydndkcmxzbU9ZekhTY05hVi1SQUtKX0lmTDVkZmx3djZYd0tJRGcyd1FtekgxajIyWm9iSmM?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://finance.technews.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:37:47.000Z",
+      "timestamp": 1798771067000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "一片茶葉背後零關稅機遇 陸綁定非洲兄弟 肯亞率先搶進市場",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15eTJ0ZTc3aDd6YkRKUW1IT25uNEsyZE1icktTRVA1NzJRYV94cnF3T2RVY3ZmS2Q2UjFDOGFWTlBOaVB0Q19TeTVkNVVoU0pLTXd4ZTJwR2VoM3lHNlVIcnZXbGZsYlV6Um1WU2ZR?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:26:39.000Z",
+      "timestamp": 1798770399000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普再向加拿大開刀！汽車關稅暴增至35％ 卡尼氣炸揚言反制",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBERWs1UVJrX2l4T3ZvNmNaRFZpSUFDMnN0WUJkYTg4Umd3WHgzWWNUdHZzUk5WNmtkeUowTUpJMTNOZTEzZzVGN2lZQXRaQklrX0RZ?oc=5",
+      "source": "中天新聞網",
+      "sourceUrl": "https://ctinews.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:19:48.000Z",
+      "timestamp": 1798769988000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "加總理批美提高汽車關稅「毫無正當理由」 揚言反制| 全球財經| 全球",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CYmtaeVQxSWhBWk1YU1k5RkdYdm9oaFdOZS1ZWHloRWxXOXZ1SEs3ckM3ZTYtR3NZMEFwdXJDN0Q3WmNuejlpMVcxdktRNkR5?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T01:53:30.000Z",
+      "timestamp": 1798768410000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普關稅大刀再揮！加拿大汽車稅率升至35% 業界示警：災難衝擊",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wTzdXcDhTTmlLcDdqUWpxVkJMRjI1VGoxcXZWc2gtUnVURDJ0QnFWOE9qbXp6ODFJalQ3SHFrTE1vOWVIdVhtYjZLV18tbVk?oc=5",
+      "source": "TVBS新聞",
+      "sourceUrl": "https://news.tvbs.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T01:23:00.000Z",
+      "timestamp": 1798766580000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美對加拿大汽車及零組件關稅將提高至35% 業界警告將造成「災難性」衝擊",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UazdLeUVKUlhWX05iNnhiMnNTc1kyWmRVb25SR3ZfZGJhRGhsZUg3RWt1Rk1MNEU3Nm92aXQ1ZU83dnltdlYyc2VNSm9tZDhfdGptVmNsU09pWk0?oc=5",
+      "source": "Newtalk新聞",
+      "sourceUrl": "https://newtalk.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T01:11:40.000Z",
+      "timestamp": 1798765900000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【即時新聞】川普祭精煉銅15%關稅，自由港麥克莫蘭(FCX)大漲13%成AI電力受惠股",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkQ0dWtqbkRGeHJBWTVyeEVadDc1ekJQcDF6ZWJ5Zk9WUzZ6RVZ0alhhTm80N3loTk5EV2o5TVJ4dVNNNTFtbGI4TWNPR3hLcFdFcGhjUmFjdm0tMU1YT0NzMDJCVUxYWWhUUnFzZHRVU00wQmsybEdMU1pFTXB1SmhFVnVPa19sRGp2LXRYTE8?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T01:11:34.000Z",
+      "timestamp": 1798765894000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【即時新聞】川普祭15%銅關稅帶動自由港麥克莫蘭(FCX)大漲逾12%，AI資料中心成本恐攀升！",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2JEcjNmQl9ESmhKSElwVjd1VS1Idnhnb042Xy1HMHJmOW5Ra0lzNC1UeUwtTlpvRmFTYlNCd1NpbVVQYjRiSTNGUEF2NU9sMHluRm1NSllpNlZWM2VTOXhuVmoyRWUxTGtfOW9XYzRTYnFwR05meUVQY2tLaTlhaS13MUNzV21LQmRna2hlelk?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T01:10:25.000Z",
+      "timestamp": 1798765825000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普提高加拿大汽車關稅 貿易戰火進一步升溫",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pVm96d01lVFFPdmFwYWNLSDhtd2hDeXE2cWUzQmNPTWYwTkxydDRmVXJ3VWtjVTgzMm1FQWUwaTJLLUVBMXluTGFXQU1ZV1hnREplbnU3WDI?oc=5",
+      "source": "Rti 中央廣播電臺",
+      "sourceUrl": "https://www.rti.org.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T01:08:42.000Z",
+      "timestamp": 1798765722000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普對加拿大汽車課35%關稅 業界酸：課死自己、便宜中國",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VNTJUME8xMFhtZ2YwRC1icllxTjFmVzZkWWx4YVRwYjItVWE4bm5CbkNsRDByaGFseXlXV1BVaTQ2Vm1xVm91WFZ4bFVJY2VEYnQ1LTlTS0JScVpTNFYwWEtB0gFnQVVfeXFMTUtmUzMydm03Ni1GbTlrTGZ5Y3cyX0hsOTNseU5kcXJjbXM0MzBFLVpseGZzQWNWQ0V2LWdFYTg4TW51bmQ3aHZmWW9xT2lnNmdEVzBYbzNFWXRma1hYaU16M0dudTVHcw?oc=5",
+      "source": "世界新聞網",
+      "sourceUrl": "https://www.worldjournal.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T00:43:57.000Z",
+      "timestamp": 1798764237000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美對加國汽車關稅升至35% 川普再掀貿易戰火",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WUEhLSHlPaTBnYTBZVzdZVnB3WXNtSFNyc0dkTzN6SENwMGNMV200WHFsRzVpZDZrLUViazRkWUNzaG5YUkhoN2V5LUoxZkwxeTlPRTRrVU9TX2I2MXZ6LVNPc1hsUQ?oc=5",
+      "source": "民視財經網",
+      "sourceUrl": "https://finance.ftvnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T00:42:48.000Z",
+      "timestamp": 1798764168000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普加徵加拿大汽車關稅至35%！低於揚言的50% 豐田本田曝險最大",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IMTBCeEllVFByc1hkMTdhNTBEUXNKNl9FLTlHcG1aVjZLbUc4QlhzUnpYdlhtZ1RiOWk5Z1hzcko2bkhIN0RBUEZTSUQtemM?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T00:20:02.000Z",
+      "timestamp": 1798762802000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普對進口精煉銅課徵15%關稅全球銅價飆漲供應恐更吃緊| 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndURqdDlKbVJmZ09uVXZXc0RlQ1hUdVZxbzJILUhpZjlhUUhuV3k4WV9vMGZ4ZFQ0OTh5R1A5VjBNTW9OS2d3RUZfdThxcS04c09lT0RhaEFUVzZjYkVJ?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T00:16:00.000Z",
+      "timestamp": 1798762560000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美對加拿大提高汽車關稅至35％ 加國批違反貿易協定",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3NVk1dDBTSHZRblNmZlpvZl9Gc1ZRZkxOaFhBMnE0ZGROUnh4ZVBVOEd6cUQtR3lCQXJRSW1PdmVLd0w3RkppNVlaQ2RXNnZXd2FlRUEySW0tcGYxSjFN0gFkQVVfeXFMTlZHd25VVjVtbzg4ZUt0WDRvRjljbjRpUG4tLXhnQ1dRRWVZeHFNckxtRXFxYmktYkVDMkZ4YTExNWVRT0dsaWRqelFXV1prVENqMnA3VkltdTZ4RTU5WFB3ZHZjWA?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T00:02:14.000Z",
+      "timestamp": 1798761734000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "瘋狂AI與國安焦慮點燃「銅荒」：川普關稅、房市成本與美企供應鏈大洗牌",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjhBMUE0VXFOZ0xsNEc1LUd3cm9uQW41YllRWGc3SG14S3dHZFAya2U2WWJNOGJfVGVBY1lybVI2aTFxWGhsMzJCQ0ZNOTk4NGRzQ2NSMU1ibmFabnNOU0hzb0lkQUthMlRkQnRiYXl0V3ZGMDhmaHJDRE9ZWGxEV2JJMXVJZ3FEcWpsQjdR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T00:00:31.000Z",
+      "timestamp": 1798761631000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普對加拿大汽車課35%關稅業界酸：課死自己、便宜中國| 全球財經| 全球",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DbHpzMzlZbjFkdWtkZG85RTZEcXc2UDBHakxLVlBLSTRPUURIbGxCUUZUTTRfSFZnVWlNQmZQWTdrWVBOdkdkdU5CTkFIOFRL?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "udn加拿大汽車關稅升至35%！美國消費者恐買單 Yahoo新聞加總理批美提高汽車關稅「毫無正當理由」 揚言反制| 國際 中央社 CNA",
+      "publishedAt": "2026-12-31T23:48:45.000Z",
+      "timestamp": 1798760925000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普再揮關稅大刀 加拿大汽車關稅調升至35%",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yajB6S0lCZUNYY0VEUm9QdkRhYzFxTFVVaU05cHUwOHZXMjBKNnI2eFFycUVyemdneUZnekROUEd3WF9kTWxMTUV4WDZiVzFyVkVRLWZER00xMjZaaHA1QURn0gFnQVVfeXFMUFA1Xzkya2RwSzA2Tk1GVi1WNnE2R1UxdEJqNzBqbXh0RTViTzREMmYyZ3JqX29CX1RKLTA2S3ZzWkVFMUgtNGszNEg1NjI2cHNjQ21tWkZvZWpSRDhwSng5Yy1mOEZUUQ?oc=5",
+      "source": "世界新聞網",
+      "sourceUrl": "https://www.worldjournal.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:35:25.000Z",
+      "timestamp": 1798760125000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普將加拿大汽車關稅上調至35%，擴產企業可享10%優惠稅率",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04MXBuTHJuTFNMMURKZVlGTUdRWTJQM2VEWldQWWNNaU11RUpmT1VOeXhXRTdIRjl4UXVtcU9Xdjg3MU0yWDFRQVJpdE9Va0VCVktGSUdRSnlleTZqZlMzeEF6X0p1cVJEUVc1MWRSa1hQa2NTNkJNRjdR?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:35:00.000Z",
+      "timestamp": 1798760100000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普提高加汽車關稅至35% 美加貿易戰升級",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tMU80RVd0dFlWU3d3VFI0Tnd5clVocXdNVk5WWHB5SFR1dV9HcjRvME1GYXdobk5Uc3VzNnJDYnF1aUtUeGFNaF94R1N3cU9VZWRnYUk1aW5RaXRNX3YwYWl30gFnQVVfeXFMTnhxd0l3MUNYQ3hMMWd2cENRdWgySmt0bTRHdTNfM21RRzJPV2FySFJmOHRWR25Dc2NrZ0ZNZ2ZIOVhlcXVrY3RLLXlJOEQ1ZjJIRjhORHBMNjRWdTl2R1dPUE9zZGVCbw?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:04:00.000Z",
+      "timestamp": 1798758240000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "【美股盤勢】關稅炸銅價，科技股殺尾盤，美股連四跌（2027.01.01）",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU8yX2x2NnllOFM3RGlWRW5rM09tZlN4bTh2WmZUUkItVEhBSEU2bDFHZTdRNGJUYzBfNEdmaFp1Y2VjQXFTbnFsRVRVWHdkYllZdV9ZZEpkMmpEQmI2VkxKSHJfeG5jaWlTVmhOYkNoektwelo5c1FVYWVMdjVfNUtVTDJoaFItMVpLLWp3?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T23:02:34.000Z",
+      "timestamp": 1798758154000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普對加拿大汽車加徵35%關稅！美國車價、維修費恐跟著漲",
+      "link": "https://www.nownews.com/news/6905272",
+      "source": "NOWnews今日新聞",
+      "sourceUrl": "",
+      "summary": "美國總統川普（Donald Trump）再度出手提高關稅，宣布將加拿大進口汽車、零件的關稅提高至35%，試圖藉此保護美國本土汽車產業、鼓勵製造業回流。不過，由於美國與加拿大汽車供應鏈高度整合，這項措施不僅可能推高美國車價，也可能增加汽車維修成本，甚至衝擊美國車廠的生產。 根據《CNN》報導，川普宣布對加拿大進口汽車及汽車零件額外加徵10個百分點關稅，使稅率提高至35%。白宮週四的公告顯示，新關稅將 ...",
+      "publishedAt": "2026-12-31T22:59:00.000Z",
+      "timestamp": 1798757940000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美對加拿大加徵汽車關稅至35% 兩國貿易戰再升級",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGTGF0aGhmc2JKSTEtcVhUZFpxaGpRaHRQZUhLUzh5ekUwemV5MzlHN2JQSmJGZGNkejJpMUtDYTd1SDFxSV9qTlpkd0l3cTR5Wl9kMkJPNno0WWYtZDJVRlZnUHBIQQ?oc=5",
+      "source": "民視財經網",
+      "sourceUrl": "https://finance.ftvnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T22:57:42.000Z",
+      "timestamp": 1798757862000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "白宮：對加拿大汽車及零組件關稅將提高至35%",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zRzNlNXZxaGw2dGtuZ3U5SVZLUmhEZ19XQzNNamxIcFNaM0VQSHFzeDBsX1dWa0NxcEltRXRZRC1BTlJkajNaLUxndGdLQ1RETHBXRjlrY0hyQ2x0aWd3?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T22:38:00.000Z",
+      "timestamp": 1798756680000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "快訊／川普再揮關稅大刀！　加拿大汽車關稅提高至35%",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1R05ReDZVTmRlUXRTeDQ3UnYyNzdGZnhiYVJuNmlyVXJmeUlXMG9vWUtxV25GSEpUb19hUmUtMXF0Ulc3YXVjQU9TQVItWVpKLVd5cTc3eDV4a2NyT3fSAUtBVV95cUxNRVFXU1I0U2NUUFd1Vy1lMUxsVmtFVGZFcC1McURBSjBTbXc5WUJDQU1idzZNd1E4bWk2M2lkbzhJZnU0amxnQW9LaWM?oc=5",
+      "source": "ETtoday新聞雲",
+      "sourceUrl": "https://www.ettoday.net",
+      "summary": "快訊／川普再揮關稅大刀！ 加拿大汽車關稅提高至35% ETtoday新聞雲",
+      "publishedAt": "2026-12-31T22:17:00.000Z",
+      "timestamp": 1798755420000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國對加拿大汽車關稅升至35% 核心零組件也納入",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15eW9ScEFHTHNEaldQZ1JlZ1RabGF6QTN3UFJIMzlOZVZIUGg4MUFyOFl4TUdwcVRjMENfQmVoUVBjVGpYVkhiWnU1alcyekZFcVR4X3l3?oc=5",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "https://uanalyze.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T21:53:00.000Z",
+      "timestamp": 1798753980000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普1/1起對進口精煉銅課徵15%關稅！全球短缺恐加劇 銅價一度暴漲19%",
+      "link": "https://newtalk.tw/news/view/2027-01-01/1079842",
+      "source": "Newtalk新聞",
+      "sourceUrl": "",
+      "summary": "美國總統川普（Donald Trump）自今（1）天起對進口精煉銅課徵15%關稅，此舉推升全球銅價大幅上漲，美國銅價一度暴漲19%。隨著銅大量囤積在美國，中國及其他市場的短缺情況可能會進一步加劇。路透社報導提到，這項關稅將在1年後提高至現行水準的2倍，目的是降低美國對海外供應的依賴，並擴大國內精煉產 ...",
+      "publishedAt": "2026-12-31T19:33:00.000Z",
+      "timestamp": 1798745580000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普銅關稅讓誰笑、讓誰哭？美銅暴漲10% 2027年還有3大變數",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPS05QSnE3VFR1NEFIUjZrckFrTzU3am5BQ1Fwb0kxZU4yMnpHQ0JMMjQ5c09oMlE5T1FLWDA5c2N6NUF5a1VqOFdOcW1mR2FET2lycTRjcFViNnRPR3FTc3kxalNYOXdaTmFZMVEyNVVjeF9xNGZqVzFKb0E0SzY4T3Vvc2xua3l6akxIVEJuZzlYdnlMc3ZDczFJZy1MdHk5SGh1TC0yNDI2Z1NIN0s0ZEZWNWhxZXZuX0FwVWplTkVqWlFHNThkczFvNXV4S0ROb3NEUFJlOTAtWjBMWmxTRGkzYWRKSFZIOFVBbVBFbmY4SkF5ZllSNWQ3M0ROaWQ0MjNHUHFSaGxOUUtWZ2tQMFZmTmdqYkxUbHZzc1ZCRXR5MEwyTGN3QlJwd19renVsNWNCZjduS2d1QmtWOHFUNmRYdER2UHE3RnZMUTUtN3pKZ0xOVHpvWWVfSm5SLXVzaTU0NA?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T19:17:39.000Z",
+      "timestamp": 1798744659000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美課精煉銅15%關稅上路 市場預期全球其他地區供應將更加吃緊",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15MFhJYVI1bUFBNUdvcUF3bU53U196T0ZkN29ZQUxFNWYtX25OZ1Zfd0RSb2tkM0VwTUpaMzduWG9VOVk3SGRZNkJxWEkzX2lJUzJsYTZaQXZWZ9IBX0FVX3lxTE41TEdWQXg0RlJwYWVHdmo5aURyc2xSa0llSnpKb0xvaTNHUUFDRXJ4bFIyRkZwYWQ1bFlUTGV6bTF0bWVRT3Q1MTI5NEdIQUk3NE1JRmtjTlpaOUJZRWJB?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T19:05:49.000Z",
+      "timestamp": 1798743949000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國精煉銅關稅開鍘全球銅價飆升- 日報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aWWw0c2wxem8wMmMyZGRrRENmeXhocVp0U1lpRElMSjVuU24tdVZjdmZJdlZsTVZoNWFMN1JBeF9SdWpUYVBBaER2VHpLWXNMWTRLdEFFZk1tSjJqUFBr?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T19:00:00.000Z",
+      "timestamp": 1798743600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "特朗普宣布對進口精鍊銅徵收15%關稅，國際銅價一度飆升超9%，AI產業成本恐將繼續上漲",
+      "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxOcGl4a3hxbGY2cS01bEJPMkIwVFlGMHhrbDdIYUVSdkRCSFN0X3lZVm1tNDZkSk5ST24waW8wcUhPVlFtcUJzWWFWODhmQk5EMlppSDZwRmE4ZUJaUnpYSkxrQU1sMHFqSGJrUDQxb2JoMmg2MnUyQzE0MmFydjlqNUIzTFlVRlIwUHV4SUNzQWI5aDNXQjV5S19JR1NCVEpseXhfYWVhd3dibjg5X1AtWTZ1bUVPZUY4M3ZuWEJUR1JydjlEVks1eXpKTkNFUFhCbkZTX1lXTjRoeGl1elJXTDJiZm94X0FDSWoxWDBtVmdSNVRwaEV4MmFzbW94THhIS3hpMTF4R1BEOTExYkNoejU3aXdfRE0wNDRmVTBIZjF0a0RkdkNTX1ZPamxFTWJJMjZraEM0RG12SGpqNW5MYWZLZk11U0tuNTNYQlNyS0tvdnhPVGFtUXM3MnpuQmgzclVpRjRlTEEwdmtOWVlHVGs5WWJRYllSSHBxVUVwQ2gzSW9oZ0NSNTJqdEp6bFhtZ04yREVFRHJvSllkMWNPYVA1OWtiY2JWcVdxeDNfNWo2VXNkWWdwWDVBYUVVMzg5a0E2Zkx2bUVaRTRRYVRVT2Z3eFNVREVWNWNPaVd6NzhORjlZWGhRVFI2dW96bHl3QjBqTFNWc1NnTUlWbzl2Tlk0VjUyeERBeFhQV2VYWkJZaDd2b056TA?oc=5",
+      "source": "RFI",
+      "sourceUrl": "https://www.rfi.fr",
+      "summary": "",
+      "publishedAt": "2026-12-31T18:15:23.000Z",
+      "timestamp": 1798740923000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普銅關稅元旦上路！精煉銅課15%、2028 年翻倍至30%，台股線纜股第一銅攻漲停｜股市話題｜豐雲學堂2026 年 12 月",
+      "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxOZ3JtTlJGbEpJVUJOdlJSN2Z1WnJKcmpseWlBU2otTXpLbE5CYXhvQTZKMUE2UGtOY2FOMElaU1ZtSU9XQmJXRmNMRFpaeUZNRDFHeTZycUcySUZFM0J5d1VGanpLc2lWdk5jTXFRV2JILVJKRGkzMEpLY0lnOHRjX3FfMngwRzN6djI3QmNzWnVjZmpqZ2xvZ2FWS2dYYWhNdmh5OWVObkwwb3ZpbEFRZ01HR1ZkTE5kMTdSSVZFNzQwSjcta2EzUmZtMXBsZVBfc2FmTDlwMWJ4bEM0X0wzZlR2b1dOOVlocGhySEZwSEJEVU1iX2VZaXdYQzJzTUN5X1RvV1ZfQW5Yd3p2YWZaQld0dTc4eHRmRDQ1b0pQQnRkeWtsMVZ4SHVETmw1aWNTeTJfWF9YUUY0VUlZYi1ZWG5JX1V6cmlReFRkSzU1MEtubmVEUzd4Tm1QYUNBTXZlU2t3NWpoWllnZk5YWnpWeng1dmY0OWZZa2k3YU1Cb2pDNldGVmV3eG95Vkd0UkJhMFNYRUhvdkRDUzItWWtacG5XM19vQ05WdHpwVVItN0NhaktjRHRKMmZJZVFiTDlFWkpXeU4ta3pram5yWHRPRmNTSVl4Rnh0TlVtWEowUjNrYzJlUmE3SmxVTmc1OVpsY3EycnNYUkI0b3NBNDhmcEpfaUdiQUk4aEV1TjFZNjZ5RlE?oc=5",
+      "source": "永豐金證券",
+      "sourceUrl": "https://www.sinotrade.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T17:57:36.000Z",
+      "timestamp": 1798739856000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "川普宣佈對精煉銅課15%關稅 攻擊供應鏈恐推高房市與AI伺服器成本",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVE9rTmlzNEx2TmYwVlRzbS0yb2tzNHFpTnlfdnJtNnBhQ0o5ZzAzbWlDUEI3WXBwUzZYbFg1cEJmZHJvUUdNVHBxa2dUdkVaUWdtaFJjUWF4cjBza0JvcTd4SDRUZ2lGd01BbU1KaVNud196b2dTamhtY2dyYWJzUTg1aTR2WGRQM1hYSTVR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T17:37:32.000Z",
+      "timestamp": 1798738652000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "美國銅庫存夠用一年 30%關稅卻讓搶銅潮難退",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nSnhuOTdCV09QTUlqY1k3eURVcVJlV1laYk0zY1dMUk1HQTA0bC12ZU5yMi1EV2xsSlFUVVMzbFpTT2NIRUU1dW5OclRpVXB6ZV91WVdR?oc=5",
+      "source": "優分析 UAnalyze",
+      "sourceUrl": "https://uanalyze.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T17:15:46.000Z",
+      "timestamp": 1798737346000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "title": "中加關係改善 加拿大農產品關稅 陸擴大豁免",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjd1NkY280cUVEdVduWFN6dWpGc0lsTEkydUEwLXVyV1Z6WnRlMkdLeTN0N0tVZHBabWt6VmwyX1Fzak1zeUxQaFJTM2JPUWg20gFWQVVfeXFMUG9pMkNMY21GU0IxeThGTlFUd251YzcyZ3lPMW9hZm9xY0ZuQ1RkaGE5cnZzWW5HZEozSDNkMHJmakJZZU43Q3d3d3BlSFp0UGpzZmszSmc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T16:25:38.000Z",
+      "timestamp": 1798734338000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    }
+  ]
+}

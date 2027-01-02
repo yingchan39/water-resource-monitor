@@ -1,0 +1,982 @@
+{
+  "keyword": "AI",
+  "keywords": [
+    "AI"
+  ],
+  "mode": "or",
+  "fetchedAt": "2027-01-02T05:58:42.871Z",
+  "total": 113,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 104
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 11
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "中國開源AI吃下美企近九成支出 算力成本與獲利困境浮現",
+      "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNZlRhRUk2TGJuaVk0ZVV3cGxyVmpta0dGWkxzVG9xZFQ4VkdKQlNWWXJIQkRPVTczeTJfbUY2cExVWUwxSXM3Q3BGVjlZYjRVRURUUGF6S3p5a2QtSzFxWHhHdHhZMnNGZlp5UFlSeWhheGV1QjRTNTFLMDlmT1ZodmlSYVU1UmZOTVhSekJEVnZuZC1Nb3gyUWE3NWx4TldLUVp1TUhDMEozTU1GYlUzdnJaWHJvRE50T0MxRUdxR2xkNWJFUzdXV1Y1ZVlIX3ZFNmRheWc1bW1aRzItMzA2a0R2am02Z2tsUlphdWNlblFrVEVlaUxhWE1HMkdRbmZmSmNEVzhEdDhrTnJyZkoteGtGS0daZ3pQUS1LdXc4Qjg4MllFNzRMSkQzNnVBbjRsS0xDNllQaDVDM1BfWHNxVFFqNTJ5d201RG5vYzNHQ1NiN2ZRbkxvTE5Fc3hvVXE4UzlIWENvSkplRU5EUlExYy1fY1d6ZzlWOUVfLS10OA?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:57:37.000Z",
+      "timestamp": 1798869457000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Figure AI啟用新研發基地 集結400台機器人全天候練洗碗",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdEw1UGN3LTBZNkFXUzNxRUtSLU9HRGZwNFdOd3UzVDZveHdZYkNqSXY4RXZkSk94MmVWUWhUY2d3aE5aT254NXFpWUNTOU1DMjFYWG42LURCblVHekpXRWpuUTZMN2d6LXItUk44M1lyV2QtN04tT253cmgtdGNCNGlMMENGaUVlVGRNeDBNZWVSb2VnY1h2MHljVnRrVFlIcFoxUU1PTEY0cFBMQ1NQc0p3bUs3UEltT3dxaEc1eVlEOFk4dEJsNWt3V2k3NDE3SkdvWlUyRXhFZFg5N0tITjdnb2ZfbzE0M2dJbjR0QVhld3AzQmp5eUl6dWtMdVRiNEdSNjBrZFlxcFhURm5LS1BTUGxLdHIza2JlWEZjdWNqRmc4MjNRc1RNSlpWeWRMVUt2cnc2bTVfSEFNZklzdU9idkNWTFJsY0hJSkpGNjI?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:57:13.000Z",
+      "timestamp": 1798869433000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI正在取代工作，如何建立個人品牌",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lWFNvSzdJTEkzWTlBOWtjR212NWRRa3BsSHhHWEVoLThHdnlSek4tNTZHb0tMVkp5RjUtVmxzVkZ5NFI5bmdqM0RRUWR2azdJZlA2dUEtb1U1WTlpSWfSAWNBVV95cUxQVUZ3QXNKT1N3NjBNdVBjSVFwX2RGcGo1aUJ2SFNfZ3FSb2ViX2p0bEhkTnN6NmZxTDJXOTVmVzV3c2ZReWpmektwYnhVenZ5VlY1ZEV1LU5felM5MlRQX1NKLVU?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:39:14.000Z",
+      "timestamp": 1798868354000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "跨年晚會變「AI陰間派對」？台上台下全是紙片人 詭異畫面瘋傳",
+      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQbGRhLUg1VUhpZEdEVm1xcWk3dnlBLWxHa0NUbEt3OFE1a3p2QXdmV19qM2Y0OGtyTXJBX3BJYXNzUmhVZEw4cENuOXdGZ0laQ2g4cGNGT2JXUERGb1c1LWRyb0JxQkVYaVZabWc4d0JlTjFwTDRGVHN4QTd5QzY4SXd5cm80TzV1ZTVFYzF5QTRMb1FEYzJNcG9RRE1JNWlDUFlaLXBnUE55dXNhcFJOZllqcERVb2pwdnpaN3R3UU1sOU9YRFB1MXJTWWRKOEVLMGd2dmd2SnNCN2JZcGN1aE1NX0JwTnNwQVBvcVNUNnNFampXbUx6dGJZeWRzWVJEaEpWNHZyMFl6YklWWnd6aTVHb252Q3dFWXEwbjdpT012elY4WXdWZl9IYkoxR1hlYk1pa2YtdlRLUnVMdmhrUE9JWE1KYjQ4WGxXRWVNd1czclNCR0pjaUx3b3JmQjlXNWgwY2FrOWtSSGRZUW52a09xMzU3SUxpdnc?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:35:35.000Z",
+      "timestamp": 1798868135000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI排擠效應推升蘋果新機售價 二手筆電銷量大增逾五成",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNSHBRUUNPSjNBV0p5WXdLUk43TmFoVVMzakg0VDY2MTBmYlBFbWduRUV5MjFueU4wU0dKQTN3VHc0VmU2NTM4ZktVS2dJcjV3bWlhTmZ0MjFWS3o3d3NGR0cxZjh3M210LWtFdkhhenpzZUtoeTZ4SWtpcmVkTmJsUXBkcExZQWdFNjVyN3pqZkhfX1FnVXdDRTJRNkRuN0lNYmJEc3dPRkxqQU9MUm1md0NpMHpiWmxqQnItT2N3blR0cUpnd2lMYnk5M2dzbUFyVmRhRGJPempXdzlhcTJXb0Zyd3NfdURuNFc1M1hKdWQtSXhzU1NCZG9YZFBxUVVyLUpwZlJEWTNkREtaQzdIM1JWNjRwSlllbnFWdXMydUFtWl9XdkMtOFQtZlFPR2tNWUJ6ZWZKeGlsYXI3VnJyTDBvMmprQzdTcmhaWS0zaXo3cUJtWmQ2bU5ucVZldVM2RnV3OUd4dnBUZTVxbFFLMzI1OA?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:35:04.000Z",
+      "timestamp": 1798868104000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "成熟製程三雄搶AI大餅！聯電AI營收占比拚破25％、力積電產線迎滿載 世界先進新廠首季量產",
+      "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOckhjWmVqUlhMM3dFWEZMQUZxWEU2Uk1LSm4tRy0zbXZGUXc1cEtTYjFlQXdBd3daX1c3WFhHd2ZnakxER0lHQnppT3RaeHMzMkc0a0ZYcWhnREwwVWxPV185cThlSWhDWkhpUlgwSXZOdHJBSklwT0o2V0JFWWl0QmxlZDJDN0NBTXp2WHN0N2c2R0tQYnNtMFVOQV9lR1RqaU5famNpYU5pLVRmbUpGZENwWG1oZk5WZFFWck8xeHJXUDg0akdfX1FNVlp0ejNxcV9sc1M1dUFsclZwZ2xKMUc5ZzVuM3FBa1B3TERycDhTV1BPUENjaC0yR0JFbGMxV1FPTVJSVmR0eEdVM0hrSkEydW1taWhCZVhkZjRkWnBwdUdXY18tcFdyR0dNUjlUSVd4M0RwRkJ3MmQ4ZE1RUmNoSHMwWTQydmRxMzlmVXlIekJBbjB2bERFaWgzUjlmQTI3b050VXhiQkEybFZhZTF0cUY3ekpuUnExX3lNNnNzQUdXWkRsZm1XSU42ZlJvZjh6ZTczWjNDU2FrUkxiRHF3ZGkxNGZJcFZGX1d0aVFmeTd3NkdQa3FsVWhMeTVlcm9STnBhYW5sQVppY2JHWE40MnBpRkpTMWFxRzFWRWhqYzh1VXVtZVVxTlhCeTNrZzQzZ1BVUkJBRGVFNjljVTZvdlZ4d1RUZ3Jv?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:32:20.000Z",
+      "timestamp": 1798867940000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Arcee AI釋出兩款開源基底模型 開放開發者下載微調",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPYnpES0pGa3NOZnJ0cDl2bldFUXN1RjZyWTNEcExKczdDWnVaZVhEakhWbDdiYXVNejZnSzMtS3Jubmw1dWJoZFc4bkNkelF2dzlNdHZraWVHM3o1cEg4VXM1bGROeUx0WVlSVEJZQWJFNnBlUzN6TnlHdFJwTEVIV25BVkgtd0p4bzhaWkJaWEVfTnYtQ3hQS3EwcFlWaE5pNG9wMDRUNTZzX2t4Q1RTclZVNXRhZU1Rbm1TWEdhRDM3Mjg5cDNwc3k0TVZWVXZhOVpiM25nVndHbU1OWWdtckkxMmFGQ2tJMHR6UXhNWUVpdWZyN0c2ZHJaOS1ldE1wdl9JQ0ZubEZlTTFWXzJ0MGtaLS1PXzE4VEV6M25nMzB1V0hlVFBvRGp4d0ZETUFhSUlQOEVTallhMkszNUFHMTEwcnQ3cTk3ZHh3?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:26:04.000Z",
+      "timestamp": 1798867564000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google遭駭客竊取Gemini 4程式碼 美AI巨頭面臨國安級資安威脅",
+      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNeXBwYWNzbGhwTVF3cmZaeWNhOXVFd3h4bzJWVFphNVU3SVVFbnpiaVRfei1TNzdGQzVOcEJXSjZTUjFwMXF5U19GV2N2T253TUJUdUphNE1mQl9BN0JXQkQtV3BEbEVkdnZhY2lQN3BfaDc5NXNGOEhPdWc5U1owM1ZFWVBMNW5PeE1sTm1UMU5YbzQ3NGVzY1d4UEF4eEFlSFZCMGdudU9pQy0tbkVFM3JhRUtYVDBVekY5MERESmZJY0Q4WTJwenBCbm5wT3VGSnppMnZrbXU4Um0yVDU2aEJmUlVXamh4SGVZOWZCWmxHc0NPaHVqREUzdVdXYTFMNTlKbW1sN1VaU1p6UUQxMm1PTDhjX2Y4RWZ1YTR3aFB6aDN4SWl2V2JBYkQ1MmlsS2FFMGg0TjJwY0tENDg3TGVzNEF4bzRlOEg0Ri1PcVJHcDhXTWg5d1FsS3NFZ2xqVkE?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:14:16.000Z",
+      "timestamp": 1798866856000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI沒搶光飯碗！美報告揭資料中心搶電工 最快2029年有人年薪破3200萬",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RQW5Ub3lNTjRScXFxZWYzZlhtTzJwX09uSjJSbV9zYWREdUNVc01ILThEYlJac0FVOU9oLTNlWkV1RmdWb2Nsa3hPSEY4dC1CUU5iczlBNmdJNW5xZTVv0gFkQVVfeXFMTVFuQmhMc21INTRhbXRIdXkzeE1NdDFyUkNFU3I2SW9LS1FUM1FPdDRoSnQ4ZmZ3eDl5eFM1ajI1em8wM0k0STFLWGx4bXFfYTIxaFNGa1hLMzdidzhqTlJyUkpSVg?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:12:05.000Z",
+      "timestamp": 1798866725000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "中國人工智慧法草案全文公布：防控AI自主逃逸等極端風險，情節特別嚴重可責令銷毀AI",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zZmJ0eHJRNUxlUlh5cVNBMm5XVWZ5cVQzOUZfV0pvc05hVDhBRC01RzVCZ1BsUWU0dDdTX0dDMGo2U25qQmhEY082bnA1TFU?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:01:40.000Z",
+      "timestamp": 1798866100000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google TPU 加速追趕 NVIDIA，單季 AI 晶片出貨算力占比首破 25%",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVhhZjlTNmp2OVlPNzZQdHdGbFFqRTFVRV9qVjVkM256UHR6R3JPQXpGY0gxOXpySDhTbmwxQUNCX01CUTVqTlZpMGhFdHl1b1p1NTk2Qm1ja3k2N2M4cjdCMS1pRnFuRWY1eHdMMUNYWFpjVmFKQnlKbnNsMlVpSkNwcUZwUElkQ3dmRGVGTQ?oc=5",
+      "source": "INSIDE",
+      "sourceUrl": "https://www.inside.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:01:19.000Z",
+      "timestamp": 1798866079000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "比特幣礦工改裝機房轉攻 AI 全網挖礦難度出現年減 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOSnViX3d3YnB0bWJRZUM2azBoNzI3cjJmcUVoeWctVzdkNUZMOHpmRUJ4d0lHWVNsQjlIak9RU3h0bWpwbURYcUVkc1Ewd0lhQU9rQ1M0bFdiQ1lGNXNXTUdJR3JLeXJrVHlkXzFGbXo5bHh4dkRYVTEwVkdEaDBIemszMUszZmlWdEZNVFJkdjVCZWdTNzEtczRRWmowNk5nWTlLSk9QcUd1YjNFRS1XOF8wMGlWVmtYNEJhX0t4S2JsVzZENVVlTkJkdEk3OHllV0wtRk82d2o2WEJKbGZLY3c0R01GZGQwZzFUeWhuVi1kVWc3S3ZDWFdqZE5MbVpyMVdlTDc0MzQ5UmsyWXdDdl9fR3h0aUpEZ09lZ0dZM0NXWDNIUHpGcl9ScjlnSExUenJLczNReFpjTjZlV0xWYUJzN3c3Z242TXNPS3RIN1R3NDhfUGZxWFlTSGk1SVBNT3Q0R3FsWkNvUQ?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "比特幣礦工改裝機房轉攻 AI 全網挖礦難度出現年減 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T05:00:17.000Z",
+      "timestamp": 1798866017000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI網攻暴增91倍！資安公司爆滿拒接新單 專家周工時達80小時",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zUTJ1TVlCY3FkR3ZnX1Q2QUFJSWFGUDZGRE1lbEwzQUpETUFwN0tNYndhUk1ERWMxdExaZmxkSUFyZzNrdjZnbDVLdGw2eWlBbG5leVBvVjl6TGRPaG0wUUUtYjFWc3FHNVVVX1RpRQ?oc=5",
+      "source": "知新聞",
+      "sourceUrl": "https://www.knews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "timestamp": 1798866000000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 戰場殺進太空！大摩估「這關鍵資源」2040需求暴增2,451%",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YVEl2YmhLbGRJZ3VadzI5aXJIYkVBbWNfcWE0d3ptaTJKS1laSkhXbVZkLWFPTWlDTE5TZXpYNjlkLVFxeXo1NUJKMVNIT3gyd1Y2TG84bUhtWVpOUmp3X1JSNmFTYmxfRmhXTS1rYUNRWUM5?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:57:25.000Z",
+      "timestamp": 1798865845000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "中小企業導入 AI，第一個月不該只看省了多少時間",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jNlhEdS1keU10MG9vWXpwbkxnaGowOUpscWdVQWJVeUxTajBfRnFUVUV2REFmNHZIOFFPWVk1SEVpREtZbEtNVUdpSk5kU2lnSHktN29SUTRJWElDUEHSAWNBVV95cUxPclNYUGtFelNlM1NRVEVYZ0dtQmZPamk5TUJfYnZrWmh3YmY4WjBSbnhsQ0FTTk9IZXVoeEVzdjlqYV9JcElSQTZtLW5MYzlxRHIyeWpkS3hOMUZZQ0dqcTJXWUE?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:54:15.000Z",
+      "timestamp": 1798865655000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "【UX 設計 X AI】2027 年，AI 會取代設計師嗎？我認為先被取代的是「只會執行」的人",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HNjhCaVBpX0Vzazg4djh1bEZxMlNJa0RjeWdZVmhDczR4bnNkZjNjWHlWTU5jSV9SUnNYeHJUTkg3MEhDbGxYMEgzaVMtYktrYmYtd2h1eHJ6VC1OTEHSAWNBVV95cUxNRkxNSi1RWVFUZ2xmNjI0ZG9vYjFLMk5XSTRLODc5UW5xYjhHb3VEeVZoY2k3bFZWUHFmWlhhMU41bWh6cEdvOUNYOXZ2Ukk4V3lXVTY0SjVTdXo3dm1VODRZZjA?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:50:35.000Z",
+      "timestamp": 1798865435000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "沒有護城河，AI才是護城河",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBld1U2VzgtNC03amxldW0tbVktMHp5S002akpnVVlMaVkzMTJLNmxwOUpCbXhON1VYWV8wdERWOVA1VEd2UnZhWW1BRU9tUzNrSWVLVkY4RzhoeEJGZVHSAWNBVV95cUxQZDZ1bHl1dlhjMlVPZ0UtMVJKQkVzdm8wVGZqbm04aVBNUmdna2pYTVFSSU1wVkRtWHNWSWQtRWF4eFFUa3NNdjJDRl9jcXpXSmo1V21hTHhzZjV3cVJEbmk3UUU?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:24:25.000Z",
+      "timestamp": 1798863865000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI晶片熱潮推升記憶體需求 南韓年出口創53年新高 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQblRORHdBRVpMTktmRDhyTlMxaExfeWxnVDg1Y2xSaVZqc2VFWGlBR0otRWpjMVV1LUtvaWdzMnJjM2Rya3p6a3lwd3E3NEdfNEt6a2x0dUo0OUhmVTlzX2V0ZzBkSEl5ZDg0VXlRVGdYWS1LOWRybzI5MHQ1bE1jR2J2ZEFxZmJNSVNFTnRYejhSZG16c2Jnd25raHJqWDE2elZaRjJreUxwWXFkc1BCdFN3elBhN3F3UHFHS2dxTVhycmV0b093dE9ZdjNWcGNURk1tWkpGSldkSFhTZ0ZLbHV1ZUgxS1VIYl9hUl82US1pWVFZWXozTkgwYmg1UDllZXJtbHFFcWQ2OERvdW94ZlNJNU5CLS1QbVFhTDJJdWRRUURpVUpXT0tSemJseW1TNHBuakhSNTFjYWU1Qk5VRW9kSUYwTTZzS2RJMV9MenZoRmJ1bjJHRGlLTi10WUxoNUQ3ZWZHN0tBQQ?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "AI晶片熱潮推升記憶體需求 南韓年出口創53年新高 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T04:19:44.000Z",
+      "timestamp": 1798863584000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "【新手必看】AI 要不要付費？ChatGPT、Gemini、Claude、Copilot、Grok 免費版與付費版怎麼選",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45MVhMcXpWLXFOV1hjTVlpbDdoZFZKR3VOSjQ2TnhsX3VPd3RGVW9UMllVRldUM1REQmRFdVZJYzN2QnF2QVlma2Jtd3kxRW9XRzBlejlTaVpLU3lmVmfSAWNBVV95cUxPR3gzM0U0ZXNySlVPUkRhbVNaTEQ1RGgxMURvTFFEZWpDWlJwSXZZTEVtRVpjTTRYSF9tQU1FVHhKNXl6X0JzV1FKYk5Mai1MZHVmTlZIQzMwdXpkc0o0NmttNDQ?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:10:39.000Z",
+      "timestamp": 1798863039000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "4 人團隊 60 天完成！美國 AI 新創 River AI 開放 2.66 兆參數模型 River-1-Base，輝達發文祝賀",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNV9UTGF5cGZkM1JkdkhIVVJiNG9rdDNjM24zZDBhMUlneVFJdVd1VlFjTEFOVWwteFo4bGRrWVF6YlRYemREXzlobWlKZHJWdUF3LU9FbGpmNGdHb2ZaR2hHOFJkZDhGeXRjUV9UdXh6cmRfbE1aUmhwREJsRU1BRGRyRU5qci1kS3c?oc=5",
+      "source": "動區動趨",
+      "sourceUrl": "https://www.blocktempo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:04:51.000Z",
+      "timestamp": 1798862691000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "科技巨頭砸重金遊說阻擋 全美各州AI法案通過率僅8% - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQb2JYbWJoWkpxQW9rNnJaTzdKYlZncmwycXhXWHkyUGtTMVprdGRFZjVoeW50LUlQWFEyZ2FYVmVyNGk1Slh6OURHdjhqNzQ3dU5nNFZwUkk2dmREVUd0U1hkVmF1Z3VQWTkxc0R4ZE5rbnNlWTJEUktZdHN0OUhkVGRtVzhkWTU5Vm5CeFcxNWU1N3R4V25tOUtKaHBpc1M1ZEFlZVNhc2JSemE5a2RMT0pzWnhCZlM0N24yckczRDIxeGNNYTN5OHZSZjhwdTFpbC1mSERWaUtMbC1fRmIzUzg3bkFjY2l2S2E2d3FRRTZQTnJ2TU4yWURQMXpCTlBTOF9NbHZCMXc1alJLa2dsYm5oQU9vQjZEQjZsSHJvd1I5ODRheUJ2ZWlMUzJFMHhRcUtobUs1aW1ac2JsMHJOM3RxWEhrMkd0VE13YVJYbTVEN2RIODBMa0JvaGpERXptLXJnb1diTk9yUzlkNm9VWFlmZDZBNHNX?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "科技巨頭砸重金遊說阻擋 全美各州AI法案通過率僅8% 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T04:00:20.000Z",
+      "timestamp": 1798862420000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI大監管時代來臨！美民主黨即將接掌國會兩院，準議長傑佛瑞斯希望暫停先進模型研發| 李靖棠| 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbm5GS2VCRVJCLXZ1ZWxDQ0FFSFRaNDJkT2JzMFc4aFlMWld0cmhUQkNaRHFfOTF5OU0yNnhlUTZ5ck9hM3BNNkxWcU45dw?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:00:00.000Z",
+      "timestamp": 1798862400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "不想花錢訂閱 AI 第三彈？新手也能上手的免費 OpenRouter 串接 Muse 教學（實測）",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RUHRNbnlLV3U2MUJ2WDlFaU1nVjliTnd6azRmVHFRbzJUdUd0LTdZV3FQN1c5aXZSa0VVYWRYSXlGeFR5elRIQzAyY3lZVUdhUDBlWTZkaXRGOXdHWmfSAWNBVV95cUxNMlhJS25kRmFkUk9tRUN4ODQ3bllMMzgwNTE0Yk8zWXZtUXo2VXgwN1dVWG1xeXNBZ1Bkc3VEVGM4ZDl5N2ZmQl9UcTRMZWV0Y29sU3ZnSmlTZnN0WWwtWF96UWs?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:52:19.000Z",
+      "timestamp": 1798861939000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "拳頭遊戲宣誓重懲《聯盟戰棋》AI代打 研擬改動玩法防外掛 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZXFlRnhJZEhiZDlvMmhGWmFmSXNCbk1VSW1YSWJKNGhGT0kzMWNBNVlSS1RoYjdzOE1CNmFFTkxkalMwb2ZvVjRQYk9IYy01ZUNGR2R6b25sNmJNTm52OTNseTR1RHpnVEtBUXRsNWJvNmlxRkJHWV9hOXZFRmU4MG9rMll1LVBndzdrbHJ5MUdWX3RLdmlQcnJJbGFMMWZQdVQwemNVczYwUk1ROXZKa1lFQ0VTSWxLSVNKQ0tjYk9NaDhfbE5fV01rLUdTVTF1eXlCWlRienBzNUpad01hdW9Oc2F4bWRrMEMzNlNma0I2aXlVYXNFMXBmZjlPYmI3amxCbDBKSVdMdEdvLXNSSUVRTkJodldvQVpPQzZDSjE1U3NSS0RXdVk3SW0yY3p1djl2Qi1kNDl2MWZ0eXVMMnVFaFpVUHBoeXRtYWhUV2ZGNUgxSUJDVDFWY1E2WlVWSmMwQVhvOTJrR1Jnb2FNVW9GOEZ6QXRTWnZicGtLWTFoaDdUelZkLXhYMG1UcHpqUWxIRGFB?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "拳頭遊戲宣誓重懲《聯盟戰棋》AI代打 研擬改動玩法防外掛 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T03:51:54.000Z",
+      "timestamp": 1798861914000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "半導體、石化需求續旺！巨路AI工控解決方案開花結果 2027營運看俏、周線漲逾2%慶祝",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UblFDenNBRG16SmI5UWJ5VFVWa0lzVFNUQ3dldkg2V2ZLUm9iMzZaV0hXQ2VwNHhkWExPVU9Ic204anBiUHE0alAxQQ?oc=5",
+      "source": "FTNN 新聞網",
+      "sourceUrl": "https://www.ftnn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:45:00.000Z",
+      "timestamp": 1798861500000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "駭客利用AI代理發動自動化攻擊 33分鐘指揮14個代理入侵網站 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPNHA0OUg3RUZ4dDlwWDF1eW8xTmR3Sk54WUlEQjk3TGRqaWFFVmtKeFVPQjNXaVVoZ2V2RkRmWGlLSlY0MTl5WDI4WTFhNGwxcjFfYWxsQXZGa1lDcGljV19SSnF2ZUNEck1nbWY1ZVRucFFJZWlUS09pVUVoOVRmZTJZb0ZzZ0pfWGNvMEZ1eEJsUlBNdWpnLXEycHpLT245VWpHejFHQkM3OHBhbnF0SXdWM0ZoZEJFMTlUWE9VT2R1QnFIUGpla1NWWVAxQTdtZ1dpeWhMcmJ5eFZVbGduRWc0T1Fnd1hmMnZ1QWRLY1ZKOEpUejVzTVRfQnpQLXlDSHJ1SFJJbkVpN1JjZTJPb1FOdXVmVnRzSEgxWkxGckExcmxYZzUtaG0wak1pR2xRcjFISWU3TmF6c2NLWDB2bGcyc3ZvZWEweXIySW1Bd0wzbENEYzRNc0pWOGZiVTFKX29WeF9vS2ZhNkRPRlNZRDc5MUZWMV9lLWZma2NWdVhsZjBxSHBBWm5LOXBPbEE?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "駭客利用AI代理發動自動化攻擊 33分鐘指揮14個代理入侵網站 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T03:31:24.000Z",
+      "timestamp": 1798860684000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "單張旗艦顯卡挑戰超大AI模型 記憶體配置策略成效能分水嶺",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPU09xU3R6MDJhdUF3dmxlQkt6ejFJN2pQUjdBSXRGLWF6amJqczM3dF9MM0ZBRU43OVQxQzlyR3RkZE5DbENSTDRHTGNLM2xqRkxJT05WekFXalFpeEpFZ0JsM2tqM1JGQ1NPYnNfTS1NUXlxV082SE5xTlp6Mk8xTXBLYkFYQlZ2UUVLWk5HR2hhWWVwMVBfM0hNTGxVdTRnR3lzakRZMldYeEhPczAtVERXaG0wQ0pNQUE1N2dJWVFvS21HRWROdnQwNkZiZUhWb0VLaXJ5WUtnZHdiWHd5OUFvR0ZSMGNJRXREbUZKZmYyZVJoRjcwYkl1SzhJRHhGMVlQa2lxdFhrbnVNOVMtcllvSExUckdKbEpHRWlMRUszQ0xfNUZPQUdwaVBWdVFmS2wzNXVIVXpoMllPSkRzb01WX0d2RVZNUUg4TlFMT0dDSm1fRE5hQmxTU3RXMlBYb3F3dG9uSE5ERmZWN3VXNmNNd1FqZHhNYy1iTnlJU1pZWnd6Wl9OR2RNSQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:25:17.000Z",
+      "timestamp": 1798860317000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI失控可下令銷毀模型！ 中國公布81條新法草案",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONVNKSnA0S3M2bk54QjY1ekdQLWNWQnlZQ255YjRNNjBQY2YtdFdCbnFaVGpjZHpia0FLcGU5QVpMR1FVemdGczFldk9MWVZHelhSdkhjOWc5WUpHRy1FZ1p6a1gyTWZCaXpMTmdWaGZWUFpNaDFrZWNJLTNuTnd3M3UzUC1kdUtPUjhxV2hVaTlXYUxueGtkYi1nTWN5bUhCTUMycEM3NWR1UVd0X2ZrNERKTjd4NUJNdC12Ukh1dmFVM2xqNjFpWmhWSGFOME5TcEN5YXBELXd4bG5WWmxZX1VPdDZleG9Ha1ZzUXZrY1NpaHIyWW1nNHBEZ2otNmdoTGFvS1dCNFZCSUE2QlBIVWRTMlMwZkZZOGRIdTdMVkFXRXBpdGR4U1NGYjlKSEg4NWc?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:25:06.000Z",
+      "timestamp": 1798860306000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "別拿 2000 年套 AI 算力：這次真正的坑不在估值，在「盈利品質」與「資產變性」",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5keFJFREdPVlYtUHNpWGtwcUN1VGtRNE5meEwydzZBVXJOdWtOcDZ1TVVnVmNMNTZMZFhfbTFqYlRWbC0yVHJYYWpxMHZjSUhVb1AwclRtV3FnajQxclHSAWNBVV95cUxQWWhFcXVZN1JWN2pGNC0xNFVSNkdTVG5rSkZDbU5EcXdXampjYkRNNlF3NVZxMXlEUWptTHo5NUFEZTIzaV9XVURpSVlUdC1LOXVnSlctc0Nhc2JDSE11QUFnOEk?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:18:11.000Z",
+      "timestamp": 1798859891000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "上海拚2028年讓2萬台AI機器人上工，上汽為何先讓它搬電芯？",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCazFoQ3NmemFnVjVDZUpnTlA5ZDFSOG8zVTJyTUg5Mm1oOUY3dE1NcUIzb3JpQlNlNFFlTmd0Ql9XenJHYXRHRGROdTlxZklFUW02bXc5aWtWSFVQWEFtTnNwQXBoVHVPTEE?oc=5",
+      "source": "maygoddejia.com.tw",
+      "sourceUrl": "https://maygoddejia.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:13:19.000Z",
+      "timestamp": 1798859599000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "主計長警告AI風險：「更壞事情正在來臨」",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hOHFGOGN6b0xHeU5vUmhoa0EyT25sUldkZmhMdlVjMTlRTWNwdnlzMVZEZXRqT1luVWkyX3ctWk9JTXNlUTZNZDgtRmxzVjdCZ1RsYU91MXl3aWNoVkZR0gFkQVVfeXFMTy1BYld5dnVobVM4UmFaOVVPamNRSlpZY3hidlZjdVB5TkhJeWc0cjdLZnVCRUtvTkd2SlR0RmxBZUhGT0xEQ0cxTGlXY3VTd0lIVHlDRmlfaVFMaFktQjhaTTBHSQ?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:57:00.000Z",
+      "timestamp": 1798858620000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "別把 AI 導入做成當年應付稽核的「假 ISO」：為什麼 AI Agent 其實是管理層的數位治理工具？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VVVF5VjVrMVdsaVJIZ1N4dXhWdHJXNk9lODNCWTRMRk44cWpkS1ZsRFNLSnh5a0pmSUVyRndGUVJfMVRJcFhOVEgtWkk4V3JRZU1xeDJfVlNhdENkY2fSAWNBVV95cUxQYS1qMFdoQVc3bEU4Q2E3WGlWZ0pkYnlOMU1YdThYVnRJVWt1TGUyR2o2M0hUQU5ULWd1MzlYMkFIM0lzMFZwNzFPZWRablRQaFd1MFQzbHJfR2lKN3ZsbGt4Q0k?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:56:33.000Z",
+      "timestamp": 1798858593000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "SpaceX鬆綁Grok商用條款 允許客戶拿它開發對手AI模型",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13ZjNBVmd3RVVLZ0EyYVhUTGNLNlB5QXdiZFdQRi1feFpDVEI2RHpyRjY2X25RTGRRemUyejZXTDNDZm1FZjY3UFIzcGpGWUpjWnB2Ui1yeHpYdkJXbW5pbjNwS0l6eWpWVFJLVDk4YmVMZkNfelBQUm13?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:55:00.000Z",
+      "timestamp": 1798858500000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI檢測結合再生材料 新北道路專案改善品質再升級",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydjUtbzJsOFV2UkpFSUJXNl9wakpCeHM1Z1NJZC1pNXhMbkdDbG1RY0h0STNYWDdMaS0zOEx1Y3JacnQ2ZEdJWE96RU9KS3Nw0gFWQVVfeXFMT1VwUFBxbEttVGdBSjE2TVluZEFYdlZwR2RZT0RmMkFWU2ZDallLb0ZUM2hKZUJUQnZOQUtMeVdKLWg1N2xXUUw5ck4wQ3VPRTVIR19BaHc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:49:19.000Z",
+      "timestamp": 1798858159000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2027年首季新台幣難脫偏弱格局AI前景成升貶關鍵| 金融要聞| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uTHVqSDRoMFVxVlBnQll6WTBXWExaZkFVcjRuV0hHNEd0Sk9scXRNenlNWTJab0xfLUtvMUoyR3VBcWxOMkpDajVfUDFSYnBy?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:42:42.000Z",
+      "timestamp": 1798857762000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "中國移動啟動1.1萬張AI晶片集採，阿里平頭哥獲大單",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4ZmJtNDRVazlwRUlfSldtNVRYMnRTZHNJejhzM2pCT1h3MUpYbkFRN0toTVpOemhjVnVfNko4MUh1aGxQankwb2ZNSFM2YWhndmdDbEt4ZDZDY2FKN2RDWHNtbUxkazk0VEFtRTlDRHNnVjNGb00tRkhB?oc=5",
+      "source": "BigGo 財經",
+      "sourceUrl": "https://finance.biggo.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:35:00.000Z",
+      "timestamp": 1798857300000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "中國推81條法案控管失控AI 美中安全協定現談判契機 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOWlk2SzNKYUxDaHp4VmRTWE1UeEN1bzNnTEZZalprUUdxZFViQmlOME54WHFwT1ZaVzhFWkh2Q0M5VFo2MmZMb3RfdjlUNzFsZTFMcXNHSEk0cGI1Y1E4aTFnVE5qMTRReklZM0ZTdnFobktuN1RTSW4weTE5ekxDbzFjem1heGh0LU5sOXBzWTJDOFdOdDNWQ01KWHRwaExWclBaTmZtUUlRWmQtdmJReVpkZ0VQell4Q2E5SnBha1VHQl9zcU40Q252RUV4bHVZcF9yVGlBYXdQMUl6YVJjcm9LM05YcWl6Sl9lOFhqX0x5S2JoUjVNMlMtandzZjl0dXZCc2NFTUNVZV9qZWFsa3ZHZ0E3a285WXNjcWdlN2xOelB6Q0h5RFdUa2djQ1ZCZ2htQVEtNjFFRjJwRDk4aEVDVk1XMzVScTY1ZlU2YmZicEFuSWdpSGtsRERPLUFNbXhHVUg2d1FQTTdnZG5CSUwydC1Mdw?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "中國推81條法案控管失控AI 美中安全協定現談判契機 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T02:33:28.000Z",
+      "timestamp": 1798857208000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "從國際文學獎到同人小說全淪陷，2026 年 Pangram 爭議如何照出出版業的深層焦慮？",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pZy1BSFNubHZiaEdfS2RDWVdIOTVpQnYxMzBES25qcmU1NDZLUk11SXE4dWoxNGZsTGoyb05qakJ6eWcta21wQ3ZRbTRJOGt6QlkwQmVxNkVaZjEyMFcxa0VwWV9WV041V3JUcFdn?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://finance.technews.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:31:05.000Z",
+      "timestamp": 1798857065000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "民主黨掌控國會將向科技巨人開刀 準眾院議長籲暫停研發先進AI模型",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BRFc2cWVPWUczMDV1LXVuSFpqWHgteHlDc0cybklsYzdvMHR6YkVPdXlnRVIxR19BTUJKbUdqRHZZLWlVNG9ISFIxallyaTVj?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:29:02.000Z",
+      "timestamp": 1798856942000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "台積電5000元！ 外資揭AI「3大商機」一次看",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNamVqNlQ1Qnk3TnZlMkdOYXp4UHJlRHJjZnpLamUyVFV6WVluaUZGaEprOVpuY1ZBal9iamhnS3lOY2VKa2Z6a05NVmJhQzBSVFFwVG1BaU1qNW1BUGs0MEs2ellwakhhRlR0bHpEd0pfc3c2cHpXR1JjZERKQVJ1WkJ6ZTlSRVRPNmVnUXBIUV9CRzE5bms2b3NXbGhLQ05qREtjYVl3dVdsZ3hLa010WGdKdzMtMWhGQnJ3czJQT2dtNElmakV5NTVBYUFpb01JSWV6UkVwY0tpMll5S21FX1RHaC1kRWV2QXVTVEJTRGs?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:20:19.000Z",
+      "timestamp": 1798856419000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2026金融科技大爆發！銀行執照、AI代理與穩定幣全面落地",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Fc05XcGZ2YWdTX25JSjB4X28wU3I5aGxnT21oeHFMRWJ2ZlBzYjVwU1Q2ZGxxOWJjQk9sb0t6VEYtVkx4a2d1R21R?oc=5",
+      "source": "草根影響力新視野",
+      "sourceUrl": "https://grinews.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:16:25.000Z",
+      "timestamp": 1798856185000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "亞馬遜電商首度開放第三方AI助手 商品全面進駐Instinct平台 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQY0RlTUJIdWR3OEtvM3VqelA4bnJkZHI2N0hPUXRWaWsya2NMSWRMczNqQUlUc1BfblFaeHF1M0NvaGlyUFVSUmFsZzBYWGlscDhnUGJKXzBxX09WRXk4bXY4RWx2SFFhUEd6OUdLQ3BhVExSS0hHUkMtenBTaURQWFV1WHY0Q1BTREROOUViYXJPNWUxUFlCWDhyTHdXa2ZEQWc5MURKdzFsMDNwdk5kN3RCbUV1eGZQV293UHNzR1p6UWQ0b2Y4VkdRVk9zTTFnTGE3SFRhX3pLcU1yZGtMd3hZbkoySUYzTnZWcHlBTGVGSXhoUUcxSktPcDZZR2dwVW5lalJnLUR2ZmxkTWF5ODJtM09IRU1WMEVuNzVEZ2VtTl9PSmVnRnlVVWdvS0hBUEpSUHdUZTI4UURyRGd1V1hWS2RnZnVIYlVBOUxXRjFqeHR4azZYLTBkMFo4cTdXTGQ5T0ZudGVOWXJkanppLXJxRGY1MzZfSzFLeA?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "亞馬遜電商首度開放第三方AI助手 商品全面進駐Instinct平台 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T02:15:34.000Z",
+      "timestamp": 1798856134000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美五大科技巨頭資本支出估破兆美元 AI算力競逐引爆核電採購潮",
+      "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNT0cwbkJES0JtdXo5ZFJfWGtzNTNGSVNVRjdpQ3BYSWxlWklfZE53dzhubFlVc2tsM2lKNmxkMm1sZFVXSTZkU3BqYmtpYk5RVUFzM2pCTEdwZ3E3M0VnZFJTdUhESnM2S0Z5Q3ZEWE9wQmVYRmp3dlBoVWNpVFE3WUFPNTFtMlUycGV2NU5Fdl9lSnl1TWRSTzh0dE9Ib3ppSll5MGNhQWVfNjZJNmd3R1g4TmNxM2ZQaXcyeGVWNDRfZFRVUDZUcUE1ZHpMZEljLUtVYmpuSG1IOUFwOEtGSndGbEJWdFFYUlBXZnEwb3JLbjJxdkdPU1pzLUZLcGNKc3JSVkZ4YmlqWHJ4SW14ZjdtSTRuU25ZX0lVaGdGTUJ2QzNBei16NElqOWNqOHYzUGFPX1dsOVAxeDZxUzRYVjJpSHBCdmp4Q2MyY1NGbFpPbjhfQmJLNWROaUsxWk1qNS1rQnYwRHk3VEVuTlhQWC1rVkFNaW5MbERlZmlFR3ZvMjRfMjFqVF9VSkVsMmVpbmdTSy1uazdzSWFOMURpNkNMZw?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:13:27.000Z",
+      "timestamp": 1798856007000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美國多州新法元旦上路 嚴管大型AI模型並修法確立寵物監護權 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPNW5NWXA1Rjd4T2pqYnpybUJkdjVjNEE4TG14RmxSYmpUTEJWLXBmdDJ4Y1NjMHlDcFd0ejdjaGhtVkROdWJPSWc1eTNnX3N2SENHQjFoMlpZQm5KWXNFYmhINHphRW11WmhwaGtJNGI3dFNNbFNxOHc4M0RGcUx4V2xqSy1tSTByMWxsYlN2LU5JWmpmV0tiTExBV05GODJSQ2MtOFpwbDZMR2hUMlFTQkVqdzU0T1BrN001a3hlOUUzRTZZemk0TDdXbFpnS011ZHpZd3YxNEFkdGRzLURiZGhRMy1QZlFhZXRydGRlZGVRcjQ1SEQ5RlotSGtEbDVzbFI3SVFNR2ZNRFdBWnBmdll2TUkzMTRmcWc4azBrM0RIY0ZMazlBWUY2eC1lSjM5QXlJVTk2dDAtTHdpZTNIMlpwWUJ2R0huYWV3d21RSl9NY2t0UFFGeHprdzNTaHFJRU85UTVpeEZ4Y19iVi1kdEZ1LXlTVjJIa1AwSGxzQlhXTmFPTExwY0FLbzRVX1M3aGN6VWZVeWZ2djl0ekZZY3JR?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "美國多州新法元旦上路 嚴管大型AI模型並修法確立寵物監護權 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T02:11:35.000Z",
+      "timestamp": 1798855895000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Steam免費暗黑風RPG《Necropolis》上線 主打單人與AI協作開發 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPUkI0NzJNR0RDcUVidGs5alB0czZvNm9iLXJiRG11dHBVTVIzTEVxSjRUNHJoUFVRR05kRkVUaXNsZk5uMjlYNXRvdHk2ZXgzaTJRdDUzQ2hzZFNXd3JfWHBLTjVqSzZRQ2Z5Wmo4cDVmN2VYMFhpaDB6THFyMGxCN2NzR05UVzhveENHV09VY0lfT0dyallqeFhreUFjdG82RTNwaC04V2xoWTRDc29TSFFlbFJRYWhtdWZULTQxdTQ3UHdoM0VCQWZkUkhKY2FEbWJLRlNESmpRSzBEMkVmbDlDeEtSeUEtXzBMSnlkVWxZeHpxUThtd3hFQlZ4ZXVDMEpWVEdrOVVlbEg1cHBLLVoyVEJSeFFid0xkdWJQVGdGaGlqS0pwLVBWUmlSa2tWa0hCdFUxcU54QUxMU2J2ZkxCbFhNS3ZvN2NzcFhQa3hSM2RtNi11TDd3?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "Steam免費暗黑風RPG《Necropolis》上線 主打單人與AI協作開發 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T02:06:48.000Z",
+      "timestamp": 1798855608000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Grok 條款將放寬！用戶可用 Grok 打造自己的 AI 模型，蒸餾仍禁止",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclBHbnNSMElLU0ttZEw2alVnd2xSMF9fYnl2dEZ3aGdvdnM5X3BLb0N1ZzktZjhxS1pRR0NpN09peW1LM2UzN2dtWUo0b1k0ZXgyaXA5U0VPT3ZIbHBoNDBXZ29ZVUJiYmVPVkdZakhYMGtTRVFCYU53dDVPemlSbGctUTJudDRaVUZmSTVfNTRtbVR0OHQwRkl3?oc=5",
+      "source": "動區動趨",
+      "sourceUrl": "https://www.blocktempo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:05:53.000Z",
+      "timestamp": 1798855553000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "捧現金排隊搶貨！AI光通訊引石英元件大缺貨 法人點「這4檔」迎7倍商機",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80OXNxNEROVGIzLURIQmx4SDlLWE8zRXFraHl4TldFbVBLR1BwVXp0M29ZaHFXSkk4VUg2RDBDVWM5NnB5NDYwZEFvMA?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://inews.setn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:03:42.000Z",
+      "timestamp": 1798855422000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "研發和業務都能用 AI 寫新品企劃，還要一起開會嗎？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44SnpLX2NoeVRqc3hhWjI2NDhNWHRXRGk2cVRJU25xbE10R2tMcmlobEVtbGw5bnVoWHdVMDlwVWx1UWlZZ0tFLV9TWkIzU1p1UUgwUGJOdTRtWkpBQlHSAWNBVV95cUxQX2hZUXpzZjRTNzRsSEtoYXVTeDdFTGpKS0d5RUlWS0h5R212YnNsbXVxc3hGTHpLVktxRjd4eFdHd3g0YjdHRkNNQmVSeW1INnJtcVNzUHpTcWhsS2Z6WjhOR1U?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:01:56.000Z",
+      "timestamp": 1798855316000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "SMART系統奏效！FAA用AI幫13.1萬名旅客省下12分鐘與379公升燃油",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XSzdaM2RIVlo4VWJ2R2stSHFXQXlSQzhMbjUyaUxWdTZ4cms4eUhrYzVUQkVDSDJOc3lTckpOM25sSXh5azUxWXVXajBwU25YREw5NDFvc0o4QXpNRVhBVnVBZnE?oc=5",
+      "source": "mashdigi.com",
+      "sourceUrl": "https://mashdigi.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:00:29.000Z",
+      "timestamp": 1798855229000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RS1dxQ3VyRFJLOHVpUXprdVFReENNZU5mTUNYZVMzb010aXhSYzJBR0JiUnJCMGpXZWNCTzRkQjh5SHZKcWdiV2Fxd1pJQkk?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:00:08.000Z",
+      "timestamp": 1798855208000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "連觀眾都不是真人 安徽衛視全AI跨年晚會惹議",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpN2RiRFJVWmVBdUFfT2htRTBrZVFyQ0pyM2NpWVQ5cnFzMFNaSFFGNmRDSXk4M3JzcEI5bzlZa0pYaVBUdzFjb3ZRREdjSXpPSzRhQlV6RHEySkNQSWc00gFkQVVfeXFMTURWaFRwZGJZM19FLWhNUXBUSnVORlhiT2pHVVVJMFc1VHgzaFdxZmpFc0hMallubHlYRWctaF80T3ctam5BSnhPZnI1RWVDamc3Y1lxR1psOWpQS3VGMEZub2s5YQ?oc=5",
+      "source": "大紀元",
+      "sourceUrl": "https://www.epochtimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:52:00.000Z",
+      "timestamp": 1798854720000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "防範AI自主黑客攻擊 OpenAI擬推專用資安模型 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxONlhQRWx4eEIyYU5Tb2thZjR0aHdwRGdYX2pNa1l4UVFJdXdWY0ZDdVZyM3NSbHp6bzQyRWlzV3VLRW50UHBobXlfR2N5ckJrYzJLRUduX0FLWEVlMTd4VGFZYVliTWhUMzZsdTlHYkItQXdqekRHbjd4Vkl3QlBJYzRjbTlmcEZQYk5EMUxSdEVCanNKM1JSclR2SFdQVVlRYzk2eG9iNTAyc2VVT0ZlaEpzczhiLTV3MDhvTGN0MWZhRUxFbTQtUjBOMjdBSHp2RTRRc2NsamNHaVFVY1Q1Um0tRkoxVkJyeTNSSGpqVXlocHc3cWFMRVJKWjFrOXYtYVhrUHViVlpJZDBhYTdqX3BNaUVzWU9ubGxWRi1QcWFGSGRHVVdvMTlZTXdETFF6X2c?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "防範AI自主黑客攻擊 OpenAI擬推專用資安模型 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T01:47:39.000Z",
+      "timestamp": 1798854459000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI網路攻擊癱瘓政府社福系統 美國維吉尼亞州宣布緊急狀態 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOWDA4UTlaWTVGeTAtRWcwZkk4MHRvTmZ0UTQ2M2NPWWZRUkxoY2xsc3d5dzFOU2dWZnZYY1dMRTFLbW13U0ZYVUtzZWlmWk1VdUVxYmtHUV9EU1pPM0dfUnJ6WXZzN0RYUGNGNEFsZnlaaUxEWnJNbUlJd0NUY2Y5ZG01YmVDbUZMejRacVhiNWJUamtlTW9iVW1aV2xrWFFnWWFra3lad3lGZVRfVmdzNDdhcDY5UDA5TV9VUEJoczBGeU5CQk9ZQXVRT3dNOHFtbE1YT0Rhc2MyaVV6dFp5bE52ZHNfWk9Gd2VMUjdma0FBM3ZGd1ppX3RuZHBUaWpya1hsM3Nkank1QmlKMnFONXE0ZENCTGV3WXFubDQ3MFp5VXhNVHI4WE1TWWxtNi1ZaVJUMEhpdEpFSlRCeHJqTVBJazBqWUE0S3V6SWtYeURBOFdab3oxc2RJQS0tOGFDek85NzlQZEl6T2g3ZEw3Uks1ZDlFWi1YaDdnNG5paWxJaXRfYlFYeHl6OG11VjVXcGV2MlVR?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "AI網路攻擊癱瘓政府社福系統 美國維吉尼亞州宣布緊急狀態 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T01:41:09.000Z",
+      "timestamp": 1798854069000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "下一波AI黑馬浮現！工業電腦接單估超越出貨、SpaceX迎規格升級 3大族群搶新商機",
+      "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxObUV2WDRIUHVPZzVvcE16WEdxamdtWmFXM3pmdGVMaWYyYjhkTG1BRmQ1LThLa1FoYkhLOGpxUTdGZnNubUx5RGxMQzQzaGZldEtRbHBtaFp3NmVvRmp0enBDY24yV3d5NkFPdmsxNG9qbnk1NzU0ckdSNkJRZWw3YnZZZ2pRNkk4dlBfVGlzVlBRQVRJMEZCajJIejByaUtjUW55aTkzdWtrdXpUcGo1YmJtLXFoVnphWUhlbEdxSy1KZURuLXpsaDJaN3RpV0d0cFdIMXZjRDV0NVBkY0J2RF9YdVV4aGkyRTVMRk5BM01ES1duRGRNc3p2elk5WkN5dTZiV2pIa0Iydk9CamEzdGRISTFjSjhxYjJ5a1hzOExLQm5sb01sX2pWZ2lwLThuZmM0T3NiRE1WdlF3elI4RV9WSjUwaWR3OFFCMmlXMVc0Tkp6RFlfdEU0Q1ZJZEhSb252R1llUkJwdWVmUk1TUW8zTXlzVDhyUEFCUjduUzVzQlZSTnhOcmItU2dGNW1EUkpXY3lObHl3S1dlc0NDTjJGQ0xvUnZDaXlXN1Z2dmhMc0ZoZlE3N0JOZGVYSU1UVGFGWEEzaUc?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:31:59.000Z",
+      "timestamp": 1798853519000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2027年AI如何改變科技業徵才？ 初階程式設計師招募大減 為何資深人才需求仍穩",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SR0VwbF80S1lWbWhKMW9UYXJJOWdqZDNsREJBWjlyYjliVDI2aXBIczZpd1pUZ0tZWjlSQ1BUUjBLSTZqcnI2SjVpQ0pmbVk?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:30:04.000Z",
+      "timestamp": 1798853404000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "學寫程式、數位行銷，政府最高補助10萬元！連8千元AI訂閱費都幫你繳，誰能申請？",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mak81R2M0Mmk5b0d3U3lfUzBIOXFDMGduRktuSjlKajFOX0FYRTBfTFN1UFc5d19qdm9DSVJHYVNrekxJVnIwaEZBOVkwal82ZFJPYg?oc=5",
+      "source": "未來商務",
+      "sourceUrl": "https://fc.bnext.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:30:00.000Z",
+      "timestamp": 1798853400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI｜軍備競賽的曙光？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQYlZNVW9kcWFKSUw5YmxaRERjZjFyRE5nMUlmcVRwdnJENlVVYUxRajJOVF9jeU0zU1drUjQzelA4ZlM0UllxNG5nWEVCWnpnS2RkMzRPRlNvWWVORVHSAWNBVV95cUxQR1JSNExsYjlGejBIR0VfVm9ySVBoY2JZVEJmMXpfM0lQRW9TWWdBc2l1RW01WVNBZEpvZVRkTjFMaVRubGhNVDBCa3B2TDZWamZ5OE5BcURnaDJOeGppa3RZekk?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:25:18.000Z",
+      "timestamp": 1798853118000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI續撐2027年經濟成長投資效益待檢驗與資安風險成變數| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SVDl6a1pSWWk2VWprVy1oM29PMWswZ0lrUG1lekxtWkRYQmNJVlpGVmE2QzVOZWVYZGpsZ1ZsSldQR2lfeDNKTjFVTDlRQ0xQRjBmR2ltSWw2NDJfTEE?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:21:00.000Z",
+      "timestamp": 1798852860000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美出口管制新規生效封鎖AI晶片 黃仁勳憂將優勢拱手讓給中國",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPTFVBSnpxQTVHLTZTdUR3c0hqbGU3c0l5OGxaU1VCcHNUZGxqMUlZMFZtc0FKbi0wZzh3OUJRRDRtc2dLZ1VqNkJoUFo4dl91ZVdxeXpOaG4tREVXOEZhVS1hXzdseTIxbjVWYWZUVWlKSGM5SXhvOS0zeFVWbGJ4NXZkMW53djU5VFcxV2FrMVNEMkZVMGYxbFlHanEtRDM4V3U3NnYxbFhxVmRYazVibS1DT1hpNE5UdDdPSGJycHRYYW16S2sxWW83LWM5T0JOX01CMXlIZzlZTzU4N3VyY2lHMHFBMjVqV3VQdmZiei13VzlhWDBWUHNVaHBubWtDR09ScExOUlFTSk8yb0VjRDJzNGVfSXhfaVJJd0JUMXZqNjIzMzMyenlodEhsNE1yZl9WN3l6WUhHTnREaTllVWJDN21JYm00NDVFcUtRbHZoOFhSQ084UW1zaWpPVEJ2bGNodEhmNmRfczVNUm95YUFNOFlqTlhKN2VESjg4el81OTFGTkVpb2p2TlpSZ1hNN0tlRWZraw?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:16:34.000Z",
+      "timestamp": 1798852594000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "【新新聞】海外機構轉看多、AI泡沫有解？Citadel揭這指標大漲84% 半導體2027景氣這樣看| 魏鑫陽 | VIP",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XVnpOQnlpdVZEeE5xZVh5WjZvd2lCWmcyNWdydTBfSG1fZExvY3M5UlhnNFcxUnB0RHNTSFQySGJwZW5kRVRPUWJIRjQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:10:00.000Z",
+      "timestamp": 1798852200000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Xbox執行長看好AI降低創作門檻 預言遊戲規模大幅擴張 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQT05GeV9mUlhNV25NZkppOXhOS3JoRnZSQWVXYURmVTU4TGNMbjZUcGtQYzhpSUlRZ3JyWHllWmg3QmFfTklkVkJQZkI3T1o3YnhlaHpNaXpIblQ0Nm5NcXhMQ0VUSG16OUh1NTdDWFYwZVlBUGljajRCMVdiVmRhaWRpRUJKcEtYYVlsQ2Y0Skw3bGM3OEdiMS04WEl1R20xZUp1UjBOR2RZQVIwTkx6aElJVlVfR3IwOU1vRWhyX3lNOEdHMzhTTFVGMEMyNFVyd3lSOGZLNUhSdGdvVnY3YnpDTFpVMjZ6RlJoenhkbzYyc290cDc2dlpEejYzTzFzNVpUazhqUEZ0dVdCb2RRbGtpYVJDUmJ1U25XYWFGUlFlS1BadldIOXJjZFRmQmxmY1lvX2JtZ1JUT19IM193eTAxb0p4RXhHSktkSmhDZWRtTHl3cDJoUnVCemFOV3BOWDZ5VThaZy1JMXc?oc=5",
+      "source": "商傳媒 - SUN MEDIA",
+      "sourceUrl": "https://sunmedia.tw",
+      "summary": "Xbox執行長看好AI降低創作門檻 預言遊戲規模大幅擴張 商傳媒 - SUN MEDIA",
+      "publishedAt": "2027-01-02T01:08:08.000Z",
+      "timestamp": 1798852088000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 代理元年變資安噩夢！全球掀破千億美元併購潮，引爆 12 兆元防駭商機",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXZuNmJuOGhlcmxvaUJNbWN3c2kzS3JPZWNLeVV0ODV0TDBDSTBKbUNMeUc5UVY3NHJ1Vkp0U21tR2xEeHZVZ3VhYzUzZFdFQ2ptMG84QmpvOUxKUjNMaXpJNmdQMlRUQ3I4amx5UUlMWTBjZDRIb1ZlYmFGczN5ZlNFNHNqUFlCM05qRDlPMHdZc2ZfSGFR?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://infosecu.technews.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:06:02.000Z",
+      "timestamp": 1798851962000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美國國會2月開AI聽證會，科技巨頭得先面對哪些新規？-美股財經週報 - 阿筠",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMHlsaE1TcVdQYnpWZnFNeW92Y012S2RmUlhqRTQ4cldHVWNjNHhZdkV0T2F4WEE5bUl3VHVrdi1kZFgzMXktVGg2UExtenl1bTI4S1NFZ1JvVEM2ZVc3TEtOcExXRzFKUjE2RzlLTUJRcGt2cXBjMU5tcVVRNW5FbUQ1OUJrQQ?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:02:25.000Z",
+      "timestamp": 1798851745000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "大摩：AI晶片融資規模2027年看增135%至3500億美元！高盛估超越資料中心融資",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SZXJiNk9OblY3ZjhrUUJOcDBWbGdrcTUwTUxkeE9GMVgxaFhYZUJKckJzSEQxaTBnbWJKZDZxaTFWUTJFVUc1NnNvZV9pNDA?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:00:07.000Z",
+      "timestamp": 1798851607000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "偽造 Chrome 更新現身 Mac 鎖定竊取 AI 開發工具帳密",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMHFqQUtmdDFyNGNwaTZSaG1uOUk3dHdJZGxIOXlQcHMweDdqbWhxVTRSSU1qOE10VjFGNEplME54LVlpbWFyblk0STV2VXpFbk52V2lUUFJGU1ZicU9pYkhiQlBkOXNsRlpWZ2dSRk96TnJtbHNWUFhHUzN2N3JXU2FJN3FQYVBGc2JIMF9PRXdQZkVHQWtmdW52QWQxZ0ZoZXNiMUUyTFRLRDhJRWgxZ3hGU3pOYnJZSnpCQjM0VUV1b05FcDRsWUJaOFdqaDhOOEZtVHg0eE5uNUJ2a2o4NWhqUFE?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:45:30.000Z",
+      "timestamp": 1798850730000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "✅《如果未來早已確定，AI真的能預測一切嗎？》",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UM0VxSnJ6WkZRYndwb3liZFktdXJ0YTcwNHpwUDNrMGI4ZWxON2VtSlBVOWFVYXBZbERTN2o4MGVIczdXdW11MTdNcWUwajJRMjZuSHh0S2pnNlQtSHfSAWNBVV95cUxNaFktQlBNTEoxTVR0TWxJLUlFdm5zQWxValdleVBXY0xVWXE1MDlTczRxQ1RMZVlTWUVtUkJyZ1R4UU0wYW9uR0JmcDRXOEx0OEQwY19RQ3dpY0xyZm1abE81RFk?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:39:51.000Z",
+      "timestamp": 1798850391000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "韓國年出口首破1兆美元 AI浪潮推升半導體暴增2倍創紀錄",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQRGMzZ3lZVjQ0M0ZHNVkzdzNBOFEtNFJDNE5ZRVFZQl9raXNRWkVldkdVVWt2QjRDLTAtbkdJOVlVU2ZlLTItZXNwdTh6eFZWRVB5X3d4ZW1NcmlxQVpQZ0xnX0FJaWJsV0g0QTBNdGMyLTNKRVhrMDZJYVV5Y1hSLTBOYjZTTVZCT0wtdVppWm55aGwwb1BscWlKYVgwWThISThvMDlYZURObkxIdUpvTEtpYlNBMnFCWEVpWnFzTExDZ29yUlRBQW53RHE2T0ctSWUwdUNrVDFZTllFZFc1eURkbGV5TWJBdTFWaVVMX1J0Rkl1TVktYUFrdTVXNWpVZHNoTHdrUUpqWEpmbkY5QUh6VVBRT2ZfVDJCS3hOLV9ZTkRNWTAxV3pGZDZpMWotcG1MUWs4bXFiQTVBR1R3bngzLXI2eGJIT2hOSm1Qc1pWRW5tU2xhX2ZmSHViMDVnbVdtQ3RPUDhVakV3b1BvcVZ2dTlBdw?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:32:34.000Z",
+      "timestamp": 1798849954000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "安徽衛視跨年 卡司觀眾皆AI",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rTFlnNHhYOUw0VmdPLWhyU0VKQmM4TnVtRHVCYXAyZVRHQUduck1pSkhGRUpKRk12ejdiT0NMaTQ1aUhZY282Y3dDSjNvdU0?oc=5",
+      "source": "翻爆",
+      "sourceUrl": "https://turnnewsapp.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:28:13.000Z",
+      "timestamp": 1798849693000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "紐約州AI新法上路！OpenAI、Anthropic面臨更嚴格監管- 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10SFQzZS15UWpHam1CbkZSaElfLTBVZFRNZDZkNlhTandkTGd3dERBSFRkaFZTby1ZSlVtenRBZ2I1bUgwYkFjWWRBbHg2Ym55aDlOS3ZGUnF5czNzRl9J?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:12:00.000Z",
+      "timestamp": 1798848720000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Apodex Flash 1.0 教學：主打科學推理的新 AI 模型，怎麼申請 API 開始用？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13cmNwenZ5V05KMEZWNzlVWEkyQS1XWTJQdVRzLXhubFJDaDNKNndNbXd1azQtTVZOeWw0UWJzWHE1bW1tQ3piN3ZlOU0wczUtb0c2QWI4R1g2SGVGM0HSAWNBVV95cUxNVUx0MUtrZ0k3eGhJM2Etdng4ZmJCSE5rMlVBd0JONEcxbmJ0enFtV2pYR0tTd0FnSFp0ZG9mRkRBd2IweHR5YThlZU4zdURqbWdNMUdkUHFDTVMtYl9MakY3TDQ?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:04:22.000Z",
+      "timestamp": 1798848262000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "當駭客也有了AI員工！資安攻防走向「AI打AI」業者將迎來什麼新挑戰？",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhbF9nNFBBWjdtUTBkSTkxbUlkVW1JR2tLanBua0h4V1EwODE4MVBudnVvZGg4RlNhaE9KQWN1ald1dzJmeU1vQ2pfRXRldnlVM21DdjBTMUdVQnRjTGg0?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:54:00.000Z",
+      "timestamp": 1798847640000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI早班車 2027-01-02 免費預覽｜Claude對話標題被傳出去？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1clo1OHo1X1RSLW9ZcWlpWEJuRzVaemZfbTc3RDYxNlcxWktwRzBUMXNfckdvMXpVLVpxaGR4MzFRSzhvX2hGSC11ZEtvX2RFZ21PclBpd0I0ZG45NEHSAWNBVV95cUxNd18wQUU2ZjVfYThuVUtyWHREa0JVZzdiWGk3RUtBaHJwaGRsdzBHT3NNczhkUXJ6S09QQll2aEhiU3B4S0ZOOWFEcVN6UV9ybXVNYzNCNWQxcDV1eGNmc0ZNQzA?oc=5",
+      "source": "vocus",
+      "sourceUrl": "https://vocus.cc",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:38:08.000Z",
+      "timestamp": 1798846688000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI錄音卡品牌PLAUD遭網攻 部分用戶錄音與逐字稿外洩",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSmhDTjNBVlpRQTZ5M3BJVzdHcjFKTE1DNU5jVDNCclF2bkd1SnhQTDRpWVd3bVM2LWVxcGotSF9FRDctYVdMT3lIVjZNUWt2RXFUdy12ZmllV0h0ZHpndWcyYkxxQk1kaUlmb3lOdEJYLXo3TjNqcEhhOFhyRFRzOHFHZE1ka05kZFZTZ2QtY1BnaUpyU2VHU25SUUtFYmVkWDNCaGRmTzV4M2t1TXNYdW5jNVlOWTFzVVJGZ3hTN1Fvdkp0cDlJNWd3UlMybnJVaDNyWEJZRmFVMUhUQnJ1N1F3akt3VHVCaXlOa2FOQzd2aS0wWTFYTElhS0dsMTA1NkIxUHp3RDVYdWlEMmZ5Q1FJcElfVnNwaC0yLWpZNEZGeWVveUN4ci1EQ2ZueXhwMnZJUXExNVNta3lGUXNxdzZWY3J5Rl80YmNVQktMV3JKbVhvUkE?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:14:14.000Z",
+      "timestamp": 1798845254000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "紐約實施AI新規 重大安全事故須於72小時內通報",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQRjNoWTFIcGR3dnpMcklzUXhzZEEweXpCMFJMcGdMWjQ4MGVFeUZlUXM5dWo2d3gtZHB6alROeHo3NWVTWndQWXp5ZEFibEpzenJ1a0sySnVub3FPQk1ZQzc4VmtuRUtQRVctRUN5bWVHYWxoZy14RWJ4Y2R1X3BzZnJtMkV1dnJRa3Y2dERFbEZaUDFDYjhWZ2xLbE9hWHdJQ1drSERpUmIyeThqVC1WSXVIMmhRVUhtUGxIZkhIaWhwSVl2a21kSUNjcmdRTVZxbkZNZVhoTnd3YnhVdFJhdEpLRHpSZ2V1bm5tOGFZRTZVamNaTThiX25Pbk1vWFRIZGRfRWdOeDhuN2piOWQydkQtU2JBclJDWTZRdFlqOFlBcFM5dERSQ1h2RWk5WE8wcmJnMGhqbHUzaHF5QjdkSm1fWk12QQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:06:26.000Z",
+      "timestamp": 1798844786000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "中國微短劇專項治理：從業者自述，AI短劇為何越拍越像",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBycGQtNTdoeVFEbHpnRHdnMUtZcVFqVDRjZjNtU2c3UnBIUUhMOE9FUkR0Sm1SaEF3U1lGN2x0UU9xTGozOEh4V0dsd3dBeVJ2X3JST2tIZFN5X1Y5cG9LT2VRcmt1cExLZXJxSzlYbmR5QQ?oc=5",
+      "source": "端傳媒Initium Media",
+      "sourceUrl": "https://theinitium.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:00:12.000Z",
+      "timestamp": 1798844412000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPR2VweTNpMUpRVkpvWDNld29IMFdOeDBYelhkcHN3S1RqY1I4czJ6UFAxYkF4blU2Z253cUZKX2plNTV4ZXhHb2laWWJDc0pSRm1mSDBpcnJJZVV6QTcwX1pMLTM0a3Q4NkhFMkFpVUI1a3NDOWNUb0YzbVVhLVZTOGJUUURtd0s3VDdycU0zTUxzVTVNVmRkZFdNVHJlRWFSUjRZOUJURmdqWU40T3E2SEtQYUpGOE9ESjZiNVo0NUZqUjFaMGh4RHgyYXN1Nmh0OVdHd1Nra3hHYUdqNzVhUEZhSXptMnJTZVkwTEY3ZzRSS1JDRk13c1lCWkV1TEtzV1A1QkU5RWpBalNHUnVZSGpwMjBkcDF5WjZLcEFJbGxJeEVJSy0tVml0U0xBeEtvWC1oZVdzaDE1V25hSmZsMWpzTXZ6aXBsSm9qNXFBbw?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "timestamp": 1798844400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "李其澤觀點：中美AI 競爭的時間之戰",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NMUd2SUctZlN0dWlpS3RFMEtxRDJsYkRUYUs3a2RGMkg4clhiNFotNWZGY1Bwczc3THEyNjAtakFOdzFXVzVkNFN3WnU5dw?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "timestamp": 1798844400000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "韋安觀點：二次AI革命─美國離不開黃仁勳？ | 韋安 | 評論",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56UHFrOXVZLTlXMmNROWt3aEdqRHRGS0EzcHVfYm53eFZVMnZ3UjREa0UyMXYyb3JpOWVEdzZXam9HcUtDcGdwdjdWU0dtUQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T22:50:00.000Z",
+      "timestamp": 1798843800000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "【Deloitte 2027 製造業展望報告】工業實體AI 採用率將衝上91%，面對成本上揚須補強AI 代理建韌性",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ndG9zTFdsVkNoeC1YckhkMlJPblpCNllhRzA5TzB4QUdxNGlqMlhidHZGUW9SSVN6cG5qS0x4cmFaZU5vaTh5cVBZYnRDS21uSXNRMXNudzdfQzdRc010dmllelQ0N0o4R2FuQ0ZJaw?oc=5",
+      "source": "TechOrange 科技報橘",
+      "sourceUrl": "https://techorange.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T22:29:00.000Z",
+      "timestamp": 1798842540000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "title": "美眾院候任議長籲暫停先進AI模型開發直到安全獲保障| 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DMlZnMGs4RTRCV0pGc1hHWmxYb3RGRnlvWjRsWDhXSTZTWllCRU1QanJ3d0s4dXJ6OVpDZks5ZUM1X1ZUSVo0N2V6Z2pSSV9QTjRiMy1vdnBYdjVVY3NZ?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T21:33:00.000Z",
+      "timestamp": 1798839180000,
+      "matchedKeywords": [
+        "AI"
+      ]
+    }
+  ]
+}

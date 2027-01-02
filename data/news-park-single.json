@@ -1,0 +1,982 @@
+{
+  "keyword": "科學園區",
+  "keywords": [
+    "科學園區"
+  ],
+  "mode": "or",
+  "fetchedAt": "2027-01-02T05:58:43.254Z",
+  "total": 107,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 100
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 11
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "2027房市大洗牌！AI廠房成搶手貨　壽險不動產投資衝1.7兆新高",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FenhvR0tTLWd2NW5nNWN5d1RoeXF4VnhYOUUxdzlPRElMSk9SSEdmaHpBNUM5QkFoUnBNc1p1OXZPaUVzQXBzZU00X1NwWUZBS2fSAVBBVV95cUxQZGJqZGNRMV9pbWpQT05ualJPNm1UVHV4cHh1MEFBMXVuTlYtc1dsM1NiRXZFczhvS3F5VDI1Z0xLN2IwU09zS0gzSmJ4REZGYQ?oc=5",
+      "source": "ETtoday財經雲",
+      "sourceUrl": "https://finance.ettoday.net",
+      "summary": "2027房市大洗牌！AI廠房成搶手貨 壽險不動產投資衝1.7兆新高 ETtoday財經雲",
+      "publishedAt": "2027-01-01T16:20:00.000Z",
+      "timestamp": 1798820400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台南新市 宇田商旅 E Hotel 南科商旅首選 簡約舒適 交通便利",
+      "link": "https://woman.udn.com/woman/story/123162/9976198",
+      "source": "udn 女子漾",
+      "sourceUrl": "",
+      "summary": "這趟來南部科學園區 (南科) 出差，公司安排同仁們入住位於台南新市的「宇田商旅 E Hotel」，房間採現代感與簡約設計，旅客日常所需的便利機能俱全，有舒適的住宿環境。宇田商旅緊鄰國道1號新市交流道和國道3號善化交流道，前往南科各廠區的車程都在八公里以內，距南科火車站更是不到一公里，也提供地下平面停車場，交通便利是宇田商旅的強項。",
+      "publishedAt": "2027-01-01T15:53:00.000Z",
+      "timestamp": 1798818780000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "緯創高雄 AI 基地在哪裡？百億投資進駐橋頭，基地位置、營運時間一次看",
+      "link": "https://applealmondrealty.com/posts/57382",
+      "source": "applealmondrealty",
+      "sourceUrl": "",
+      "summary": "北高雄再迎來百億科技產業投資！內政部國土管理署於 2026 年 12 月 22 日宣布，緯創資通正式得標高雄新市鎮第 1 期發展區產業專用區土地，規劃投入百億元，打造 AI 伺服器研發、製造及測試基地。",
+      "publishedAt": "2027-01-01T06:09:00.000Z",
+      "timestamp": 1798783740000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "南亞科砸10.44億 標下屏東大武營住宅地",
+      "link": "https://www.ctee.com.tw/news/20270101700090-439901",
+      "source": "工商時報",
+      "sourceUrl": "",
+      "summary": "南亞科標得屏東大武營住宅土地概況屏東土地標售再現高價，南亞科以10億4,441萬餘元標下屏東市大武營市地重劃區2,121坪住宅區抵費地，換算每坪得標價高達49.24萬元，超越近年屏東市住宅區抵費地標售行情。由於南亞科已在屏東科學園區布局3D晶圓封裝測試新廠，公司也發布重訊證實，此筆土地將作為興建員工 ...",
+      "publishedAt": "2026-12-31T19:00:00.000Z",
+      "timestamp": 1798743600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台積電高雄園區擴建！楠梓「田僑仔」土地有望變現 政府編8億補償",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iRmhMZGpuVllTQjhYdi02em8xVnZwQ1lXeEx0aTlZX2RZWUR6LVFqdkxBV2prMG9KOHBZbXdKRE5wY0J0QkhiSUJQRnhfUkN4?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://estate.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T09:51:55.000Z",
+      "timestamp": 1798710715000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區宅不香了？三年解約量破1,500件、金額衝300億 最慘園區宅是它",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12YXIxSjFFNF9EaHB1WnM0bVczSXkwWkpyN0oxUGdNbGlHbGhJSlRmTkFKMFRQT2VZZ0J3ZW1fQlRWeHhFbDdOcFBwVWcyWlpycjN4TjBzUXNOdURnQ0ZIRk5VVVhIaTFWTlNsWWV2ckZPZjBFeThzQWJuQQ?oc=5",
+      "source": "財訊",
+      "sourceUrl": "https://www.wealth.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T07:54:07.000Z",
+      "timestamp": 1798703647000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "嘉義房價逆勢上漲5.80%！高鐵站帶動產業發展",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9udDVfYjF1cXMySkNEYnY4X0NXZjhlSHJEMFlzU2dQbk5JaFM5RWpTbUxyaUYxT001MXJKWDA1OVA3Y05VNWFTNlVB0gFPQVVfeXFMUDR5aHQ1amJ2bEcyWWJlZkF4RHQyMmloT2tsZTZjWHpja1JibV9xeDNubVJLQUxwaXpSdFJHcDRZSTBWQ3dZS1VoQW5sOUFUQQ?oc=5",
+      "source": "591新聞",
+      "sourceUrl": "https://news.591.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T03:17:26.000Z",
+      "timestamp": 1798687046000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "議會新聲代／工程師參政 張榮傑要推科學園區",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91ZFY1LWkzMUEwNlJySTZSSkk4V1IzdFUwaW8tZHZfVm9uc3NOTXFqVm9nWGNPdVJrWTFxS05Ha0JWRDZ4UjVuMlp0elFxMUFf0gFWQVVfeXFMTjJ5dmxNQmd1bU1ybjdWTFhvZU4yR0dOTnNUNDhXRGtZdk1uX3F2eUhOY1FTRHpXZGZRX250S1FOeDBpaTVOR1Nka0oya3VKODk5c1BoVXc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "timestamp": 1798560000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "國科會核准南科2醫材廠投資案",
+      "link": "https://www.ctee.com.tw/news/20261230700342-439901",
+      "source": "工商時報",
+      "sourceUrl": "",
+      "summary": "國家科學及技術委員會科學園區審議會第38次會議，通過高登璐米生物科技及偉德股份有限公司申請進駐南部科學園區（簡稱南科）的投資案。南科管理局轄下臺南園區、高雄園區、橋頭園區、嘉義園區、楠梓園區及屏東園區，今（115）年截至12月23日止總計引進25家廠商，累計投資金額為新臺幣1,310.63億元，園區 ...",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "timestamp": 1798560000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "南科年節採購破千萬！18家臺南農會聯手科技大廠打造全年農產行銷通路- 社會新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGtMQ01YbEJFQll2WW9ZVGVIVlZFUjdTZG5ReHRvTUpXbHFuQ2lTN3BCYlNuSmNhYzdTeUVONFFkYkZPczRCT3d1T0w4T0NSUjB4ZG5OS2lCY19jT0FWYXp5UWlFNkZUSnF5eDdpRUZDZGdXNktxQXZBU01HaWF0ZWdLMWt0YUFBRzRvVw?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-29T10:11:41.000Z",
+      "timestamp": 1798539101000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "南科挺農不只喊口號！小農市集創近百萬營業額企業採購再破千萬- 生活新聞",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdFhzZWZxeFMzclprb2VpbmFLMFNjZDBZMWlBQjVZSVF5elJmT1RtRzZEamNHY19OTG1qZjZKMDFiRUZaRXhZSXlyOW12Um1WYWc3OG9BUHdJeldTY19qRmtwM3ZJN05qY1RnbE02TDh5aEVjWHZxNktWVkYxVHZra2hfWXNMc0dPTFFqWA?oc=5",
+      "source": "PChome Online 新聞",
+      "sourceUrl": "https://news.pchome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-29T10:09:54.000Z",
+      "timestamp": 1798538994000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區解約壓力大！三年解約量破1300件",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EWjhzX1puNFNRU0NBeGVtR2R1OXhzeVVUMFdvOE5NWFlKRl9DNndzTGZfajdwd0ZlV3liWE9oTDZqdTM2SXJpeXV2SXNsUVnSAU9BVV95cUxPRFo4c19abjRTUVNDQXhlbUdkdTl4c3lVVDBXbzhOTVhZSkZfQzZ3c0xmX2o3cHdGZVd5YlhPaEw2anUzNklyaXl1dklzbFFZ?oc=5",
+      "source": "591新聞",
+      "sourceUrl": "https://news.591.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-28T08:18:40.000Z",
+      "timestamp": 1798445920000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "三大科學園區不到1%工廠 創造全台近七成營業利益",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93ZW8wOTh1YTFfRVNmRW5mTGt4RGY5eFNydC1VdGtHOHdNeWhtaW5fR01hbG1zMHRYMlNqY0Z2T3hvdzFiVFg0MFh2cUNUWnpiMjFfd0dvcmxkUdIBX0FVX3lxTE5ERjdOdDJjWEFQN196TlZBRVM5WE5ZM0NHUE1TQ0NfRlpQWXM4MXMxYzRJeENRMjlVUElta1gxYTdzSC1iQmZiRzk1Uy1PYzg2OU1US1JUeVIxcUx6VW1j?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-26T09:09:10.000Z",
+      "timestamp": 1798276150000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台灣製造業獲利支柱！三大科學園區不到1%工廠 創造全台近七成營業利益",
+      "link": "https://udn.com/news/story/7240/9963690",
+      "source": "聯合新聞網",
+      "sourceUrl": "",
+      "summary": "三大科學園區是台灣製造業獲利的重要支柱。經濟部統計顯示，2025年三大科學園區占全台工廠家數不到1%、從業員工人數占比約一成，卻創造全台約四分之一的工廠營收，及全台近七成的營業利益，合計利潤率達33.1%，遠高於全體工廠的12.4%；若扣除三大科學園區，試算其餘工廠合計利潤率僅約5.3%。",
+      "publishedAt": "2026-12-26T09:08:00.000Z",
+      "timestamp": 1798276080000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區宅不香了？三年解約量破1,500件 最慘園區宅是它",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQakI2WkM0MzRhRVd0TDBkMURoZ0VZZXhMTVQwazBldGhiTHZ6Y2pNdGhCZi1CNkJCdHZGN1ZFdDZOZWRUU3ZHTElJUzhRYXdjNnZCUkk2b21rcV9ONUZvVHdHM0Y5U1hxR0w2OXNSdTduWlc3SVJPTG5NdEFCbUowVUhRbTEwTWNqb1VIeXNtdTRXS2tIamg4dkFlYTJ1Y3FIb0ItQ0JEWjJCLXdYOExpSHVuUVNKVm9iTkdzV0JMV3B2UjY4cEtmUkVkc2tkOUZsR3F0cndIM3VxMHhuS0JLM1lvVUJCR2RQbThwNHJzR2lrN3N5Z1dPeXF2dnM3czdLU0RiakVsaVR0U3gwdllUZGlDWEFaenZodWdzMThJQWhVYW5kbmdUYllYY0plY1o3UEluNXg1MjVMNzJkanhBbzZIQlgyQm1YbTd2cnV5dVU5R0pLLXlBRzMxZjY2d25Eb28tQg?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-25T22:24:58.000Z",
+      "timestamp": 1798237498000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "2026 沙崙生態科學園區在哪裡？531 公頃預定地、1 奈米布局與環評進度",
+      "link": "https://applealmondrealty.com/posts/56126",
+      "source": "applealmondrealty",
+      "sourceUrl": "",
+      "summary": "沙崙生態科學園區在哪裡？沙崙生態科學園區又稱「南科四期」，位於台南市歸仁區、台南高鐵特定區東南側，以台糖南沙崙農場為主要開發基地，整體籌設面積約 531.76 公頃。",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "timestamp": 1798221600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台灣神隆(1789)獲南部科學園區「推動職場工作平權優良事業單位」特優肯定(12/23股價18元)",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbnNjUmxTNjhPVFJmN3dnXzVoc0ZlNkxGRGY3YXhNRjkzVE5pN1ktX1E0N2YxR3NLMFFYc184VXJ0UFAwcW9IUFdzS25SRVJLbHhGQ1dlS0o4anlvZ2V6eGw3TzROU0VJdDRVeUYxaw?oc=5",
+      "source": "生技投資第一站-Genet觀點",
+      "sourceUrl": "https://www.genetinfo.com",
+      "summary": "",
+      "publishedAt": "2026-12-23T16:46:10.000Z",
+      "timestamp": 1798044370000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區審議會通過8投資案　合通先進13億元進駐中科",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjWUJIdTVXWXZINmEySGpvcTJldkZERzBnUmtlQVlBMzFvZjVNY2dZcEhWdzF4R0hzcnhBUTcwa0JWT291MkFRcVR0UlczaEFQc2dKX3UwaWxlUdIBX0FVX3lxTFBuNmVZTlRjcDYyQTRDNGZ3Zmtyd0lmQnZNeUhXNFJGdXdIcVdpeHd5ZW1ELTlBTEROSTlUZnlHTTRBdEcxNUZJNTA1WEhfdzFXbm5HTWhyUmdjWnhZaE1n?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "科學園區審議會通過8投資案 合通先進13億元進駐中科 經濟日報",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "timestamp": 1798012800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "竹南科學園區擴大案 1個月內專案會議協調",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mRjMtWlRfWm14TS0zTmlpOS1PMzliZS13bnNFVmdUREdMaU1tNEFwN2oySXU3VjJLM2l5eWxIazE3WXRJNHVlNjc0Mmk2MUVz0gFWQVVfeXFMUDBwaFc4NmdJT1VVdmFhcUMwUjlFU3dKVldjS3J3ZjBwVDZYaS1jWnBuRlZnaE1Ob1JSTWtLUlYyLWVqeEVaZ2tUbmVNb3Uyd2NSN0ZJYkE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "timestamp": 1797926400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "苗栗竹南科學園區擴建卡關 國發會1個月內召開協調會",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JOU1lRERHU2MtLVp5MUlSeGc1NWRwbjY4X0pqcTktS0toamY0M2V0bkwySjZHMjVmSG1yWTZkZ0hTdFNwTkU3T2pQYVNsWDY3eVowVzJWWThhVXVzOWRF0gFkQVVfeXFMTlM3ZFU2eE9WQkxpd3RrbmVON2FuSTlKcXUwWnRJZWhrWjVGd3c3MVE1Si1jZHNmUnlMWlhLMTI2d09CNG5qVGFHZU1Sc2VJVnpNNmlMbkV4b2dIRnRfVlBZd1Nkbg?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "timestamp": 1797840000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "大矽谷苗栗縣擴大竹南科學園區案卡關 1個月內專案協調",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RbElKNTFROTcwdlljMG5idnNKYjBldmlYTzA0MnhzTjVENmJ3cnR5djVNMjVhX2pjb25Zbm9rWG5MVnJhQzBObEVIRl91d1Ut0gFWQVVfeXFMTzZCTVdIcUN4N3Jtd2Jjc1NJU0xuckFQcGp3ZlFwRU9zck1LTElCcTBWRlN0UXVUanVpX25mWk1yMktnZ3RqYzlJWU9wQlJMdXN3VGpMa1E?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "timestamp": 1797840000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "華懋董事會通過南部科學園區屏東園區建廠投資計畫，上限8.15億元",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0Vfem5BamtSWDBlLWpLYWRESUVGLUpzb1Z6dVM1ZWliQkYwTTVQOWxSYzVHbDc3NTgxZWpjcmVacUJ2Q1F2TW55VVdiaGJzS0VCT3NqNXRGZzNJQUZrNEo4STZVai1yUHdHcXhxTjdyTzdudzRfcElfQUtUdnJFU3FjWkRScVRiazBCaUFuaHJhQQ?oc=5",
+      "source": "台視全球資訊網",
+      "sourceUrl": "https://www.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T11:31:45.000Z",
+      "timestamp": 1797593505000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "華懋:公告本公司董事會通過南部科學園區屏東園區建廠投資計畫",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12ZlZJdHNsQXlERF9KMGxZUTc3SVBySzlsNVFCSkh1cEd1ZmxGcjQ0YTRScnBqbnhyUDMtUTRMaHBldWEwTmFvYkRjamk5d1U?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "timestamp": 1797580800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "沙崙科學園區環評若順利國科會：Q3交地給台積電- 上市櫃",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XakliYWFUWEZmVUptTHZucVlCMmV2V3dNNFlDSWI5QzM1SlhkdWNwNzJaSTRrQk5yUVc5dEg5eW1xeDgxMWtrUk9rRmRwTUxmamUyMGJPRVk2RWFqUk0zNkZlX1lYQ2ZwdVE?oc=5",
+      "source": "旺得富理財網",
+      "sourceUrl": "https://wantrich.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "timestamp": 1797494400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "鎖定企業大坪數自用需求 汐止東方科學園區廠辦公開標售 | 房市情報 | 商情",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tMHFaNWlwbmk0SHA4ZThtcE03eEVneUZVaXVJNXJrUVZQZnBfQmNYS29SU0p5U3ZvVHV0N2ExSFVia0hzaVN6R2ZiZGxaTThRTFUxWGM0RXVIdw?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "timestamp": 1797494400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "沙崙科學園區環評若順利 國科會：Q3交地給台積電",
+      "link": "https://www.chinatimes.com/realtimenews/20261217003671-260410",
+      "source": "中時新聞網",
+      "sourceUrl": "",
+      "summary": "行政院長卓榮泰17日在行政院會上指出，沙崙生態科學園區為全球半導體產業重要先進製程之生產基地，國科會於開發初期即採取生態先行理念，自2025年起已累計5季陸域、水域及關注物種專項生態調查。沙崙保育專區包含區內的樹林區及3處連續草生地，並納入區外臺糖公司3處農場、二仁溪沿岸保育場域。區內請妥善規劃生態保育空間，兼顧草鴞棲地、既有林地及防洪安全，並將保育需求納入園區後續設計及施工管理；區外請盤點潛力範 ...",
+      "publishedAt": "2026-12-16T23:33:00.000Z",
+      "timestamp": 1797463980000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "國科會：三大科學園區未反應電力不足",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MT09ENHRvc0IySmt4czE1OEw5SlZDNzg3OTFWNmlJQ3BtYU9mT1praDFGaVlQUk5aR1M5QW1sU2FMeURPX0I0YTB5aXRrMTFjTGk4N3BCV2xUZ9IBX0FVX3lxTE4xWkhfemtHRkNMS2piNFdjYm9DSWI3MEVISEEweXhEMmNoamVxS3NFeEg3U0FXdHNQTVItQ3RBME9DaEYxd2RRM1hCbHg1YzJ2VzVWdmxxczJCRXNMZDgw?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "timestamp": 1797321600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "美國砸重金也難複製！ CNN揭「新竹科學園區」發展4大優勢",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FRVlnY0ZtYnNPTHZXYjg1cV9vbGVGclBPWFBmS2lMQ29VZjJtUWQ1Q0g3eDMyX3dNQnRPbWpWb1ZpbDUxQ0Y2Z2lHZmZqOWU2RUJ3ZG5uVQ?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T04:56:05.000Z",
+      "timestamp": 1797310565000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "龍潭科學園區三期啟動 國科會今證實台積電進駐電力無虞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaUHVtcS1yUFNiUV9rNWY2OW9KbnNlbWZXTWtyRWk0XzhveElLVWJsVUhxSjg0bGg5cG1NZ2RTODVmR3hPbS1nMzZIcWxLcVE?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "日月光投控：日月光半導體製造取得南部科學園區土地使用權資產，預計約3.13億元",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVRSSFhpV1J6aTZuWGhOYklxLTNjNHdqMnhrdmMxM0x3NGpwVnVVOVBSVC0waU9ObThOUE1NRFRaZExERkJScUxhRUdpWE1Va0tzMkhvaFBQYk1pR3F0OXVRRkthQ0Z0eFFieV9iZ1Q2VVU5TGxMU1ZkSWdSUXJNd0FISU04dFVHblA5RXM3NkpxUQ?oc=5",
+      "source": "台視全球資訊網",
+      "sourceUrl": "https://www.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "張忠謀示警缺電 吳誠文：三大科學園區無廠商反映電力不足",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRV85eDRkelVLNl83azJibGp5UmJDTjdNTWFSZzFzTkFHLWpPSEhNYzk4bWZnZHhqNTd2T2lBYXR5eURhLXM2aXZCdWsyM3JKazgtYTZud081QdIBX0FVX3lxTFBjalNJWVBwNXFMSFBFa0xpNlJUQXhfQUY2dmVIT1ZnMzdwWGx5WXc0RmxaUGpKSU4tZEcxbUhrd2paZ0tSbGF1aExXLV9QaFg1QzBaeUV2VjZhakdENW9B?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "張忠謀談台灣供電疑慮　吳誠文：科學園區無廠商反映缺電",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uVmgzZ3oyZU9uSEN4M25DNG5lNU85Q2lLMzRYbWdNcW9ueXNLNEpwOVFTcm1ZVHE1aDdfUkxrV0xmN3ZWRWRBUjd2VVRRUDYxb0pmOHlNQWdLd9IBX0FVX3lxTE1wN2dINDRjNmJtUzRJaEVLTUxYSU9uZ1VxMHg0anhWN0ZSRkhHc3hRUk5xY1N1UDg4Xzc4WUxwQmxOdzF6dENFb1ZLdG50VWxZT3phNzhyVkpjQVIwaVA0?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "張忠謀談台灣供電疑慮 吳誠文：科學園區無廠商反映缺電 經濟日報",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "志信明年Q2推竹南科學園區兩棟住宅大樓　售北市辦公室獲利2億",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vMzdVbmVvLWlVWUhxWE5wQ01Paklsay1JWTNjT0d6Q0l3N2tTWEFXTkdVMUdzbHIwUktKMm9ORFRBQkhXdlc3T3J5dDcxX0cxNHfSAVBBVV95cUxQTWRCbXVmeGF3OTRJZWdaeVlZR0VvXzd4b0NwRXhiTi1fN0RwU0JFcHUwSHhsam1PNTJ2WUxwazNQMmYtNHFaSkVNUW1oenoyQQ?oc=5",
+      "source": "ETtoday財經雲",
+      "sourceUrl": "https://finance.ettoday.net",
+      "summary": "志信明年Q2推竹南科學園區兩棟住宅大樓 售北市辦公室獲利2億 ETtoday財經雲",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "三大科學園區缺電爭取小型核電站？ 國科會回應",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQRDczWjNqX2V1Ynk4c0hsaWVFekhMUzB5azNLZUJkUFpQY3F2OExPcTRaN3h1V0VHcFF0dW1yUER0YnVhRzYyRGxuZjJrSzVYbmswYkpaY213WUJxYnBNcjROT0RsWG42WE00Y0NFbWdLVzE1UDhseTlLcjFfaTdvRDY1cXlYcnc4MmRZd3VJVHIxYWczS1Q0ai02eVdZbDZaUFBJV2tXYlNqTjBvWFhZQ3JWMF91Q0M1U25XNV9NUUJDMnVfUkZaN3p1cWpfNW9fMGpRUG9qU3AwLTc5T0N5eC1vVzhPek93Vm5CeE1fc2RXSmJCcEdMVW1xM2lfbmp6Y0NDdjhlMlR1QW13emZhRjFyREJMVXBtMG5aaWtxMWQtVDRmbk5FNjE2X3RRZk81dXBocHZsUTZaQjRXcnB6bVpxTWY?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "timestamp": 1797235200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台積電除了做晶圓 還會「養蜂」？3大科學園區皆設有蜂箱 不求產量只為監測環境",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RSXhXc3g2UzlqZ2F6b09TZDhoWmJWbnQyWnRMbnE1MlpGZjJ0dFBueVZKVWFyYmtvLTZsUGttSmRKcEQ0YlNkWjQwY29kZkY4UEhvVHpaWGdxWFAweHpz0gFkQVVfeXFMTTVTNnNNSUR6OXEtblFPZXhHb3BscHc3ajI3MThXUjQ0OGVTdEhQM1p2eHdqajNBZXFIWFd2bi1aQ0VLUTg2RDNmUC1iVHNvZF91bzd2a21DNk9QbHhuNk9MdUowTw?oc=5",
+      "source": "倡議家",
+      "sourceUrl": "https://ubrand.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "timestamp": 1796976000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "PIMA科學園區進展順利！許勝雄揭電電公會海外布局 鼓勵「抱團打國際盃」",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lZlVSX1FaRTBIM0tpMUdDcXpRcFdTZE5KTThBdThMMWZOYksweVRCMzAxNkFDbDBKRlppNnZCMENUcENUX0hZQjBkNFlXZFREeFZLOU13d0g?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台泥低碳混凝土首供台積電！北中南科學園區工程採用，助攻範疇三減碳| 新聞",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BMXpJdjVtQkRsWVp2WkpyRFlROURSU0dQN0dfczB2SUZrV3JTS1BOWUNPUzQxVGJ4eWJXckxVVXNCNy1EcXozbEVBem9hN3JPZy1FV19qLTZGblVJTEotanIzUXpISjRWR0s2Zm8xWU9OV2c2SV93?oc=5",
+      "source": "Reccessary",
+      "sourceUrl": "https://www.reccessary.com",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "AI接單強勁三大科學園區前十月營業額締同期最高- 日報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QWmprSTB6WTFPUjd6T1MydEZEd1pDUmJqa1ZIeWpaYnNjeE9yd2V0R2xyVUh5dW1ZT0hzWkUtRWRjbHR1UzZWWVdvQVQyc1UxU1BIQTU3Y2M4NDI1dnZR?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "龍潭科學園區擴建獲政院核定 台積電：持續評估在台建廠用地",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SbUdhTHRFN0VuRjlYVjhEbmhBSUJGdF9NaGtMT3A5X2V2UXhmWHNzTExPQ1JoZWN2cHA5VXZCWUp2WGdYczJLdmJsbjZRcTNyWGtSVmRNYmhrNjFfWDhv0gFkQVVfeXFMTVByVVBnUm9ObjFQbjYwS2tpTm9yc0NZWXoxdFd0eXVzWnJTdVpTc3FyamluY2dQY1RNQnlWcVZaY09wWGRvZlRGLXV5R0VSOW83c3BRVXlNeThDVG5jRlVlZ0FmRQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "早安世界》台積電用地有解龍潭園區擴建計畫拍板拚2028年底進駐建廠| 生活",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fN25aY3pwdVN3dDljRnZJR0VmSUZLZXBhWmx6RWxCenlBMTFYbEZQdGdOdUtEUkNZb3dKMjJadFZabXFLQk9GZEJkSWRreEFaTDdFUXZNN1JhTGc4MGhr?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "timestamp": 1796371200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台積電先進製程布局再跨一步！龍潭科學園區三期核定，目標 2028 年底取得用地",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LaXZReFRoOHhlWFEyU0tLemxNQ2VCaWoxODVhOTBtUUZGb3plQ01fb3hNVGpZZFJlWk9QSUdIU3J0VmgxNFBOY2hUZ0ljLUt4eVBMUG1YOXZVQThNSXZkLXQySm5XVWNqc3cycndPc2JseEI0VGlyUm8tZF8?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "龍潭科學園區三期擴建案核定 張善政：台積電進駐帶動區域發展",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPMnlkQVRBQzlDNE52U0cwMWdYZVZtc2ZCSVR6TkdNcGtmaFlzc3dGQmtFM29nemRqS1RQaFI2TzZ2UUl4NE9sblpEX2dYNjVJenI0WnRrcWFTVmZkN0Q3aE5BNnRaeGxyaEdRREV6Q21CbmExRWRxYzNoMDczcG5XMzFzSWE0Uk4wbG5WZWtTMk9BRW5oWlZ4RmxjYnZXQVdQMGVkNUVyeFRhZ09uVlhGdUR2a0dreWtoT1pRZ3MtYml5LW1uY3pzcFRFWS05cExFMFk4NVVNZ2RkdkZFczlyMjIweTJHZ09vVWJWR0ktNmlIa2pPWXV5OG11ZTVnTDZvdWdSN3IxSHhQeFNUYjlMWkJ6NWNSNVAzZ3FXLUlfTG1rUGNVelhuVTI2bGR0OENJVTN3NEl5akJLQlBfdUxDeHVhTG5IMnA5ZlotMnJ4QUg3RUVMVEkyZHcwMmxhVHI1eUZpZHJ3dk5obnlHbFUzZ19iRVAtOGJJTWxsNWpxaWRpV3ZkdmIzeDNTcGZKMzBnY0ZqdFQ4dTR6dw?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "南科30週年生醫成果大秀！三大科學園區聯手展出　10家精銳廠商搶先亮相",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50b2h6eXVFazVVTDNsOFVRcUJOTXNIMjZpWVhUc1VaeWFkemdOajBRTkUzTDRCWUN2R2JkNGRlVGhyWGZ0VDNDeXlfdFhkczJ0dVHSAVJBVV95cUxOdG9oenl1RWs1VUwzbDhVUXFCTk1zSDI2aVlYVHNVWnlhZHpnTmowUU5FM0w0QllDdkdiZDRkZVRoclhmdFQzQ3l5X3RYZHMydHVR?oc=5",
+      "source": "今傳媒 JNEWS",
+      "sourceUrl": "https://focusnews.com.tw",
+      "summary": "南科30週年生醫成果大秀！三大科學園區聯手展出 10家精銳廠商搶先亮相 今傳媒 JNEWS",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台積電用地有解龍潭園區擴建計畫拍板拚2028年底進駐建廠| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjSkszSWNjWnpUVXJ3VGgyeXNtZGRBVXBjdGdlSWoxVHktcXRWOGo2UkVpS0RoMmtid2F3NERtYUM5NFpYczZYbkVERkhVYnZ0VUFoSjB2SGY0eUs5ZGc?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "南亞科：承租屏東科學園區用地 布局3D晶圓封測與DRAM",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YeWJCMzVHeEZEUTlScFIwOUoxTVI5SmVZUy1VQ0pFa0lZNmM0U3NValY2a3ZyVVVGMVNhaEE4XzFySzRnUGtWazhEM1BqcVB4aVJlNVFSNlQ?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://stock.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台灣「造芯」奇蹟背後：商業眼光與政府扶持的結合- 紐約時報中文網",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzM5cXNFR1JRRHNUOThZRS1mRFRUbmt0TWc3eHVBRk9oQkpNOUZaSnNsd0l2aTJxRVl3cFpnYU9BZXNqUHlxUFdQYlh2Snd2RmFkdkdPNHNjNkltSkZRMWFqYmI3NjBsaWZzVGphdmI0UWg1MklYeEl1NFdUOFphYktmYTEwZ0k?oc=5",
+      "source": "纽约时报中文网",
+      "sourceUrl": "https://cn.nytimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "timestamp": 1796112000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "橋頭科學園區最新進度 2026：31 家核准進駐、廠商名冊與完工時間",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXMTQzVGZWbnM1Zkg0aDY2TV9MSUl2a2wzb1JzT0FLT0E2OWFZdWlMTjJWenlnS2pwMDhtRDhVYk5NX0FtNkxCbEtIZThBSkhGd2ow?oc=5",
+      "source": "果仁家",
+      "sourceUrl": "https://applealmondrealty.com",
+      "summary": "",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "timestamp": 1795420800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "TEEMA科學園區產業日前進波蘭帶動2千萬美元潛在採購商機- 商情",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10Ty04b3RNZDZfSHRZOXE4b0VyeGhnTkQxSk1VNktOZU5IWE5CbkFadzlmNmh1RGFaS2FDWlVyeXN5bWNzN25acGI4dnd4R2RCWFhqZVFXMVhsZVJCVjBz?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "timestamp": 1794988800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "TEEMA科學園區產業日波蘭落幕估帶動2,000萬美元採購商機- 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UMHl5TVBVMVNEczZLOWhiaENFRTM1T084blF3QjlaOE1iU3JrUDFOclM1TUhtVGpYMUZJSEhzdDJsTC1LbElTNEJjYVNuck5SZjVYWm85S211cUlCQWhn?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "timestamp": 1794988800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "TEEMA 科學園區產業日波蘭圓滿落幕 商機媒合拓展中東歐市場｜新聞快訊｜豐雲學堂",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUZEs3eE9NRGdyOE5HQ1B0RTQwWklqMTFQZ3pGaFZZQnN3RktLTFhBWWRVa2pUc2R0bDVFVC1JOUEyaXlfVm5QTnBsTVB3T1phbkdNOVdJR0gtLWhmWDJKNVZyQzJUSDVMSGNIRm90ejV3ZzM4S3c?oc=5",
+      "source": "永豐金證券",
+      "sourceUrl": "https://www.sinotrade.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "timestamp": 1794902400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "挺蔡易餘！卓榮泰喊科學園區拚三期 台積電帶動10萬就業",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PeVBvM0hDWTNtR2dSMlJNRVlGZzg2UTBhYTQ1TUxLOThSa242QTRSS05tVUxjQU11UGpWSzNvc25RZGhuU2RiNDN4dGljZlF0VWVJ0gFYQVVfeXFMUDVtbE1JZ2xMVXhaRTMwYlkxbVQ5bC1UR3luWXF2Z1Z2d3o4MDlKd25paVE4enl5bldDWk00aTI2VFVud0x4WWJPS2dMa2I2bnZac2l1aDZJTA?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "timestamp": 1794729600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "日月光首度進駐科學園區 路竹廠一期啟用、二期動土",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01cER3VUtBY3d3N0FnTVZnNWh2b0VvSWstQnBxXzU5dk0yOFd4U09VOWgwMEpKZFZBY284bE9YQjdXNVExVVgxdnNvSklzT2oyNHpNdkZGSE54NTROcFVz0gFkQVVfeXFMTjhHSHNRVDFZSExjendmZjlrOGdYM0hXbjM4ZFhCODljZFVPSU5ST2twM2tqM0FvNE9tbTJhSWRaUk45VFpTWUhqSTRTb09YUGtMRnFSUHd0TUFha2hxNXB0SFBrMQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "timestamp": 1794556800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "TEEMA 科學園區進軍波蘭 電電公會攜手逾50家台廠媒合布局中東歐｜新聞快訊｜豐雲學堂",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9STHg0ZzVEbzBmSlV4dVpvSVUxdnB2MDNhY1pkTGRBMElqQWNNVi13NnJicGRDUjdmbWJVZlZMNDJMWEl1bGhqYUJrajRacXdZNjN6WVVUeWFfQWNIVnJNMHo2dE9qVzVsZjI4Wjk0OGM3QXlOQnc?oc=5",
+      "source": "永豐金證券",
+      "sourceUrl": "https://www.sinotrade.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "timestamp": 1794556800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "電電公會發布首部TEEMA產業白皮書倡議海外科學園區| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12M1hBTERhNnVMdUNtd3JYUTJOVkVpSk9PMzZWQUp4TlZadVJtQl9ldHFxSlVyR05nLUE2LTEzX2xhQkJpbW5rbERnRmRSODh0Y2FLV29tOEh2bVNRTmc?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "國科會核准六件科學園區投資案 總額103億元",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxX3B4MjRoQV9zQUw2OFVxVHBvaDBiYUcwWGdqOC03T2F0ZkQ5V2xWTFZ3S2ZXVWx1Sl9qdUoxOGtOUnFYeEZ5b20xY1NSS1lv0gFWQVVfeXFMTmlpSXdiSEg3VnpWUUZJQWVRdWxjRWtWc1ZmX1Bib08wQ2ZuaDZvejIzclNmZmhvd19XbmQzY0x5TU1ELUNnSmhLS3BUSnc1eXVwZVJicnc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "timestamp": 1794384000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "台積電助威 大台南科學園區成形 提供晶圓一哥3奈米擴廠",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UZHVDTWI4dW1yUmlFNkdvQmFYTTQxLTlsM0xVMjJnYlNnMnJXdWtWcXItUjJaaUtuRm5aUlRHZnRfbGkwRnRURGFPTUdYZ3JoRHdXU0k2Z0VIUdIBX0FVX3lxTE51SGlHZGRTX2ExWFMwUGpoa0tUeGl4clpvcGl6MmMzUmlLSUg5V2N0YWt5NnJ4RmpxdkFsdi1fYzlIZGNCNmxzUFpucVF6aUFyN044NWpha3pyLWh4NnRF?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "timestamp": 1794211200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "第19座科學園區在台南! 外界估台積電1奈米可能落腳",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNYkM2c3RsaW9VbWlLYmtYZDJSQ3pnZW55ejgtZERzTDdQVXlmRVZydkhTVE1XblA0TzVvV21BdGVCMFRnMG95OXc0aEdZZU1fZzQ5YjdkQmZDX0d5QVpYSl90VGZTOXZVeUt2YVZtbU02Ulh1QkdtdndpcU41V0h2ZnUwSEVxUzRpbDJPeTJlSFVZMUJsV2tDcnF4dXljTDdVVm96WUhpUEJLakwyYmpSNFR4UFBqNy1MdmhkeUZCY1NkTmdzaTVORXM0ckJPaUN4dmQ1NkZyWW1IejZKSFplVENLb1JBS2FZQTladXpxVU1RSXYwdFU0TzByTktKUVEtX0tfNzdSbV9hcHpUVjhIVjFIdHFtV0dFSWdlSlM4aHZBeG5ybDRrTFpTNW9RQlhBUDBiUmdIU0JKa2RkY1o3M0tveXFRN2d1R3d0T2EtbzBzcGk2MXJGYnlYa04?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-11-03T08:00:00.000Z",
+      "timestamp": 1793692800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "沙崙不只蓋科學園區！ 台南副市長提4大評估方向",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XVEZFN1R6UjlhZzBsUVhyelNOVVFNUTB3Ui1RbFVTcXBtQVlDeXZ2RS15MjRBeG8zWWhUZU9vQTBrWm44QWNTdV9qWUZFUnNj?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://estate.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "timestamp": 1793606400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "鴻海科技日！劉揚偉會見神秘嘉賓 親曝海外科學園區佈局",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42ZmViZFRjX1lsdXVSdzl5c3hQYWowSHRCUTBHb3l2ZURLY2VoYjNKU2dMaThCSUlBVmVxbHJqQ3B1LVpsbWtzZHZ4NA?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://inews.setn.com",
+      "summary": "",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "timestamp": 1793343600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "劉揚偉：若TEEMA模式落地德州盼建第3代科學園區| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JSmVVMWY1NUdWQlprMTFERzNkNUFmWHFubU9HRmU4aFBXV29mMXdsS3VMMi11RUloVF9XYUtTbDZJY3E0WU0yVEp2VklWZVladVdpNWhnVjFwNXNCZFE?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "timestamp": 1793343600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "鴻海劉揚偉談第三代科學園區！新竹、台南之後，他想在美國再造一個",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52X05RXzhqQUtFZHJWeHRlQ0p1RGhqZUswTm5mWW5CNEFtMlNQLU82S2cxdlNTSnlqMnNFUzhNekROOGF3b1BGaW9Jb1otUQ?oc=5",
+      "source": "遠見雜誌",
+      "sourceUrl": "https://www.gvm.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-30T07:00:00.000Z",
+      "timestamp": 1793343600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區周邊也上漲",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VMEN5X1cwSXBZamZfbk1pVnQwRTNSdG9za1ZxQUlsVURQQXlWbGxwR3Q2dXgybjFCVzZvdWUtVkhqOHF0ZVY3cm55NkF4Q0tadGs1dWg4b1Q2QdIBX0FVX3lxTE8tTklvQ01OU3h6MHpSWGJ2R1ExVDV6NkNtVlc3cFZtUWRHYTVUbV9TeFpCRVZrZXN1UmtLNjZNdXdXNTNxT2hIdlhveEQwMUhkcHhSMTAxRllsaC05MldJ?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-10-24T07:00:00.000Z",
+      "timestamp": 1792825200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "護國神山下，最富裕城市為何有最擁擠的童年？| 新竹富與貧",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyNGRQT3ptQU1TcTNQRWR3NUFFSGUtSVd0a21XQ29Tc05rdzlzbTB6UEhjTWlaSEZVQVVuTTZFM05Oc2VYcFB6TTVldC1wYWRXU2ZpaFk0UHladFk?oc=5",
+      "source": "翻轉教育",
+      "sourceUrl": "https://flipedu.parenting.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-22T07:00:00.000Z",
+      "timestamp": 1792652400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "松山機場遷移改科學園區？劉世芳：最快也要20年",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oWGdBd2dOb2cwZFlsQVk0QWZiZ21KdjlfeS0xdzQyR1psTXg2UF9ZSXhyTXlXaEIwbWtiTVBwdUVySFgyNVB4bnlJQWpUQVVvZ3lSejN4aGxNZlBQZHNv?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-21T07:00:00.000Z",
+      "timestamp": 1792566000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "經長：將在德州設科學園區 採「業者出資、政府協助」模式",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55a3FSRlNxeEdvZEkwWTFuRUc0MnJpMl9NcWFtS3dTeHFWSWFDSHUtc1lmWGxHekFlME1XcWlPNzByQVhWa2hiTDBXWXRtcE5VTDR3MnR3QndlQdIBX0FVX3lxTFA3T2xLSDBvMHBiS0x1NlNBT3RzRkpQWW5GU24wOFE0OTdPRTBqdlZJYjlydFpUMENFNTVpWVQxSUJhREFOX2tldTJFRUhZTm5XS1RTSXF1d3JPRUhmd0FV?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-10-17T07:00:00.000Z",
+      "timestamp": 1792220400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "屏東科學園區實質營運新紀元 首家廠商宇晨材料今啟用",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2OVZZRlA1YTdzMVZUdzg1X1N1YjMyMGxYb2wzWWFYd0hlT0sxdGlnS0VkSTVVQ0FBd1pIbWtGdHljT2pGbk9iYUZUdTliLUFiVnZlVGItM0ZUQzdZUDZZ0gFkQVVfeXFMT1Z1bUx2cTRuRnlMQ0J4Ty1KaXl5UWpRTDJRWG9IcnkwR0Fab2JiZWlNUE9nM2RncWhlUW5zb1lnNGJraXI5dC1wTE1OcExlak1objRwOHhmeGFDTHhJc0dMZm1Jbg?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-16T07:00:00.000Z",
+      "timestamp": 1792134000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "日月光攜18家供應鏈廠商勘察屏東科學、科技園區- 產業",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JYUhwTFpBYTR4SmM1ZzZ2bWJTRGNJblBwLUVRcGNydlEzd2R0OFROMm1tRkNTZVlqNk1SS05tMzFwMEhsb1VGSWJld0xRMDVjRVpJX0hPOE5ibEZYemFn?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-15T07:00:00.000Z",
+      "timestamp": 1792047600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "沙崙園區二階環評範疇界定結束 將確認草鴞復育基地分布",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81d3FySkNWcWlUc0V4ZW9VMmJlMzNuMzBnNzBwVG92ZmdmVjNVZ1FqYl8tenNZVFNBdHgzV1JYSXhaMEpnWmYzWFhHaWhxZw?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "timestamp": 1791961200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "屏東第二科學園區有譜？ 立委徐富癸建議南州、崁頂、潮州等地",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUDdhT0xOVG5NSWpTT3d1a18xeHp0dUhZdmx1RHFfM00xeVBUdmY2OGNmRnd6b1pYaUdaLXJuT0ZTTTdBZTZ6OWRMVjBleVpXOUo1Y1pwRmxIQdIBX0FVX3lxTE0wdXlNY1VOeWN4SVE3VFdwazdURDZqQWUwRlByWnY0a2Y0NGY0SmJscnRzZjEyQlktZzFlemFqci1xYVFRZUl2V0dtaGhOcjk5STYwUm4zNDBXeDFxelg0?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "timestamp": 1791961200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "徐富癸提設屏東第2座科學園區盼優先評估屏南| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DSGEzS3VlQWMzR09DUUtBOFI4QVlaZ2VQSURmczFEY29hUENaN3ZlQkFhRnNHNmh6M05meUVPM3hubVVfTTd1X0FMT3UyaVFnRGk5S2dSWHdWSFN6UU1N?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "timestamp": 1791961200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "【藝術文化】「藝文走進科學園區」11月登場 多元展演前進「科技庄頭」",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAtU0lQSGl1NlhOUzVrWDRYR0VoNjNfQVFqOF9qX3JzdHlMVU5menUza2JFZXZZVFZRdXJkTnR5ZUYyRDMzUE0xSjVDeGtmaXE4VzJkU3FPSdIBXEFVX3lxTE5ibV9jellfWkFzckVoWXVVVGFBb1ZaYzc2WWlnNG40cGU2cm9fNFFWQmhyWUt1MjJEWVJ1MWR1ZnEzR0FwN2hORUV5MFU4cWVXcHRMSW5EZ2d2T0Js?oc=5",
+      "source": "自由藝文網",
+      "sourceUrl": "https://art.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-14T07:00:00.000Z",
+      "timestamp": 1791961200000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "矽格集團再度以21.88億購置新竹科學園區科技廠房",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxSFJ3QmU3OG1NQm96S3lPaDJ2TnFhMnE2RndXb01YR3N3ejVCN2xHTG5idWFxTnIyUUsxU3p5UXRLejVfdVdJajlhME50S25o0gFWQVVfeXFMTjktSGZLWE8xeF9DWHBJM0FuakxPOUVuLUdDTjhiWGpVY2lGV1FNZ3REMW15dktxZFoxZnREYmFJZW13RDJ1R1pMaU5kc25DTHYwLVY5OHc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "timestamp": 1791874800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "沙崙的變局~從農場到生態科學園區(公視我們的島 第1379集 2026-10-12)",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzWTlVN2RtOU1QUWs1WWNSV2VGZTNIUTVXUkxDNDB2S0tMMFZaNVYtYi11YUhnY2J5THNLRXFEUGdoZlBVbUc0OHVPOA?oc=5",
+      "source": "公視新聞",
+      "sourceUrl": "https://news.pts.org.tw",
+      "summary": "",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "timestamp": 1791874800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "沙崙的變局~從農場到生態科學園區",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0NVROTjhVRHRxVkdGOUI4bXBlMm5uUzFwUXIwRm9FelVhcmlGam16WDVCb3ZfZTBOTXhYVEpkLTZ0czQtNlQyTkVwRDJFaHBKOEI4Rw?oc=5",
+      "source": "我們的島",
+      "sourceUrl": "https://ourisland.pts.org.tw",
+      "summary": "",
+      "publishedAt": "2026-10-10T07:00:00.000Z",
+      "timestamp": 1791615600000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區快速發展 嘉縣擴大縣治區重劃367公頃",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfcVNLSV9RSndZMDRUWHdyVEV0ek04cGJJcHAzdkhGN1dCWTYyeE41cVl6UzY1MzVCakdvTzdSMmt3NUtHVlFqdUV0OHN0ZUVo0gFWQVVfeXFMTkc5RHh5X3laV1Z3bi1iaFRfTnM5YUlrT0QyUkR6WElvY1NBUGZyd0RrRnBMclpRekMzbTF2VHZSZ2oxbWVpZDNIX0dVX05ZbjMzdGxsRFE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-10-07T07:00:00.000Z",
+      "timestamp": 1791356400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "AI熱潮三大科學園區營收飆- 日報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45aE5XWGVDbWhfdVRSNkJhTEVKZGZvU1R3OVNDcXVqR0Z2ekpybFFneUhWbWZBTEZCcGJvd0NIUzl0aTIwTWt6bUhtR3N2MXJhd1Rza09vTldhbENCcV9N?oc=5",
+      "source": "工商時報",
+      "sourceUrl": "https://www.ctee.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-06T07:00:00.000Z",
+      "timestamp": 1791270000000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "宜蘭科學園區工安意外 外牆清洗作業吊車翻覆1死1傷",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SelVMNC16RXZQVnB1WVBueTBGRTFEYk80TlBQRU5oTmpCN2t4WUNsOUZhd0x5d2VMU2FaYXg5elJLdWowOVNOYXhfU0YyRUk?oc=5",
+      "source": "公視新聞",
+      "sourceUrl": "https://news.pts.org.tw",
+      "summary": "",
+      "publishedAt": "2026-10-03T07:00:00.000Z",
+      "timestamp": 1791010800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "宜蘭科學園區工安事故 吊車傾倒吊籃墜落…65歲工人送醫不治",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzQlVwYkhMRFpYMnBkbXotZGtmQVFUcS1idnl3RklOWDM1TkRVbWp0VHZMTGEyTTd2QTNzdllkZzhOeHltei0xcVRfYmpJSzdG0gFWQVVfeXFMUHJubU9EUFd1by1md0VoSk0wb3lhUm9VeFViVWxaR01jRmQ5OElPYzViZ1B4ZnV5eWZtdzdLeUlsSENHcnN6WExmWHAwRU9LSFQtaERhN2c?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-10-03T07:00:00.000Z",
+      "timestamp": 1791010800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "宜蘭科學園區「吊車翹孤輪」！2工人清洗外牆墜落1死1傷",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fWmZ6ZFVrUjhDNGRya21zTUdWSWR0Vl91a2JEVXdzei14WlBPVmlXSGZsaGxBekhrUk5kZkROV08tOGpIb0RpMjVJN29FZlhqX0V2eTlnQQ?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-03T07:00:00.000Z",
+      "timestamp": 1791010800000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    },
+    {
+      "title": "科學園區增13件投資案；南亞科進駐屏科",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXB4ZjI5UVdYWWpjMy1ra0pPMkVsbEpEMTR0b1hrRV9kZFVPLVQ4bDJ0MHhkRGU4YV94WXk5Mzk3cGlfbFpkYkUwQmdBanJOdzFGOWtKRzlkSmdhQ1hVQm5HbGl0ZGtPNDVFQmtYbmR6UXVCek9adVJDbUg1Y3dTekxBc3FEeXpZZWhObVFDUWVHZw?oc=5",
+      "source": "台視全球資訊網",
+      "sourceUrl": "https://www.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-10-02T07:00:00.000Z",
+      "timestamp": 1790924400000,
+      "matchedKeywords": [
+        "科學園區"
+      ]
+    }
+  ]
+}

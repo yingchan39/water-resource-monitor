@@ -1,0 +1,997 @@
+{
+  "keyword": "水資源+再生水",
+  "keywords": [
+    "水資源",
+    "再生水"
+  ],
+  "mode": "or",
+  "fetchedAt": "2027-01-02T05:58:40.463Z",
+  "total": 211,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 300
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 23
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "台中福田水資源回收中心再生水 獲國土署特別獎",
+      "link": "https://www.idn.com.tw/news/news_content.aspx?artid=20260829shin010",
+      "source": "自立晚报",
+      "sourceUrl": "",
+      "summary": "【記者陳世長台中報導】內政部國土管理署（28）日於國立台北科技大學舉行「114年度公共污水處理廠再生水建設評鑑」頒獎典禮，台中市政府水利局以「福田水資源回收中心再生水計畫 ...",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "timestamp": 1798819200000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "氣候暖化及缺水壓力夾擊 北美滑雪場用再生水造雪求生",
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNYkRIQV9FUDJ4Zjc1cXhpWUowbFFIRTIyZV9fVHdvRG5remwwQWFWNThzeEhNbVZicEFxWEptWWx2UGlRa0liV1Vld3lWT25YRzZHUUl1SWRQalp2bzVYMlI1TF9Ib3RoVW1VMGVDVmx6c2g5VWxyenlLZ004LXY1OFZrSjJrWjJUNmxDdEEtLVN0NWRmOFl0WGZ5akVabzAxeHEyWWdfaHlQWGZhamgyMzJiSF9LT1ptc010RTNobXVJclF2SGxmMjR5NUd3TnVWbDJ5OHhVcjh5dS1CZnJ1R2xtdC1BbGtuVnZWcXpqMjRrSGZhRVQ2My16MjVHMWxwNWhWR3hHRkNDNEV1RTZPNFQyUE5aUGZNMTJ2MzZtbUFsdkk0NmE5NmdlYWd1U2s3M2ozbG9XTDE5XzFYZWZVcWZTMzRyc2VsWktIa1Q1aGhIR2ZLbjBzS0Z5UkRwOU1tTUJzVmZmUi10YlFva0dj?oc=5",
+      "source": "巴士的報",
+      "sourceUrl": "https://www.bastillepost.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T20:30:53.000Z",
+      "timestamp": 1798749053000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "德州逾400座資料中心調查，近9成規畫採非蒸發式冷卻，節水仍須兼顧能源效率",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyaS1TWWlCd0hGVWwtY2RfRHlsZzNPYk53ckdLd21Tdnd1TVNPenIwZkdlSTBNXzIwQ082Zm15Q2x3cHdmalcybkRHR1Q0Zw?oc=5",
+      "source": "iThome",
+      "sourceUrl": "https://www.ithome.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T10:06:50.000Z",
+      "timestamp": 1798711610000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "石門水庫清淤創歷史新高 桃竹三庫滿庫迎新年",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wYmQ2UTQ3VWt5VnlnNE5qbExJZ1NlQXZXOHNYamx0X3JvY0Rxa2xYYmF1aXJtN2R4V3BVYzRXeWNhb05TU2E1dE1rOFYwVVhuZVE?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T08:30:18.000Z",
+      "timestamp": 1798705818000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "《美股主題週報》全球水資源短缺—TSM、XYL、AWK",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E5%85%A8%E7%90%83%E6%B0%B4%E8%B3%87%E6%BA%90%E7%9F%AD%E7%BC%BA-tsm-xyl-awk-073100711.html",
+      "source": "tw.stock",
+      "sourceUrl": "",
+      "summary": "MoneyDJ新聞 2026-12-31 15:31:42 數位內容中心 發佈高耗水科技擴產正把再生水、海淡與廠內回收推向基礎供應層，水務投資也由土建與設備延伸到AI監測、數位孿生與法規自動化。另一方面，PFAS、鉛銅管與藥物微污染治理升溫，讓深度處理、連續監測與長約維運的重要性同步提高。 --- Taiwan Semiconductor Manufacturing（TSM.US） 晶圓代工龍頭台 ...",
+      "publishedAt": "2026-12-31T07:30:00.000Z",
+      "timestamp": 1798702200000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "桃竹水庫蓄水情況受關注 年末供水與春季水情成焦點",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUzFNZ3EyMjlzaFRKZEdaZy1zRnJ0eTZDWHBjQ200aHNRTHNYS2NTTmVBX2JySUpUV1Y0X2o1SkxIMWk5WTh4LTQ4WVJ3WjZlNnoxbVhEMi1FOXpuQ29hajU3WnM3QW5PZzk1TXFkUThscTNPeTdlaTV3ZVdoaWk5YjBUQURuUDN1T0F0eERGemtsWFRPb3ZuQ2RaaGpfdF9xdHlHMnBjT1BuWUlWYWdLTmJueVBoVXREOWRpYktOV2ZxYTk1WmMxdWRYbHUyMUFDd1d5Mm0xTlBtbTljZzBNTl9DZmNlMWgyN256cjhwT2FHNUhLMWZlRkJPWXRubkc0cWJWZFdxblVRcWg1dXhKUjBXNlpOZDE5TXExY0stMlgyZHhXUGpfNU84YnB1b0pmSFFKSnhRc1VoTnJlaEh1bXdUVDZWbnNJdzQxaUF5NUhBR0EybXJ3R3pWeDc?oc=5",
+      "source": "LIFE 生活網",
+      "sourceUrl": "https://life.tw",
+      "summary": "",
+      "publishedAt": "2026-12-31T07:10:09.000Z",
+      "timestamp": 1798701009000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "受惠冬雨持續挹注桃竹3水庫滿庫北水分署估至明年2月供水無虞| 桃竹苗| 地方",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LNElKYmZ3ZERIWDYyUkhaaEpkRElIYVJvNlg3b0lSX1hibUpQcG9lX01ERHhyN2lLWHBoYXVFengzbzVNb1JqazFJUHBQa1Ix?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T03:39:23.000Z",
+      "timestamp": 1798688363000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "桃竹三庫首度同框滿庫跨年 估明年2月前供水無虞",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DMmJIbVpwbWdVeWRGVE9XMnNSX1NzSW9lWnluSEs0WDRLVHhtS3ZaYzVYLVZmMjdEVmpxYTk0MGxqbGhmMTJHSDdneE02MUdOUkFGMFFFQkVla0wzeEgxWnBMdXY4SGc4cFRKa2dEd0hWM0MtcjdxZm9iXzdtQQ?oc=5",
+      "source": "壹蘋新聞網",
+      "sourceUrl": "https://news.nextapple.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T02:30:00.000Z",
+      "timestamp": 1798684200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【即時新聞】日勝生深化資源循環事業布局，前三季水資源獲利達8.39億元",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWpVRFBxUGt2M2pYVnlPLWI4a0RSc190aF8yU2xQeklmbnBmRjBiUjFFT0tJNV9tNDF4MWNkZTc1djNKb2RMTTRWUTFPaVNIR2VuNVZWQXdnd2QtdjVTX3dDSDJsRHc4d1h5bDZfUHB6SHctYnpOa05WTXFBT2lkQ0VJX3R5blJqa1JnX3BhZVk?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-30T22:50:43.000Z",
+      "timestamp": 1798671043000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "法巴水資源基金C(歐元)",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU2tRQjNnaHhIelI0QVZyZW9oM2dwb1FDSDhHS1lmVDRwWVpZOTcyYjdWOVRoNlNmSTg5WDZhLXh3Z0JscTVTWk5KWjNlMVRSajB6QU1EcXh6MDRWcW9vempQQm5sOVhjMG1ZekJZU1hhOUJTdWx6bXJGMGRBaks5RWdvTnJBMGVpRVRFZXZhdjl3VFkwQjlXMUdGekRReDZDZHRWdDFiRFdIb2NGWmNWV1hDYW9XQ2hnUlZxZA?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://invest.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T15:32:18.000Z",
+      "timestamp": 1798644738000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "日勝生二代接班布局林華駿掌寶鼎再生水- 財經",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Uei1OcDc4c0dUWV9mTzNncm5MaUdmYUtwY194dFFLcmpMVi1OdjVibEg4TFMwOGZKNVY0OEU4enJteXBMOGF6bjNiVlpVdFVSWG5HVEIyMklfanE2LVBUTkh6R0ZPMXNuUnVMbXVn?oc=5",
+      "source": "華視新聞網",
+      "sourceUrl": "https://news.cts.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-30T11:22:43.000Z",
+      "timestamp": 1798629763000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生二代接班布局林華駿掌寶鼎再生水| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NdUlSdHhJUldiNXd0T3NVaHNHbkpyT0U1b1dxSHl4Uy1ibTRuNzE2Y0JyU3FRSmtSaGZ2MHozdTFjSllvRVhTdTNMSHhKYzZQVnFSNGRtOTY5MTJFV3c?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-30T11:22:00.000Z",
+      "timestamp": 1798629720000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "AI科技業爆發推升用水需求　建商搶進再生水市場",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tVFlqTVc2cUtraFlEY2hUUm1sQnlYdjM3WnBfcDF5eXl2TWpicnFRNV9jcmFWTklpWWxyNC1tMGpFUVIzb1VTWlJWcVJSS25GNFZNNGl5NVU3T0NXRkpITmR3MjlCSVpnWXJ30gFwQVVfeXFMUFlyc1RzZlpVYkR6M0tRdjl3S2RFdGhfN3Vyc1hyUkVJQ1I0TkFFWk44VzdtakpuOU9OUU1JTHJlRXFxY3RXMG10M182ZjRPeFlWZEk1N1lVRjl1RWtCTXVyTnNJZFNxTG53YzlfZWo4VA?oc=5",
+      "source": "好房網News",
+      "sourceUrl": "https://news.housefun.com.tw",
+      "summary": "AI科技業爆發推升用水需求 建商搶進再生水市場 好房網News",
+      "publishedAt": "2026-12-30T10:45:00.000Z",
+      "timestamp": 1798627500000,
+      "matchedKeywords": [
+        "再生水",
+        "水資源"
+      ]
+    },
+    {
+      "title": "免停水守住桃園12萬戶！中茂能資取得甲級資格",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQWVlDSVJzbTZQbFE5eVR2MWV4eVpqR2VUbWEyOG9jTlNxWnJKYjIyUnVtbGNad2kySzhDckxJSE1BNTJkc01adDJuRTdaay0zWS15VEFBMkZrYVlUc0RydmV3X2EtWmJHcDZsdUxibHJXUXdTT3U4enlKYnFDQk9Wc1gyNkVCdDBzcVkwOEVCWUprQzg4LXFla0JyS0c2bTc3OGVjc0tRd3g0d0kzMl9LeWlfWDRvMmtDaVBYbzdPeUZtTTdxTm1TUlNDMDVYbWtSaWNYTmhxSzl1aFo1enNSVkdaUEhYd2lJdHVPeWdQVXBXOEVKWWpFVUdYdWJvVlRTOW5VcEFqdjVoUnBTN2xtS2FsdjMwdjU1NjlKOHkzbjdrbDV1VDZ2RnM5VWI5dEtTUXFCLVNB?oc=5",
+      "source": "https://www.yesmedia.com.tw/",
+      "sourceUrl": "https://www.yesmedia.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-30T09:21:13.000Z",
+      "timestamp": 1798622473000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "日勝生二代接班 林華駿接掌寶鼎再生水 獲四項國際大獎",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1MFR5aWRRMC1KczJNVEdteXdyVVNOZl9JZ2RaYkE0ZTBLUkFOTHVweW1NNURaNUI1ZjRUT3hfQmxDaWVSWVplX3B0c3RObkM1R0Z5OTNZQkpFb213V2d6SkFjZEpCelkzTTdTUzdDMA?oc=5",
+      "source": "理財周刊",
+      "sourceUrl": "https://www.moneyweekly.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-30T08:38:49.000Z",
+      "timestamp": 1798619929000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生加速世代交棒！二代林華駿接掌寶鼎再生水 搶攻 AI 用水商機",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOQlFmZ3dRbmhYTHNzd0U1OWV2ajFhV0RIdmtYd2R3NlVmMk5mUWNSQ19yNzlmUDBPU3NxZjdEb3c0U0pJb2tSMWx6Zkt0dnVD0gFWQVVfeXFMT0hrV2V3b3pMQ3hPYVRpZ1N3THlCdFd4bXd4NFpReVAycWgtTGUwcEExcUctV1UxTHlRQXk2RnlmbHdhOHF0RkN5Rl90cDA2bmFZSlRpX1E?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T08:06:47.000Z",
+      "timestamp": 1798618007000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "個股：日勝生(2547)深化二代接班與水資源布局，林華駿接掌寶鼎再生水",
+      "link": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2463876002",
+      "source": "富聯網",
+      "sourceUrl": "",
+      "summary": "日勝生表示，面對半導體、AI資料中心與科技產業對用水的龐��需求，行政院核定推動的16案再生水廠全數完工後，每日總供水量預計超過50萬噸，加上經濟部規定達每日2萬立方公尺以上的開發案須使用至少50%系統再生水，水資源事業正從環保政策升級為產業戰略資源。",
+      "publishedAt": "2026-12-30T07:28:00.000Z",
+      "timestamp": 1798615680000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生深化第二代接班布局 林華駿博士接掌寶鼎再生水 獲四項國際大獎",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fdlVmdnVHdW4xZU8zN21XbUZheDFTdDZ3WHRRSU5sN1NuNjNxa0tjTTVJZklZVm9NVllhU0wxaXpvbG1Uek5EUmcwVkRXS3dYUmM0T2I5eGwzRDRYaGJNYlpQQQ?oc=5",
+      "source": "AN不動產新聞網",
+      "sourceUrl": "https://annewsmedia.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T07:06:43.000Z",
+      "timestamp": 1798614403000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生:代子公司寶鼎再生水股份有限公司公告董事會選任董事長",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0RmxpUm8yS1hvZ3FReG1LVGVYcThvdXFURlcxQzcyVExGd2NiMG4xMEpiMmhxM3ZvamFfeHpqTUx6Nno1cEt1eXRKT2lSeEU?oc=5",
+      "source": "鉅亨網",
+      "sourceUrl": "https://news.cnyes.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T06:30:03.000Z",
+      "timestamp": 1798612203000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "台南水情平穩 曾文水庫蓄水率保持7字頭",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5687722",
+      "source": "自由時報電子報",
+      "sourceUrl": "",
+      "summary": "元旦將至，水情令人關注，國內規模最大的曾文水庫，集水區近2個月來的累積降雨，較歷來同期平均略優，在水利署南區水資源分署積極調度下，預估將以高於7成5的蓄水率跨年，平穩水情進入2027。南水分署統計，曾文水庫集水區今年11、12月份累積降雨77毫米，相較於歷來同期平均66毫米略高，雖已進入枯水期，仍帶來約2040萬立方米的入流量，有效挹注水情。",
+      "publishedAt": "2026-12-30T03:54:00.000Z",
+      "timestamp": 1798602840000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【09:40 即時新聞】旭然(4556)亮燈漲停，水資源與半導體過濾題材受關注",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0lDMFhIVFF5N2lGRFI3c0xacGp2eUhpVDJ5dS0yOUxWeEdwcWQtQWh3U2tUSzJKc2tMWlBiUWpKNFlVbDhHYWdsNlRQTExjXzhaQnhsMm45M1ppa0paOU1YUExoWWlJWk1iQldVOHhxT2h2cjFFRGl3YVYwTUItNW9Dc1dQaW5JQ2U3WjBR?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-30T01:42:55.000Z",
+      "timestamp": 1798594975000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "日勝生深化第二代接班布局！林榮顯之子林華駿 接掌寶鼎再生水",
+      "link": "https://tw.news.yahoo.com/%E6%97%A5%E5%8B%9D%E7%94%9F%E6%B7%B1%E5%8C%96%E7%AC%AC%E4%BA%8C%E4%BB%A3%E6%8E%A5%E7%8F%AD%E5%B8%83%E5%B1%80-%E6%9E%97%E6%A6%AE%E9%A1%AF%E4%B9%8B%E5%AD%90%E6%9E%97%E8%8F%AF%E9%A7%BF-%E6%8E%A5%E6%8E%8C%E5%AF%B6%E9%BC%8E%E5%86%8D%E7%94%9F%E6%B0%B4-073346787.html",
+      "source": "Yahoo奇摩新聞",
+      "sourceUrl": "",
+      "summary": "日勝生集團指出，由長期參與集團經營及策略布局的林華駿博士接任寶鼎再生水董事長，並由總經理胡念英持續帶領專業經理人團隊，負責水資源事業營運與技術發展，展現日勝生世代傳承與專業治理並行的經營布局。",
+      "publishedAt": "2026-12-29T23:33:00.000Z",
+      "timestamp": 1798587180000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生深化二代接班與水資源布局，林華駿接掌寶鼎再生水",
+      "link": "https://tw.stock.yahoo.com/news/%E6%97%A5%E5%8B%9D%E7%94%9F%E6%B7%B1%E5%8C%96%E4%BA%8C%E4%BB%A3%E6%8E%A5%E7%8F%AD%E8%88%87%E6%B0%B4%E8%B3%87%E6%BA%90%E5%B8%83%E5%B1%80-%E6%9E%97%E8%8F%AF%E9%A7%BF%E6%8E%A5%E6%8E%8C%E5%AF%B6%E9%BC%8E%E5%86%8D%E7%94%9F%E6%B0%B4-072730641.html",
+      "source": "tw.stock",
+      "sourceUrl": "",
+      "summary": "【財訊快報／記者張家瑋報導】營建商日勝生(2547)宣布深化二代接班布局，旗下寶鼎再生水完成董事長改選，由副董事長林華駿正式接任董事長，並由總經理胡念英續任，是繼10月接任日鼎水務董事長後，林華駿再掌寶鼎再生水，代表日勝生二代接班從參與集團策略正式走向對資源循環事業的資本、技術、營運與長期績效負責。日勝生今年前三季資源循環事業營收約28億元，占集團合併營收約39%，整體獲利達8.39億元，已成為集 ...",
+      "publishedAt": "2026-12-29T23:27:00.000Z",
+      "timestamp": 1798586820000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生二代接班布局 林華駿掌寶鼎再生水",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uQ0V5b3dISkRwQ2RndGRyaW1MU2RUNVEwSmljN3FoRzA1bExQTVBKclRYMHVGbG5mSEJDMzBxQUVibnZRWGhPeDdYWlpoUE1SZkMyQk9UWDY?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2026-12-29T20:53:45.000Z",
+      "timestamp": 1798577625000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "嘉藥升級八千萬AI再生水務人才基地",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XUG5uYXZfV1RhOFpyNmplVzItZVp1UkVlb0VqLTZGelpDaUMtNlVmM0djRVR4LUY1d1JUVnJiaVF2cnB2QmZtNEdUdzRHd1oxWkNldQ?oc=5",
+      "source": "東森新聞",
+      "sourceUrl": "https://news.ebc.net.tw",
+      "summary": "",
+      "publishedAt": "2026-12-29T09:55:00.000Z",
+      "timestamp": 1798538100000,
+      "matchedKeywords": [
+        "再生水",
+        "水資源"
+      ]
+    },
+    {
+      "title": "臺南全面啟動新市污水下水道建設 串聯南科特定區開發 打造產業發展與水資源永續雙贏",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FVXVtdXZyb29oT2FqZExicHhoS2FrWU5NNUNKYkdqendiV2JZVVdfNU9SWl9HU21DLWdLMXNveGREZDE5NXlfdlg5UjRXQmdyam96SjRPZkRrVi1wUzZ5NHQzR3dseXVNMFJpZWpB?oc=5",
+      "source": "臺南市政府全球資訊網",
+      "sourceUrl": "https://www.tainan.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-12-29T06:23:02.000Z",
+      "timestamp": 1798525382000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "加州水資源局：強烈聖嬰現象 不一定是豐雪年",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5RVRhX1ZnY2llWE9pMWhzNlVHcFRYWkZtVEJDaWRrUUhZemF2OEl5amR4M1l0NnFBVVhReE92VDc5ME5qT0Y5MGVvVWFYYzNNZkdUTmdmd0lmd3F1aFlGTXhR0gFnQVVfeXFMT01kTVpPMDZnVTlDVnNYSGp4SnJqaWxzU2RkNmhTbkxxdW9obllBLVhCUFAwdXpWZTRNVXdEY2VLejZwQUtoTlBNZDVTcG05TV83MUhSa1RZNVpTMUtLNHhKVWFQeVZCTQ?oc=5",
+      "source": "世界新聞網",
+      "sourceUrl": "https://www.worldjournal.com",
+      "summary": "",
+      "publishedAt": "2026-12-29T06:16:00.000Z",
+      "timestamp": 1798524960000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "智利銅礦宣布無限期停工 加劇供應不確定性 - 頭條新聞 - 新聞",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVRXdEc0Q0E4SncwbzVMZHN6aVhMTTNkQ2d0QWJmdTlhanVIck1RQzFianVINFpBMzlNM3Q2bnVoQmFvNDdFX2Y1Mnd5NTFkSHVFaFd0ZmxDZzM4SHRTZHUtQXFTU3BNZ3N2TzZnQUpyOEZaYm1YN0lZVWZyZm5IT05TWGpMeS1yVHRoc0w1ZU1qZw?oc=5",
+      "source": "MoneyDJ理財網",
+      "sourceUrl": "https://www.moneydj.com",
+      "summary": "",
+      "publishedAt": "2026-12-29T03:02:00.000Z",
+      "timestamp": 1798513320000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "ESG遠見共好圈》洗澡水也能送進科技廠？直擊桃園「都市小水庫」，每天再生4萬噸水",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VNEE4RDdaNjJFUE52cGVpYlhiRjkzdzJCcHZIT3lHSmNxdnlrMUhUeVdwdU5DRU8zMERwYUNOODNWRkFzRXkyVWFfbDJfUQ?oc=5",
+      "source": "ESG遠見",
+      "sourceUrl": "https://esg.gvm.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-28T11:27:00.000Z",
+      "timestamp": 1798457220000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "為什麼台灣雨量這麼高，還是有人不夠用？──永續水資源，為什麼這麼重要？（四）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fVEZRRVVpbFpkem1WMGRXVEl0STUwQnZyODlBQnZmaVZadlgtUTZCcnMySEVOcldZaDltMDhmMzZuSGVNdFVhWmlnOFZNNy12MHc?oc=5",
+      "source": "換日線 Crossing",
+      "sourceUrl": "https://crossing.cw.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "timestamp": 1798387200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "氣候暖化掀水荒 北美頂級滑雪勝地引入「再生水造雪」自救",
+      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNdVRjbk80alNxTXBTSWRnUGEzdGxQNzdVbGt5SHB4S2JYVWVQWnZiaHNDNUN0NlU0emQ4WGt0bXA3T1NYSDh2WDBUZVRWaEdNMVhSSXgyMjg1NnVHYTN2b1FEVGhUTUUxdV80cHVMaS00M3kzME9aM19FZUh0QW9jbFRUQ1dtdnZCeFl4ODJjUFpGQUt0ODJjOFY3QUxMWkFVNFh6NURheDljZlQwV3g1UnM0SG9LNVpROFljVjk5UWVjZGRQd2RiUmN2Z0xSeENaaG5TRVlQMV8yNURmQkljdjd2aUpFeVBNejRCdmNkRHBKZlJzV0dleUp5cjdyQ0ZnazFhMU1oaTQwX014cENWNjBzSG8yLVItZUVlQzJyM2RTMkE4UEJQbndYQkFHNVpPTEFydndwMl9Ja2FzUTZSS1RMWW1ZWEM2djNPTkxBUDN4R1ZTMHJqSFVsdzd1Nk1iUXR4eFpCSDVmajQxSEZlbkk2anJjSnJiYUhZUUZTS0RBZDRHOVhWSVRwemMtajNZNzR0R3JyVWtsdw?oc=5",
+      "source": "香港01",
+      "sourceUrl": "https://www.hk01.com",
+      "summary": "",
+      "publishedAt": "2026-12-27T10:00:47.000Z",
+      "timestamp": 1798365647000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "安平再生水廠穩定供應超過千萬噸「晶圓級神水」營運邁入第二年寫下都市水資源循環新頁- 最懂妳的女性風格誌",
+      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOU2JGN2ppYnE0cVNIcVBnMTNaQ3BvQnN1MWdGd3RiU0xPUm83aUpfYUxwaktxYWhaWm1wS29QOTBQMThDOVZXS0d0TUdpZWl2dEdvbldycV8wRTVOY2VGYlhGeU50Q2V0SDRkb1JIVjdCT3pldjcxVTFLaUFKY1Ytd29oR1pNa09penBESkRKQlROdmpCLWpuaXBCd2dvaW1zSEdDTFZCam01NjRvN3N5eUxzWllRM25yTWJxc2M2RVpvMVhMUjRTSnVXVWtpY1JKM2lpcFYtSXBPWWE2ZXhUbU1pSnhZWkFLSVJwQ3pSNHFxdVVVNDl6ZU9FNkVvd2ZqUFNsZUs1Y3B3VWRrSG1vWFdwNVdLVjdxbnU1V0xHMlFiZTg4MXNEZ2lPZm5PRWR4UExKSTNmQVcyOVU3ZkxKTnRhTkdERXVFaV9RT3NHdkpCOFNXV0N3QjRmd1I?oc=5",
+      "source": "twjinmedia.com",
+      "sourceUrl": "https://www.twjinmedia.com",
+      "summary": "",
+      "publishedAt": "2026-12-24T21:42:18.000Z",
+      "timestamp": 1798148538000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "「人民呼救求水」卻照常外銷！斐濟世紀大旱揭開瓶裝水背後的資源兩難",
+      "link": "https://esg.gvm.com.tw/article/134209",
+      "source": "esg.gvm",
+      "sourceUrl": "",
+      "summary": "斐濟遭逢聖嬰現象引發的世紀大旱，全國進入災害緊急狀態，44處水源有27處告急，身為全球第四大瓶裝水出口國卻仍年銷逾3億公升！一文揭開高端礦泉水背後的資源分配爭議、近10億資源稅的經濟兩難，以及FIJI Water救災與海水淡化調適對策。",
+      "publishedAt": "2026-12-24T16:00:00.000Z",
+      "timestamp": 1798128000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "安平水資源環境教育中心逾 6,100 人次參訪 別具教育意義的學習場所",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZXVQSkdOcnJDRVVWUXFYRlg2bUFMUXJGNDBKVWxySTczM3hNa212Q1Z6TFRQd3hCMUJOYndEby1Ocm1lVUh0a3l4UVh4SG80VXRPcHN5TlkzRkpSM3FTQTBvU1c1Tksyb1ZyckhETQ?oc=5",
+      "source": "理財周刊",
+      "sourceUrl": "https://www.moneyweekly.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-24T14:21:48.000Z",
+      "timestamp": 1798122108000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "全球水破產，連 AI 也來搶：我們用新科技「逆勢」緩和水資源危機──永續水資源，為什麼這麼重要？（三）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CYVVwOXBjb3pjRVFGeV93bVdoUG5Calo3S1kzRVdNU2FJZmFkQllnNG45ajVoVGltZHRwOWRJYWJLLU5lV2N5YXNUMkJXMVVEaXc?oc=5",
+      "source": "換日線 Crossing",
+      "sourceUrl": "https://crossing.cw.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "timestamp": 1798041600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "智慧技術助力綠色未來：循環經濟視角下的廢水處理",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04SUVILU5WcTdjRmN6LVBSOWNlN0NCZW5TM3dfVmpTRV93c2VsamNjSl9XTF9XM25URXNQRkRTQTNrZG9TMjRLWHk1WTZtSFU4VWNKci1UZw?oc=5",
+      "source": "海基會兩岸經貿網",
+      "sourceUrl": "https://www.seftb.org",
+      "summary": "",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "timestamp": 1797840000000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "北京首座全地下再生水廠將污水處理變成城市生態一部分地下治污地上造綠- 財經",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JV2EtVkthYkQxZnp5MWhsLV9mbTNzYWxFMXhjNUh0UkkzZ3RYYlZWWkJ0Si15NEEwVDZMNXhxNG5NLVF5Q1VDVlh3Z3F0a1NkbXc5eGRKcTZtUU81dVRVTktKckV1THNPdHhsd0RBZk44UXNpbUZ3?oc=5",
+      "source": "香港文匯報",
+      "sourceUrl": "https://www.wenweipo.com",
+      "summary": "",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "timestamp": 1797667200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "Invesco 標普全球水資源指數ETF(CGW)成分股、持股明細總覽",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xaWNhR2lYOFdTbTRBUzBWcFU1WmRxWHZmWGc3MWJmTTg1Yy1VVVZ4NlUxOHpiaWt1SE0zZmVlVlgzNlBXXzdFVg?oc=5",
+      "source": "口袋證券",
+      "sourceUrl": "https://www.pocket.tw",
+      "summary": "",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "timestamp": 1797580800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "展望會公益路跑報名倒數 為永續水資源而跑",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlSkdWd0ZPY28wbHU5bWJhMmxnWHBuV1pycFJfME8xRXo0X1ZRRzB1d1I5bS0xanIxT3QzZjVCemJUWFg3cERwYjBsd2JrUXBLVTF1RGNkNnVUZw?oc=5",
+      "source": "TCnews慈善新聞網",
+      "sourceUrl": "https://www.tcnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "timestamp": 1797494400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "上海副市長抵台首站訪水資源再生廠 再赴動物園看小貓熊",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAySC00c2tLOEViSUVXdThoNU1hMEhHdm1jcVRQSTRSdW5IRHBTcTdzTzZ4R3FDcm16WFdSSHhzT0ptcGlQSWJhNDV2NDZvN1o0U0dqeUg2dw?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "timestamp": 1797321600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "深耕水利25年建再生水廠、治竹溪 南市主秘黃信銓獲殊榮",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tNVNmUWwwcE94RTVEeHJueGxkTnVveDFYVjYwYjU0UjJ4S3FEM3Z6MnRyQVJqYkVTaDBFS2xtVy1fd01aNjFtcFlMMm51OEhRX1E?oc=5",
+      "source": "中華新聞雲／中華日報",
+      "sourceUrl": "https://www.cdns.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "timestamp": 1797321600000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "深耕水利25年建再生水廠、治竹溪 南市主秘黃信銓獲殊榮 | 中華日報",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTNjdzWDB4RkQ5X2JmaHZ4REpNcElVS3lLbkppUmdwcFNYdnlRenBJZnVQcXRqbktxbDlUa2phYmctWkVCS0lpcGtzbGhRT1NKVWVHWHhn?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "timestamp": 1797321600000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "雙城論壇上海踩線團訪民生水資源廠 接駁車倒車引議論",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ULVcwSWNhTF8wTGxjM0Y3ZU5CQ3F3bDMzTk02VjB4SjJJZFQwUGZrTFRzLVB4UWlrd291SjNpZGU4QjlfQnF5VW5sY2FSWlZGOWRF?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "timestamp": 1797148800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "雙城論壇將登場 先遣團今視察民生水資源廠、赴動物園看小貓熊",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MV2tqcFhRNlkwU2Jnb2E4N2ptb2RwdHpUcnZXaWoyYldYc1NzRjRuM1I1MkRhdWh5V19DQ0YzNEdmdUZCZF9hX3J0WjY4S3dnaFpneEVENA?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "timestamp": 1797148800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "雙城論壇上海踩線團訪民生水資源廠接駁車倒車引議論- 地方",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ySlhQeElQclhCU2xvcWFOMjdxc1h2dXBCdnZBYVBjZmxBcEJBNmxwMExjbS1aMk9Xa1o0MzdNbFJqbjNrazRoZU9PMUUzWEVHZm15ZjM0d2ZqdWEwZHdsWVVocFBZN0YyVVF6R25n?oc=5",
+      "source": "華視新聞網",
+      "sourceUrl": "https://news.cts.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "timestamp": 1797148800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "阿拉伯聯合大公國在2026年聯合國水資源大會上匯聚全球領導人，共同推進水資源安全與婦幼健康事業",
+      "link": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxPNkNEZk14QVFueDhOM0RvbWxMVnFMSENlbHR1eE95RVlKVVVUQmd5VzVGbUNxUThsUEdNODJmOV85bkthakthVEluMmRKVmgwa3NWQ1h0eGZseUhESVpiMHNONHozV1h1NXNHS2ZDdHhFdnNUQWNiRVdXY3BTdmtGUmVrbEY3MUZiSUZ2RkV6OUx2M3RhSlc5QWJISWRqN25TODAtRzF3cWc1SmxwU0x5azVINjFhbUhBUEwyelNSck9ONHlaUFZ4b2g5RlM5akN3eEdzOE9vekUtLU9JOVk4UTJUMXUwMEYwZVQ3LTVwdjZMc05Ca3hMTC1BbE1ucy1fWnZHNWhDX2ttODh6VXpUcjJ0ZjdaRmhFWmpwOWgxZWhtUXBoaTZUNVBlWXRkVl9wTVZqTlNnUTBDaUpKdjdTU3g0a3FJYUROcGZUZW1MVmtjWjZ3R0hucXJkNGo2SjluV0VPUlJQeVZDUC1PMXNmSjlMNHpuNXhBaTQxeVhPcXptcUUxT1d6eXpOdV8zeVg5Z2Z0LV9scnM4Vmp0dEV0X2lOTnM5dzN3SVNGRTI0eDJIVVA1NXVuZS1OZ3V2dXY5QU1GODFLQk9QemN4TlhOT0t5MjRpTk41R0FLTENEYUs4YVpTaWhvMXhIU2hrUzhJOWNwWndsSWEydzhqeExuYVJnUm1pendWV3l2Ykg5MUczUmpzXzFBOHZyZExHQzh4cVc3eVJMLUJ0cXNGNEtUS2kzVnpLYkZqdFNEY3ZYbFZYT1VFTDlGSENOdGxlbktJOHRVa2hPTFN6QQ?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "timestamp": 1796889600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "台南再生水每日供應6.1萬噸 供半導體聚落規模全國最大",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNbDR4VnFDV0tkeUVrOGNlVFAySkttZXEtblF2SkJVUkw2VFRGWUVaYWlIWkktWVROd3JSRlFBOUloUlkyZ0xSRVVLZFBwQUpUSlZHRWkwcmprN1RXck9JNklnbkFjLW5nVFZ1ZEpCVHF5Vjk0OWFMUTAyM1d3Qk0xWTMxaGNleGplRGhsT2lOZ2xqTFY1SEFDbmtWMVhicTJGY2w5bmRLWWxRX3g2cmliYWxHRlV1andnVjhTQXFxRURpOGExV1NIUUY3cVBfak85ZVEyeWpDUWZQQUF1QzJhWkxTdHdod2pqZWZYLVlrWHk0cEpYOTc3dUFSWnFPU0FrZnJaR3NOdTlVRVk0b2ZBM25QTnZKc1EtMEdjRTRxaERUcnNjblhsamFaRGxIQUtDUUJWX1ZxMGpyM3BsVmVWN1FPVjJ6S19oN2UxNHZKQUJKQW12cXpDT0ZvYUFURzQ?oc=5",
+      "source": "報新聞 Mega News",
+      "sourceUrl": "https://www.contentplatform.info",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "timestamp": 1796889600000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "南市積極推動再生水建置計畫 目前每日供水已達6.1萬噸",
+      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOQ2c1RE52THdyZWRkUngyODVyaEgyZ3RVRXBER3BxVTd0eGl2M0dRWWZoUVdsMy1nenZLVmI0T09uUjhuWDctaG9ZVEoyMVdIYllTWC0yOFhoQTRjSWpicUFpeXFUaXhmWHJpbzI0XzMxMXZMY29mVDlVR1ZhZHYtc05SM3hvUWNpZW9QbFRXQmNNR2k2RGt1YlFqQUoyRnB3Q3hLTlRyWnlUTlhsTTFzSFR2V0NsV3lpUU1YOFBwWTBQMmRYWG0ySmpsRTJIWHNVUTNCQzNGUWxQbEZ3RVhpNUdKa2pvTVE0cTljSU81M0p1UXVOZ1ZPdEc4SjZSWXNoRTdlamNZTkFPTmkwWmhEeGlXa2FnQUpWWXFfNTNQN1M4RmNhOEhrOVF0NGtQLVJqbFE1UVVOdHI1OFZOeUphR2JiMWR6U2t5SnJtckI5dkR0T2F0dndrZHNyMGtoaGhYQVI0NjNXT2tYdw?oc=5",
+      "source": "台灣好新聞",
+      "sourceUrl": "https://www.taiwanhot.net",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "台南市每日供水6.1萬噸再生水 供應全國半導體聚落最多",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dzB4TzhCbmp3QjAwQ2E2YTZrU1BaNG54ZFdEcmhRdkFJUjcyeE9YakRyOHRsdjVOT1pFQXBMQ2EtX1RIMFZOczRWeUpxbU8zSkE?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "她從 6 歲開始每天走路取水，家裡四代女性都這樣──永續水資源，為什麼這麼重要？（一）",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LVlNkZG83VEZKemZqQVdhcDZBOFVUMTNDWHFUcS0tN25VbzVYazNJWDFtRDI4Q0ROMFFqWmx5clpCMFQ0QUdBY3BPVDh1T3h6UlE?oc=5",
+      "source": "換日線 Crossing",
+      "sourceUrl": "https://crossing.cw.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "再生水供應高科技產業冠全台| 中華日報",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96TDhtaGVvYUhYRERtU0M5T3RPbkZONi1mMDVjZTYyQ2o0aW5tUXV4S0Zld1o5T0NTNTZzb2k3OFZMYUlobHBPSTdqR1ItOWJVRVR6TjF3?oc=5",
+      "source": "LINE TODAY",
+      "sourceUrl": "https://today.line.me",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "南市推動再生水建置計畫 目前每日供水6.1噸 全國供應半導體聚落用水最多",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zb19vSXpnb195RF9rQmVUS1VVTTVMeUExRWc3alJqMFlRQ1k2RFRrT1hoTWxXRHU1U3ktdkpVVUVyQTl1MkdwYU93a1htTFRNOXQ0dWxxX2tTNWlQWkQtSmlsZXNUd2xKNS13WW1IV1Q0Zw?oc=5",
+      "source": "wennan.org.tw",
+      "sourceUrl": "https://www.wennan.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "timestamp": 1796803200000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "【即時新聞】水資源概念股Core & Main(CNM)第三季財報出爐，每股盈餘0.91美元擊敗華爾街預期！",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRks4NVdmMU1oZzNaRmVHd1AxdUg0TEE5WFlWRjB4R2xGQ1k1S0RfQTZWV0o3akF2dEhLQWw1eG92MGcwLXh2UjVnZWQxOC1GeWlPZmxSSFJ5dFVjTGR2MlRXVnE4OEFLTHI3RzB0cnVYcUR3ZldfT2FWWHVBa0hDY3N2RGNqLWtMeGEteFNMeFA?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "timestamp": 1796716800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "台南新市污水下水道啟動 101.2億元打造再生水系統支援南科三期",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pZk5paWtGcW1acUU2SzgzWkVQbTFjMkkxNFZHeVc4STRtSk5lYUxUV1dvZWNxSHNmd08telVmZ2UxV2N0bGU2VEdBZUtCN0drT0E?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "新市污水下水道建設完善污水處理及再生水供應設施 兼顧品質用水與資源永續",
+      "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQcFRxSEh0d19OdlV4RmFkODdIY0hKTGtxQm9GNUg0VWtqTFlqQ3RyeWpjUTF6azhnV056dGdvTXpIWkxFakllUmNHZGU1Z3RIVXhPMVZpalFIWXlqYU1CM1lONEY1TkdNbGJSNVNYVmZvMldVR25DX2FyM21qc1VTamJ1NU5qc2ZMb1RYeXhlZWdmM19WMUJXdThYMXktOXp0QVBkLTItTW90M0FjUUpsUURENmZOTm1lM0JvYkVTMTVpUVZaWk55MTNRN25qbV90SUpZSmM3RnYtMG9WYnMzNDh4SDg0Q0t2dHJSY1JuWkRiNnRHTVlmQzZLb1JqaV96X2QzYVNfNU5Tb0ZvOHFVRHhFTXRscUstUkxya21mdk9jR2lORXNjenBORXpYaE4yWURhRVJTdGJYQkV3c052SkRwWERyUGVHR2NNWnQ5ZWdmQmp6cDdiMDhqSW9mWnM4bTVaTU0tR1I5T19UamhjMm1sbll5NVV3bG1Qa3REQUVveHVUNjBNdnE0djUteDJ3WlUwcVUtTU02T24wT016anRzdDllUkZuR0pGUXJvSzJPLWJuWTluOURZM0cta2dRRmstbVowcU9lSm91dFQ1QWlhZFFnMVhVQmJuRkMxd1BpWDJuZnQ4ZTdMckI?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "嘉市水資源回收中心參加第26屆公共工程金質獎選拔 榮獲「公共設施維護管理獎」優等獎",
+      "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNc3ZYdVN1bmsyOXh5ZDdLeTZLbGowZzNEckJjRnRjMzFMUmc0c1BMUklQZHd6aWdxeWRicVMzMWw5M24wS19aWEMtS3hsczJNWk03X1lGV0JpWUNtWXlKMWdzeC1oY01ScjJHeVdLX1dWWHYxZHl3RHBwUDI5UkMyazV1YnBuYUNINGNrUXNrLTNpMXFLbWJmSW03YTdySlozaWhDamNPRl80TlNHR0o3TUo3TFJkY1Y3YS1sZW9JSEhaZndEMEtUeTBnV0gwYWFNU1JQcnp0RmdrYVhxUjRIbEk1dTZOOTdfeFVGaFpUN0JrTEtOakh0d3JCbUpDaTdVM194ZS1NOTZ6S3Z1Vy11NHZKZnU1QVdSb1gtUi1pSWJTanNVOXVkdkxkbnBOa0U2TTVOQlF4T2FramZoeThoQjVPR0xNSk13VDRoVzA4TlZJVGlCcUEzc09vejQyS2xtWV9jVGU4bWF6RDFZV0lORXVsSG52SUg0eEIxWmxCRjRWeXFiOHBjR19tanRGWVF5QzlpLVozZWd6dXZEei1Bb3B0cDdaaHdwTHNvVURuUERCWGJlR0xMdFlkbTVPS3dXbF9qNFFiSk9iNTlwaUFWMmNra1RZOFVXTXY0WnJNMGtyV0x3Z0xnX19SMDhtMFF6VTg1YXBjSUwtMHhyMUJvc191bjlnUHQwX1E?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "嘉市水資源回收中心榮獲第26屆公共工程金質獎 落實智慧管理",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DaGpjZF80d1l2V013eVJ2TnVTWkctN043d2dvbzZPbS1iQ08wT3pUNjJLLTV2VUI1aG9QaFd1blRRVTNvQWNiMW9rMHFWQXBzc0hlQ0lR?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "台南砸101億建新市污水系統　串聯南科特定區開發撐起商住需求",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KbFBWUThyX3hzTmtLcGtXUlVWZHFNaGsxcUxtVm9kT3Rpam5FeW4xNnc2ZzVzZVdfZjNsdDljOWhla3lpOG8xSEw4V3ZDQU9ScnJ2YmlvbXRpNWNOV0FsN3VtOVZFR3E4cmdj0gFwQVVfeXFMT2p1S1NWa3hiZlhQRmc4MnNxbS1abW1vaVFGa0ZWb3BQeE9sa1lVTnhDRm5IZmV5aXBhWGloYkVpX1NPWUpsdmpydjlNQXA3OFp3d0FpZHo0TFF0RjA5WUhfUDBLcl9ocWV1OHdFd3lqag?oc=5",
+      "source": "好房網News",
+      "sourceUrl": "https://news.housefun.com.tw",
+      "summary": "台南砸101億建新市污水系統 串聯南科特定區開發撐起商住需求 好房網News",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "因應南科三期擴建 台南啟動新市汙水下水道及再生水建設",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxQTUx6YU93TTJkb2NFaV9OUHJreHU4ZGpTdTA5eS1Eb0dRcVhtcTRmRzBjd3g1bU1TWXhEY3YxLUxYNWY1RHROZUZfOEFLMW0yS2g3WWpKdnl0eTExeHItUGxJdnVTWDBxSF9CQ2VvR3NiTnlVZUNtSWs0aHVJcm9pUzhOVnVQRWlIc1gwV3hIdWZfLVRZdDhzbFZ0X3I5VjhsMDVkaWpVSUZVV1lKOG9tNGZpSmw0eWtwMmtnUG1NSFVIT3JkeDBUQ01MekdtTkdfWFZPR3I0TTV0VDM2SnZXUWg5d2dMbDJLbWtrbVlyeFVjT0hyTmpjZUwwNm80VXNpWlVNeThvNXlnbDZUU05zZktBOE90al9ZZUtvcGJ0ZDY4YVVZTmF6VUJOeHhXcUNUSmE5TFNuY3lXOXFDYnlxRjBoTlRJN01jXzZ3bXNWQ3hZbU01X0l4dmt0dkpTQzVhYUxISTZKQ1Q2TlFsdnN5T0VvWDZock13REw4SVlMSGI?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "timestamp": 1796544000000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "2026 永續水資源國際學術研討會",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5raUd6WUdtemNkeXpRNFZ3OGUxNWY3Q0RyakFrRXRrNGQtdXByYjlqTWU5Z2g2Tlc4MDFUdVhnWTJpYU4teGtldlhGckkwMjQ?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://www.e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "timestamp": 1796544000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "龍科、航空城用水需求增 桃園布局再生水成「第二水源」",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BQjMzTk9Yb1RyMm1JSThXQ0ZIRHQxNTFSRmRpRDJiRU9IYmJWcUxTUGx1eXBvZUg2UERmREg2Z2lRbXdHOU5zQlNGSUZhS3Yx0gFWQVVfeXFMUHg1Y1pwM251MEdNd0I2VXdENFk5NklpaEJuWE9Sai1IZzN3eF9yZFR1enZtT2VJRExiaVJMTGlFcHY2RGE2NjYyNEZPZFNzVklwQk41dWc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "timestamp": 1796544000000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "后里圳寮路管線施工釀塌陷 中市府勒令停工並開罰、嚴守道路安全！",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TRVRBd0I3N3RDcENQM3k3cVprR0ROc2dQZXZGQ1ZHNXpGLW8zVEIwY3hDR0xJcmxlN2N6SDEzd2tkYUVXb01QSkh6YlAycUN3di11X1NDbHVWZ1VjTUV2b04yeHNnOHFuQktHbHlpQTl4NEE?oc=5",
+      "source": "臺中市政府全球資訊網",
+      "sourceUrl": "https://www.taichung.gov.tw",
+      "summary": "",
+      "publishedAt": "2026-12-03T14:14:25.000Z",
+      "timestamp": 1796307265000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "珍護水資源、共享山城好時光！東勢歲末聯歡+市民野餐日12月6日登場",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNnZIWmlpQm1XV0t1ZDJsVWMyT2c1Qk5FMlNQYnpYSnlndmxEX19IUGk5OXVSUkRma3FfUXA0eFJXNlZpZzcyM1lFeVNwQXdU0gFWQVVfeXFMTW1NMUFudXlvZzRpNVVWUVJKeVB4Y1RRUUFpUFAxcnlOQm51N2w2YlZQV1p4UVMzS1hUWGEzdlRjRUpFQlA5NEthcktvWmRQb1lPNHBXZ3c?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "濱江水資源中心 環差案修正通過",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43cjJhTlVWaHdtc1ItX3EwZUJ1Nm1Qc2Z1SDhhX2dyUzNzRW5sQWh0RTFhYmRrQnFCaWMycE54dGlSV2tqZWRRcGkxTks1c1Zn0gFWQVVfeXFMT3NNNk1kZm1lT3U2VFI4eWJRZXdIRVRpTWp3ald6QkxMYWczUWVIY1hBN05EdDl0Y3pWR3U3aTZZeF9EQmZva3pscUN1ZWFwaFpNVms5VVE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "timestamp": 1796284800000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "尚比亞水資源兒童倡議大使：邀台灣關注缺水地區兒童的健康與教育權益",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWtTOENjREoxVHFja0YtTUExalE3RFZkWUtnVzc4NmNSdE1KbHJhdmdScmxJTVFJcEtsUXRqZWVDYTlPUENlbU1tXzJIQUpnaTlzWlR3UDIyOC1LT1VMTXJNNGFkU2RmQVl2b1JNWWtlQ1FWZ2xfakx6Q0lqbU5rU1hGWTM5V2VfNFZyc04zSWtsd2lwY2g3NWlZdUUtUHh1YkE?oc=5",
+      "source": "基督教今日報",
+      "sourceUrl": "https://www.cdn-news.org",
+      "summary": "",
+      "publishedAt": "2026-12-03T02:33:39.000Z",
+      "timestamp": 1796265219000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "桃園再生水資源多元布局 因應產業發展提前強化供水韌性",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQ05qcjFMTU1LUzBGankyWDhRMXdvZ2VPdjY3SG5hMnh0V1E0UGg5Qnk2MHgydE1NWHZiSF9TLWtPNUlMeC0zN05kUXkwZGpQWUE?oc=5",
+      "source": "中華新聞雲／中華日報",
+      "sourceUrl": "https://www.cdns.com.tw",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "松機旁濱江水資源中心變更環評通過 地方憂：汙水匯聚別成淹水區",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jX2EyMmlIWnpCMFl4N2ZJQm40UTFDX0tQTTFDc3NDYjQxakhRNm1GWmVRcHljX1JFeUdHckFGRUZmOWRWeTBZZ2E0V0plN3d50gFWQVVfeXFMT0VyaEJIUG9oRWdzSE56ZlpNZUg0Z2JYbzNUQmo0MFBnZXh4SHotbFZWbTVqYmM1Tnltb0ktckoyeWRkUGpEbGdGcmNIS01rVjhETXdITnc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "桃園再生水資源多元佈局 張善政：因應產業發展提前加強供水供給",
+      "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQS0pTZEZoZnE2eUMxOUF6OU5KNi1GNHBGbnlaRDdtS3hyTkpFRU1VU0RDdlVSTUNiTUJRSm5WbUJZQkwxeVQyLVJmTmFjZHdnZFZvZHhiQjd6N09lTW1LeFllQXFwSllLZ0tpaGJWZUtQZVV4a00tUjBqSE9WUVlhOXhoOVU1OGhMVE9DcW5tUHd4bTN6UkoxUlBZTlZhdUh5X3hBaGRDQ2tWam9HUFR4bmFJSHZjV0RmUDhnMHQyS0lXYnBPNTJhX2tNbGVXNThZUFdhaEVsS2ZnVHFIbUR1QVgtMXdaY3VrcnlTOURfbFQtcVNJc0FkQUQyWjJLTTdUWEZFWWFjdXhYNHZvcUxxNTh4M0I3amdsWmRQcTdqeHdsMW5uNERlVXhqWDdCQVhrUEt1d2I2WHRQam5FUDdvS3U3NXRXdVBaRGh5TDhuSVBQU2VwRThtUWozcm02T2xBY2E2aFFQTHpkenFKYjNQRG93MjdhUlFPSjB6Q3hVczNRVVdNQkdhSlQ5SS0tXzF1eE9OUVJSMXpCbXpJTWlqWUNBUllucW5mS3pnZGhR?oc=5",
+      "source": "台灣好新聞",
+      "sourceUrl": "https://www.taiwanhot.net",
+      "summary": "",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "timestamp": 1796198400000,
+      "matchedKeywords": [
+        "水資源",
+        "再生水"
+      ]
+    },
+    {
+      "title": "日勝生法說會／啟動接班計畫 水資源事業躍營運金雞母",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50WUlha2h3bVN3UnZOX3VlalV5X2xmUGhIYk95MDhWSXNISUw5bjVSclgydDlWb3Z5RHhDQXFneWFRMWdMeWpUQ1RMcVg5RERXVnVrMjU5Y0hud9IBX0FVX3lxTFBFSHRnSmFGakttMnd6UE1PaXo2dzVfdWVXSjJyV1hzNUJXLU9LX1RVZWloMXhqOFNuQUVFbzBiZWE1TmE5XzZvSDJFN3lmZzVvLUJzZHdoTGJjOXVqRDc0?oc=5",
+      "source": "經濟日報",
+      "sourceUrl": "https://money.udn.com",
+      "summary": "",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "timestamp": 1796112000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "【社團法人臺灣農村經濟學會】農業水資源永續治理發展與實務座談會",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01eXotY2hZOVBCeE1NaFRsMV9pMzFZcm9NZGkwRlgtZktwemNCMXltSGZIQ1d5c3hGWm5zNUc3Y19LdEw0SXlTSnRB?oc=5",
+      "source": "環境資訊中心",
+      "sourceUrl": "https://e-info.org.tw",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "搶佔水資源循環商機 惠民子公司接獲高科技廠RO薄膜清洗訂單",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0RVR3LUFaYVNKS0M0N2NWT2NVbkVhOW5yZG1YUnduaV9FNDNOVXIxMVg5dUluM05PamNKaVNSUlJVYnBOaGE0ZTlFODhRMjRZdG9FcXFtX1ktLXNwWl9r0gFkQVVfeXFMT2hwNFR6akFvS2J1NDlidENKWGF6Q3ZmRzRlUXE3eHJrR0pWTG9jUXh6V1gwcDBSb1A2eHZFclAwdUlIOUNGanJFd2VfaUF2QkoycDgwRVoyNWRMbl8xLUM4S0QwZw?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "喝杏仁奶比用 AI 更耗水？研究揭九成耗水來自發電廠",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGI4ZzRxT0EtamtlQ0UyUDAyYVdvWnZnTmswUEdRZzNpRHR5cU1Pb0pUVFA1Q0VOMXMtZlBOMVRDdVozMlNORGUzMUZYTlBDQzlMR3V0ZUhYamkzX0VzdjctWjR5N0h0M3IwQ2VubGFwRTdjaV9wN3JUNmNhdkdaOTBmMV9OX05tVVN6ZVF6VUl1SkFWMG80YkVZRQ?oc=5",
+      "source": "TechNews 科技新報",
+      "sourceUrl": "https://technews.tw",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "學者：中國將湄公河水資源治理安全化擴大中南半島影響力| 兩岸",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54cE94WXE1cXZlQ056cm5PWmtxYlNCOE9BWFNzUWxqbUk2VGJIdUtXVURLcE13aUlkcm5fMXRQMHJmVDc1TkE5NndWR2RzUTlfMGtwbHRqVTYwYWY0R2c?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "timestamp": 1795507200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "南科三期擴建帶動產業用水需求！台南治水8年整治446公里　再生水布局支撐科技產業與居住發展",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80UTU3R2RraFR2aFFIb1ZOZE9EeWkwVXdKVWJQWUpIMU9CN2Y3Z2NvUldTUE9tbE5mOFJ4LW5kUXl4UDBxVDBfU3FiVGxxOTUzeXVYeGpMSnJ6LWFNN2JSaER6ckRsczdFRGU40gFwQVVfeXFMTnpYRktzUFZqVGhqMWczbHUyLUJicDZubDRIV3ZHUzdGWTFpYTh2Vy03SVB4b21zTFN6ckhfQnREQ0xOQkxnT3BFUHM2WkdDS29sZmpQb2c0VjlPdHB3bmcwZmItT2ZFWGxnbFVUOTZYRA?oc=5",
+      "source": "好房網News",
+      "sourceUrl": "https://news.housefun.com.tw",
+      "summary": "南科三期擴建帶動產業用水需求！台南治水8年整治446公里 再生水布局支撐科技產業與居住發展 好房網News",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "timestamp": 1795420800000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "參與公益路跑 正視水資源公平與兒少生存權",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9menF5Z0hBdkc4QVl5eFdWSVdjWm9UMGhiX2k0UFd2NWJVQlcwX1JLWGR2QzFBREZVeWZxOGdOTUJDZlo4cWFQYkdDdWVNV0hYMUJsaWxlMEFDZw?oc=5",
+      "source": "TCnews慈善新聞網",
+      "sourceUrl": "https://www.tcnews.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
+      "timestamp": 1795248000000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "新聞眼／光電凌駕水資源？投一個想要的生活| 縣市長議員選戰| 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yTzZLczZtTTRfTjRnSzZJREFZajdNRi1CRFQ2Rm9wMm1Eei10NmpGb2dvOTdkUmt2cFg4TllLNHQzR0ZGRmUwaVo3UVBQUGlXblQ4?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "timestamp": 1794902400000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "中市福田再生水工程正式通水 打造城市小水庫穩定產業供水",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12b3JCRlk4cURzMHNBdmxVb3JUV2dTdVpoa0JENktzbVRtSDhiUTBnSlBkWnRfYkpMVUNLNEJwVkJfUUh2bXZkYVdFREduSXctSDJkVThaMmVPVWNvaGF6U3pVcTlMNHlBanptZk9n?oc=5",
+      "source": "元丰傳媒",
+      "sourceUrl": "https://www.yuanfengmedia.tw",
+      "summary": "",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "timestamp": 1794556800000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "污水變黃金！41.2億再生水工程通水先給中龍鋼鐵 下一步供台積電",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VWGo3MFpJMWE5bkVUWmYzU1BzM0lEZUtoODFfV2JuT1hKYUJmaUlWSF8tMVNGMkV5emVtZUhsa3NqbXR6MEFUdFRGWGVKeXlNYlZ6anJKMjh6VzFESlNZ0gFkQVVfeXFMTnJOS1c4Z2FlMGhJMHBKdEhhSTI4bHh5SklkMFBxSVRINTVXNkFTV2VKRmg2ZjViX1FHaWttMzVHaXJxRFJadjdMZEdiTUZwT2VJWGw5azBoaHhyN0Q5eTNUSFdKdw?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "timestamp": 1794556800000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "福田再生水工程正式通水 穩定產業用水需求",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPX00zRy1ZMk9xNm5MVUVVNWMzTWwyRzJUTjJ5TzJ5RW5PbkFSbU5VVnFhT2M4LW9wU0Vsd0YteTZOSlFfZThhcW1jQS1vNDY3Z0kzWWlKWWxRVE4yejVzWFh0TmxSdGR1ZURyMUx6eVMwNmdsUWlNQlQ2T2o0M3oxUzlmcWxxYWtOX2RFeEVmWmJrQ1B0VVRaZjEwTzZwdnV2LTJZUkd1bXE3WTBLTUpUV0xtdlppeTBKdlpkYnJTMDNVWTlvY2JDSzVxTmVrQjlQVlVTaUE0UzBCOVgtM2xyNmJhMUw0UWJtUjVoMVJjTThoMnIyVm5OU2IzSzQ1SDlSVDltQ1otVnhRSGx6NEhRTzNYMENhUl9CNkZVcVBsZTF0R0NFdEdRYlR2NllSTncyV1Z3VW1nTklzTVU?oc=5",
+      "source": "獨家報導",
+      "sourceUrl": "https://www.scooptw.com",
+      "summary": "",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "timestamp": 1794556800000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    },
+    {
+      "title": "中市福田再生水工程正式通水",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zZGRkTEFacm84NmMxaHMtWTRqU25RQnpGUEEyWjJLY1FJR2tiWmdoOFVLeGFJd0U5aEZDQV9vN1kyWjh1OUJKcjhUeDY5aUMxTVE?oc=5",
+      "source": "中華新聞雲／中華日報",
+      "sourceUrl": "https://www.cdns.com.tw",
+      "summary": "",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "timestamp": 1794556800000,
+      "matchedKeywords": [
+        "再生水"
+      ]
+    }
+  ]
+}

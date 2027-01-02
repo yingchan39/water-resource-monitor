@@ -1,0 +1,1533 @@
+{
+  "keyword": "關稅",
+  "keywords": [
+    "關稅"
+  ],
+  "mode": "or",
+  "fetchedAt": "2027-01-02T05:58:43.625Z",
+  "total": 197,
+  "counts": {
+    "all": 197,
+    "official": 86,
+    "bill": 0,
+    "interpellation": 12,
+    "press": 99
+  },
+  "sources": [
+    {
+      "name": "立法院質詢發言與公報",
+      "count": 12
+    },
+    {
+      "name": "立法院官網與研究報告",
+      "count": 100
+    },
+    {
+      "name": "立法院新聞稿與國會動態",
+      "count": 100
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "ມǵҁ཮ය཮୍ཷݩ",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vd3dLN2twM1V6VzJQYXdFOWs0NXYyMTMwNC1GMFJtdmhTYUlRSDM0cklnT3JLejNrR21FLXFLZ0E0Qno4cDJDRWNYWFNPZjA0ODBLcEdhaEJRSi1tVjZRTFpET016aDdpR2lOeWRyLUphOFVqSWc?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:27:50.000Z",
+      "timestamp": 1798849670000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Untitled",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DSzdvdm5fUVhJQjFEWDR5NnJMUEczLVhDSWFhbVU4ejRvS0xQZHJUbXNpa1JsdTJTNTgzck1MUlMtTHBTcVZOVnY3RnpaV29JRFBaVVZ0aEI0XzBsRVZXbGxQUXN3S0ZBaFJ4OGFWalZ5YUxOYlg5aS1iMm8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-31T16:02:59.000Z",
+      "timestamp": 1798732979000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "李坤城委員影音",
+      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOdTlUXzZIOHhwSnNsci1ZVS1Eck80Q2JfeE5yQVQzZ05fdDh4MmZaNkVCY1ozWGYxQVM1ZHJMa2laV3R3MkhacTBYR2tOc1hPRVZsSlNKYTEyNUN6ZTdKMVBES3ppa0JWeHk2Z0U5MW1LQzBYYV9rNWJiSW16MkExQ2UwQS1xNGlfT1plRHZoUzJKRUtZNFYtTnZBbUN3UVg4MV9fbWNPT191VzZKZzJxT0Z0N3UyTFkyWU9OXzBJV0I2MUpDZUtIcVI5dHlwYjlwZXIzWGtTU2k4QlczQmNjNng1WFUzYkZMOFY1SmxmTnY3bVdQcEsyQ3FYbkpCbTBWY2U1Tzh5Yi1hREptUS1CZFVtSmstU0tUS2twbUhnMVdzcl9PcDR1OVhOalRmXzlKbk9jMzRlREh3N0F2cXZJazNMdDBmZG9BcU1EZFJiNmJzSW9yNFNTUmlzSGNGaU12TGlIX2hlc2VRV21udVNVTlNhQ2FDWV96N1kyQUhlN29qcjN6a1dPN21rVVhOZjF0ZHllSU5QX0lVcGRBS2VBS2lvYl93RnhZZEVwU2RxNURobFMtZjdqQjRfZXpmYkJkU1pQVUVtSlBucE5qSFpmUmlxRHRxWW1sckg2V1FtcHZLdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-31T15:13:10.000Z",
+      "timestamp": 1798729990000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "傅崐萁委員影音",
+      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxQSXBIT0hrN2RhbnBRTndaZjF0TU5WaEFfX0NacGdJZUdpTF9RV05KSmliQnFETFVlMXc3dGdlWHNLdkxvcU5HOUljNFZTMjhZdTdQU1R6cEc1SnhrdnZCQUtoWV9ueGx1Yk5ta0ZiMHR0QUowalpVck1ZWmtvendBUnpQaEhuTndlYVNGMy1MSEh6WFB3T3N3WWJXUWxLMFFfSzh1dTJQbFZXU2VzQjN6aVBabzZBRzdfVkgxSVJrMUp6alZCRmdjVzFLdWFoM2JwNE5wbURXVmxEZGJiTVV6QmxVLVF4cUlzdmpRNm9pTDF4cTM5dVFfVUpvekd0YTlYNDgtc1lzRnVZTkIwZ1p2TzN2OTZyQ1NXZVpKLWFzX1RPTWJud04zanpIQXpqOVZ0ZTZuMnFvTXJTbXRWV2VNY3VmeTJLSDJ3Ul8ybFhhNmhmc3U4azUwNXJBMWNhNnYzNHdwOUdva05Jd05GNUx3Y3k4ZnBjSjF4V0RjNFpmLTBpSjJKUklzTEpKalBuUXpxRlFyTHE5Vkp4Nk03VlFKQWhPcXlST1F2Q3ZubTlkSTNWdkRnSFNxN0VQeDhvS0lLemZ4d0dWR3dqSUZ1MXlzc1hXcGxCNHlDRGRPS0d4UFQydw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-31T08:21:44.000Z",
+      "timestamp": 1798705304000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "Ҵǵۘࡑଣ཮ቩ᝼ϐ᝼ਢ)93ਢ*!",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnZ1hkLXhEeDJPZl8tU2g3eENkbWFSUnl6Mkg5UzBtRG03QTBhcVUwc2ZNV2h4RXp6djVuU0E2OEY2RVNGUUxuWG5GNlhna2VZM2c5Qi14MDBqVWlReDhmM1BHVE0wYWItMUl2bExPT3pXNkJpd3c?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-31T05:41:43.000Z",
+      "timestamp": 1798695703000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "近5年以特別預算提供產業轉型發展之專案貸款辦理情形",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnVoZTRzeXVFQkhkVTRPNHo5d2dDWW1YRzcwQVR0ZXZBc1ZZTmI4V1dkcDNaWHJ1eEExQk9qSnMxSTZ5OEtqckVuWmgxRnpzcUIwbDh2SlZTTm1sTFlnT1lpS0x0UUZmWmRpZElsQkM3VzZUZ2l0ekFIUURLeEVlTWFzNXl4Q2xoWl9mcFIzQVp6ckNL?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-31T01:09:51.000Z",
+      "timestamp": 1798679391000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "索 引 - 立法院法律系統",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjJpWXRBRS1GMmF1Q0hxMXdLeUFRTTJSODROWVVvQ2F0RUdib3pVQmEtdkpaTGNXS0xHSmN2RDFFaVdHRDNJdHRRSXRUVlctTkFhVWhKR2dac1E5TlFSMFFSRkdwYkI0c0g3TnFZQXdyNE9LcUZZVTJhSWxPWFEtbmRHYVRIdHROU1oyNWVzdzM0U3BDbFh0VG1FSGtzSHhfSjZ2U0thWEpZQWd1UE0tUWxyWE1KOUhV?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "索 引 立法院法律系統",
+      "publishedAt": "2026-12-30T18:55:07.000Z",
+      "timestamp": 1798656907000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院會 相關影音",
+      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQYjFzM3Z0NFV4amEzWVgzNnRLRnpxQ1ZUS0Z3UXVqREdJN0lRc0NlRTFFV19MWDVuY3RDTkhPekhMY1FtNFRjS2o4UUY1V3FlWm83SDgzUVJfTno4bi1Kajg3SW5veFh5MVFGb0h0Mm1SQ2gyYmx2Y2VCWkUyelBtR05SQjVVX0lQS3VkM1I2SU1DYnpVVWhqNGV4M2hoNV8yUlhUZDB4Q1RDZFVzOGxWR3F1N3ZPd1dHZjdCZ1h2WlZ6SWxsXzhQVDFiaXhqc2p5ZFFUSFM3R2FfY0NmbVFhNTgxRzJvWWRMRDByRGF6SzJKU1lRVmtoeHM2eGs2MWpvNnFZcnRFV0RrVWhFckU4b0wydVF5RVp2RDNEcW5PbzdmTGJfUE1SeVVzQ1lmSWFqOXhJRmM2NTRZNEJYcFczbEZNYlhaMFFQRlZDTEZaZkxlcFB6eWlhOHFxU1c3cGxWZHF6eXhOTXB5cGtCc2Z1RkxmTGZ5STlsVHVCU2NfNWxITGRwVU95ZWVxSmhxaVFmQm9zTmVMQUU2VzF6Z0lRRFVyZmVSR1BObWFraGRTUDV2QVI3MllpWDZGeVRjLXVUQjVtV2pfLWZqM0V2MHNHeTBoSzJrcVRKVy1sMjN1T3N1dVMxdE1qdkhTdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-30T05:10:28.000Z",
+      "timestamp": 1798607428000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院財政委員會115 年度中央政府總預算決議財政部主管預算凍結案處理結果一覽表序號議事",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSktsdE5idXVSVVhnakZ6VFlCQ1dsTy1xZGhHYTBudmNmUG5oMGdkdkFUUTF4UFA2ampQeXh3WUF0cGctNzlaSVNuUHIwYlN3YXg3UFZKVlFnTmlLUWF4Q2FjeWRHcDdvaW5mMTNYb1VSTmwwblk5YkR1V2lXaVMwbmlUdEhvN00?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-29T20:06:20.000Z",
+      "timestamp": 1798574780000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "審計長列席報告中華民國114年度中央政府總決算審核報告等案審核經過並備諮詢",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NTlJkcjVnLUxiTllZUHhaME5FNk41dDNENFBGRnZYa1pKZlZJdnNPX2QzcXVOckJsNzJ3UUJ5cFZuTko2a0xNSW1YOEFmUEdnSlJSWQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-29T05:05:28.000Z",
+      "timestamp": 1798520728000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "國營臺灣鐵路股份有限公司設置條例第十條及第二十三條條文修正草案（ 國營臺灣鐵路股份有限",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTVKejFtWkRQaFBVSlZIcWJPdVRZMExManRnaHNVSVh6N1dIOFZ3LTFja1h6U21GTHNvaDBveVNvc3BiNnFoVUpGRVB1LVhuTVV1RlNWQ0xNY3VqRFoxR0taYjJwVm9DMndBbG4xZnlIRk1GTnd6VlNnMXFEOE5xaHBTeXpoT2pjanZ3d1kya3ZMSms?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-28T05:19:10.000Z",
+      "timestamp": 1798435150000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "一、美國關稅措施對全球經貿活動造成重大影響，允宜依整體關稅措施及協議進度，滾動檢討並妥為研擬相關因應對策，以達成國家發展目標",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JQjdxYjFiMFhBenFrVmZhd1NSZ1Z3dWVnek94bDhxZk4teTYwa3E2S1NmWmNhLTZlNk0wOVVaZjA0SzhJeDY2Nm5Xb2ZvX1QxRHNZSW9hbjB3RWUwcVJCaDJUdy14Y0FhOG5IdjcwUVU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-25T05:48:46.000Z",
+      "timestamp": 1798177726000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- IVOD",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12SVVlTk1MeU1sNFhCZ1o0MzVEUmpraXptbnp1WG9lSzFYc0FUNGczTFVxN0Q2bmJvRFRKaFpRSXVDbzV4eGo3ZTFiVm9EZ0hBbGp4ZXpn?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-19T10:39:49.000Z",
+      "timestamp": 1797676789000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "函送美國對等關稅影響措施115年9月執行結果，請查照案。",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wYVVFVVp0SWh6LTVWaUZUdEZkTktEcUllUFhRNkN2UzdveFZSdVBkVlNCb25TWnkxSmR3OHdmU0lqaDY5ZWRQYTduNzhFS0E4azFCVVl4eUlXeFRYX1ZsMXhXdHBZdw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-10T08:19:48.000Z",
+      "timestamp": 1796890788000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "財政部函 - 立法院議事暨公報資訊網",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaUdpRmhmYnFsaWdqeXFRVTJDVlliOGpwVk1KakliMlNvY2thOWg5TmdDdkttbHhjc3ZFTldYdVVWWC0yc2FIQmRRMVRSMkpiSFF3UXlYNHpMTXZia1lpZTlGaHB4X0trZEVoTGJ2TE1kUGlUNVJrY3BEeHlCdjQ0ZlVpTTgwSEFBRUhSQ2hQeVMyUQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "財政部函 立法院議事暨公報資訊網",
+      "publishedAt": "2026-12-05T22:43:56.000Z",
+      "timestamp": 1796510636000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "財政部及所屬(不含賦稅署及5 區國稅局)115 年度單位預算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV21fcDlxZDhiM0FjZ0RzX0FmMF9vQ21fdnhQakJHTC04cGRrNlJGcW82RmIxYTdiaFBFTnhjTGViWGNZdWJfNXRwNVltS2dzUEk0T2dJM29SNTUwYVJkcDNzSkdwTWJmZHBvU0JSQTNuaXl0OV9HUVJHMXRfdC1zWlRIc19tWHM1cHEyRTh2ZFNyVVBZ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-12-03T20:37:58.000Z",
+      "timestamp": 1796330278000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "ART送國會要等美方 生效後美車才能零關稅",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NaXQ2WC1nQkV1ekN0bk4tcEhIZExjRENmeTlTM0I1akhnUGZiV0lPY0pqWFdtWmdYRlp5OTh3V2RlbGt2dDVMZWJmYjdsY2NVRm5ZbWVVaw?oc=5",
+      "source": "國會動態・台灣醒報 Awakening News Network",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "在野籲謹慎應對美301調查報告 政院：有新進度將說明",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PWWc3dVZEbVRlUXdJZXotaC1qaFFkWGZ5RE1XVDVZNnI0SjVtd0RLSW1SVlZJV2JnczZtVmhTNFYwOXBWbFdHN0xFSE9rSUk?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美將祭新關稅 民眾黨批綠： 悶聲不吭是聾了",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3RkplRzN2MHRzeEhrblNpWE1hZGtGOEhJX0VQdXNUbmJpM0JrV3VmLW5XWGpzRG9LTHQ5NzNmejZiTlNQRDBxZUtvLVIzbDhKbXRuVEpRSHpWbThQUEhERndfUGVGTTNMdGNjTTJRcGtIbk9EWW1SS3M0RlNHdw?oc=5",
+      "source": "國會動態・www.crntt.tw",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "timestamp": 1795593600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美期中選後關稅現新契機 許宇甄籲行政院重啟談判、爭取擴大免稅",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YcmtjbmcwQ3VMMFRfazRkNXFUYWJJQ0I4QXRWMTJFVXphbzVpWlpPRTR2N2FtZUkxSVNyM0pIUUtkWkNMVnBnTEk0SEhjVVNq0gFWQVVfeXFMT19fN1hVZnppRkF5NjJnR1dSdE82RWIxaUZHdWZqRGpLZFVxNjlVZkdOMDcyOUFHby1MSUltWF9tdzF5LS13WmpOdF94LTNVcVhuMlZQZFE?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "timestamp": 1793865600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "經濟部所屬(產業發展署、國際貿易署)115 年度單位預 算評估報告",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQajBjZGY5SnEwSm44dkNIMklYZjczQVJjWkd3alo1bDBORjRwQTVXM0xOX1BKb29VTnkxbG5NMHd6N1E1ZXJ3S24tWE5jQXlxcGRZaXh4UFFtZjZxY1Y3YUVaZmctRGFrcGtpamtzSDh1LV93N1BRV1k3STE2ZVZVZE1ubFhtZlZROWxSSk13NEcxRnFS?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-25T05:38:57.000Z",
+      "timestamp": 1792906737000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美車零關稅何時上路 龔明鑫：等301 條款",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDZm5ibC1NcnQtX1VISWpTZnhGR0Z6X01jaHgyY3R4QTBuNC0zZTZvRktoeHNYNUU2ZEVVVnZaS3pHTUY4aEY4ZlJqWVZTR3ZTLXhfSDFRMEtlbzIzdExXU2d4U0Y3XzhOQkhtWWNmS0Zfd2UyM1JWWmJEZVI3Zw?oc=5",
+      "source": "國會動態・www.crntt.tw",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-20T07:00:00.000Z",
+      "timestamp": 1792479600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "貳、發言紀錄(立法院公報)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1Um5ESWRTeVViRXVSMF9lNUQ1VVp2bmZxMW9jZmNqN1k1LVBMeVFrQjRiX0hwa09CWnQ1YWJDMThSRWQ4MTFmanZ1NVVSM2JCYWVJSnlJSVAwY1dldXkyalhBeXdDM2tYX2FrWFI1RF8?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-16T00:01:11.000Z",
+      "timestamp": 1792108871000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美車零關稅還要過兩關 卓揆談台美ART：待301調查底定再送立院",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lamVlOW5tNnhDZWhFc0VyLW1qVjA2RERhbFFmTkNGQ3M5cEJJcFh6Mk4teDh0WDM2LTZ6QS16alZEc2paQnZocXZSbXNCQm1T0gFWQVVfeXFMUHVsNFJwcE1wY2R3MUd4OEE4ZEtuNmV6TTh1TFhrZW5DcWM2aFc2NVBzbG8yMkJxeDVVUGdhRGJkcXNfMGRQMlVDOXpMLW5ZM2RuQ1U4Rmc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-10-07T07:00:00.000Z",
+      "timestamp": 1791356400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美製車零關稅 還有3關卡要過",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Mamxma1RrVmRZQl9wa2lJWHpQdzFaTGF5VHRqa3pKUldLYjd3dFBqdVJIVWZkV0w0MW9IZ2QtcGhoNXEtclNVWWZxRWVnSS1sMy1uTWV30gFbQVVfeXFMT2RPRHdycEFfWHI5Y3prR1dtNDc4UXpIQ1hzMVNDbDh6cm56ZGZPRkxUeTRtblJ6bzhudmlCbjZTcVJQSFU3VHdBenhLclBzdlFjeEpZOVV4YVlHQQ?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-22T07:00:00.000Z",
+      "timestamp": 1790060400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "「獨家」美製車0關稅何時上路？財政部關務署正式回函曝光！",
+      "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPd3ZyWUVZZXVyRlQteVEwQUh6MDVhOEhBMDd6OUNzS0hzeTc0REd6d3hxend3bThacEdtMkpneFJXdVd1UzctXzRQRDVPZlM2emNEd0VDOFcyMGJqS1FhYWVRZWtaUEFnQVhhQndCaDV3RzJ0S3BzYWNjcHpkTDlyX0RUQmdWZllZWHp3YUFxUEIxdWdyQU1IVklSb1c1dnBqSzQ4WTdJUVNDenFTR21pVnBfbzJBVUw4REk3eTlIV0J5SElKWlU2YUEtY1puRFdROU5OM2VZSW9OX25kb1drOWloT042LU0wdlN4NEwyc3ZaZmZaRHpodkIzT2FGSjFMWHZpQjhQcDBMLWhtUHhMak5jTzYwam11WEh5NzE0OGtkdzQzZ3Y3Uk9ia2JGdXNyRENrUVF4SGtEdGNYbWlvYzdkN2Y5T1VtejhiSlgyUTFiQWdGVlk1VHFuRk1MNDFxZzMxYlh5R0t1aDQybUNJaHBQV21MbWtDNUxsY1QtbFd4UWNoSmFid1N5TnVUQQ?oc=5",
+      "source": "國會動態・kuruma-x",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-09-04T07:00:00.000Z",
+      "timestamp": 1788505200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台灣進口車零關稅仍卡關？政府估損失 600 億！立委：算法根本有問題 | electrify.tw",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqR0NHbXdCM21wVGgyamd5YnFpUlZrckJ2VnFWZnVsQ1cyQnBzQUdTT0hzbDNzUGZEbl9yQXpja1ZnbkgzOWJiM2dibWFzMlk5RUpKRDln?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-08-03T07:00:00.000Z",
+      "timestamp": 1785740400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "審查「海關進口稅則部分稅則修正草案」等 7案之書面報告",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMHhsZFlXWnhwWlFTZHJvQkxWTms2X0dkbkJxQVNFVzRnOENSdGswRWwtZXpSMmZYeFpXNEZrZkxIOFFCQmhkM2wzbDRNdlFscktMMVFwUUwyME52QmFwMG82V29xNXJOWTZocTVrMjhfZUFwejVvU1JhUFoxLWdnV0xwY0ZrWW11MEhfME5zcS1KQQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-30T18:36:38.000Z",
+      "timestamp": 1785436598000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "- 立法院法律系統",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jdXJreWhrVG03am5uVFBRT3E2RkhJS0c4eDZFMXJlT0RrTHRXUW12eUh1Ymh1Z1lwUDNQUDd4ekZHa09mdFRRZEh5RHlfbUJxX0FPU0g5endUdGNKTURPS1ZTRlJPVDhEbnlrakZVUWEzRE5rbDBOVw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-29T21:20:30.000Z",
+      "timestamp": 1785360030000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美車零關稅衝擊 莊翠雲：台美持續談判",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BQWRfWFlQUTZEcEh5WnQtY2x1bHgwMXliRnp3dEJELTdTQlNVN19xSTk4N0NxM0M0MlFzTGNUWjNlZw?oc=5",
+      "source": "國會動態・墨新聞-MORE News",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-29T07:00:00.000Z",
+      "timestamp": 1785308400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "進口車降關稅無望？ 經濟部：現階段不適合推動 | Newtalk",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FNy1YcDBNSS1IbURFVlJkMW1vM09ITEJTa0VoVzRJRXFCS3hSeHBhRVprZkxIeVdMYnhXUkpMVFJpTkNEUU1QMVp5Ul9hMVdSelFhMVdR?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-29T07:00:00.000Z",
+      "timestamp": 1785308400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "明審進口車零關稅 經部先說no 但汽配件降稅可稅增5200萬",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PYXV6SzNlVDdhdDVKdTFDS3ZydHliRVdYOW1pLW5XNl8wcTQza3lIYUk5T0t4cW96NmRMOEl6OXR4YUdYQ3Axc0VVVm1FRVR0dlk1MHJfOFRoLW45V1ROcG9uUS1Oa3NWSFE?oc=5",
+      "source": "國會動態・旺得富理財網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-28T07:00:00.000Z",
+      "timestamp": 1785222000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "院總第20 號",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzIwTG9mdWRrYlBmUHVjNmhlTk12M3E5RV9DVTdOLWtjdDNDc3gxQ0V0QUtwbmhTZjVLME4wLXdPb3loT1VYRUpBeE1RQktCZWNEV3pUWkg1a1JDUVVFc2N1d1hZXzFPOUw5VXNBMFJwU18zbXRhelFkUTdKbnlwYS1YWUs4eno4dXMw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-07-08T07:00:00.000Z",
+      "timestamp": 1783494000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "七、美國關稅談判仍進行中，我國主要受影響產業與衝擊程度尚須持續觀察，允宜滾動檢討及適時調整相關因應措施，以避免造成大量失業",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzYzBrSVNOUm9RdUZ3V1lPbWhDWmlmYWk1SUNFbjdHSTdzTHpSc1pQNG9KRTdlenUwUVpIYllsRERLYU9KUzZqWHU0ekVkZC1KYVh5OWpRdVBfMk9IOG02dWNqd2wyV0duNjRuVkZCNnc?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-25T07:39:08.000Z",
+      "timestamp": 1782373148000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "五、美國關稅變革恐影響我國半導體產業成本結構及其供應鏈布局，並有就業、留才及育才等隱憂，惟本特別預算案未就產業別提出具體因應策略、執行措施及預算配置，允宜審慎因應以降低衝擊",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EeG45WHBqU3ZVR0pCS3g4QnBIZWNkaHVIeFZ3MHhkMk5VWGRPTlBsT005Vndoc0ZLendLSUZ3bFMwNXBtTUp6aDBPXy1ScWdxVmJjVFdZZFV6R05IXzFGTlBQcWFkb19WMGdsdlY0eEU?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-06-25T07:33:03.000Z",
+      "timestamp": 1782372783000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美車進口零關稅還要等！行政院曝最快實施時間",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlNFpnby1KaVhDNG1mMVVOTjR3TW9EZzFxdXIwdTRwSmpHRnc5aXptSlh0LXMzR1oxeVZGOS1zRThkOS0teVFaWE930gFPQVVfeXFMTlZwOFl6MHR3REpfQkZnNVoxLUlXZ2F6Q21jZXdqY2NJbFNJVXNGX2dIc2Z2Y05GUGl0ZHVuUmZTTmF2NlByVTAzOVdYZWlOVQ?oc=5",
+      "source": "國會動態・自由電子報汽車頻道",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-05-29T07:00:00.000Z",
+      "timestamp": 1780038000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅何時會有結果？卓榮泰：預判7月能否得到結果",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CQWI0ck5FY0hUWFlod2dpSjhWN2JKRzlDeW5MRWJLWnZqa2RGSER3OHNrWW5nR1NuNTExV3lDTTItMGtLV1pNVlNqMWl5OEVWanptZzN3Yw?oc=5",
+      "source": "國會動態・Rti 中央廣播電臺",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-28T07:00:00.000Z",
+      "timestamp": 1777359600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅何時會有結果？卓榮泰：7月左右看能不能有最終結果",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LUWlIazVQMW1uUjRVaDItcnhsUURqMXpwRjJ0c2xOSTdjcjNtVl9OcWtJdS0za0U0SXRHd1dkdk5id3k3dmNlOWY1VjdnakZC0gFWQVVfeXFMT1ppeXBnRkxNYW1LbkhxUVV4ZXp2YWU0ckFVZGtBLXVyTXFacW1ESU9GUUVIdGRmbmNnbUJZSEF3WDg1MldYc0I4NTlEODVVaFFva01aVmc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-28T07:00:00.000Z",
+      "timestamp": 1777359600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅何時定案？ 卓榮泰：估7月待301調查後",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjcmdPc2ZaYW15bHN5bG5wVFhCS0VpT2g2NmpkQndqVXdZd0daSlk4SG1JMFFUeFY2b3E3QTJpNUxyTnVxRGNGdU8wMHRGQmRt0gFWQVVfeXFMUHFrZ1VEQUxrVXZzSFU3MjUyVXVOQXpyS0gyd3ZxU2FEY1JpYm1wQlMtVmlzQkFhdEp5YmVLaXJ3dFhHT2tvMEk5SUpCZUJJVlZZYnBUTUE?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-28T07:00:00.000Z",
+      "timestamp": 1777359600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美花生零關稅 陳駿季提「產業轉型」：以濕莢收購、農民免烘殼",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xaE5VY1FvQ2hxRG9nZVFMMnBRVERfZ3J3NU9qWFF4RGZvVmxmams4bm5Ham9hZFRfS21jaTFsN3FOVEdUY2NpeEJzek1oNGRIMGdaOUVGOHc0YnQxaTdZanBWVW7SAWpBVV95cUxNcU1xM2NWZ1JSQ3EzTkF6YWdzV3Q2SE9nSVhnUFFjdTNSSVh2U0VfOUZHQTYzeW1Ga3BrT19maUJSOHpDMjJDTjVlRXN5X0RFckU1a2J3WVg3V3czVXM1MU5CdkZkeEd3MWl3?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-28T07:00:00.000Z",
+      "timestamp": 1777359600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "本院台灣民眾黨黨團，有鑑於本（第5）會期於本（115）年5月31日將屆，然賴清德總統及卓榮泰院長施政嚴重怠惰，遲未將司法院大法官及國家通訊傳播委員會…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/115/32/01/details",
+      "source": "立法院公報 第115卷第32期",
+      "meta": "第11屆 · 第5會期 · 公報編號 1153201",
+      "proposer": "",
+      "summary": "此外，行政院一再大內宣臺美關稅談判的成果，但「臺美對等貿易協定（ART）」及「臺美投資備忘錄（MOU）」等文本，均尚未依據「條約締結法」送請國會審議，產業及勞工仍無所適從。",
+      "publishedAt": "2026-04-20T00:00:00.000Z",
+      "timestamp": 1776643200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "美國貿易代表署發布《2026 年各國貿易評 估報告》（2026NTE）提及技術性貿易壁 壘或食品安全檢驗",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMldTdEFyLUhoWURZNEZtT3JxYno0eVdVUnd6dk1VSGFhQWVxYThhV0Z5Tnctck9YeURUd3pldHVnY2FBa1VkX2YyaTRZR29Pa1c4MHZzQnJDY0xvcllrVDBlX0lEY1BhNWFtTnQ1TklzU21VVGNqV3VsNnV6SXNaRW1jTTdxeG1CQVYwS3l1QjA5UQ?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-15T07:00:00.000Z",
+      "timestamp": 1776236400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "經濟委員會第7次會議邀請經濟部部長率台灣電力股份有限公司董事長及台灣中油股份有限公司董事長、行政院經貿談判辦公室首長、財政部首長、行政院主計總處首長…",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/115/27/01/details",
+      "source": "立法院公報 第115卷第27期",
+      "meta": "第11屆 · 第5會期 · 公報編號 1152701",
+      "proposer": "",
+      "summary": "經濟委員會第7次會議邀請經濟部部長率台灣電力股份有限公司董事長及台灣中油股份有限公司董事長、行政院經貿談判辦公室首長、財政部首長、行政院主計總處首長就「台美關稅協定（ART）中關於『擴大採購及購買』（原油",
+      "publishedAt": "2026-04-08T00:00:00.000Z",
+      "timestamp": 1775606400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "臺美關稅協定中關於「擴大採購及購買」 (原油、天然氣、發電設備等)項目之評 估、規劃及涉及",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOenNTenA1enNUMkQyU3BpbWFVUW4wa3RGZmx6SWRTYlozYTBFN2JWUG53US1YTGZnNmFKT0VvUnJZQ1U0SFZIQ3c3dmRwZjR1ZVlGRnB3emQyQlJZQVZHankwMHNPZXR3NVRkQW1MMGJMLVI2bVV4NDRoSzMwTktXS2ZGS2dHN1VRNG9fclJlMW0?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-02T07:00:00.000Z",
+      "timestamp": 1775113200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第5會期經濟委員會第7次全體委員會議",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGJZaUpvUjh5SkFUQ2Y1VWstLW1hV2VrYUFyenFmb0JDdWRkclFYLTRjZmZWanZXRmI5a0RkWjJMeEJ2NVVsc25fVXdXWGViX3RMMlFYdExTaG5YX3IxLTk4d0NnQXVQZHg5TEFiY0xaU0FXQXFqTW1fbXBqa19acFZ3NU10dw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-04-02T07:00:00.000Z",
+      "timestamp": 1775113200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "財政委員會第1次公聽會召開「因應對等關稅與淨零排碳，是否應修改海關進口稅則，免除進口車與進口汽車零組件關稅，並將使用牌照稅改以碳排量稽徵」公聽會",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/115/23/01/details",
+      "source": "立法院公報 第115卷第23期",
+      "meta": "第11屆 · 第5會期 · 公報編號 1152301",
+      "proposer": "",
+      "summary": "財政委員會第1次公聽會召開「因應對等關稅與淨零排碳，是否應修改海關進口稅則，免除進口車與進口汽車零組件關稅，並將使用牌照稅改以碳排量稽徵」公聽會",
+      "publishedAt": "2026-04-01T00:00:00.000Z",
+      "timestamp": 1775001600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "突破論壇》川普對等關稅台灣必須接受？外交學者：希望立法院可以有更多的聲音出來| 杜宗熹 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JRzI3VXBQRktBVFEtYXlwOFRTMHF4RWxRSjRDakxBN0VHNV9BTnhydjU3b2E5YUM1MTRNUlhyY1FwNUVKdG9aZS1obG5ydw?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-29T07:00:00.000Z",
+      "timestamp": 1774767600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅談判最後階段 卓榮泰：將成立CPTPP入會工作小組",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KR3djd1BvTTRzMXRmYk9INklrNkw1bnRQRVkxMUl2MkluNTdfcGFHaVNiLVFXUjFOc3o0elNrNnVLUHZmbF9QSDdZQzhTQV91WDlfSHFFQ2JQUVJqQUYyTkV1bWpJY1l0OWfSAW9BVV95cUxNUVRodl9yWXZhLVFqWEhzbm1WUHJTZWNYN19hc2g5azY4N2I0VlY4Y0tyY1A4VUJVVFpFejdGczJCd3ZQTE8zWmtyU2RoNDdvNEVQeENJRHE0STZqcjN1SGN1c1lEYXp1WF9BZUtHajA?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-27T07:00:00.000Z",
+      "timestamp": 1774594800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "立法院第11屆第5會期財政委員會第1次公聽會",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkhKcTlsSGNzTFJIOG9PUy16djRKZE5uMExwTlFQdU1Xcm94X1F0dTdXRVRfXzBITHpWcHFNOXp1NjVvQmNoQ3NmdkV6NnN6QjdoWmdYT2d0bkJ6dV9Fa29TR0pfc28yRWdxQmF6bTg3VGRWbjRWcEhfNkNFTnVodXktY0xYZw?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-23T07:00:00.000Z",
+      "timestamp": 1774249200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美製車0關稅可能不變將衝擊國產車業7千億產值？經濟部30億預算備戰",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mNkdCRXlJZXdzdThYWHR4Qmp1YVg3TVZDd0RtbFJCSmZPLUYwcGQ4ZzdEYl9hbDdnRkZuNTVFdlJzZ0RBSU5nTGdyRjg?oc=5",
+      "source": "國會動態・地球黃金線",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-18T07:00:00.000Z",
+      "timestamp": 1773817200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美對台啟動301調查 陳冠廷：是重建關稅法律基礎的系統性動作",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53WUNHUUg1cFQyVFNHZ2F5YXlYV2ZISTRGcnpHTmFCRjMwdzJZaFFGRlZyOUpjcU9uV0ltSzRrOHRENklSU0hMZU0zeHRGUkEt0gFWQVVfeXFMUDZtejF3Qlg4N25RcnRybS04Znk5Q2pUZzBCOXNMMExNellLb1I0YngtRnEySHNVZ0xWWTlGVzR5ZEt3TUdCWXY0ZEJ4dVdLSi1TVHc5MEE?oc=5",
+      "source": "國會動態・聯合新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-12T07:00:00.000Z",
+      "timestamp": 1773298800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美製車零關稅 業界估首批車最快Q3抵台",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJMTI4SFdwb29JZktSZUdySnN2WUtFM3N1Y2J2WDZlQzAtV25yemZkNkFUS0hjYVlVU0hFRGcyTlJxM1NhbVFROGJDdDJkNkZ1cFNJRVFIUmc?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-08T08:00:00.000Z",
+      "timestamp": 1772956800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美製車零關稅1》何時可以撿便宜？業界估最快今年Q3",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yYTZZXzRFZzFKMDRfaFl2b1N1ZUR0UmRaN0JoR3J2SW9zcy1CMURIQzNJeW1FSFBEVW9IRXJkdTl3VjRad3B3eVlTNlVkaDNuZUZ3cmVBekRSWG5EU3pN0gFkQVVfeXFMTlg5ekZ6aTE0cmlWdTllRlFDREtLNWVjVjNWUlNEQ2syYzd6ZmFycTNIYmJmeXh4c0J6em9MM0E2OWNJT2lveGRYY3MybERZT0ZUNUVzQVgzWnZjT2tZOEtDSy1rTw?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-07T08:00:00.000Z",
+      "timestamp": 1772870400000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅沒進展 政院：美方承諾內部行政作業完成後會通知我國",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RQ2djRzB0QndKNE85Yng1UDdnOERDTmE1VlFqbS1PajJyWUZ5NmdPaFZzS0hvQVFNaWtLWTlfNTlLOVlhNG5xck1paTJSRTBv0gFWQVVfeXFMTlljVUVmSGhsYy1KeG9WMkVhUW1sY0hPMU9keTFUZHlwRHdEaFkxUXJKU3A5WkI5UVBhR0gzeDZvdWxIX0tteDdWVURuUk9WNDc4cVBfY2c?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-05T08:00:00.000Z",
+      "timestamp": 1772697600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅協定不必限時送立院 行政院舉往例說明",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MLXkzTzRqTE1pTl9DVmFNZlh1NmFtOEp0aHZGYk43WW1NV0wxeWZOcl9CWHJZSzJLdHdzVjFBU0xscGJjZjI1Zkl3YWk0T19PMU84d0lmemtJVmhZU2dIbU8tZnNVRzNrM0HSAW9BVV95cUxNSWJxY1NkMFVyc3YwWFdKSVBxSEpwWFFPMGNQUWNiNkJhSUtwTGxlR2lhdVFUZzJ2ajFFdHYzeUZUZkJNelNwYVlUU1FTWm8zM19zeGx0OXk4RTBOY1ZHcTVCN3Y1Tzl4YmtPRnFHdXM?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-05T08:00:00.000Z",
+      "timestamp": 1772697600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美協定30天內送立院審議？ 政院不急 搬條約締結法解釋",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mWm9jQW9TNS12WlZqcVY2U0FhNnZlV0cwakFNZ1ZTNExZRENRMUNyUGRwRmhfSk9seDRQbzB5SkRfUVBQamdJYjd4UGJqMFRF0gFWQVVfeXFMTVJSMld6MUtRbGd4VjUwekJzaVBOWHkxT2RPV3AxSWt5aFo5VFJ2djBHa2E3UmRWQTAxLXdmYmtlVjZ3ZWlHZk9nTTltV1NWc0g0eTMyaXc?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-05T08:00:00.000Z",
+      "timestamp": 1772697600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "關稅生變 台美貿易協定效力 卓揆：待美通知",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wUmVmVlYwQy1OWmdMcEdDTkJzLTAyakxCRFd2U3FaT3dTM0VncjU4NGs4VGFxVzdCQkdNZnZkWjlXakVmNVN2SmkwajA5cURM0gFWQVVfeXFMT1JPeEJjV29uX1dWakF0aDlfN0c2RVVjbnVNT3BRN3d0aHhfSXZhVDN4OVhJNWZ5bjlocjNhU1VmRlNTVEt5bFdDTWVPYWNKcGsyNi1hZ2c?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-04T08:00:00.000Z",
+      "timestamp": 1772611200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "鄭正鈐：台美關稅協議涉及主權與健康 應送交立院實質審查",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuOGhhRVhQeVBROXFNdDRWa0V3eVhmdlFiZllHOE9SREhaX2prOXBNdmpRWmpla2NDVjN0ZTlRS2oyZ3AtWlVBc2FLeUh6QWhi0gFWQVVfeXFMT0lwVXBpT3VJQ3U2RklzQW1NWGI5d09oaUFUSFNSVHJfNkhFWUhHZEd1UFhnOFJ1VGNNYnNZUmdOc1B0dGUxcUFpRnpWWTVoT3lmWEhOd1E?oc=5",
+      "source": "國會動態・udn",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-04T08:00:00.000Z",
+      "timestamp": 1772611200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "official",
+      "categoryLabel": "官網／研究報告",
+      "title": "臺美關稅談判結果及其影響專案報告",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84V2VXX09QcnhDR3BvaV9WQnhMMHBBVjl4dW5zQXVYaWtVcE9OQXVuc0lLZEEyTVdqUm00OTJxSGRXTXg0Tlc4SVFNMTlLeVFvX3J5T3JRNVJ0a0xFbHRSb3VUMUJva2Y3aXZ3?oc=5",
+      "source": "立法院全球資訊網 (ly.gov.tw)",
+      "meta": "立法院官方網站發布",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美國祭122條款臨時關稅 楊珍妮：暫時對所有國家課10％且疊加",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQdlNnSFJuREhGUUxGWm1sRFNKVjhQY2F2NTFiam9BU25hTF9oODV4MFljVzI1VFVwekVWWHZqTnNSWlBHVGdjYWt2djZ5Z253Z0hJdUpMZGdhWWJ0Undj0gFkQVVfeXFMT0tkbXEyTXNYS1I0Nk9LTDlXaGRzeDVyTVJuOTlPRTFOR0dXREdheHNPdHAxRzFJT1dpaXRlTk5kdkpFS3BwV3hLY0FIdkE1YWxiZ2tsNTJaVkhIc1FDZXNaSXRuUA?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "卓揆赴立法院做台美關稅談判報告 #中央社直播LIVE",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsTzQyODRjN3JUNDhBM2FKN3RkcW9vWkJwV085eHlMbVVpU3RyY3pEbVZaTWFQYVhpVGFBWTAtek04SVM1VDJhX3NmMGhxSFRGU2Zz?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美關稅急轉彎衝擊台美協議? 卓揆赴立院報告",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8xTUFlU19fdlZycmhDYlpTS0k5U2dVOGY2NGxUWFgtcWtUbmIwOHJSNFlCUmk3a256Mk5QZkpjTWhlb3U2SHc?oc=5",
+      "source": "國會動態・原住民族文化事業基金會",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "龔明鑫：美國車進口零關稅已備方案因應",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkN3p3TzVIZHNNSnVmaU85U0Y4Uzc2M2RjTkFOUlRUQzZydVM3a3NrcXBpekJodXJZREtfVDhxaG4zSE5SZkVPX3ZiWVpoWXR1SnZLYzNKZDVTajR0Nk9R0gFkQVVfeXFMTXpaSWhZVXozUU9LNk9xRjZncGpIZTMxZ3ZseTRrdkZIYW1pNWoycnNROGxwNlk3ZTk3ajQ1ZG9HSW1IYWhYZkN6UXAwaG5Uc205OUxocFVaVm9RTzNZS0FTd2k5aA?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "楊瓊瓔質疑ART尚未通過恐衝擊產業 卓榮泰：整體稅率成下降趨勢",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zcjh6V2w4RWFrWnE4aUdNSDhBZFhkX3FPNmQ3dVkySVpUdUtrdFV2a1l0X21WZ2ZnbldrOUtMS2pyd1Y2TzA3NTcyM0tvMUJUWm9sWV9zaWtyeHg5TTdR0gFkQVVfeXFMT1lKUXJ3cVQybHhOQ05ESXZ5bmt6WUhTZ1o2YXBCS2plTU5XLU1XbGhSbklybGNndGZzUHk5SXVtTEY5dHFWY1FjaUxqb3dEb1cwWk92YnNkVjZlQl9rLXppc3JSdg?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普關稅生變 卓榮泰：美方曾承諾延續 現階段仍待通知",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92dDVMMHhic0xrZVYzeUs1S1Q0QUR1NUo2V1hKa0lqT0ZXaENyNUN1RUtYRDREX1Z5dXEtSldoUnU4SDBCQVlyQXNubHlPM2JE0gFWQVVfeXFMTW5GdmFZQ1dTbGppNjR6VHp6VnA1RHB2TmlGaDY2LWR0dlJNdGhzVlNYU3YwR3ZRcUVITGVOOFljLUJvSWxqczFFY25XbVREYVA1aV9BQ1E?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅談判 鄭麗君：政府會確保已取得最佳待遇",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84ckVWRzdBT3FnWnc2Nko2dmpwNEJFQXZzVDltV2JzTTBBVGk0RV9yd25TQ21ESzlQY1JYLWxhaldCZGVDOUVwMTJqaWVKamtB0gFWQVVfeXFMTkdhc04tVFJ2TzVTM1J0ZUoyMENIQ196OWlYcEtlVE1JSXZpTFFHVllRcXJKVDJFWnctaGttN1FMM0x2VjZHOU5jQjh1UDU2bFZYbTk3VkE?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "卓榮泰台美關稅專報ing 長髮男「疑酒醉」闖立法院被制伏",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QVEt1S3F0OVBQaWFkNkt0SUlsRUpWM3c1aWM1NlJrRnBhc0luM1dyMi0wSzVyWEc4cEw4Sk5JdVoxWHkyZ09XWHAxQjRUemc4N3M0?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立委要求召開公聽會說明台美關稅 卓榮泰曝談判進度 | 政治快訊 | 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Uelh3MzlyWUI5Q0V2MnRocXJ1UjY1RkRTMWszaGFTdm16ZlVQeDVkRzBRVGZHNDhqbFpadFVQWUt6b0xHa2FHQTBXQWo?oc=5",
+      "source": "國會動態・NOWnews今日新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "122條款不如台美 ART 卓揆：關稅疊加、不含對我有利豁免項",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0N24xX3B4UE9hZGNOQmZXdzViWFA4dHc3cjhxRmw3WThGdm5uN1UxRlNXQWozRENQX2E1WjN3VXM3Mkg4MWFJdjIxcFVuVnBY0gFWQVVfeXFMTlM4OXE2am5JdndCa2JDX2ViaFQyRktveXVPaGtQMlVaTFpNeDl5eDZQU0Z4ZF9UdGlwdmhpYlM1bHl6Mmg4TnhlWWxRR0d4N2ZMaDVrRkE?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T08:00:00.000Z",
+      "timestamp": 1772524800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "行政院長卓榮泰赴立法院進行「台美關稅談判結果及其影響」專案報告(行政院全球資訊網-本院一般新聞)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTDZGTC1WN2MxeWQ0ZVZmNVV0eENjRmtucGw1OFRScWhHTzR6SFNnS01GU0FhRTJmY2xZVHJiNTg2a1NRUjh1Z3c0RzRnb2gtUjk1VG1SOWxmdXhVT09tbUdqNFJmY0FwOUQwcTdkNTRZSEo4RGlidG9lTnktX09MZ1JkdHZUWXc?oc=5",
+      "source": "國會動態・行政院",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-03T05:04:41.000Z",
+      "timestamp": 1772514281000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "interpellation",
+      "categoryLabel": "質詢發言／公報",
+      "title": "行政院院長提出臺美關稅談判結果及其影響專案報告並備質詢─詢答完畢─",
+      "link": "https://ppg.ly.gov.tw/ppg/publications/official-gazettes/115/16/01/details",
+      "source": "立法院公報 第115卷第16期",
+      "meta": "第11屆 · 第5會期 · 公報編號 1151601",
+      "proposer": "",
+      "summary": "行政院院長提出臺美關稅談判結果及其影響專案報告並備質詢─詢答完畢─",
+      "publishedAt": "2026-03-03T00:00:00.000Z",
+      "timestamp": 1772496000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "立院邀卓榮泰3日報告台美關稅立委盼一次說清楚| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BaldmeGw5MThQN1NyZWN5ZlBpV3VyT3JpUFNwdTl1a19OQzNVZ0dGenc0NFhEWm80M3RCT2prTUlKN0VQRXY5UksyZlZoZ3BvRlR6R1RuR29qWWtjcW5B?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-03-01T08:00:00.000Z",
+      "timestamp": 1772352000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普關稅爭議未解 立院民眾黨團：工具機、自行車等產業恐失優勢",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90MVBzc1pQZXNVR3JnR0huMDRwdFphNWRKWGp5NWhSU0hsQllsMTVzSV9RZFdzV0sxYXh1Y2dKVXE4c0NqTzVreFdWV0NULWNsWFk4YmZOLUI1SHBnbG91Ti14NEhmdWdyc0HSAW9BVV95cUxPQi1pRFdKTUx0eG83VUtyRVpPNm5iSXVSRzdBcFFBQjJkdzBROGxKQktWRHN3T1pWN25wLXc2RGJ4d051WHVjcHRVZzNYUG5xSzF3MGwzV0QtQ0NZWkQzbFdGcG5Ia0Q2UWd6UlJSaTA?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-24T08:00:00.000Z",
+      "timestamp": 1771920000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "【即時短評】台美關稅又呈進退兩難困境立法院多數黨面臨艱難考驗",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tZlItX3Y1elBFRDBOdHBpeUVDMTNFMHZiUTBaSTNEVzVDSGdaem85VmdkaDlQZmxMUXNNVDR5bTNnR2JnRDh2TUltMXZRUkJNMHBZ0gFYQVVfeXFMUEN1S252dGNHb1ZqMVRRem8tajZmR1VjMElPWnBIbjZLbjVObERacFZ0VHZyemlpZDJhdWU4LTVPbENibm96Mm9QbWVxcFQyX0dENnc0Y2Q2Yg?oc=5",
+      "source": "國會動態・udn",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-23T08:00:00.000Z",
+      "timestamp": 1771833600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "在野：台美協定送立院審議 會鬧笑話",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oUVRiYlZ6Tkdoc2pvVFBjT2tQNW4zZWN3NjcwSV9NTEJvU09ObFU4UUFWWE9BUG9wN3FXcjdxS0g0VDdNX1ZlOHYzRzUzYk84WjNF0gFYQVVfeXFMT0NMVWkxUDJCMjVTdHNmaGdYSzVfMV9PeGdFXzczdTROUS1wWGFiNy1FODF0WnZwd0pnQzI4YWhOek4xcjE0VkppNGRqaXViWWR4X2VrQUZScw?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-23T08:00:00.000Z",
+      "timestamp": 1771833600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "卓揆盼台灣最優惠待遇不變 國民黨籲關稅談判開誠布公",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PRGVIUnhjSlg5T3dva21razBZREFTMmEzZjNuOXY2OTRjcXM1SnNTSzBtbUdjbXpNV3BwZ2NwTHdjU2xPa3ZvMEh0cDBsV1U?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-23T08:00:00.000Z",
+      "timestamp": 1771833600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普關稅違法 蔡其昌、何欣純：立法院趕快通過台美關稅協定",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2LUhfeW4xTTZWTU54cFRULUFQakZ2ZHgzNktYT21iUEpwc2FFa0JLZGdPczNZZnk3amwxeFpIbE96ZlRGN29PbWRfY21nODhiMU4wY2FSZU5KSW9PZzNaUkt3VGFoY1l5UEHSAW9BVV95cUxNSzNwYzFLbmx1Y1V0WG1QLXo2cW1jaURsOWZydHZaVEJubGRsTXR3WEFpOW9ONWxUSllPbEhqamNlc05Pdm0xcUpNNURhRmJib2tHWkVoV0VfTXRwVmQ3cnUwMUtFQ0NiSEh0UFVBTzg?oc=5",
+      "source": "國會動態・自由時報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-22T08:00:00.000Z",
+      "timestamp": 1771747200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "軍購有望付委審查台美關稅、總預算剉咧等| 政治 | 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HcTFWa1luT1d2bVFCV2IzYk5EWjFfdUVfbUpoQkNKVUpJVE9hMEdPMUo0VV9oV2RzbjNVSnRyZC1uS0R1cVBtWkc3ZHRDTHp0?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-22T08:00:00.000Z",
+      "timestamp": 1771747200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普對等關稅失效 總統：確保台灣最佳待遇不打折",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16aFJwZFlnUGlmN1hRcEQ4LXBZUkVDM0p4b1U5WTQzOGswb1dOWEdaRnlOeHhGaVhGS1VIUjhCaEQ5NXdTMmEzSEx1cVNpemM?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-22T08:00:00.000Z",
+      "timestamp": 1771747200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "影音／關稅生變！ 王義川籲立院速簽：最多就15%",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKcm1VcjRVNWNVN0FDMGl4OThGNlpGZm1jLXpvTVhmN1lEUWYtTlBIS3QyVC03Y2Q0bFpNQjB6OEtmX0JsZDcycjhUMFN6RUdGZ0kw?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-22T08:00:00.000Z",
+      "timestamp": 1771747200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "杜宗熹專欄：川普政府軍購停滯、「對等關稅」已違法 請立法院發揮勇氣擋下來 | 杜宗熹 | 評論",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zUmF0UzltREpHOWxpUl9iZzkxMmg5MG5oTWcwUnBZTjlPQ0tQd1ZWTzBfWE1Ram5PUkNJQUZpdEZtTnNFUnNSTi1veHlnZw?oc=5",
+      "source": "國會動態・風傳媒",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-21T08:00:00.000Z",
+      "timestamp": 1771660800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普關稅「違法」台灣影響有限　學者：半導體232條款才是主菜",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nMkgxOUUxQ29PeWE5cUIyMGtxZ0VsRW5uZnZYdEJhTmFXZXN1bVBuNjA3Zld2ZGhsZFZINkNxcnpiYTVuWUhUdnBBUmN1OW1leXfSAVBBVV95cUxQWkZuYjVVand0SVhOUFIxR0RCQW1Kd1VrMk9tNW55aU9WWG5kQWl3SFBaTmRnbE0xYUtLY0EydUN2TkRQZmh6Skh0WDFBSXEwcQ?oc=5",
+      "source": "國會動態・ETtoday財經雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "川普關稅「違法」台灣影響有限 學者：半導體232條款才是主菜 ETtoday財經雲",
+      "publishedAt": "2026-02-21T08:00:00.000Z",
+      "timestamp": 1771660800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "川普對等關稅遭最高法院否決 專家憂關稅戰升級 商總籲國會審兩套版本",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80NUVyVkJLdDE5TC1hOVU4X2QzS3hQeTdWbU4xel9tUlhTcTVqZHpOWkE1aHdKLXFwQVpYQUc1VEtrYy1sUzV3TlFheFRmU0xFdnNEd2RGbw?oc=5",
+      "source": "國會動態・Rti 中央廣播電臺",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-21T08:00:00.000Z",
+      "timestamp": 1771660800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美車零關稅「貿易協定將送立院」 中經院長示警：川普沒耐心等",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14RHdkN2JTU18xX2VPanRvdnZwWTB3eFAxc3MtRWxjd19rTUZMQWNSWE5EeERXZ2VlVFdtYnRGWl9fSVdOZ2ZWcExYTHRjWGdpTUVR?oc=5",
+      "source": "國會動態・TVBS新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-16T08:00:00.000Z",
+      "timestamp": 1771228800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "肯定台美關稅協議！專家點出這招真的狠：立院同意權瞬間變否決權 | 國際要聞 | 全球",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56dHdES1VJenFIT0NnYWtrZHR0S09DdnlBZ3lwSElDRENmSTE2cmNoTG9IeUo2czMxWWoxWmc1cmFUcndIMHpDaVFoeW4?oc=5",
+      "source": "國會動態・NOWnews今日新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-14T08:00:00.000Z",
+      "timestamp": 1771056000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "在野質疑 投資19兆卻只換到15%關稅",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JZFZ0Rk8tdDNTelNuSlFfWGk0WXlyZW8wR3AtaWdEVVRIZDRNb2F1cFdYSndsUThUUlo3RkQ2MTNZRUdwM2JET09MNDVmbDQ2SU4w0gFYQVVfeXFMUENYUDJpNlh2eW5ldFlGVXZQMWFLSG9OU0FWSE1ydk5iQzBYNXMzMDlob1lJd1o5d2FxcGlSbkR6bk5PMFgtTDJKMFQxcHUteFNYdTJVWDdadA?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-14T08:00:00.000Z",
+      "timestamp": 1771056000000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美方信任台灣將先行降稅不須等台灣立法院完成審查| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fQlBGS25jNUdUNi0zYUdhTl9JLWVFbWJwTHJWUHJMdV9vQjlPMFJnRmw4emFVZGlyQTBrbWhnb3ZKMWlBbXhxX0FGd0xEdGxYTFZqRnNLckxHMU90SXk0?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美對等貿易協定簽署 行政院：依法交國會審議",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YZVhHMzJLUVlOWS0ycVZhMVJOeU1pbjBBR2xFMTdDVFFRVy14UXBkZ3l0elpqUnl1bVlOTUlJdmluTjJJSVBIdWhBSWFRdGRJbFdxRWw3ZDlWckUycnJr0gFkQVVfeXFMTUxLZ21FM3hFYUhIR3d2U3BOMTctbjNkNW9GeVY4YUNfWmdjd2ZFTXYwcklPbFhvV2tObnhuc3AzT0E4ekM0alltME5Oa29FSmRDWjB3VE9MMDN2OXRoQzM2NTZMSA?oc=5",
+      "source": "國會動態・自由財經",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "賴清德籲請立法院速審關稅協定 國民黨團：政院盡快送審不會耽擱",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45ZkYwWV9CU1NtRExZaHp5NmVub3hsaVNhVmFLamx2Vy1ScWdLUjhwRUNKVXVBQzB3MElHVk9fNFdlamVqQzVQUXBta0ljaEtIanNBcTZFUXp1LWJWMkNsZkRoY0YxRXZYRnQzUGNB?oc=5",
+      "source": "國會動態・中時新聞網",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "行政院30天內應核轉台美對等貿易協定送立法院審議卓榮泰盼完整通過| 政治",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2V2t6Y1BHV2phSExNSzl3UVFRSFRMOW4xV0prQkFrV195R3BVSVprZlBhTkpMOHd4WjBjSlFOei1meDJKei1iTmcyYmRzZVN2c2RobjcwVjZGbEw1R0lB?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "成功爭取美方同意先降關稅！信任台灣！不須等立法院完成審查｜美軍出動「最強航艦」福特號開赴中東！雙航艦施壓伊朗！川普嗆「一個月見真章」｜2026/02/13 中央社全球晚間新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zOGp3eHdSRTBCVnhoQ3dLY1M0Z2hqUHY3UTY0bXROSUJoc1V3WFlWWW40bWJZOE93b0hXNmlETjZQUVhrcU1UNnl3MFNfbXpyYnBsci1MbWRWc0E?oc=5",
+      "source": "國會動態・中央社 CNA",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美對等貿易協定將送立院審議 藍白提10質疑、綠委籲速審",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtOW9WelIzUldPSmhoYUJ0VWNYUFo5NGdCUk1obUwyaEJPS21Qd3hmYUhJNEZKajdrVms2Um9rY084engySERfOUM0LXpNMm8?oc=5",
+      "source": "國會動態・公視新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "關稅談定仍待立法院公告 和泰車：落實之前買氣一定急凍",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16VXpDa3NJcE0wdXRjY1Fnc1R2U012NVJjeUY2TFFmTEJudUdsaUZRNVhGVk11djFzVFZaQnQ4OW1qVkUxbHVZTEpDdFNoT2h2YVRRbmUtRTB5QdIBX0FVX3lxTE51azJneTlTSkhOeFVGYmpnNHJmUUVhV1d6QmNoU0Jha3h1eEcwaU5zZ2RSSEJxeEh0Um9kek1fa3UxSERGSVN3eEptTERTa1k4SjZmVFZITnRvVWltSUww?oc=5",
+      "source": "國會動態・經濟日報",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美關稅拍板！工商團體發表聯合聲明　提2大訴求",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80Q2thcG1IX1ZtRXVSSk8xbm4wNEtleXdrMEJRNWhZTExwcnNXXzlESW5XTDh2OVVEa1BaVy1iYk5wTUpvRXd5cWx6QUVrVDJ0RmfSAVBBVV95cUxNVWdISFVHRm1vakNpR3ZCRExLQ2h4LThMcWkxVWlETUhZclp3RUQ3WnozclpPRmJ0UFptX1dTWEJZN3VBbWV4WEVXdWpYN2F0dw?oc=5",
+      "source": "國會動態・ETtoday財經雲",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "台美關稅拍板！工商團體發表聯合聲明 提2大訴求 ETtoday財經雲",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "美台關稅協議曝光 國民黨千字長文、10項疑慮要政府說清楚",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jejFVZkFWeGZsZjlBVHpVRXk0aW1jSXVnUExZczF5VENHNzk0WkdwaFkxU2NBaUVZaktsWGlkSWV1SG5MNkc2V0lRV3ZmNUFQOU9F0gFYQVVfeXFMTVc0OGZMU2lGQUExenQ4eG1pblRDWlB2OGtsSzVCRmJIVWhZSGZmVU4wNGNWT0VKNzhmQ0V4dlJ5VDdZZElYV29qY0xkc0lPWUl2dGViTi1fVA?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "鄭麗君：會善盡說明台美貿易協定責任 盼立法院為了產業順利通過",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FVGxVeVdnOU1BQ0ZSdEZ2aE1WemVVdkcwWk9zNXNNdEplX2tTNGU5cnRSVlIwdWRGWlhDZjFIci1zOUgzU0dEYWVyMDBIVzJPazUw0gFYQVVfeXFMUFRBcTNZd0xIUjFrNXFSN1dXcG1pVl9KeDFFbmhZZVhsakxXT2lMNkdPNUk1MzN0TzlsMEF5Y004eGdXYWQ3M0Q5WTI0eW54QXBEUF9KeVhnNA?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "台美對等關稅簽署給過嗎？柯文哲：重點是要有東西給立法院看",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqcXNETGVQV2VNb0pkRGRaRXMta1o4YUV5V0xfcWdiZnRDSlZXUXdST0ZZYnJWYm5zQ05wckt1UWZINXBLc2RqU2dSd0RVYmcxeUZB0gFYQVVfeXFMTS1DRVlMdkZvMW03UjhVWmx2LVRaZzk1aVcyMVRNLWVvNFZqNFpmZllZX2ZLY2NuZWFIUDFOd3VVV0xicEhuYzRfWU9EQzFDTy1UVWpWZUZEUg?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "簽署台美ART 卓榮泰喊話立法院支持通過完成最後一哩路| 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uVXl5bGtyS0VVNjBZQzB0TnNtSlZFaDVwNmN6Wk0zbEZpVExNVVhFaUF6LVhiYjhFQ0RaVjE1Yk9xRngySHBnZHBTemlyalhIY3Jwa1Fn?oc=5",
+      "source": "國會動態・LINE TODAY",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-13T08:00:00.000Z",
+      "timestamp": 1770969600000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "民進黨拿民調盼立院速審關稅協定 民眾黨團：閹割實質審議權利？",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSZTNEdFlDWndObHNnbjh0b3NUQlJUT29kOWlKb0JIcFo0RmwzeFV0ajJSejFHNkVnTl9XMl9yTXE5Rk91d05lTW8zOW9peFgtTm1J0gFYQVVfeXFMTklDQ1B1OHF3WmxFQUtvM2ZBbF9rZnNVUjA4aTUzLWZHNmh2RE1XRDFmQ0kwdXduaDVoUUFCQmdVZHh5V3laRzhpbXdFSjJkSVB6R01tbUVkeQ?oc=5",
+      "source": "國會動態・UDN",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-12T08:00:00.000Z",
+      "timestamp": 1770883200000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    },
+    {
+      "category": "press",
+      "categoryLabel": "國會新聞動態",
+      "title": "前藍委許毓仁肯定政府台美關稅談判！喊話立法院應盡快審查| 全球",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mSDFwUzE5aFpVSHMtcFZoeGNXdHN5MzJib1BQN2Y2TVJ6bmxXQmJKQlltVUMyVC1PVV9iTG5aUVRQYUlrV29BR1BWUU4?oc=5",
+      "source": "國會動態・NOWnews今日新聞",
+      "meta": "立法院新聞稿與相關報導",
+      "proposer": "",
+      "summary": "",
+      "publishedAt": "2026-02-11T08:00:00.000Z",
+      "timestamp": 1770796800000,
+      "matchedKeywords": [
+        "關稅"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,983 @@
+{
+  "keyword": "水資源+水庫",
+  "keywords": [
+    "水資源",
+    "水庫"
+  ],
+  "mode": "or",
+  "fetchedAt": "2027-01-02T05:58:40.063Z",
+  "total": 212,
+  "sources": [
+    {
+      "name": "Google 新聞 (台灣)",
+      "count": 292
+    },
+    {
+      "name": "Bing 新聞 (台灣)",
+      "count": 24
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "title": "賴清德指示研議遷水庫光電板 王鴻薇批為2028清戰場：根本沒檢討",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13MlZCakF6WU8zSlpYaFJvMWRUNkg2aTBNTWRKZlpmeTJMOUx2UzlIdTJEZXBMcVU1ank4ZW5ZV09kSzBaZnhwOThzY2tsd1ZpRU5Z?oc=5",
+      "source": "鏡報",
+      "sourceUrl": "https://www.mirrordaily.news",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:30:00.000Z",
+      "timestamp": 1798867800000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示研議水庫光電板移到滯洪池作家：總統誤會了- 政治",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OenZ2dUdnLTBxZmNmVGRtcS1IRUNBazRJTDJ1VjQ4cGpLbXBNOHIwbmkySnhuNFIweGUwcUVEVmpjMjJOUk81NmN0TVZNaWtxX3VlYUVqWkJtUzVnQy1xUFVmbnpWblZwYnRvbm5n?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T05:00:30.000Z",
+      "timestamp": 1798866030000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "獨家》水庫光電搬去哪？經部盤點9座滯洪池 2大案解約業者損失6.6億",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xV2k0WW84dW5LRlZaNUdFTGJ2SlpyYndheE53THhVcDVKcWpKTWpKZVFjV2dINWwxanVWZHQ4VUlHY0hZRlpGa0l4aFZKZWNTWTh1N3luREJPcEhkVjJB0gFkQVVfeXFMUHM4dTZuUVNNUlkwWkNiekVNZm8zWHBXWEVRLVpvdWQyMzhmY3NBQUMzdzVWbzU0LXF0Rm9YSWNkMVZlUmN2d0V2ZExmMURyMU53U1ZSbHp0MmxfMVpMTXdDbHp1cQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:52:34.000Z",
+      "timestamp": 1798865554000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統指示遷移水庫光電板 王鴻薇：只為2028清理戰場",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNTdxNXFmaFk1WWNfU2VNT20yMWhqR0UtS0hEZ2pLY3cwNGVEbDYwamdteTJORFliNTNocFZlb1NCdDZDZ0NRbjBwbFN6SjduWkhfZnRZcnZJRmxubWdtdWRwYzdtLUJZN3fSAW9BVV95cUxONjJMVU45SGpHalJQYTBhcUU2dVFST3JidHppVkw3OGd6TTE5RW96dmdFcGZFbERIM2lKRDYxZ3RYOUpnamtGdW1RVnZIQWFoZ2F3YnVTQTgzR1VxY1p0RFUtcTZ3ZHMtQkxoTTdEc28?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T04:30:26.000Z",
+      "timestamp": 1798864226000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示評估遷移水庫光電板 經濟部3點聲明指已研議遷移",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YWkZ5cUNHNDdpNkdQRzN0TjZyMzlJY2dOMWxLRWI2SUpqLVJ3MDdUaE9MMy1wY2ZwUlRscHFXMjVoOHVDcXJkVURRZ0s0OGtYRXcxQXJoMUFqdHJDd21WZUZmWDRKYXhkZXdwMWR5Zw?oc=5",
+      "source": "知新聞",
+      "sourceUrl": "https://www.knews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:27:00.000Z",
+      "timestamp": 1798860420000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫設光電板有疑慮是杯弓蛇影？ 王鴻薇：賴清德從未檢討與傾聽民意",
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPV1gxdEdQNE4xdXVsSDZaRzZjTG1KYWR0azFpQmtyckliUDh1aWlUREU2M3d6UkxWQzRVUmdET1VJeXVmbVhYNDZNZzlOVmJXNVBUeDUzemI5YjBfOUxibXhfYkhYd0JOT1E5ZG54aHYwUGVXaERqV29oWFFIWTd4cFVQNVFRQWtqZThvRTVtZHUxZ1lWemc0QXJKLUdKWGVKa0pENXVxWDJQMkFDWFh1OGlGcDNsRDRCOGRFanpPSXNsNE8wakZSRm9tM3FBcE5FaWVHUWptLTQxMmFvdGFvM3V4X29PZC1acVM2aWV2LWJKZFg0aG9jVWFLZ1lfTVlhX0FGNWc5V2p6U2JFOGhXRnU0X3VoOVhoejJ3ZVJTWEN6WkpkbXJNYXIzb2c2U0NaNVlCalJqOFh4dUUxNzNYVUdMR0otNW9Rb184ZllwVWVORXVPU19yQ2pKWlFRZDZTNHFQcEJ3TmtodWo3RDlORm9McklQVWIxWjBlR1dCS08wWkNFd2UzMFk1SmxRcEYzUUszam1QVzA1SDRoRkNva3BZZWQ0NnhpUmJJWHZnZ0FPQQ?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:26:16.000Z",
+      "timestamp": 1798860376000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示研議水庫光電遷移！經濟部證實啟動評估 喊話支持多元綠能",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxOQ0tKU0NsRTFPYkFTM2RDLTFQS1ZPVHE4alZ6Rm9WcGFMZW5zcEF3Y3NBRG1tUXRNYm1UQmNEWjFUZ2VQODB2RXI2VVdpQ1pNaXl0LTdxQ3docmw2eUwyOWRjalFDS0g2RmNkTHhORi14eFNNenZTN1hjQkQyV0c0dGFIX3pUQ1llODhkTDdhckh3MHpqWkJBcHVwQkhITVo1LWdNVmdqSWlDWmY0VVQtd1U2LTlKTm43czB4cmpOdm5CMEloWDQ3LXJya0tvb0pqRWRpVGpBeEIzSDVRSS1EdDU2dEJmcnhiU1kwcDg1Z1IwQWxYanphYkFBQ2dEQ0hJY0JacXhOclhBV1VhQ0M1Ul9QRGJ5U1E3WEVjQUJoRkFmM19pZDBwNmF6c296RW9rVTA0Slg4X3RGRVFfN2tmR1J2dHJfU05LYjZ4WmNaaWVlSjhxd2JYVE5YdTlDUmRFbzByelViVXIxQ3AxUDlSU1puamZsZnpYYzR6OTVUQ1U3aWJISHNkVzNHMnJWZ1Q3UTVyc1cxQVFUYTRxWG9iTlRJUTRuTWJtYVBET0RSeUtER0tOU3htdFVEenZpdw?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T03:10:59.000Z",
+      "timestamp": 1798859459000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "稱水庫光電板「杯弓蛇影」 王鴻薇批賴總統：為2028清理戰場",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FaXZiUHVQUW5oZERmNEVnd3JoWTBQSnpsaTdEdjM0akQxTEJZQVk3aURUYkJfb1E1cUdEVTVVOFhnWTU4RkFtcF8xaGRqaF910gFWQVVfeXFMT3pkWEp3Y0MweWhXWkdvQkdadm9FbHpMdW9qYldTNjc4LWducm4xUmFjYnZUOERtLUFMaDRWaGducENTWHRBeFlac2phbjhGVlh3ckRkR3c?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:52:09.000Z",
+      "timestamp": 1798858329000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫設光電板有疑慮是杯弓蛇影？ 王鴻薇：賴清德從未檢討與傾聽民意| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBSmdtYnBHbXJrZTFNbHZsaHIwRnVnNWhKRkN0aXgtY28xTmZGMjl2NkhoUENEWXRsdFRNM3VCNHBMUUJLZjNMMzZteWk0UktRWlA4MzY3ZG5QcGwx?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:49:48.000Z",
+      "timestamp": 1798858188000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示水庫光電板移置 蘇一峰開酸小水滴",
+      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWTl2RU5tTDhZYzNlY3otNnp6YXROeUFSZzJ1eEU3Zi1yT3NUSlBUMXVMd1RJREtjWHlfakJ1dXpJRGUta1c0N05IVGNCOUFCZnZTX0U2a19oTkFHczFmVzRFT2IySHdUZWYwT1hVRmdjT2hUQ1JWQU5CdDVOZ1FmczgxTzNicXNPam9KcU45RngwcDRITzdocW5hWF9BUDNCR0FZb1BERV9vb3JnVTRxTVVyMnh0MEpmRm5fWFFMM2ZjMVpCNVBoNk5sb1dTV09zMXdWRzNDRnBsS0lpTXpTbHhBQ3NDVVluUlk4dHRFWWozSGFZMWNtZ0pIX25Lc1hpbGctd2RULVY4Vi1mNll3NFBKMGJMVWhqTjRjV1RFNldnNVZfSzVxeS1WaWVJa19SZUxwbzZJOHl4dw?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T02:31:00.000Z",
+      "timestamp": 1798857060000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德下令水庫光電板搬家…高雄2案「恐賠天價」？市府回應了",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SdFdmVFZqa0hTcm12T2N2czlWQ2E1NjRVZWc5V3IyTjlIeDhQZlFDN1R0dDNaUC1IdmhXY0NtVUtMNW41aWlOZdIBTEFVX3lxTFBWSVNMRk8yVGZHa0JUelUzanZPSGVMRU1KTTlseUN2RkFzd1hSd2lydmdtdU5GQkVkenJkbE8tZGkwYnJtcXhWZ0w5YV8?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://www.setn.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:26:00.000Z",
+      "timestamp": 1798853160000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "能源轉型賴提淨零取代非核搬水庫光電- 其他",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yM0ZWRVRUTTJETndTR3JqRDNpb1RSWHhYbmE1UHZwTU13ZXlGRDhaUVl3ZFpOQjZuQXpfLVE0Y1I3X0ZGY2NkdDBnOWJmY0ZPYVZQNVNYQjhueUlZSUNMU2pHejBsUjBLV3c?oc=5",
+      "source": "旺得富理財網",
+      "sourceUrl": "https://wantrich.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:22:40.000Z",
+      "timestamp": 1798852960000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "地方憂涉違約經部避談賠償- 其他",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JMG9XdFpvNWQ5RzJ4TUY4dy1OTUJuWlAtanFXcHROQXNlSlVKb3ROM3UybmJCTjRXa29rVlhVMkV6MTdnLXpFVTE3VXMxcUpCdTdmTzJrUHNTV3doX1NXa2hCMEk2Z25sY2c?oc=5",
+      "source": "旺得富理財網",
+      "sourceUrl": "https://wantrich.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-02T01:18:23.000Z",
+      "timestamp": 1798852703000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示移水庫光電板！她嗆爆「沒錯幹嘛移」：只為選舉？",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1halEzeFVuMWFXZjI0U3dBc2ROdV9XaUU2ZW8yY3NPVlNzWUsxcjdVVlFUMkxOQzdieHZpNGVHUW1wZFJ0ZHdyYi1nZWJTU2pvWXI4?oc=5",
+      "source": "TVBS新聞",
+      "sourceUrl": "https://news.tvbs.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:59:00.000Z",
+      "timestamp": 1798851540000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統元旦談話 正面回應「水庫光電板.死刑執行」",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uMXFheVZsQUtZYkprWGR0azhEbUM0RkxHcTNJeTVzZDY2UkF6enM1OWFHb0RQeVpReTZCWEEwTW1OdS1GWEp0c2ZUa3ZzbnhQNFh0NXc0M084QmdYSHV2cEIwdWQ4RUduQ3BWYzg3emROQQ?oc=5",
+      "source": "華視新聞網",
+      "sourceUrl": "https://news.cts.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:40:00.000Z",
+      "timestamp": 1798850400000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "「沒想到成選舉攻防焦點」賴清德喊要移水庫光電板 她：又要拿納稅錢付違約金嗎",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1cEo5XzJNaDA5SVk2UE1RakpBMXFmUUR4aG8zeTlIbGRfNmtZUFprcmgwN1JlNndrYWpoNU5uUnRxSkxobFFNNDhVSXo5a1lwZmhxdDdlNHMySVU?oc=5",
+      "source": "鏡週刊Mirror Media",
+      "sourceUrl": "https://www.mirrormedia.mg",
+      "summary": "",
+      "publishedAt": "2027-01-02T00:02:00.000Z",
+      "timestamp": 1798848120000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示移置水庫光電板　陳沂：沒錯幹嘛移？",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00YVdHZEpWbVllNXh2SndfamdBLTFiV1NDaWgtM0JkbmFtaUVkMlFyTFBZdHc4VnBsMjZULUNKUG9RanRBT1FNZ181YU50RG0wc0t0bmVRUTdDZWdfeFHSAUtBVV95cUxPUmdiWmlYekk0SkwxYnI0M0NaTTQ2akh6aS1lUWNuSTRDaHBwdUFVcXFWOFRxbEVzSmV4OTFsMHpQUXlzeHBuWVVsMVE?oc=5",
+      "source": "ETtoday新聞雲",
+      "sourceUrl": "https://www.ettoday.net",
+      "summary": "賴清德指示移置水庫光電板 陳沂：沒錯幹嘛移？ ETtoday新聞雲",
+      "publishedAt": "2027-01-01T22:25:00.000Z",
+      "timestamp": 1798842300000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板 總統指示遷移",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LOFdCeVFRc1hKUlYxS3FjZzZZYkxZSFkxQmdyOGpYUEswZGx3SkxEamZfRnF3ZXZWbmJEUC1fV3FIeVN2Q25kZ0U3MVp4aW5WOEY5QXVrVTc2cDTSAWBBVV95cUxNMVY0bHdCUXpfb3dubldDd2tqMUJxUFRZZC1mWk5uN1J5d0FHcjdOOUtQOVh4MjhLdEVzLTdNR29VMGkwVTVsVXZ6MF9WMHQxVUNHTUJfV3dyTGdCTEEtMWQ?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T21:30:00.000Z",
+      "timestamp": 1798839000000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "能源轉型 賴提淨零取代非核 搬水庫光電",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaUGJDc3hUVHViSEc0bFdsMmVkR0NSeER5cjVybTJrM0Q0TUxkU1ZUWUJkMnc2SnI1Q01GdGhyRGFBb2phRF81LVc4M3dEM2ZhSEhyU0huTV9oRXpzeWp5QlVqUzk0enQycXlv?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T20:10:00.000Z",
+      "timestamp": 1798834200000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "總統談水庫光電政策 移至合適地點",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16bWlMbW9PdzBmY2p2N1ZwcTRIaVc2bHhUTmxsSzRSM3dBZ2h0Z1JOOFpoVHp2VXRqMTFfdkYzeTZXOE9VMzRZVmNUSm0xd0xhTnJRRy1B0gFWQVVfeXFMUDd3dGlfYXc2WUJXY1RsMTNjeGNXaTRjLWluVENIWFhMNEpBTHhmbFlaSUJ3Ti1ZMEFQZFBGTE1MRUdfd0tuOV9oRjRRcHVTQTFpcFNzdWc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T19:34:59.000Z",
+      "timestamp": 1798832099000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "謝龍介嗆不放過民進黨!會追打水庫光電板 笑喊賴清德應該稱讚我",
+      "link": "https://www.msn.com/zh-tw/news/other/%E8%AC%9D%E9%BE%8D%E4%BB%8B%E5%97%86%E4%B8%8D%E6%94%BE%E9%81%8E%E6%B0%91%E9%80%B2%E9%BB%A8%E6%9C%83%E8%BF%BD%E6%89%93%E6%B0%B4%E5%BA%AB%E5%85%89%E9%9B%BB%E6%9D%BF-%E7%AC%91%E5%96%8A%E8%B3%B4%E6%B8%85%E5%BE%B7%E6%87%89%E8%A9%B2%E7%A8%B1%E8%AE%9A%E6%88%91/ar-AA2kMVXT",
+      "source": "ETtoday新聞雲 on MSN",
+      "sourceUrl": "",
+      "summary": "▲國民黨立委謝龍介。（圖／記者周宸亘攝） 記者陳怡潔／台北報導 總統賴清德1日在總統府接受媒體提問時針對水庫設置光電板的相關議題表示，根據民意調查仍有四成民眾不放心，「基於避免杯弓蛇影，已指示行政院應該研究把水庫上的光電板移到滯洪池或適合地方，讓人民安心」。對此，國民黨立委謝龍介表示，他不會放過民進黨，他在2026年選台南市長時就針對烏山頭水庫水面型光電板爭議，提告星曄綠能、台南市政府，這題他一定 ...",
+      "publishedAt": "2027-01-01T19:28:00.000Z",
+      "timestamp": 1798831680000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板移他處 陳沂問：奇怪了，沒錯幹嘛要移",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nWlRvNHZqaFpPQWY1MU16UWZBWDBiSlhFYTY5X0pHMERhanFVWmZ6dVRmNnRVLU1XbXg4RjdVQTVYTDVVZjRzWVNfY3RsNUZm0gFWQVVfeXFMTklHTGRrSW8xMVRnNExiZXl0elg3MF9aWlI2Nm1rb0t3MWVzWm56SnNDSWhlMHRqS0J0dmNWdVNVYlViY0tKellKU3h5NndjUC0zSTVlbnc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:56:12.000Z",
+      "timestamp": 1798826172000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫設光電板 北市府：民眾憂飲水安全 不應視杯弓蛇影",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1semJ4cm5OWFdaZmQ4YkhTLUgwWU1zWlZkZ3ozSUNVbmZRc2V5aG9PRG1nc1lUc3Y3cEtzQjhtR1piYmhJWVFCQ2ZrYTk2Z1N1NjBBbVdn0gFWQVVfeXFMTzNWRUxHanFfdlhqdUJzbmg1d3ZUaWl2RTNuOEl3cGZqVkVOZHRpOVROblNUcm5MV3VjZFVqM3NicWx3RUlqRTZpWGVjMXJSTTFEMVpyeGc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:50:06.000Z",
+      "timestamp": 1798825806000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫有光電板 北市府：民眾憂飲水安全 不應視杯弓蛇影",
+      "link": "https://udn.com/news/story/6656/9975573",
+      "source": "聯合新聞網",
+      "sourceUrl": "",
+      "summary": "水庫設光電板在選戰期間掀起風暴，賴清德總統昨表示，考量近四成民眾有疑慮，已指示行政院研議將光電板移往滯洪池或其他適合場址。台南市長陳亭妃樂觀其成，要求中央盡快落實；高雄市政府則點出，鳳山、阿公店水庫光電案涉及廠商投資契約，若拆遷，違約賠償及責任歸屬恐成另一道難題。",
+      "publishedAt": "2027-01-01T17:50:00.000Z",
+      "timestamp": 1798825800000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板移他處 總統說避杯弓蛇影 環團：政府在指責民眾",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5a09EcHAyLXd6cmlsbm1XYkNLQzF4RW5GdE5KbkJQbDMydVJzTlRoOGRmRXpoZzllempsdXJWcU1GdUQ5eWZ0VmpXdnZZN1Zj0gFWQVVfeXFMUDhUaUNqVHcwQjdGSEhTdlBzdHdUS09HZms1N2Z2dm9ObmdCMGFYR09aVlp4WWlaZFpyOUY4WkE5dTlYR0VLZTIyanZwZTBpeDZXWENEU3c?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:44:14.000Z",
+      "timestamp": 1798825454000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "6426 統新- 移走水庫光電板…總統可從善如流但別畫蛇添足- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGZ29MUTFLNW11ODJhTlBOX3BkNDJ5dXVGREJIWVE4N3hkLWVIdlRCTUd5ZndMWDMyMjZxeWt0dEFORzBzN1laZTdsUnJTV3dCaEl4enVVNDc?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T16:20:24.000Z",
+      "timestamp": 1798820424000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "移走水庫光電板…總統可從善如流但別畫蛇添足| 民意論壇| 評論",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QdU1QaVFzVXdPaUt6S2YzODN1N1pjV0xNcl9weU4zRWFxMjdmMnZUMk1PZGxtMF9ZQV9oaWphVWM1TGc2NjBKcjM3WnRRQk8t?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T16:14:16.000Z",
+      "timestamp": 1798820056000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示研議水庫光電板移到滯洪池！近4成民眾不放心 經濟部回應了",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YVFY0eFJ2a3dhWWwtWTZwZ2hIbmFHY1hLcnloMDRLS3Y4dU84Slh1SkNsR1RpYWNhR2NobjhlbUJ5Y05oRmxSZFBFTXBzdw?oc=5",
+      "source": "newsdaily.tw",
+      "sourceUrl": "https://newsdaily.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T16:07:00.000Z",
+      "timestamp": 1798819620000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德擬將水庫光電板移至滯洪池蘇一峰酸爆小水滴- 政治",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlZVktcVNzTXV1U3FLWmQ2dUVnWVZRRjFReW1wamZaNTRqOFlBS19IWV9nSjNyQkxkdW5UWC1tQ25aalFCTDZESEo4cE1Rd0E1eDUtRDBCbjc5MG12c2pmTUpQREtiODIwbmpubFln?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T16:00:13.000Z",
+      "timestamp": 1798819213000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "台中福田水資源回收中心再生水 獲國土署特別獎",
+      "link": "https://www.idn.com.tw/news/news_content.aspx?artid=20260829shin010",
+      "source": "自立晚报",
+      "sourceUrl": "",
+      "summary": "【記者陳世長台中報導】內政部國土管理署（28）日於國立台北科技大學舉行「114年度公共污水處理廠再生水建設評鑑」頒獎典禮，台中市政府水利局以「福田水資源回收中心再生水計畫 ...",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "timestamp": 1798819200000,
+      "matchedKeywords": [
+        "水資源"
+      ]
+    },
+    {
+      "title": "賴清德指示研議水庫光電板移到滯洪池 作家：總統誤會了",
+      "link": "https://www.chinatimes.com/realtimenews/20270102001300-260407",
+      "source": "中時新聞網",
+      "sourceUrl": "",
+      "summary": "總統賴清德發表元旦談話後接受媒體提問，提及水庫光電板爭議時表示，為避免「杯弓蛇影」及近4成民眾疑慮，已指示行政院研議將水庫光電板移至滯洪池或其他合適地點。作家「漂浪島嶼」表示，總統如果認為滯洪池較無生態爭議，就是天大誤會，絕大多數滯洪池過去都是傳統濕地，若大量裝設光電場，可能又是另一場生態災難的開始。 漂浪島嶼1日在臉書貼文表示，總統誤會了，滯洪池多屬傳統濕地。為了解決水庫光電引發的爭議，賴清德表 ...",
+      "publishedAt": "2027-01-01T16:00:00.000Z",
+      "timestamp": 1798819200000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統下令研議水庫光電板要搬家 網紅陳沂質疑「沒錯幹嘛移？」",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9INXVQVm9jLVBGYkhVaUNnR3A2b2xvMVAxamQ3Z3BLM2hwTHM4b2hoSjFzT3F3eDNVQTdrSXpmejFBY3dqYUpic0FyMzh5bDdY0gFWQVVfeXFMTkprQ0VXTWljQm9ySHM1ZkRHRlJBb2RJSWFjQ3Z1MHhDUHJjMWZnaGE2Q2FmcWNSank4MHBwQ3IzTHJPWElvbjNZOGNmbHExdk1zVjFpZlE?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T15:09:50.000Z",
+      "timestamp": 1798816190000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德要遷水庫光電板 陳沂：沒錯幹嘛要移？只因不想影響2028大選？ | 蕭宥宸 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KQVdVUTFST0FVaFBwNGxXVUE1MXFlMGlsMmZZTk82a2RiUlppN3JTNkVGQjk0YmVkZGpSamhYa1lvaGRRaFhzc3pkdktLQQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:53:00.000Z",
+      "timestamp": 1798815180000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "新聞面對面-賴清德元旦談水庫光電板、死刑 直球迎戰在野 0101",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCNmUybF9iNUFIcGdsdm93LVppSzFHMkJ0Q1hLUWhadThZaTMxVmY5d1NfanlhZjNUaXdGa0dEdTBjd3NRVEdNQmpUYkNfVExVbmNCRTlDSE1iOTYtdDczNktxM2ZkUWlEV1pfQWhNZ1pLcGhjd2VJ?oc=5",
+      "source": "美洲台灣日報",
+      "sourceUrl": "https://taiwandaily.net",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:12:59.000Z",
+      "timestamp": 1798812779000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示移除水庫光電板 陳沂質疑：沒錯幹嘛移？",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOVk5CMUJPR08xUzVpSTEwODJhYkF4dVVxZUJDWlV0UmFqSTE1WjJjeVYyb0JZTUhEWXhKa3NJQnBPYUNmYy1JdV83dUtWSHZFQTA1VDlRWFg2TGJvbGlfOENjNUlOYTBySnlDcVlqSUVNaXNiMU1qa2lScFk4VEQ2ZHdWcFh1Q1dxRW5wUTdTaE1yMEFEbUxQNzNKSlE3WGo5Q3BEMjF4djNIR3lIeVB0SXRaQjY1MUxDQV9mRWlXRGlGZXVJaW9WSFJiTzFOVXdBTnhuX3JwblFRdW9WdnFLWWtXbVFXSHJJcy1SLVZmX0xFLUNua05mZWhMVXJfeV83RXdTYk1QME5BOGVDQVZCdDYzS3VrUGFXN2NlazhTX2o4Vi16ZFdSZmZZWENwdHJkLWZVNFFvUjFZNnllUlhmd0xFZm0zekpudVRRS2JycHBHZw?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:12:14.000Z",
+      "timestamp": 1798812734000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德下令水庫光電板移滯洪池 陳沂酸：奇怪了！沒錯幹嘛要移？",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzVkZmVlUzS21Fcm1oSkxsWmg4bmJnTFYtbGRwVFlQakJIUDBxdl92c2VXb2psYjNIYWZXMkRGSXEySTFNckItSXEzRi1rTnkzTmZUd2N5a1BXY1ZfaUM3bXRFY3Vud0hGbG5zVjdR?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T13:10:21.000Z",
+      "timestamp": 1798809021000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板遷移 市長促速落實",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82MXBKWDFOYTlSVjdueUtsZmJLNHQwdlZDVk5NXzJSelFlNHNobkJnYVJSMnJZUjNlZFBVRnRNbTJyUURWa29OVUt6NXBOcWc4M1E?oc=5",
+      "source": "中華新聞雲／中華日報",
+      "sourceUrl": "https://www.cdns.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T12:38:03.000Z",
+      "timestamp": 1798807083000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示移水庫光電 高雄經發局：配合中央依法辦登記",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pTnJ4VThsNzFpWTNISlp3Wk1hVEpMZUxyM3hfeWtXNFdTTElQVFlpREQyRnVJOW9PZS1GejJLc1dUQ2RrUWFyM0VXWGtfcDBtNkZV?oc=5",
+      "source": "TVBS新聞",
+      "sourceUrl": "https://news.tvbs.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T12:34:00.000Z",
+      "timestamp": 1798806840000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板要搬了 陳沂：賴清德只為不想影響2028選舉",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0tSODBBbGNzTUpxTTVoMndPUi16ZUtTZjZLT05mVWJEbktOdVg0cmV3M3c5eVByMF8wR2x4UENIRnZuaU5XbEhiTzIzX1RQcFREOExibER5aU5sVlVvdVpsQTBlWHI0SVRfbVFHQ0FNZjJ6bUJtcFZud1NzTF8zSzkxMA?oc=5",
+      "source": "壹蘋新聞網",
+      "sourceUrl": "https://news.nextapple.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T11:52:00.000Z",
+      "timestamp": 1798804320000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德要移水庫光電板避「杯弓蛇影」 藍轟：非虛影是民意 浪費11年沒半句道歉",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iYWtGTGYxNmpIYnRDUks1ZnE1WGZtNWM3Tjh3ZXNndU9YWEE5SGprMDExbG52UnQ0djd0LWJ3a1N3Ym1JZXpueTR4SnRZRFBQSXc?oc=5",
+      "source": "蕃新聞",
+      "sourceUrl": "https://n.yam.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T11:27:00.000Z",
+      "timestamp": 1798802820000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "總統賴清德指示水庫光電板研議遷移，經濟部規劃移至滯洪池-財經焦點情報站",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkNscW1wYkZvVzIyRGFwVks4SVE5bDZfTHZUWVpSR0dGRy1FNDNaWkpsVjNoalJudmZCZ2Jlc294S0UxVjZTVndkWS1WRFJfYzJZY2toV2V3T0IxXzIyQzdJNjdqb2lPS0wtODdVQ3MyNTdWZklGZUl1Y0NxNFktRVNB?oc=5",
+      "source": "CMoney投資網誌",
+      "sourceUrl": "https://cmnews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T11:06:47.000Z",
+      "timestamp": 1798801607000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "TWA00 加權指數- 四成民眾擔憂水庫光電，經部研議遷移滯洪池- 股市爆料同學會",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrV2dmMWF4Uk5jZmx4Mk5QYXN5N2tYM0pSVlNlOGtZclkySmdrcnZSSkQ5M0NTUUdpMmNQalFEYmFZbGZOS2ppZWhSR1UyQzhZak1JTkVIdVM?oc=5",
+      "source": "CMoney",
+      "sourceUrl": "https://www.cmoney.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T11:03:41.000Z",
+      "timestamp": 1798801421000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板研議遷移 經部：長期成為假訊息攻擊標靶",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYVNjeFV0TThhTkhfRFhnZXo0Q2VCX3FiWG1UVWJCblZEZlA1QThyeUhzWURMYWtuYmQzZm5vbzBIaVJYUTRkeXc4d25ad2hZaUxJNkh0THJEVWlNcklObjNwWXJXQ2RJVzhRTEMwX3NlLUV4ZmxfVVhhdDZUR1g4T1p1dw?oc=5",
+      "source": "壹蘋新聞網",
+      "sourceUrl": "https://news.nextapple.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:59:00.000Z",
+      "timestamp": 1798801140000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "「水庫光電板影響選情」賴清德下令搬遷經濟部強調無毒：研議中| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDLVJqa05IMmJVMFVGQ0hkMk9ZbUM1alJBZTBvWFBJVms4Yl9kNVVGVGZ2OXRyS3BqdkNfSXhvNkZlSzhLVjdGS2txNE1QaEVuVjZpUENGOGtHOVNY?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:42:28.000Z",
+      "timestamp": 1798800148000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "AI造假影片讓民眾憂心 經濟部：研議移除水庫光電板",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZGxZTTZmalpaVHk1X0dEQ2k1UFZwengzcEFNdHlVTW9lLUNGWURnR0N1WDY0bURRTV9TR0VISG1SNDlTTHFCTHFmZ3NfelNfNTE0aXFHbzJLYk5NaGlVbXhiXzU3azI2SXdBN1Jad0lFWHpJYU5LZlduTW4tZ05sR3c3RUJtTmdIWkJEbHBqZHlZSHJpT3I0VmxWOW0wSTYxa2FyTlBmMVpFc3o4Zld5OHJ1dzVCMnZyTldyQTN3THpXc1hxbkViZ1N3eHNsQVRUd0tkLVFqZU1DX2hUUXQ0a2xURUlMODhPbGlXVUJzMmNtS1N2c0NkeHA5d0tXODhWdEF0blBDQTZpOGtPb0dKVjdlQjZUaWw2TzhpWVBPeV85V2M3NXN3VWQxNWxuOGMxS3NVSS1HLXI0U0ZIbEYwX2lkaHdDb2ptaVNPQzRPMENJS016?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:38:36.000Z",
+      "timestamp": 1798799916000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "總統指示遷移水庫光電經部：正研議移至更合適場域| 產經",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LV1E5aDUtVkducWRoRDIzVDRLY2JpUi1Td0VxWmJsdXNFVHFlWVBhVFM4bkdNbGItRkc0ZW5FbFNMYzVPNFYtQXNRLS1RamJzQkl5REJGTVQ0V0tjelE?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:26:00.000Z",
+      "timestamp": 1798799160000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "【鄭麗文一口氣許8願望 民進黨下架台獨黨綱、拆光水庫光電都入列】\n主席許了不少願望呢！  （#豬頭皮）",
+      "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOVG1JNDhaeXNQRDR3V2Q0dUNwQkM4S05FOTFSV2V0aXZVcl9PNk9sUm43SzBycldrM1gxLVdKQy1SaWF3RE5PNDlhSk9IcjI0amJIWkxTR1FFOXEwN2NsZjZ1cHllZ3RBUHJfU0UxYUpsQjFvLUxhMWcxOVVBQ3RRVEFDN1hjVE5qT05EcnRLNEdBMHQ2bnBNbzNOM1gyRDdmbFhHckc3aG5KaGRKN2hRczJCOUlOS1BDanZQY3J0Y0ZWaEdpTVNFaUpyMnJZRTlWTnZPOVVaLUVPVS1OZzR4eVZRMDc5enFVYVA4Y3JKaXI2Q0c5TlZZTDdSU2tKZ0NZNnZhUXFETjd6WXZ3MWVocGtpMmlMWEVTWkt3R285VTFxSVRVTTctLXBKZG4xdzR2UGdtV2MydDhjaE9TeS1BNnJEU01uTEY1VHA5QVJON2Ewa0V4M0o5MTRqSUREY3pLdXJHazhyUUZ1ejZVR3ZhU2F4ckJXV1U0MlV2ME5vWnZHNFJLMy02bkFueHFyRFhiMHNaN0Nid3VHZVZJOHhrZmdjek9xVWI2TTNVSllrTTZiNW9WNVhmcEdyR2tiMDFhbzg0R3BkYi1VdFR0Q2dib1R2cmxlZ01ZblVVYmxIeHN0YlNGd3dXUkdkS05hNGgwNUdWeWxBeWoxWmZvT21kRGc0b1R4LS1RVHljbm1sUzFSbHlkemlzVmxuZ0FJM2llM2ZTbjg3UEFmMUExY1hYMnYwMTdBNVJnMXg0UUF4U1kyQQ?oc=5",
+      "source": "Facebook",
+      "sourceUrl": "https://www.facebook.com",
+      "summary": "【鄭麗文一口氣許8願望 民進黨下架台獨黨綱、拆光水庫光電都入列】 主席許了不少願望呢！ （#豬頭皮） Facebook",
+      "publishedAt": "2027-01-01T10:21:00.000Z",
+      "timestamp": 1798798860000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板有望移走 高雄經發局：配合中央依法辦理",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ0poWWoxM2lWV1ZraWNDRnExT0U1SlY4NndUaTlNcWJ1c1JDc2FlVWRRSkE3anVPQXppYmNNNi1sVW1EZTFuS2JKT19WU0xBaGhjdXdmaTNnUG9fVzZ3Y1paMmtJYXVwS3JPbmtFZGtwdFhrMmp1d1BNSjZhUlFmQy1Jbw?oc=5",
+      "source": "壹蘋新聞網",
+      "sourceUrl": "https://news.nextapple.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:20:00.000Z",
+      "timestamp": 1798798800000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "馬政府仿日推水庫光電今屢遭炒作！賴總統指示遷移、經部研議中",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tSUNCcTlicWo4VTQzU3oxSVZITDc3MUVLRTdJcVEtcVpfVXZ5U1otTVNwME5qTkJobW5wQUo2Rm0xaFBVaFQ5WU5KYWtWdUhLbGdRbTNNNkdHYU9MMzBF0gFkQVVfeXFMT1Y0Sl93dHVYQjRDaUVBRzFQeUc2dGtLWEZsdy1jSThCbUR2RmdLcDNySGRScG1fQmtMRnlqT3JBTE9ZanpYdDZvNVM0ZktLR3Y1b2cwbUE5cDBub09DaHFUaTZtNQ?oc=5",
+      "source": "自由財經",
+      "sourceUrl": "https://ec.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T10:15:49.000Z",
+      "timestamp": 1798798549000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "經濟部：AI造假影片等謠言讓民眾憂心 著手研議水庫型光電板移位",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uT2thMllnbkNEN1dIMDA5OUsyZ25fZWVSREt2VXNQYW51UDZ0Y3NvZVdGV3llUVBGaHdHTFBEdGhqUjdfNUwwRHdTU2t6cXho0gFWQVVfeXFMUHF1UHlpZGRHZHUzRjJKZDJFUG40Y3VXV0VzX1ZoYng1MTllTlNLM3RISmJGM2lJN0xJNUZSUVltZktkbGpBZjF6UmJnSWIxOGJ1M3FUeHc?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:57:37.000Z",
+      "timestamp": 1798797457000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德水庫光電「杯弓蛇影」說 謝龍介批：對人民有失公允",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vY29oNS1wYUY2bWh6SjV6YTZLaThyOXJXUk1HU0NLV3V2RmR3bmR2NWdsck9id3lwQmRtNEkxVXg5QjBIbzMybTFWR0p3eEJlWkxtdzVjd09heUthNkVFd3YyTGc5X09kZzdBOFBR?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:54:43.000Z",
+      "timestamp": 1798797283000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德要求水庫光電移置 高市府：賠償依契約處理",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QRF8xcnZ1NUo1czBXWG83eTA1OVU2TkhPLUhhN2NNZmEyUFJWS0xBZmZlT1ktbU90alk3OFJScFY0UkNpUTJQdVVObXhnb2w5eXFv?oc=5",
+      "source": "中天新聞網",
+      "sourceUrl": "https://ctinews.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:48:35.000Z",
+      "timestamp": 1798796915000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統指示水庫光電另移合適處 經濟部：正著手研議",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xek5tSGhtaDZaTlhmZ1JNTjZES09YTTlURFU5N0gwaFVoWUtNUGU5MnRaOERaRWFrVkRDNF9iTnFHVVM0OGZ3YmRfSDQxNHkx0gFWQVVfeXFMUG9oLVpvcG9KQ2lpeG1ONnc0OUFvOXNidFlvdTNLd2ctbmt0OGJ1MVF0RlJ0ZmRXUjVkRklRVjIxTEtUT041b19tTjlxNm1fTWFXSE9IaVE?oc=5",
+      "source": "udn",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:39:00.000Z",
+      "timestamp": 1798796340000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "快訊／總統說水庫光電板移走？ 經濟部回應",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rYnpxNjBHU2pmdDY2VUtJaFBsZ1BLUWNhSEk2bDdya0NlQnFFUTU2WXM1b0JMWVBZLWt0V0QwbkpWaDRKc2NmRkJMcw?oc=5",
+      "source": "三立新聞",
+      "sourceUrl": "https://inews.setn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:27:36.000Z",
+      "timestamp": 1798795656000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電淪選舉議題！賴清德指示搬家 經濟部：產業綠電需求孔急 | 生活焦點 | 要聞",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4V281dGlkOV9UWmE0MllUR1Q2dnYweGZVLUpNV2lPcVRTeTZrdk5CaVpTZ0NxRXpRYkZ3MlZiM2lFNkNsMWV5TF9BS3M?oc=5",
+      "source": "NOWnews今日新聞",
+      "sourceUrl": "https://www.nownews.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:27:15.000Z",
+      "timestamp": 1798795635000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "新／總統說水庫光電板移走？ 經濟部回應",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Pd2NMa0lwZHQzNWZHTDVyUEZlRE8yUE82UXlsY1l1VXEzVnNlckh4UlJwNjNiT3NjaG9ubTRINXAxemtGNmswYW5xNmRmOUxuVlNUUmdIVGJjd0lO?oc=5",
+      "source": "鏡週刊Mirror Media",
+      "sourceUrl": "https://www.mirrormedia.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:17:00.000Z",
+      "timestamp": 1798795020000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德總統要移水庫光電板避「杯弓蛇影」 藍：「非虛影」是民意",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HUTlWcUVFR0ZTWkFOVVRPM0FSS2twVkR3eGVnemU1SnBuQWtGdl84cE5QQ0loNUIzNHBVNVhsQ3RHcnc3UVNhUVc2OEhhLVhi0gFWQVVfeXFMT0ZQWW1mV3FjMHRRSG41eTgtaGhhSjFhYTFwcWl1WHJ5ellDeHlOeWVXTUFELUUxeURkb3podVZJRnZBUGhnR1drMGlSeWVzSnZCOUdHaVE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T09:04:46.000Z",
+      "timestamp": 1798794286000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統稱遷移水庫光電板、執行死刑許宇甄：終願調整政策卻沒有道歉| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaUFVLaDViZkUybWVYVHpWX2hzakRmcDBFdnNncWlHYTlYdEM5ME1yMURhbl84SHZGQXloaU5rc0lkQjR5Q1c0QUVybkRMRmFITHI4NmFuMzBmVXhx?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:48:46.000Z",
+      "timestamp": 1798793326000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "2水庫誰來賠償？賴清德要求光電板搬家恐涉違約高雄市府回應了| 政治焦點",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GT25ZMUcteXZud29vQWtBUm55bWxrbndiRFlFcVVaaWZKSjNZY1NPQTg0amNqQ296MTNnTDZuS0tYUGlkbDNuZEE0aXllOE13aUlCZHppb0RBYWty?oc=5",
+      "source": "太報 TaiSounds",
+      "sourceUrl": "https://www.taisounds.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:28:40.000Z",
+      "timestamp": 1798792120000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "總統擬將水庫光電板移至滯洪池 蔡易餘：綠能發展應兼顧民眾感受",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RYm01a1pnN1JTenlwMktjQWlSc1FXaksyWEpnX3VWajVubGplZkg5aVZxdl8yOWJpMTRieVNjRXpRQnk5XzhyaTJJbFkxTWpxa0lPeHVuMVFETURud09IZFpHUlnSAWpBVV95cUxOZGQ1MXM0SllkMDBkdzdRTm11ZVNobmVpQ05SMlNSblhad2JUZTFDS1ljZzNJSHczeEVoak5tdTFZRjQ5clMtNlpseEt5UU5hQW80QzRLcTZlZlV6ajJEa1JVVWhhcEpoc2Jn?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:28:36.000Z",
+      "timestamp": 1798792116000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德指示行政院研究水庫光電板遷移 陳亭妃：樂觀其成",
+      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPY05xWTctU3RKQkJnV0JUVFJtX3k4MWQzcVphekkzaVp4bkFveHJZS1VhbExhTjFuUDk1bFlIdG0zcGhQVlVPd3pSR1luVkdCZ25uLUNWX090NnIyNjNzR1BYTS1tVjFYMTRHUkJVT3FCcTVvUWtieTFTU29OeDcwVDlIWElPblY2UjlyOW5JY1lVcUZIWTJmZ3lXUFpFZUREYTVoTGpzdEJTUTY4S3hKT0RQdTNINmJ6VGNwQVpVbm5GbHdnY2x3STVGVWxTNU93VlRxT2lZY2VkTGtzeFRsQ2lQN2lZYkotTm1vZWY4c3llRGhLYkZENi1nQmt6cVFwTmtiSnRUeENHVDJwb2V0S1pyNGVCRm5NdnhGZ3oxb0QtaXpLQ1ZjeFFPczhnYjZVSHdtSHNCWTJ2MTdGTzJ1M3hXUnJLaG9yQjJlb1NpVXY1YXc0eURDc2J5Nk12azlhSldTN1NTU3lhbWs1Z1dtVklldC1XTVZfUEZ4QWoxSXE?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:10:30.000Z",
+      "timestamp": 1798791030000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "總統指示研究水庫光電板遷移陳亭妃：樂觀其成| 地方",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kUmE4RzVvTHU4RnZybTRRdzJzTzE2X1pTQ0EwVktfNDdyQjIyRGtsYzR5WEFybnV0WTFtWmhhSTlQT0VzZUdLUzdKTkxWS08tcW80WlVDakUtNmNjeVhv?oc=5",
+      "source": "中央社 CNA",
+      "sourceUrl": "https://www.cna.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T08:05:00.000Z",
+      "timestamp": 1798790700000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德下令水庫光電搬家 高雄兩案恐涉賠償？市府回應了",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iVWJtLXUxZ2VQMmxiRkdLd3BhSDlVRTNvZkFxX1Y0SWVXX2s0cUdha3BpWUhUWl92SjRTbkgzQW1VWDNRZktxWlB1QlUwNHpYMUFWSmJqYk5ZckJVRHBHNFd0d0pocVZTekhQdFR3?oc=5",
+      "source": "中時新聞網",
+      "sourceUrl": "https://www.chinatimes.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T07:44:06.000Z",
+      "timestamp": 1798789446000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "遺憾水庫光電板影響選情 賴清德下令行政院移走",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjVCTnQyck50NlczeTl2MnRKS19TVUNLZi1KM012MGNGTFQ3YnlvUXZPalVHM1AwUzJjeVNFdnNFdzR1Q0NlN3JXcHVrYkt6Y180RGpUcWtlTGFiTDgwZHVrT2hfN2FzX0ZKR1VIQnV4Y2JDbU5XTFo5LTlkVzhqT0o2cw?oc=5",
+      "source": "壹蘋新聞網",
+      "sourceUrl": "https://news.nextapple.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T07:43:00.000Z",
+      "timestamp": 1798789380000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統拋願移水庫光電板、檢視能源轉型 許宇甄：浪費11年沒半句道歉",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LMjVzMWtWY3N0bmxBSjB0ZHo1NHBaeTFGM0c5dERoWkxBWFJyRE9wNjN6b2RsSE5EdDgtSmQ0a0Y4d2psUXp1dDY2VWxUNGpr0gFWQVVfeXFMTVdiRk9jLU44SkZIR1NYUmJUcDAta0RTMjVGNVdCVWotSnlVVFpqUDRqOFhCd2g4ZFRsUjJEMlVFV0NLNFVQb3JVaXpGSDlHUDFMZy1Pamc?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T07:23:42.000Z",
+      "timestamp": 1798788222000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "科學說沒污染，近4成民眾還是不放心！賴清德宣布水庫光電板移往滯洪池：避免「杯弓蛇影」，讓民眾安心",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kSTVycURXVE9PbGpIbDVrVktYaDM1NXBmT3dHdTBGNUxHbGdUbjFZVHJfYy1Lb3BfQ1JMcDNLbjBZRThUY2VqakpSSm9yREt1ZXc?oc=5",
+      "source": "放言Fount Media",
+      "sourceUrl": "https://www.fountmedia.io",
+      "summary": "",
+      "publishedAt": "2027-01-01T07:16:47.000Z",
+      "timestamp": 1798787807000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MdGdTUWNpRVUxVFNLN0xqNUhSU1lWNWFhTV84dlFKM1hmeXdZUEY4aFgtVlZhZ0VwYkhxTFloNG5XdGtROTdVZ0ZJWno0OGM?oc=5",
+      "source": "公視新聞",
+      "sourceUrl": "https://news.pts.org.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T06:58:00.000Z",
+      "timestamp": 1798786680000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德下令研議水庫光電搬家 高雄2水庫恐涉賠償？市府回應了",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10WjY1ams4NjVnOERqOExNbWVCX21EV2l0aWt3WHlFTU5HQmo4LXdrZFY4NUF5d2N3R0U5LVlsRmI1bl8wMjR4ZTEzRG0tdGlu0gFWQVVfeXFMTUxUUzZaa3NwREhlYkwzUkpHdG1BQVZyRTA0eTRiMUxIWWZtSk9FaU5BUDdBYWZJVkMtblNRM21qbkJMTF9wSmtlOWRkcWJqV2puUzdlblE?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T06:46:28.000Z",
+      "timestamp": 1798785988000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫設光電板引爭議 賴清德：已指示行政院移到滯洪池",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oaUR0V0JhWVlOVGVhVW1vU3pWdGFZNUJZWUZibFZCTC1rOE4wS0xGbjZ3ZUJ1MmJBUXFjTUlOMXFDTGZTakh0TzhYcFhuMnQ2SHpocW5Wb0dNMnlKVXItdU9pdDRPdDBURl9WaUMtdDdPbjA?oc=5",
+      "source": "翻爆",
+      "sourceUrl": "https://turnnewsapp.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T04:16:57.000Z",
+      "timestamp": 1798777017000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板疑慮賴清德指示研議遷移 陳亭妃表態樂觀其成",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZdC1GbEtwd2VNdVo2UHpkUTBfRHJ6TDJMbEFKSHFuSFY3THZYZXVYQkd6NUE3elNIWFJNY2JCOUlKNEZSMWliSTZFQjhmZjJTVkJmc041b2FaRC02anBDQmMtVDjSAWpBVV95cUxNdGNMTmNCNzIybWlzUy16RTc4UEc2UFl3Tk1qWjhZOVdXXzZuaFB3TU50R09YZ0lUVHBzbGlIQWlOeUdDLTJCclc2dTMzMlNBckVyR2hHUTF1LXR5ZzJwTmxMcUwzaDREVEtR?oc=5",
+      "source": "自由時報",
+      "sourceUrl": "https://news.ltn.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T04:03:22.000Z",
+      "timestamp": 1798776202000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴總統指示水庫光電板移到合適之處 陳亭妃：盼政院盡快落實總統指示",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fM01fY1JFMmVLQjFDMDB5eUN6T3ZkMHJQUjBnUS1VNVljdjA5cWlfZVBYUkhTdFlIUmt5aWxyMGNpWkFzUVVCOVRncFJvLTltbkFN0gFYQVVfeXFMUHplOVUwYk12enQ1NjFFSmh6VHE4VFZsb2x6dFFpQ3FhOTZsb2hsdG9MVlJWQXFHZVRvWmt5YkROT3gwSFVxQ1VDeGw4ZVdPaXJIaHByM3hCcQ?oc=5",
+      "source": "UDN",
+      "sourceUrl": "https://udn.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T03:57:23.000Z",
+      "timestamp": 1798775843000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德妥協「水庫光電板」政治攻防 已要求政院擬遷移方案",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uTDlGTTZxSXVPNVNwRG9PQkhDUGVpdTNEQ1h1QTNCRlN0VE1FdVU1blpUSV84Uzc2MkJFNm9ITGhRcjF4MWdzbG84NVAyamRzdW9rQUtIZERjZWwwdDEyc21OMjFyejI1MWtRX28zWQ?oc=5",
+      "source": "知新聞",
+      "sourceUrl": "https://www.knews.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T03:53:00.000Z",
+      "timestamp": 1798775580000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "擬將水庫光電板移到滯洪池 賴清德指示行政院研究：避免杯弓蛇影 | 鍾秉哲 | 新聞",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXcXdHVnNDWVlkWG8zZE5ZSkpmSEtSYVcxcUlkMEVEMFRkeGxfSXVjT2dsZzhJWlVlNWZNV2Uta1lrOEUtX3dGblJuNFpYUQ?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T03:35:00.000Z",
+      "timestamp": 1798774500000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "嘆水庫光電板「影響選舉」！賴清德防「杯弓蛇影」親揭最新指示",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQam9fRjVYeTdvaTkyaGRncFZrN05fVmdWUEl3MWRtVGM3RzJ0bDVLY2JiNmN2NUUzRTVEM3NhQVJNWjM5QThCNmk0TVkxM1JkaHFfanQwUU96dzQ0QnlObUlwQVR0OWJCRlhPbTZfcEl1eG5Nbm5wZGhGcmJTVVZvTklrNHVMTUNqbUx2RVlPajM1NGxKeElYQUY3VjVCd3l6WEpvbkpzeE9NcFdkNnQwZE9GQzh2TVRKdkV0bHlQOWlDdkxoUDhEVm5IeDltT3BxQXhaVmdheDZLSVhkREpSQk1jQm01Mk9zc28yMXU5aGpKMFZMMkx5Yk1TaVk2OTdUQWVuSjVGeWhlVDl6UWtNbVZLbkVmWmNoSDVCbDJfbnZQNDZKWi0tbnN6eG54YjBNVy1Pek9nbUs5ZGtweXBGeTUwazJsUVVKaGZiM1NBRGJNeWpwbGllR2dIZFhINlRrYUdHQkc2czA5SWxoNFNDbUFBTnVxZVNP?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T03:33:12.000Z",
+      "timestamp": 1798774392000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德拋死刑依法執行！反駁川普：台積電赴美已證台灣非中國，水庫光電板將搬家、暫不換閣揆…還說了什麼",
+      "link": "https://www.businesstoday.com.tw/article/category/183027/post/202701010003/",
+      "source": "今周刊",
+      "sourceUrl": "",
+      "summary": "賴清德要換閣揆嗎？水庫光電板會拆嗎？死刑會執行嗎？總統2027元旦談話答媒問，定調現有死刑犯依法執行、研議遷移水庫光電板、暫不考量內閣改組，並回應核能重啟、台美軍購、中國威脅與台日合作。 總統賴清德元旦（1/1）於總統府發表2027年元旦談話並接受媒體提問。針對林信吾殺警案改判無期徒刑與死刑存廢議題，賴清德表示，台南高分檢已提起第3審上訴，主張判處極刑，並強調法務部就現有死刑判決案子，「只要符合死 ...",
+      "publishedAt": "2027-01-01T02:42:00.000Z",
+      "timestamp": 1798771320000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "面對水庫光電板爭議 賴清德宣布：研議移至滯洪池避免杯弓蛇影",
+      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOQ2dzZ0FWOXlUR3pmQ0NPMU5FYVBsWGkwcUpHVjc2UTJ0WEs5VWJ6VnVxMk1JOWFTclctazVMZzBPb0VqSlRRd205NHVlTE95R01jaFJfZGMtdzdTNTZmLTJHSm5sc1lpaVkwUERWLUVKVklmMllial9ZN2pvVUpVaENzSmdZQ2lnTEt6Nmxkc01iaEhkVkdlYzdjaDBMX3llYkV3RnlESVBqNHIyclF1TXhJZ2pxckdnbXhpYUJlcmdQMDlrT2xlSEM0aUYxRDV6STAtSFAtMDl0RDk3Xy1aVjZ0MDlfVDZzWDM0SDl4RjBDZk9YTWJySml0a1RPQ3gyLVYxZGVDLUtsRC1pUmduQzNQRE1vVDg2aUg5Z01VNnZMMTVuekRJTXNnMUYtLWEzeGxUbjgwdHFWQ3ZEeDRxVHN6bml3ZDRkXzcyQ2xFc29CeVgwVGdGM3dQZ3BMSnhnaGUyelhpZ3ZOYklQYkFreFg3RFExbFAtdXFncGNnTk1aaDUzeUNoUkswLVlhUWpzbmZXY2IyeDZVSVFWVWhwc2JB?oc=5",
+      "source": "Yahoo股市",
+      "sourceUrl": "https://tw.stock.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:38:39.000Z",
+      "timestamp": 1798771119000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "遺憾「水庫光電板」成選舉攻防 賴清德宣布：遷移至滯洪池讓人民放心",
+      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPc21WcTRKU0o5NlV5dlhDR1FJd1h4Z3ZZRzl4QmVzYWxTYmppZmdjQnMyWjRKTU1HQzBISzFpeW9obDc1VnFLaDJGdmxTYjEzNFJDeVdaelFGd181WFlRSFprZFVUX0JpN3hySEctSG0tVGFoOUEzdFlmeDZCT3dpOG5lVmRzRldHRGhDN096SnFvOFBFYUlraEhTWEEwdHJERkQ3Y3JXZnNNQkt0akMwbklOMWV4ZzZURGFXa3JKSDJGRWZWTWJLcHVfUWZjanR3TzdQcXozZFptU2hoak1oS2tVLThjLXZSR3JGNWxLWkhGQWNmMjFsRU1KanBMYkg3U0VYNVYtc3lFRGFIVVRTbUFNOGkycFlFSVVMMC1UWm1jcHpWcWRTMF9ERHhETm5ULTVxQURjVF9XWnZrelpmWXo4SmZac1ZteUhZZFBLQjdDY1llQTFQWHI4cnptc3Q3QUJLcTFmUGp3ZnlGSVg5a3o5Vkd6dmNFY1VSZGw1d29qWTVlbmdOcXlmNllOaUk1dmdSa1BIMk9hWWVrRU53RjA0T0ZGMDl4?oc=5",
+      "source": "Yahoo新聞",
+      "sourceUrl": "https://tw.news.yahoo.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:30:44.000Z",
+      "timestamp": 1798770644000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "水庫光電板引國人憂心 賴總統指示政院「研究遷移他處」",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00aTJ6TGxWWXpKdXN5Q3R4UVpERTRpTFQzbVVnUFRsY1l0V3VaTmxhWkhjbm1sNzhZRDlPbVBnUGR2aGxuUDBMWWFRcGcyR2tmRVF5N0RwVQ?oc=5",
+      "source": "台視新聞網",
+      "sourceUrl": "https://news.ttv.com.tw",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:23:54.000Z",
+      "timestamp": 1798770234000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "死刑依舊存在 賴：水庫上的光電板將遷移",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WWDVOem1JQmZKUy1Nc0J4b3ZWUldfLW1zMERJWi1yUGlEeGZ0UkJhUXh3SlhqcVZPSjdINzdNRWpUZV90ZXpWQk9KSDR1ZUpUOThpbDg1UQ?oc=5",
+      "source": "台灣醒報 Awakening News Network",
+      "sourceUrl": "https://www.anntw.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:15:49.000Z",
+      "timestamp": 1798769749000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    },
+    {
+      "title": "賴清德下1指示要移走水庫光電板！坦言影響選情近4成民眾不放心：避免「杯弓蛇影」 | 社群中心| 風生活",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBTcWV3elRDYThlRmhrZHA3dURnTWRDV3dIdENnZDd1OWRfM0lYQVladjlMSERlQm1JN3pITlJaaEEzQmlqTWZHWDNVOU1DWUdB?oc=5",
+      "source": "風傳媒",
+      "sourceUrl": "https://www.storm.mg",
+      "summary": "",
+      "publishedAt": "2027-01-01T02:03:00.000Z",
+      "timestamp": 1798768980000,
+      "matchedKeywords": [
+        "水庫"
+      ]
+    }
+  ]
+}
